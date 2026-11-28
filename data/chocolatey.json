@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T00:04:59.798Z",
+  "updated": "2026-11-28T22:30:41.475Z",
   "source": "community.chocolatey.org",
   "installCommand": "Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://community.chocolatey.org/install.ps1'))",
   "categories": [
@@ -616,7 +616,7 @@
       "name": "AWS Command Line Interface v2 (Install)",
       "summary": "The AWS CLI is an open source tool built on top of the AWS SDK for Python (Boto) that provides commands for interacting with AWS services.",
       "category": "developer",
-      "downloads": 7482221
+      "downloads": 7486150
     },
     {
       "id": "nodejs",
@@ -640,18 +640,18 @@
       "downloads": 5141676
     },
     {
+      "id": "vim",
+      "name": "Vim",
+      "summary": "Vim is an advanced text editor that seeks to provide the power of the de-facto Unix editor 'Vi', with a more complete feature set. It's useful whether you're already using vi or using a different editor.",
+      "category": "developer",
+      "downloads": 4964205
+    },
+    {
       "id": "nodejs-lts",
       "name": "Node.js LTS (Install)",
       "summary": "Node.js is a JavaScript runtime built on Chrome's V8 JavaScript engine",
       "category": "developer",
       "downloads": 4961983
-    },
-    {
-      "id": "vim",
-      "name": "Vim",
-      "summary": "Vim is an advanced text editor that seeks to provide the power of the de-facto Unix editor 'Vi', with a more complete feature set. It's useful whether you're already using vi or using a different editor.",
-      "category": "developer",
-      "downloads": 4960407
     },
     {
       "id": "jdk8",
