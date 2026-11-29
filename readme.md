@@ -274,7 +274,7 @@ Deploying to Cloudflare Pages
 The site is static, so Pages serves the repository root as-is.
 
 1. Cloudflare dashboard → **Workers & Pages → Create → Pages → Connect to Git** and pick
-   `Jas0n0ss/msdl`. Framework preset: *None*, build command: empty, output directory: `/`.
+   `Jas0n0ss/os-index`. Framework preset: *None*, build command: empty, output directory: `/`.
 2. **Custom domains → Set up a custom domain** → `os.404x.io`, or run the *Set up custom domain*
    workflow, which also adds a 301 redirect rule from each old host in `redirectFrom` (`msdl.404x.io`, `iso.404x.io`) (token needs
    Zone → Single Redirect → Edit). The Pages project itself is still called `msdl` — Cloudflare

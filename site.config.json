@@ -3,7 +3,7 @@
   "name": "os.404x.io",
   "origin": "https://os.404x.io",
   "api": "https://api.os.404x.io",
-  "repo": "https://github.com/Jas0n0ss/msdl",
+  "repo": "https://github.com/Jas0n0ss/os-index",
   "cloudflare": {
     "zone": "404x.io",
     "pagesProject": "msdl",
