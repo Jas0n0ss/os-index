@@ -7,3 +7,4 @@ tools
 .npmcache
 package-lock.json
 .gitignore
+functions

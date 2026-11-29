@@ -1,0 +1,455 @@
+{
+  "updated": "2026-11-29T11:22:35.151Z",
+  "entries": [
+    {
+      "key": "deepin@25.1.0",
+      "product": "deepin",
+      "name": "Deepin",
+      "version": "25.1.0",
+      "url": "https://iso.404x.io/iso.html?id=deepin&v=25.1.0",
+      "released": null,
+      "eol": null,
+      "seen": "2026-11-29T11:22:35.151Z"
+    },
+    {
+      "key": "deepin@25.2.0",
+      "product": "deepin",
+      "name": "Deepin",
+      "version": "25.2.0",
+      "url": "https://iso.404x.io/iso.html?id=deepin&v=25.2.0",
+      "released": null,
+      "eol": null,
+      "seen": "2026-11-29T11:22:35.151Z"
+    },
+    {
+      "key": "deepin@25.3.0",
+      "product": "deepin",
+      "name": "Deepin",
+      "version": "25.3.0",
+      "url": "https://iso.404x.io/iso.html?id=deepin&v=25.3.0",
+      "released": null,
+      "eol": null,
+      "seen": "2026-11-29T11:22:35.151Z"
+    },
+    {
+      "key": "fusion@13.5",
+      "product": "fusion",
+      "name": "VMware Fusion Pro",
+      "version": "13.5",
+      "url": "https://iso.404x.io/iso.html?id=fusion&v=13.5",
+      "released": null,
+      "eol": null,
+      "seen": "2026-11-29T11:22:35.151Z"
+    },
+    {
+      "key": "fusion@13.6",
+      "product": "fusion",
+      "name": "VMware Fusion Pro",
+      "version": "13.6",
+      "url": "https://iso.404x.io/iso.html?id=fusion&v=13.6",
+      "released": null,
+      "eol": null,
+      "seen": "2026-11-29T11:22:35.151Z"
+    },
+    {
+      "key": "fusion@25h2",
+      "product": "fusion",
+      "name": "VMware Fusion Pro",
+      "version": "25H2",
+      "url": "https://iso.404x.io/iso.html?id=fusion&v=25h2",
+      "released": null,
+      "eol": null,
+      "seen": "2026-11-29T11:22:35.151Z"
+    },
+    {
+      "key": "kali@2026.1",
+      "product": "kali",
+      "name": "Kali Linux",
+      "version": "2026.1",
+      "url": "https://iso.404x.io/iso.html?id=kali&v=2026.1",
+      "released": null,
+      "eol": null,
+      "seen": "2026-11-29T11:22:35.151Z"
+    },
+    {
+      "key": "kali@2026.2",
+      "product": "kali",
+      "name": "Kali Linux",
+      "version": "2026.2",
+      "url": "https://iso.404x.io/iso.html?id=kali&v=2026.2",
+      "released": null,
+      "eol": null,
+      "seen": "2026-11-29T11:22:35.151Z"
+    },
+    {
+      "key": "kali@2026.3",
+      "product": "kali",
+      "name": "Kali Linux",
+      "version": "2026.3",
+      "url": "https://iso.404x.io/iso.html?id=kali&v=2026.3",
+      "released": null,
+      "eol": null,
+      "seen": "2026-11-29T11:22:35.151Z"
+    },
+    {
+      "key": "openeuler@25.03",
+      "product": "openeuler",
+      "name": "openEuler",
+      "version": "25.03",
+      "url": "https://iso.404x.io/iso.html?id=openeuler&v=25.03",
+      "released": null,
+      "eol": null,
+      "seen": "2026-11-29T11:22:35.151Z"
+    },
+    {
+      "key": "openeuler@25.09",
+      "product": "openeuler",
+      "name": "openEuler",
+      "version": "25.09",
+      "url": "https://iso.404x.io/iso.html?id=openeuler&v=25.09",
+      "released": null,
+      "eol": null,
+      "seen": "2026-11-29T11:22:35.151Z"
+    },
+    {
+      "key": "openeuler@26.09",
+      "product": "openeuler",
+      "name": "openEuler",
+      "version": "26.09",
+      "url": "https://iso.404x.io/iso.html?id=openeuler&v=26.09",
+      "released": null,
+      "eol": null,
+      "seen": "2026-11-29T11:22:35.151Z"
+    },
+    {
+      "key": "uos@home",
+      "product": "uos",
+      "name": "UOS",
+      "version": "Desktop Home",
+      "url": "https://iso.404x.io/iso.html?id=uos&v=home",
+      "released": null,
+      "eol": null,
+      "seen": "2026-11-29T11:22:35.151Z"
+    },
+    {
+      "key": "uos@professional",
+      "product": "uos",
+      "name": "UOS",
+      "version": "Desktop Professional",
+      "url": "https://iso.404x.io/iso.html?id=uos&v=professional",
+      "released": null,
+      "eol": null,
+      "seen": "2026-11-29T11:22:35.151Z"
+    },
+    {
+      "key": "uos@server",
+      "product": "uos",
+      "name": "UOS",
+      "version": "Server",
+      "url": "https://iso.404x.io/iso.html?id=uos&v=server",
+      "released": null,
+      "eol": null,
+      "seen": "2026-11-29T11:22:35.151Z"
+    },
+    {
+      "key": "windows-10@22H2",
+      "product": "windows-10",
+      "name": "Windows 10",
+      "version": "22H2",
+      "url": "https://iso.404x.io/windows.html?family=windows-10",
+      "released": null,
+      "eol": null,
+      "seen": "2026-11-29T11:22:35.151Z"
+    },
+    {
+      "key": "windows-11@24H2",
+      "product": "windows-11",
+      "name": "Windows 11",
+      "version": "24H2",
+      "url": "https://iso.404x.io/windows.html?family=windows-11",
+      "released": null,
+      "eol": null,
+      "seen": "2026-11-29T11:22:35.151Z"
+    },
+    {
+      "key": "windows-11@25H2",
+      "product": "windows-11",
+      "name": "Windows 11",
+      "version": "25H2",
+      "url": "https://iso.404x.io/windows.html?family=windows-11",
+      "released": null,
+      "eol": null,
+      "seen": "2026-11-29T11:22:35.151Z"
+    },
+    {
+      "key": "windows-11@26H2",
+      "product": "windows-11",
+      "name": "Windows 11",
+      "version": "26H2",
+      "url": "https://iso.404x.io/windows.html?family=windows-11",
+      "released": null,
+      "eol": null,
+      "seen": "2026-11-29T11:22:35.151Z"
+    },
+    {
+      "key": "windows-server@2019",
+      "product": "windows-server",
+      "name": "Windows Server",
+      "version": "2019",
+      "url": "https://iso.404x.io/windows.html?family=windows-server",
+      "released": null,
+      "eol": null,
+      "seen": "2026-11-29T11:22:35.151Z"
+    },
+    {
+      "key": "windows-server@2022",
+      "product": "windows-server",
+      "name": "Windows Server",
+      "version": "2022",
+      "url": "https://iso.404x.io/windows.html?family=windows-server",
+      "released": null,
+      "eol": null,
+      "seen": "2026-11-29T11:22:35.151Z"
+    },
+    {
+      "key": "windows-server@2025",
+      "product": "windows-server",
+      "name": "Windows Server",
+      "version": "2025",
+      "url": "https://iso.404x.io/windows.html?family=windows-server",
+      "released": null,
+      "eol": null,
+      "seen": "2026-11-29T11:22:35.151Z"
+    },
+    {
+      "key": "workstation@17.5",
+      "product": "workstation",
+      "name": "VMware Workstation Pro",
+      "version": "17.5",
+      "url": "https://iso.404x.io/iso.html?id=workstation&v=17.5",
+      "released": null,
+      "eol": null,
+      "seen": "2026-11-29T11:22:35.151Z"
+    },
+    {
+      "key": "workstation@17.6",
+      "product": "workstation",
+      "name": "VMware Workstation Pro",
+      "version": "17.6",
+      "url": "https://iso.404x.io/iso.html?id=workstation&v=17.6",
+      "released": null,
+      "eol": null,
+      "seen": "2026-11-29T11:22:35.151Z"
+    },
+    {
+      "key": "workstation@25h2",
+      "product": "workstation",
+      "name": "VMware Workstation Pro",
+      "version": "25H2",
+      "url": "https://iso.404x.io/iso.html?id=workstation&v=25h2",
+      "released": null,
+      "eol": null,
+      "seen": "2026-11-29T11:22:35.151Z"
+    },
+    {
+      "key": "ubuntu@26.10",
+      "product": "ubuntu",
+      "name": "Ubuntu",
+      "version": "26.10",
+      "url": "https://iso.404x.io/iso.html?id=ubuntu&v=26.10",
+      "released": "2026-10-15",
+      "eol": "2027-07-15",
+      "seen": "2026-10-15T00:00:00.000Z"
+    },
+    {
+      "key": "esxi@9.1",
+      "product": "esxi",
+      "name": "VMware ESXi",
+      "version": "9.1",
+      "url": "https://iso.404x.io/iso.html?id=esxi&v=9.1",
+      "released": "2026-05-12",
+      "eol": "2028-08-12",
+      "seen": "2026-05-12T00:00:00.000Z"
+    },
+    {
+      "key": "vcenter@9.1",
+      "product": "vcenter",
+      "name": "VMware vCenter Server",
+      "version": "9.1",
+      "url": "https://iso.404x.io/iso.html?id=vcenter&v=9.1",
+      "released": "2026-05-12",
+      "eol": "2028-08-12",
+      "seen": "2026-05-12T00:00:00.000Z"
+    },
+    {
+      "key": "ubuntu@26.04",
+      "product": "ubuntu",
+      "name": "Ubuntu",
+      "version": "26.04.1 LTS",
+      "url": "https://iso.404x.io/iso.html?id=ubuntu&v=26.04",
+      "released": "2026-04-23",
+      "eol": "2031-05-29",
+      "seen": "2026-04-23T00:00:00.000Z"
+    },
+    {
+      "key": "sql-server@2025",
+      "product": "sql-server",
+      "name": "SQL Server",
+      "version": "2025",
+      "url": "https://iso.404x.io/iso.html?id=sql-server&v=2025",
+      "released": "2025-11-18",
+      "eol": "2036-01-06",
+      "seen": "2025-11-18T00:00:00.000Z"
+    },
+    {
+      "key": "ubuntu@25.10",
+      "product": "ubuntu",
+      "name": "Ubuntu",
+      "version": "25.10",
+      "url": "https://iso.404x.io/iso.html?id=ubuntu&v=25.10",
+      "released": "2025-10-09",
+      "eol": "2026-07-01",
+      "seen": "2025-10-09T00:00:00.000Z"
+    },
+    {
+      "key": "esxi@9.0",
+      "product": "esxi",
+      "name": "VMware ESXi",
+      "version": "9.0",
+      "url": "https://iso.404x.io/iso.html?id=esxi&v=9.0",
+      "released": "2025-06-17",
+      "eol": "2027-09-17",
+      "seen": "2025-06-17T00:00:00.000Z"
+    },
+    {
+      "key": "vcenter@9.0",
+      "product": "vcenter",
+      "name": "VMware vCenter Server",
+      "version": "9.0",
+      "url": "https://iso.404x.io/iso.html?id=vcenter&v=9.0",
+      "released": "2025-06-17",
+      "eol": "2027-09-17",
+      "seen": "2025-06-17T00:00:00.000Z"
+    },
+    {
+      "key": "rocky@10",
+      "product": "rocky",
+      "name": "Rocky Linux",
+      "version": "10.3",
+      "url": "https://iso.404x.io/iso.html?id=rocky&v=10",
+      "released": "2025-06-11",
+      "eol": "2035-05-31",
+      "seen": "2025-06-11T00:00:00.000Z"
+    },
+    {
+      "key": "rhel@10",
+      "product": "rhel",
+      "name": "Red Hat Enterprise Linux",
+      "version": "10",
+      "url": "https://iso.404x.io/iso.html?id=rhel&v=10",
+      "released": "2025-05-20",
+      "eol": "2035-05-31",
+      "seen": "2025-05-20T00:00:00.000Z"
+    },
+    {
+      "key": "centos-stream@10",
+      "product": "centos-stream",
+      "name": "CentOS Stream",
+      "version": "10",
+      "url": "https://iso.404x.io/iso.html?id=centos-stream&v=10",
+      "released": "2024-12-12",
+      "eol": "2030-05-31",
+      "seen": "2024-12-12T00:00:00.000Z"
+    },
+    {
+      "key": "sql-server@2022",
+      "product": "sql-server",
+      "name": "SQL Server",
+      "version": "2022",
+      "url": "https://iso.404x.io/iso.html?id=sql-server&v=2022",
+      "released": "2022-11-16",
+      "eol": "2033-01-11",
+      "seen": "2022-11-16T00:00:00.000Z"
+    },
+    {
+      "key": "esxi@8.0",
+      "product": "esxi",
+      "name": "VMware ESXi",
+      "version": "8.0",
+      "url": "https://iso.404x.io/iso.html?id=esxi&v=8.0",
+      "released": "2022-10-11",
+      "eol": "2027-10-11",
+      "seen": "2022-10-11T00:00:00.000Z"
+    },
+    {
+      "key": "vcenter@8.0",
+      "product": "vcenter",
+      "name": "VMware vCenter Server",
+      "version": "8.0",
+      "url": "https://iso.404x.io/iso.html?id=vcenter&v=8.0",
+      "released": "2022-10-11",
+      "eol": "2027-10-11",
+      "seen": "2022-10-11T00:00:00.000Z"
+    },
+    {
+      "key": "rocky@9",
+      "product": "rocky",
+      "name": "Rocky Linux",
+      "version": "9.9",
+      "url": "https://iso.404x.io/iso.html?id=rocky&v=9",
+      "released": "2022-07-14",
+      "eol": "2032-05-31",
+      "seen": "2022-07-14T00:00:00.000Z"
+    },
+    {
+      "key": "rhel@9",
+      "product": "rhel",
+      "name": "Red Hat Enterprise Linux",
+      "version": "9",
+      "url": "https://iso.404x.io/iso.html?id=rhel&v=9",
+      "released": "2022-05-18",
+      "eol": "2032-05-31",
+      "seen": "2022-05-18T00:00:00.000Z"
+    },
+    {
+      "key": "centos-stream@9",
+      "product": "centos-stream",
+      "name": "CentOS Stream",
+      "version": "9",
+      "url": "https://iso.404x.io/iso.html?id=centos-stream&v=9",
+      "released": "2021-09-15",
+      "eol": "2027-05-31",
+      "seen": "2021-09-15T00:00:00.000Z"
+    },
+    {
+      "key": "rocky@8",
+      "product": "rocky",
+      "name": "Rocky Linux",
+      "version": "8.10",
+      "url": "https://iso.404x.io/iso.html?id=rocky&v=8",
+      "released": "2021-05-01",
+      "eol": "2029-05-31",
+      "seen": "2021-05-01T00:00:00.000Z"
+    },
+    {
+      "key": "sql-server@2019",
+      "product": "sql-server",
+      "name": "SQL Server",
+      "version": "2019",
+      "url": "https://iso.404x.io/iso.html?id=sql-server&v=2019",
+      "released": "2019-11-04",
+      "eol": "2030-01-08",
+      "seen": "2019-11-04T00:00:00.000Z"
+    },
+    {
+      "key": "rhel@8",
+      "product": "rhel",
+      "name": "Red Hat Enterprise Linux",
+      "version": "8",
+      "url": "https://iso.404x.io/iso.html?id=rhel&v=8",
+      "released": "2019-05-07",
+      "eol": "2029-05-31",
+      "seen": "2019-05-07T00:00:00.000Z"
+    }
+  ]
+}

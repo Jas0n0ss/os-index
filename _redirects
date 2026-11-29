@@ -1,9 +1,8 @@
 # Cloudflare Pages serves /chocolatey from chocolatey.html by itself, so a rule
 # pointing at the .html file would bounce back and forth. Only real aliases here.
-/catalog    /            301
+/catalog    /windows     301
 /choco      /chocolatey  301
 /activate   /activation  301
-/windows    /#catalog    301
 /linux      /iso#linux   301
 /vmware     /iso#vmware  301
 /isos       /iso         301

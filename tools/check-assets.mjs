@@ -42,7 +42,8 @@ async function checkReferences(file) {
         if (!url) continue;
 
         checked += 1;
-        const resolved = path.resolve(ROOT, url);
+        // Site-root links (/iso.html) resolve against the repository root, not the filesystem root.
+        const resolved = url.startsWith('/') ? path.join(ROOT, url) : path.resolve(ROOT, url);
         if (!(await exists(resolved))) missing.push(`${file} → ${url}`);
     }
 }
@@ -54,7 +55,8 @@ async function checkCssUrls(file) {
 
     while ((match = pattern.exec(source)) !== null) {
         const url = match[2].trim();
-        if (!url || isRemote(url) || url.startsWith('data:')) continue;
+        // Skip data URIs and fragment references (an inline SVG's url(#id) inside a data URI).
+        if (!url || isRemote(url) || url.startsWith('data:') || /^(#|%23)/.test(url)) continue;
 
         checked += 1;
         const resolved = path.resolve(ROOT, path.dirname(file), url);
@@ -63,12 +65,14 @@ async function checkCssUrls(file) {
 }
 
 await checkReferences('index.html');
+await checkReferences('windows.html');
 await checkReferences('chocolatey.html');
 await checkReferences('activation.html');
 await checkReferences('office.html');
 await checkReferences('404.html');
 await checkReferences('iso.html');
 await checkCssUrls('css/style.css');
+await checkCssUrls('css/hub.css');
 
 if (missing.length > 0) {
     for (const entry of missing) console.error('missing:', entry);

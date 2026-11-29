@@ -1,230 +1,239 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="en" data-theme="dark">
 
 <head>
     <meta charset="utf-8">
+    <script>try{document.documentElement.dataset.accent=localStorage.getItem('iso-accent')==='amber'?'amber':'green'}catch(e){}</script>
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="color-scheme" content="light dark">
-    <meta name="theme-color" content="#fbfbfd" media="(prefers-color-scheme: light)">
-    <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+    <meta name="color-scheme" content="dark">
+    <meta name="theme-color" content="#09090b">
     <meta name="description"
-        content="An index of every official Windows release. Retail, Arm64 and Server images, read from Microsoft's catalog and refreshed daily.">
+        content="Official Windows, Linux and VMware ISO images: the latest three releases of each, verified daily, served from the mirror nearest you." data-zh-title="iso.404x.io — 官方系统镜像索引">
 
-    <meta property="twitter:card" content="summary_large_image">
+    <meta name="twitter:card" content="summary_large_image">
     <meta property="og:site_name" content="iso.404x.io">
-    <meta property="og:title" content="Windows ISO downloads — iso.404x.io">
+    <meta property="og:title" content="iso.404x.io — every OS image, one index">
     <meta property="og:type" content="website">
     <meta property="og:description"
-        content="An index of every official Windows release. Retail, Arm64 and Server images, read from Microsoft's catalog and refreshed daily.">
-    <meta property="og:image" content="img/cover.png">
+        content="Official Windows, Linux and VMware ISO images: the latest three releases of each, verified daily, served from the mirror nearest you.">
+    <meta property="og:image" content="https://iso.404x.io/img/og/default.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
 
-    <meta name="iso-api" content="https://api.iso.404x.io">
-
-    <title>Windows ISO downloads — iso.404x.io</title>
+    <title>iso.404x.io — every OS image, one index</title>
 
     <script>
-        // Apply the saved appearance before first paint so the page never flashes.
-        try {
-            var storedTheme = localStorage.getItem('msdl-theme');
-            document.documentElement.dataset.theme =
-                storedTheme === 'light' || storedTheme === 'dark'
-                    ? storedTheme
-                    : window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
-        } catch (error) {
-            /* storage can be blocked; the default theme still renders */
-        }
+        // Addresses from the old Windows-only home page (/#3813, /?family=windows-11) now live on windows.html.
+        (function () {
+            var hash = location.hash, query = location.search;
+            if (/^#(\d+|windows-[\w-]+)$/.test(hash) || /[?&]family=/.test(query)) {
+                location.replace('windows.html' + query + hash);
+            }
+        })();
     </script>
 
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+    <link rel="alternate" type="application/atom+xml" title="iso.404x.io — new OS images" href="feed.xml">
+
+    <link rel="manifest" href="manifest.webmanifest">
     <script defer src="js/ui.js"></script>
     <script defer src="js/i18n.js"></script>
+    <script defer src="js/logos.js"></script>
     <script defer src="js/nav.js"></script>
+    <script defer src="js/palette.js"></script>
     <link rel="preload" href="fonts/jetbrains-mono-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="css/style.css">
-    <script defer src="js/msdl.js"></script>
+    <link rel="stylesheet" href="css/hub.css">
+    <script defer src="js/hub.js"></script>
 </head>
 
 <body>
     <a class="skip-link" href="#main">Skip to content</a>
 
-    <svg class="sprite" aria-hidden="true" focusable="false" width="0" height="0">
-        <symbol id="i-mark" viewBox="0 0 20 20">
-            <rect x="2.5" y="2.5" width="6" height="6" rx="1.6" fill="currentColor" />
-            <rect x="11.5" y="2.5" width="6" height="6" rx="1.6" fill="currentColor" />
-            <rect x="2.5" y="11.5" width="6" height="6" rx="1.6" fill="currentColor" />
-            <rect x="11.5" y="11.5" width="6" height="6" rx="1.6" fill="currentColor" opacity=".4" />
-        </symbol>
-        <symbol id="i-search" viewBox="0 0 20 20">
-            <circle cx="8.8" cy="8.8" r="5.4" fill="none" stroke="currentColor" stroke-width="1.7" />
-            <path d="m13 13 3.8 3.8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" />
-        </symbol>
-        <symbol id="i-external" viewBox="0 0 20 20">
-            <path d="M8 4.2h7.8V12M15.8 4.2 6.2 13.8" fill="none" stroke="currentColor" stroke-width="1.6"
-                stroke-linecap="round" stroke-linejoin="round" />
-        </symbol>
-        <symbol id="i-sun" viewBox="0 0 20 20">
-            <circle cx="10" cy="10" r="3.4" fill="none" stroke="currentColor" stroke-width="1.6" />
-            <path d="M10 2v1.8M10 16.2V18M18 10h-1.8M3.8 10H2M15.7 4.3l-1.3 1.3M5.6 14.4l-1.3 1.3M15.7 15.7l-1.3-1.3M5.6 5.6 4.3 4.3"
-                fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
-        </symbol>
-        <symbol id="i-moon" viewBox="0 0 20 20">
-            <path d="M16.2 12.3A6.6 6.6 0 0 1 7.7 3.8a6.6 6.6 0 1 0 8.5 8.5Z" fill="none" stroke="currentColor"
-                stroke-width="1.6" stroke-linejoin="round" />
-        </symbol>
-        <symbol id="i-close" viewBox="0 0 20 20">
-            <path d="m5.8 5.8 8.4 8.4m0-8.4-8.4 8.4" fill="none" stroke="currentColor" stroke-width="1.7"
-                stroke-linecap="round" />
-        </symbol>
-        <symbol id="i-github" viewBox="0 0 20 20">
-            <path
-                d="M10 1.8a8.3 8.3 0 0 0-2.6 16.2c.4.1.6-.2.6-.4v-1.5c-2.3.5-2.8-1.1-2.8-1.1-.4-1-.9-1.2-.9-1.2-.8-.5 0-.5 0-.5.8 0 1.3.9 1.3.9.8 1.3 2 .9 2.5.7 0-.6.3-1 .6-1.2-1.9-.2-3.8-1-3.8-4.2 0-.9.3-1.7.8-2.3 0-.2-.3-1.1.1-2.3 0 0 .7-.2 2.3.9a8 8 0 0 1 4.2 0c1.6-1.1 2.3-.9 2.3-.9.4 1.2.1 2.1.1 2.3.5.6.8 1.4.8 2.3 0 3.2-2 4-3.9 4.2.3.3.6.8.6 1.6v2.4c0 .2.2.5.6.4A8.3 8.3 0 0 0 10 1.8Z"
-                fill="currentColor" />
-        </symbol>
-    </svg>
-
     <header class="site-header">
         <div class="shell header-inner">
             <a class="brand" href="index.html" aria-label="iso.404x.io — home">
-                <svg class="brand-mark" aria-hidden="true" focusable="false" viewBox="0 0 20 20"><rect x="2.5" y="2.5" width="6" height="6" rx="1.6" fill="currentColor"/><rect x="11.5" y="2.5" width="6" height="6" rx="1.6" fill="currentColor"/><rect x="2.5" y="11.5" width="6" height="6" rx="1.6" fill="currentColor"/><rect x="11.5" y="11.5" width="6" height="6" rx="1.6" fill="currentColor" opacity=".4"/></svg>
-                <span class="brand-word">iso<span class="brand-dim">.404x.io</span></span>
+                <span class="logo-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+                <span class="brand-word">iso<span class="brand-dim">.404x.io</span><span class="cursor" aria-hidden="true">_</span></span>
             </a>
 
+            <p class="sys" aria-hidden="true">
+                <span><i class="led"></i>SYS.STATUS: <b>ONLINE</b></span>
+                <span>// LATENCY: <b data-sys-latency>--ms</b></span>
+                <span class="sys-opt">// REGION: <b data-sys-region>--</b></span>
+            </p>
+
             <nav class="header-nav" aria-label="Primary">
-                <button class="nav-link iso-trigger" type="button" popovertarget="iso-menu" aria-expanded="false" aria-controls="iso-menu" data-current="true">ISO downloads <svg class="chev" aria-hidden="true" focusable="false" viewBox="0 0 10 10"><path d="m2 3.5 3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
-                <div class="mega" id="iso-menu" popover="auto">
-                    <p class="mega-fallback"><a href="index.html">Windows</a><a href="iso.html#linux">Linux</a><a href="iso.html#vmware">VMware</a></p>
-                </div>
-                <a class="nav-link nav-secondary" href="chocolatey.html">Chocolatey</a>
-                <a class="nav-link nav-secondary" href="office.html">Office</a>
-                <a class="nav-link nav-secondary" href="activation.html">Activation</a>
-                <a class="nav-link" href="https://github.com/Jas0n0ss/msdl" target="_blank" rel="noreferrer noopener" aria-label="Source on GitHub">
-                    <svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 20 20"><path d="M10 1.8a8.3 8.3 0 0 0-2.6 16.2c.4.1.6-.2.6-.4v-1.5c-2.3.5-2.8-1.1-2.8-1.1-.4-1-.9-1.2-.9-1.2-.8-.5 0-.5 0-.5.8 0 1.3.9 1.3.9.8 1.3 2 .9 2.5.7 0-.6.3-1 .6-1.2-1.9-.2-3.8-1-3.8-4.2 0-.9.3-1.7.8-2.3 0-.2-.3-1.1.1-2.3 0 0 .7-.2 2.3.9a8 8 0 0 1 4.2 0c1.6-1.1 2.3-.9 2.3-.9.4 1.2.1 2.1.1 2.3.5.6.8 1.4.8 2.3 0 3.2-2 4-3.9 4.2.3.3.6.8.6 1.6v2.4c0 .2.2.5.6.4A8.3 8.3 0 0 0 10 1.8Z" fill="currentColor"/></svg>
-                    <span class="nav-link-text">Source</span>
-                </a>
+                <button class="nav-link menu-trigger" type="button" popovertarget="menu-linux" aria-expanded="false" aria-controls="menu-linux">Linux <svg class="chev" aria-hidden="true" focusable="false" viewBox="0 0 10 10"><path d="m2 3.5 3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
+                <div class="drop" id="menu-linux" popover="auto"><p class="mega-fallback"><a href="iso.html#linux">All Linux ISOs</a></p></div>
+                <button class="nav-link menu-trigger" type="button" popovertarget="menu-microsoft" aria-expanded="false" aria-controls="menu-microsoft">Microsoft <svg class="chev" aria-hidden="true" focusable="false" viewBox="0 0 10 10"><path d="m2 3.5 3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
+                <div class="drop" id="menu-microsoft" popover="auto"><p class="mega-fallback"><a href="windows.html">Windows</a><a href="office.html">Office</a></p></div>
+                <button class="nav-link menu-trigger" type="button" popovertarget="menu-vmware" aria-expanded="false" aria-controls="menu-vmware">VMware <svg class="chev" aria-hidden="true" focusable="false" viewBox="0 0 10 10"><path d="m2 3.5 3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
+                <div class="drop" id="menu-vmware" popover="auto"><p class="mega-fallback"><a href="iso.html#vmware">All VMware products</a></p></div>
+                <button class="nav-link menu-trigger menu-all-trigger" type="button" popovertarget="menu-all" aria-expanded="false" aria-controls="menu-all">Menu <svg class="chev" aria-hidden="true" focusable="false" viewBox="0 0 10 10"><path d="m2 3.5 3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
+                <div class="mega" id="menu-all" popover="auto"><p class="mega-fallback"><a href="iso.html#linux">Linux</a><a href="windows.html">Microsoft</a><a href="iso.html#vmware">VMware</a></p></div>
+                <button class="nav-link palette-trigger" type="button" data-palette-open aria-label="Search everything (Command K)"><kbd>⌘K</kbd></button>
+                <a class="nav-link nav-icon" href="https://github.com/Jas0n0ss/msdl" target="_blank" rel="noreferrer noopener" aria-label="Source on GitHub"><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 20 20"><path d="M10 1.8a8.3 8.3 0 0 0-2.6 16.2c.4.1.6-.2.6-.4v-1.5c-2.3.5-2.8-1.1-2.8-1.1-.4-1-.9-1.2-.9-1.2-.8-.5 0-.5 0-.5.8 0 1.3.9 1.3.9.8 1.3 2 .9 2.5.7 0-.6.3-1 .6-1.2-1.9-.2-3.8-1-3.8-4.2 0-.9.3-1.7.8-2.3 0-.2-.3-1.1.1-2.3 0 0 .7-.2 2.3.9a8 8 0 0 1 4.2 0c1.6-1.1 2.3-.9 2.3-.9.4 1.2.1 2.1.1 2.3.5.6.8 1.4.8 2.3 0 3.2-2 4-3.9 4.2.3.3.6.8.6 1.6v2.4c0 .2.2.5.6.4A8.3 8.3 0 0 0 10 1.8Z" fill="currentColor"/></svg></a>
                 <button class="nav-link lang-toggle" type="button" data-lang-toggle aria-label="切换到中文">中文</button>
-                <button class="theme-toggle" id="theme-toggle" data-theme-toggle type="button" aria-label="Switch to dark appearance">
-                    <svg class="icon theme-icon-light" aria-hidden="true" focusable="false" viewBox="0 0 20 20"><circle cx="10" cy="10" r="3.4" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10 2v1.8M10 16.2V18M18 10h-1.8M3.8 10H2M15.7 4.3l-1.3 1.3M5.6 14.4l-1.3 1.3M15.7 15.7l-1.3-1.3M5.6 5.6 4.3 4.3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
-                    <svg class="icon theme-icon-dark" aria-hidden="true" focusable="false" viewBox="0 0 20 20"><path d="M16.2 12.3A6.6 6.6 0 0 1 7.7 3.8a6.6 6.6 0 1 0 8.5 8.5Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
-                </button>
+                <div class="accent-switch" role="group" aria-label="Accent colour">
+                    <button type="button" data-accent-set="green" aria-pressed="true"><span class="accent-long">MATRIX_</span>GREEN</button>
+                    <button type="button" data-accent-set="amber" aria-pressed="false"><span class="accent-long">AMBER_</span>CRT</button>
+                </div>
             </nav>
         </div>
     </header>
 
     <main id="main">
-        <section class="hero shell" aria-labelledby="hero-title">
-            <div class="hero-grid">
-                <div class="hero-copy">
-                    <p class="eyebrow">
-                        <span class="eyebrow-index">01</span>
-                        <span data-i18n="hero.eyebrow">Microsoft Software Download</span>
-                    </p>
-                    <h1 class="hero-title" id="hero-title">
-                        <span data-i18n="hero.title1">Every official Windows release.</span>
-                        <span class="hero-dim" data-i18n="hero.title2">One index.</span>
-                    </h1>
-                    <p class="lede" data-i18n="hero.lede">
-                        Retail, Arm64 and Server images — read from Microsoft’s own catalogue, checked
-                        every night, and linked straight to the download servers.
-                    </p>
+        <!-- hero: slogan + the mirror-ring instrument -->
+        <section class="shell hub-hero" id="top" aria-labelledby="slogan">
+            <div>
+                <p class="hub-tag"><i class="led" aria-hidden="true"></i>OFFICIAL IMAGES // VERIFIED DAILY // NEAREST MIRROR</p>
+                <h1 class="hub-slogan" id="slogan" aria-label="Every OS image. One index.">
+                    <span class="line" data-scramble="EVERY OS">EVERY OS</span>
+                    <span class="line" data-scramble="IMAGE.">IMAGE.</span>
+                    <span class="line" data-scramble="ONE INDEX.">ONE INDEX.</span>
+                </h1>
+                <p class="hub-lede">Windows, Linux and VMware installers: the latest three releases of each, SHA-256 read from every vendor daily, downloads routed to the mirror nearest you.</p>
+                <div class="hub-ctas">
+                    <a class="cmd" href="iso.html"><span class="p">$</span>iso fetch --nearest</a>
+                    <button class="cmd ghost" type="button" data-focus-term><span class="p">$</span>open terminal</button>
                 </div>
+                <dl class="hub-meta">
+                    <div><dt>IMAGES</dt><dd id="m-images">--</dd></div>
+                    <div><dt>MIRRORS</dt><dd id="m-mirrors">--</dd></div>
+                    <div><dt>RELEASES / OS</dt><dd>N-2</dd></div>
+                </dl>
+            </div>
 
-                <aside class="manifest" aria-label="Catalogue status">
-                    <div class="manifest-head">
-                        <span class="pulse" id="manifest-pulse" aria-hidden="true"></span>
-                        <span class="manifest-title">catalog / live</span>
-                        <span class="manifest-id" id="manifest-id" aria-hidden="true">—</span>
-                    </div>
-                    <dl class="manifest-grid">
-                        <div class="manifest-cell">
-                            <dt>Updated</dt>
-                            <dd id="manifest-updated">—</dd>
-                        </div>
-                        <div class="manifest-cell">
-                            <dt>Entries</dt>
-                            <dd id="manifest-entries">—</dd>
-                        </div>
-                        <div class="manifest-cell">
-                            <dt>Families</dt>
-                            <dd id="manifest-families">—</dd>
-                        </div>
-                        <div class="manifest-cell">
-                            <dt>Cadence</dt>
-                            <dd>daily · 04:17 UTC</dd>
-                        </div>
+            <figure class="scope" aria-label="Wireframe disc: every dot on the rim is a download mirror; the cyan line points at the one nearest you">
+                <canvas id="scope"></canvas>
+                <figcaption class="scope-hud" aria-hidden="true">
+                    <span class="tl">[SCOPE // MIRROR_RING]</span>
+                    <span class="tr" id="hud-rot">RX 00.0° RY 00.0°</span>
+                    <span class="bl" id="hud-nodes">NODES 00</span>
+                    <span class="br" id="hud-near">LOCK → —</span>
+                </figcaption>
+                <i class="corner a"></i><i class="corner b"></i><i class="corner c"></i><i class="corner d"></i>
+            </figure>
+        </section>
+
+        <!-- catalogue bento -->
+        <section class="shell" id="catalog" aria-labelledby="catalog-title">
+            <div class="sec-head">
+                <h2 id="catalog-title">Catalogue</h2>
+                <p id="sync-line">SNAPSHOT // --</p>
+            </div>
+
+            <div class="bento">
+                <article class="bcard c-win">
+                    <div class="bcard-top"><span class="id">[<b>01</b> // MICROSOFT]</span><span class="lamp"><i></i>LIVE</span></div>
+                    <h3 data-text="Microsoft">Microsoft</h3>
+                    <p class="sub">Retail, Arm64 and Server images, plus Office and the post-install tools.</p>
+                    <ul class="bc-rows" id="win-rows"></ul>
+                </article>
+
+                <article class="bcard c-lin">
+                    <div class="bcard-top"><span class="id">[<b>02</b> // LINUX_DISTROS]</span><span class="lamp"><i></i>SYNCED</span></div>
+                    <h3 data-text="Linux">Linux</h3>
+                    <p class="sub">Read from each vendor's own tree. Latest three releases, every architecture.</p>
+                    <ul class="bc-rows top" id="lin-rows"></ul>
+                    <dl class="strip">
+                        <div><dt>ISO FILES</dt><dd id="lin-files">--</dd></div>
+                        <div><dt>ARCH</dt><dd>x86/arm</dd></div>
+                        <div><dt>MIRRORED</dt><dd id="lin-mir">--</dd></div>
                     </dl>
-                    <p class="manifest-foot">
-                        <span class="mono">data/products.json</span>
-                        <span class="manifest-source">microsoft.com → GitHub Actions</span>
-                    </p>
-                </aside>
+                </article>
+
+                <article class="bcard c-vm">
+                    <div class="bcard-top"><span class="id">[<b>03</b> // HYPERVISOR]</span><span class="lamp warn"><i></i>SIGN-IN</span></div>
+                    <h3 data-text="VMware">VMware</h3>
+                    <p class="sub">Desktop and server. Broadcom portal account required.</p>
+                    <ul class="bc-rows" id="vm-rows"></ul>
+                </article>
+
+                <article class="bcard c-mir">
+                    <div class="bcard-top"><span class="id">[<b>04</b> // MIRROR_NET]</span><span class="lamp cy"><i></i>GEO</span></div>
+                    <p class="big-num"><span id="mir-count">--</span><small>NODES</small></p>
+                    <p class="sub" id="mir-you">Locating…</p>
+                    <div class="bars" id="mir-bars"></div>
+                </article>
+
+                <article class="bcard c-sha">
+                    <div class="bcard-top"><span class="id">[<b>05</b> // CHECKSUM]</span><span class="lamp"><i></i>SHA-256</span></div>
+                    <h3 data-text="Verify">Verify</h3>
+                    <p class="sub">Every file ships with the vendor's hash.</p>
+                    <div class="shell-lines">
+                        <span class="os-label">LINUX / MACOS</span>
+                        <pre><span>$ </span>sha256sum ubuntu.iso</pre>
+                        <span class="os-label">WINDOWS</span>
+                        <pre><span>&gt; </span>Get-FileHash .\win11.iso</pre>
+                    </div>
+                </article>
+
+                <article class="bcard c-rel">
+                    <div class="bcard-top"><span class="id">[<b>06</b> // RELEASE_MATRIX]</span><span class="lamp"><i></i>N / N-1 / N-2</span></div>
+                    <table class="matrix" id="matrix">
+                        <caption class="visually-hidden">Latest three releases of each Linux distribution</caption>
+                        <thead><tr><th scope="col">DISTRO</th><th scope="col">N</th><th scope="col">N-1</th><th scope="col">N-2</th><th scope="col" class="opt">VENDOR</th></tr></thead>
+                        <tbody></tbody>
+                    </table>
+                </article>
+
+                <article class="bcard c-cho">
+                    <div class="bcard-top"><span class="id">[<b>07</b> // WINDOWS_TOOLCHAIN]</span><span class="lamp"><i></i>READY</span></div>
+                    <h3 data-text="Post-install">Post-install</h3>
+                    <p class="sub">After the Windows ISO: software, Office, activation.</p>
+                    <div class="cho-links">
+                        <a href="chocolatey.html"><span>choco install …</span><span class="dim">→</span></a>
+                        <a href="office.html"><span>office --ltsc 2024</span><span class="dim">→</span></a>
+                        <a href="activation.html"><span>activation --guide</span><span class="dim">→</span></a>
+                    </div>
+                </article>
             </div>
-
-            <div class="search" role="search">
-                <svg class="icon search-icon" aria-hidden="true" focusable="false">
-                    <use href="#i-search" />
-                </svg>
-                <label class="visually-hidden" for="search-products" data-i18n="search.label">Search products</label>
-                <input class="search-input" id="search-products" type="search"
-                    placeholder="Filter by release, edition, build or architecture" data-i18n-placeholder="search.placeholder" autocomplete="off"
-                    spellcheck="false" enterkeyhint="search">
-                <kbd class="key search-hint" id="search-hint" aria-hidden="true">/</kbd>
-                <button class="search-clear" id="search-clear" type="button" aria-label="Clear search" hidden>
-                    <svg class="icon" aria-hidden="true" focusable="false">
-                        <use href="#i-close" />
-                    </svg>
-                </button>
-            </div>
-
-            <div class="filters" id="filters" role="group" aria-label="Filter by product family"></div>
-
-            <p class="shortcuts" aria-hidden="true">
-                <kbd class="key">/</kbd> search
-                <span class="shortcut-sep">·</span>
-                <kbd class="key">↵</kbd> open
-                <span class="shortcut-sep">·</span>
-                <kbd class="key">esc</kbd> close
-            </p>
         </section>
 
-        <section class="catalog shell" id="catalog" aria-labelledby="catalog-title">
-            <h2 class="visually-hidden" id="catalog-title">Product catalogue</h2>
-
-            <div class="catalog-meta">
-                <p class="result-count" id="result-count" role="status" aria-live="polite">&nbsp;</p>
-                <p class="catalog-updated" id="catalog-updated"></p>
+        <!-- web terminal -->
+        <section class="shell" id="console" aria-labelledby="console-title">
+            <div class="sec-head">
+                <h2 id="console-title">Console</h2>
+                <p>TYPE <span class="acc">help</span> // TAB COMPLETES // ↑↓ HISTORY // ⌘K</p>
             </div>
-            <div class="catalog-body" id="catalog-body"></div>
+            <div class="term">
+                <div class="tbar" aria-hidden="true"><span class="dots"><i></i><i></i><i></i></span><span class="title">guest@iso.404x.io — zsh — 120×32</span><span id="term-clock">--:--:--</span></div>
+                <div class="term-body" id="term-body">
+                    <div id="term-out" role="log" aria-live="polite"></div>
+                    <form class="term-in" id="term-form" autocomplete="off">
+                        <label class="prompt" for="term-input">guest@iso<span class="dim">:</span><span class="path">~</span>$</label>
+                        <input id="term-input" type="text" spellcheck="false" autocapitalize="off" enterkeyhint="send" aria-describedby="term-hints">
+                    </form>
+                </div>
+            </div>
+            <div class="term-hint" id="term-hints"><span>TRY →</span><button type="button" data-run="ls linux">ls linux</button><button type="button" data-run="info ubuntu">info ubuntu</button><button type="button" data-fill="download ubuntu">download ubuntu</button><button type="button" data-run="mirrors">mirrors</button><button type="button" data-run="neofetch">neofetch</button><button type="button" data-run="theme amber">theme amber</button></div>
         </section>
-
-        <section class="detail shell" id="detail" aria-labelledby="detail-title" hidden></section>
     </main>
 
-    <footer class="site-footer shell">
-        <div class="footer-top">
-            <div class="footer-brand">
-                <svg class="brand-mark" aria-hidden="true" focusable="false">
-                    <use href="#i-mark" />
-                </svg>
-                <span class="brand-word">iso<span class="brand-dim">.404x.io</span></span>
-            </div>
-            <p class="footer-note" data-i18n="footer.note">
-                An unofficial index of operating system images. Downloads come from each vendor or a public mirror; iso.404x.io is not affiliated with them.
-            </p>
-        </div>
-        <div class="footer-bottom">
-            <p class="footer-stamp mono" id="footer-stamp">built from data/products.json</p>
-            <div class="footer-links">
-                <a href="https://github.com/Jas0n0ss/msdl" target="_blank" rel="noreferrer noopener">Source</a>
-                <a href="https://github.com/Jas0n0ss/msdl/blob/main/LICENSE" target="_blank"
-                    rel="noreferrer noopener">License</a>
-                <a href="https://gravesoft.dev/troubleshoot/" target="_blank" rel="noreferrer noopener">Troubleshoot</a>
-                <a href="https://massgrave.dev/" target="_blank" rel="noreferrer noopener">Activation</a>
-            </div>
+    <footer class="site-footer tele">
+        <div class="shell">
+            <dl class="tele-grid">
+                <div class="tele-cell"><dt>FPS</dt><dd data-tele-fps>--</dd></div>
+                <div class="tele-cell"><dt>VIEWPORT</dt><dd data-tele-viewport>--</dd></div>
+                <div class="tele-cell"><dt>BUILD</dt><dd data-tele-build>v2.0 [build __BUILD__]</dd></div>
+                <div class="tele-cell"><dt>UPTIME</dt><dd data-tele-uptime>00:00:00</dd></div>
+                <div class="tele-links">
+                    <a href="iso.html">ISO INDEX</a>
+                    <a href="feed.xml" type="application/atom+xml">RSS</a>
+                    <a href="https://github.com/Jas0n0ss/msdl" target="_blank" rel="noreferrer noopener">GITHUB ↗</a>
+                    <a href="https://github.com/Jas0n0ss/msdl/blob/main/LICENSE" target="_blank" rel="noreferrer noopener">AGPL-3.0</a>
+                </div>
+            </dl>
+            <p class="tele-note">An unofficial index of operating system images. Downloads come from each vendor or a public mirror; iso.404x.io is not affiliated with them.</p>
         </div>
     </footer>
 
     <noscript>
-        <div class="noscript-banner">This page requires JavaScript to load the product list.</div>
+        <div class="noscript-banner">This page needs JavaScript for the live catalogue. <a href="iso.html">Plain list of ISOs</a></div>
     </noscript>
 </body>
 

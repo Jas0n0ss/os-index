@@ -1,10 +1,11 @@
 Bundled typeface
 ================
 
-fonts/ contains a latin-subset woff2 build of one typeface, licensed under
+fonts/ contains latin-subset woff2 builds of two typefaces, licensed under
 the SIL Open Font License 1.1:
 
   JetBrains Mono — monospaced text   https://github.com/JetBrains/JetBrainsMono
+  Space Grotesk  — display headings  https://github.com/floriankarsten/space-grotesk
 
 The interface itself uses the system font stack, so no other webfonts ship.
 The full license text follows.

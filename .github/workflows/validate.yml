@@ -76,6 +76,15 @@ jobs:
         run: |
           node --check js/msdl.js
           node --check js/nav.js
+          node --check js/hub.js
+          node --check js/logos.js
+          node --check js/palette.js
+          node --check sw.js
+          node --input-type=module --check < functions/iso.js
+          node --check tools/build-feed.mjs
+          node --check tools/check-links.mjs
+          node --check tools/build-og.mjs
+          node --check js/ui.js
           node --check js/iso.js
           node --check tools/update-products.mjs
           node --check tools/update-iso.mjs

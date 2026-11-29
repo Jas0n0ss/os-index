@@ -1,10 +1,10 @@
 {
-  "updated": "2026-11-29T08:32:58.227Z",
+  "updated": "2026-11-29T11:22:27.075Z",
   "keep": 3,
   "platforms": [
     {
       "id": "windows",
-      "label": "Windows"
+      "label": "Microsoft"
     },
     {
       "id": "linux",
@@ -20,91 +20,181 @@
       "id": "tuna",
       "label": "Tsinghua University TUNA",
       "country": "CN",
-      "region": "cn"
+      "region": "cn",
+      "base": "https://mirrors.tuna.tsinghua.edu.cn/",
+      "health": {
+        "ok": true,
+        "ms": 1972,
+        "checked": "2026-11-29T11:22:24.792Z"
+      }
     },
     {
       "id": "ustc",
       "label": "USTC",
       "country": "CN",
-      "region": "cn"
+      "region": "cn",
+      "base": "https://mirrors.ustc.edu.cn/",
+      "health": {
+        "ok": true,
+        "ms": 1569,
+        "checked": "2026-11-29T11:22:24.792Z"
+      }
     },
     {
       "id": "aliyun",
       "label": "Alibaba Cloud",
       "country": "CN",
-      "region": "cn"
+      "region": "cn",
+      "base": "https://mirrors.aliyun.com/",
+      "health": {
+        "ok": true,
+        "ms": 2280,
+        "checked": "2026-11-29T11:22:24.792Z"
+      }
     },
     {
       "id": "xtom-hk",
       "label": "xTom Hong Kong",
       "country": "HK",
-      "region": "asia"
+      "region": "asia",
+      "base": "https://mirror.xtom.com.hk/",
+      "health": {
+        "ok": true,
+        "ms": 523,
+        "checked": "2026-11-29T11:22:24.792Z"
+      }
     },
     {
       "id": "xtom-jp",
       "label": "xTom Japan",
       "country": "JP",
-      "region": "asia"
+      "region": "asia",
+      "base": "https://mirrors.xtom.jp/",
+      "health": {
+        "ok": true,
+        "ms": 863,
+        "checked": "2026-11-29T11:22:24.792Z"
+      }
     },
     {
       "id": "jaist",
       "label": "JAIST",
       "country": "JP",
-      "region": "asia"
+      "region": "asia",
+      "base": "https://ftp.jaist.ac.jp/pub/Linux/",
+      "health": {
+        "ok": true,
+        "ms": 693,
+        "checked": "2026-11-29T11:22:24.792Z"
+      }
     },
     {
       "id": "freedif",
       "label": "Freedif Singapore",
       "country": "SG",
-      "region": "asia"
+      "region": "asia",
+      "base": "https://mirror.freedif.org/",
+      "health": {
+        "ok": true,
+        "ms": 279,
+        "checked": "2026-11-29T11:22:24.792Z"
+      }
     },
     {
       "id": "xtom-au",
       "label": "xTom Australia",
       "country": "AU",
-      "region": "oceania"
+      "region": "oceania",
+      "base": "https://mirrors.xtom.au/",
+      "health": {
+        "ok": true,
+        "ms": 858,
+        "checked": "2026-11-29T11:22:24.792Z"
+      }
     },
     {
       "id": "aarnet",
       "label": "AARNet",
       "country": "AU",
-      "region": "oceania"
+      "region": "oceania",
+      "base": "https://mirror.aarnet.edu.au/pub/",
+      "health": {
+        "ok": true,
+        "ms": 845,
+        "checked": "2026-11-29T11:22:24.792Z"
+      }
     },
     {
       "id": "xtom-de",
       "label": "xTom Germany",
       "country": "DE",
-      "region": "europe"
+      "region": "europe",
+      "base": "https://mirrors.xtom.de/",
+      "health": {
+        "ok": true,
+        "ms": 394,
+        "checked": "2026-11-29T11:22:24.792Z"
+      }
     },
     {
       "id": "xtom-nl",
       "label": "xTom Netherlands",
       "country": "NL",
-      "region": "europe"
+      "region": "europe",
+      "base": "https://mirrors.xtom.nl/",
+      "health": {
+        "ok": true,
+        "ms": 371,
+        "checked": "2026-11-29T11:22:24.792Z"
+      }
     },
     {
       "id": "init7",
       "label": "Init7 Switzerland",
       "country": "CH",
-      "region": "europe"
+      "region": "europe",
+      "base": "https://mirror.init7.net/",
+      "health": {
+        "ok": true,
+        "ms": 429,
+        "checked": "2026-11-29T11:22:24.792Z"
+      }
     },
     {
       "id": "dotsrc",
       "label": "dotsrc.org Denmark",
       "country": "DK",
-      "region": "europe"
+      "region": "europe",
+      "base": "https://mirrors.dotsrc.org/",
+      "health": {
+        "ok": true,
+        "ms": 1088,
+        "checked": "2026-11-29T11:22:24.792Z"
+      }
     },
     {
       "id": "xtom-us",
       "label": "xTom United States",
       "country": "US",
-      "region": "americas"
+      "region": "americas",
+      "base": "https://mirrors.xtom.com/",
+      "health": {
+        "ok": true,
+        "ms": 829,
+        "checked": "2026-11-29T11:22:24.792Z"
+      }
     },
     {
       "id": "kernel",
       "label": "kernel.org",
       "country": "US",
-      "region": "americas"
+      "region": "americas",
+      "base": "https://mirrors.edge.kernel.org/",
+      "health": {
+        "ok": true,
+        "ms": 407,
+        "checked": "2026-11-29T11:22:24.792Z"
+      }
     }
   ],
   "products": [
@@ -218,7 +308,10 @@
               "size": 3075813376,
               "sha256": "45fec674fbce001b46447747a6d36964de3d2da2a5fbe2ece111b72dd769b4de"
             }
-          ]
+          ],
+          "released": "2026-10-15",
+          "eol": "2027-07-15",
+          "supported": true
         },
         {
           "id": "26.04",
@@ -276,7 +369,10 @@
               "size": 3076861952,
               "sha256": "af78753c94b924c85c4964c670692a853f7c80299a4064e317edad95462e3168"
             }
-          ]
+          ],
+          "released": "2026-04-23",
+          "eol": "2031-05-29",
+          "supported": true
         },
         {
           "id": "25.10",
@@ -333,7 +429,10 @@
               "size": 2394763264,
               "sha256": "ecf579664c0be9e4a68ae7b617399ce943c2dee49eb1fcc6702a5671a4f88320"
             }
-          ]
+          ],
+          "released": "2025-10-09",
+          "eol": "2026-07-01",
+          "supported": false
         }
       ]
     },
@@ -435,7 +534,10 @@
               "size": 1058867200,
               "sha256": "4c8b23829894d6af1f327ff79a5340a822f044fca7bdf41df223edceb0734bf1"
             }
-          ]
+          ],
+          "released": "2024-12-12",
+          "eol": "2030-05-31",
+          "supported": true
         },
         {
           "id": "9",
@@ -490,7 +592,10 @@
               "size": 1539166208,
               "sha256": "d2d71d5feb4aea87031a5fd3ab1bbe6cc38ff4f9b302b31792ca252efaee998c"
             }
-          ]
+          ],
+          "released": "2021-09-15",
+          "eol": "2027-05-31",
+          "supported": true
         }
       ]
     },
@@ -613,7 +718,10 @@
               "size": 1062293504,
               "sha256": "3713f3f4a782c94ecd239c6f756cb18d8a9a287dbf4c5f44e6ad13c8e1b3af6e"
             }
-          ]
+          ],
+          "released": "2025-06-11",
+          "eol": "2035-05-31",
+          "supported": true
         },
         {
           "id": "9",
@@ -686,7 +794,10 @@
               "size": 1502394368,
               "sha256": "4f0bd148a7b9dad1c25f431125b6606afbf3b3f021ff379a5a6d3a9b7082cbd0"
             }
-          ]
+          ],
+          "released": "2022-07-14",
+          "eol": "2032-05-31",
+          "supported": true
         },
         {
           "id": "8",
@@ -759,7 +870,10 @@
               "size": 1359646720,
               "sha256": "ea439ff35f987d263ddbdebb55424b092eed516a73e44be1992a550237c6a36c"
             }
-          ]
+          ],
+          "released": "2021-05-01",
+          "eol": "2029-05-31",
+          "supported": true
         }
       ]
     },
@@ -787,7 +901,10 @@
               "label": "Developer Subscription",
               "url": "https://developers.redhat.com/products/rhel/download"
             }
-          ]
+          ],
+          "released": "2025-05-20",
+          "eol": "2035-05-31",
+          "supported": true
         },
         {
           "id": "9",
@@ -801,7 +918,10 @@
               "label": "Developer Subscription",
               "url": "https://developers.redhat.com/products/rhel/download"
             }
-          ]
+          ],
+          "released": "2022-05-18",
+          "eol": "2032-05-31",
+          "supported": true
         },
         {
           "id": "8",
@@ -815,7 +935,10 @@
               "label": "Developer Subscription",
               "url": "https://developers.redhat.com/products/rhel/download"
             }
-          ]
+          ],
+          "released": "2019-05-07",
+          "eol": "2029-05-31",
+          "supported": true
         }
       ]
     },
@@ -1306,26 +1429,8 @@
               "name": "kali-linux-2026.1-installer-arm64.iso",
               "tree": "old",
               "path": "kali-2026.1/kali-linux-2026.1-installer-arm64.iso",
-              "size": null,
+              "size": 3967463424,
               "sha256": "c92c79d7267c93245962cf696c9da8105bf40855744513fbaaec41db17d307e1"
-            },
-            {
-              "edition": "Live",
-              "arch": "amd64",
-              "name": "kali-linux-2026.1-live-amd64.iso",
-              "tree": "old",
-              "path": "kali-2026.1/kali-linux-2026.1-live-amd64.iso",
-              "size": null,
-              "sha256": "c2096dc2194c915cf94c273b907a84043ea6adfcba18509f15a8c1d1bbfb211c"
-            },
-            {
-              "edition": "Live",
-              "arch": "arm64",
-              "name": "kali-linux-2026.1-live-arm64.iso",
-              "tree": "old",
-              "path": "kali-2026.1/kali-linux-2026.1-live-arm64.iso",
-              "size": null,
-              "sha256": "790e5cf5b9a67fcaa716f4a44a450ec912605d55c68fad5c57ca24bb0cb04c49"
             }
           ]
         }
@@ -1347,13 +1452,16 @@
           "links": [
             {
               "label": "Evaluation Center",
-              "url": "https://www.microsoft.com/en-us/evalcenter/download-sql-server-2025"
+              "url": "https://www.microsoft.com/en-us/evalcenter/evaluate-sql-server-2025"
             },
             {
               "label": "Developer edition",
               "url": "https://www.microsoft.com/sql-server/sql-server-downloads"
             }
-          ]
+          ],
+          "released": "2025-11-18",
+          "eol": "2036-01-06",
+          "supported": true
         },
         {
           "id": "2022",
@@ -1367,7 +1475,10 @@
               "label": "Developer edition",
               "url": "https://www.microsoft.com/sql-server/sql-server-downloads"
             }
-          ]
+          ],
+          "released": "2022-11-16",
+          "eol": "2033-01-11",
+          "supported": true
         },
         {
           "id": "2019",
@@ -1377,7 +1488,10 @@
               "label": "Evaluation Center",
               "url": "https://www.microsoft.com/en-us/evalcenter/download-sql-server-2019"
             }
-          ]
+          ],
+          "released": "2019-11-04",
+          "eol": "2030-01-08",
+          "supported": true
         }
       ]
     },
@@ -1487,6 +1601,19 @@
       "gated": "Broadcom account",
       "versions": [
         {
+          "id": "9.1",
+          "label": "9.1",
+          "links": [
+            {
+              "label": "Broadcom support portal",
+              "url": "https://support.broadcom.com/group/ecx/productdownloads?subfamily=VMware%20vSphere"
+            }
+          ],
+          "released": "2026-05-12",
+          "eol": "2028-08-12",
+          "supported": true
+        },
+        {
           "id": "9.0",
           "label": "9.0",
           "links": [
@@ -1494,27 +1621,23 @@
               "label": "Broadcom support portal",
               "url": "https://support.broadcom.com/group/ecx/productdownloads?subfamily=VMware%20vSphere"
             }
-          ]
+          ],
+          "released": "2025-06-17",
+          "eol": "2027-09-17",
+          "supported": true
         },
         {
-          "id": "8.0u3",
-          "label": "8.0 Update 3",
+          "id": "8.0",
+          "label": "8.0",
           "links": [
             {
               "label": "Broadcom support portal",
               "url": "https://support.broadcom.com/group/ecx/productdownloads?subfamily=VMware%20vSphere"
             }
-          ]
-        },
-        {
-          "id": "7.0u3",
-          "label": "7.0 Update 3",
-          "links": [
-            {
-              "label": "Broadcom support portal",
-              "url": "https://support.broadcom.com/group/ecx/productdownloads?subfamily=VMware%20vSphere"
-            }
-          ]
+          ],
+          "released": "2022-10-11",
+          "eol": "2027-10-11",
+          "supported": true
         }
       ]
     },
@@ -1532,6 +1655,19 @@
       "gated": "Broadcom account",
       "versions": [
         {
+          "id": "9.1",
+          "label": "9.1",
+          "links": [
+            {
+              "label": "Broadcom support portal",
+              "url": "https://support.broadcom.com/group/ecx/productdownloads?subfamily=VMware%20vSphere"
+            }
+          ],
+          "released": "2026-05-12",
+          "eol": "2028-08-12",
+          "supported": true
+        },
+        {
           "id": "9.0",
           "label": "9.0",
           "links": [
@@ -1539,27 +1675,23 @@
               "label": "Broadcom support portal",
               "url": "https://support.broadcom.com/group/ecx/productdownloads?subfamily=VMware%20vSphere"
             }
-          ]
+          ],
+          "released": "2025-06-17",
+          "eol": "2027-09-17",
+          "supported": true
         },
         {
-          "id": "8.0u3",
-          "label": "8.0 Update 3",
+          "id": "8.0",
+          "label": "8.0",
           "links": [
             {
               "label": "Broadcom support portal",
               "url": "https://support.broadcom.com/group/ecx/productdownloads?subfamily=VMware%20vSphere"
             }
-          ]
-        },
-        {
-          "id": "7.0u3",
-          "label": "7.0 Update 3",
-          "links": [
-            {
-              "label": "Broadcom support portal",
-              "url": "https://support.broadcom.com/group/ecx/productdownloads?subfamily=VMware%20vSphere"
-            }
-          ]
+          ],
+          "released": "2022-10-11",
+          "eol": "2027-10-11",
+          "supported": true
         }
       ]
     }

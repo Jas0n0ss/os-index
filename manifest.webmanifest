@@ -1,0 +1,19 @@
+{
+  "name": "iso.404x.io — every OS image, one index",
+  "short_name": "iso.404x",
+  "description": "Official Windows, Linux and VMware ISO images: the latest three releases of each, verified daily, served from the mirror nearest you.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#09090b",
+  "theme_color": "#09090b",
+  "icons": [
+    { "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "img/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Linux ISOs", "url": "/iso.html#linux" },
+    { "name": "Windows", "url": "/windows.html" },
+    { "name": "Terminal", "url": "/#console" }
+  ]
+}

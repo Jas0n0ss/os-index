@@ -168,7 +168,7 @@
             state.data = data;
             state.loading = false;
 
-            // index.html?family=windows-11 (from the ISO menu) opens on that family.
+            // windows.html?family=windows-11 (from the ISO menu) opens on that family.
             const family = new URLSearchParams(window.location.search).get('family');
             if (family && (data.families ?? []).some((entry) => entry.id === family)) state.family = family;
             state.error = null;
@@ -1004,9 +1004,8 @@
         document.addEventListener('keydown', (event) => {
             const typing = /^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement?.tagName ?? '');
             const isSlash = event.key === '/' && !typing;
-            const isCommandK = (event.metaKey || event.ctrlKey) && event.key.toLowerCase() === 'k';
-
-            if (isCommandK || isSlash) {
+            // ⌘K opens the site-wide command palette (palette.js); "/" still focuses this page's search.
+            if (isSlash) {
                 event.preventDefault();
                 focusSearch();
                 return;

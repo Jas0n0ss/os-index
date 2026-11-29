@@ -1,10 +1,10 @@
 {
-  "$comment": "Curation policy for tools/update-iso.mjs. Every product lists its latest three releases. Products with a `scraper` are read from the vendor's own download tree every day; the others sit behind a vendor sign-in, so their versions are maintained here by hand and link to the vendor's download portal. Mirrors: every entry in `mirrors` is tried for every release; the updater offers a mirror for a release only when it serves that release's files. The page picks the mirror nearest the visitor (same country, then same region) and falls back to the vendor's own server.",
+  "$comment": "Curation policy for tools/update-iso.mjs. Every product lists its latest three releases. Products with a `scraper` are read from the vendor's own download tree every day; the others sit behind a vendor sign-in, so their versions are maintained here by hand and link to the vendor's download portal. Mirrors: every entry in `mirrors` is tried for every release; the updater offers a mirror for a release only when it serves that release's files. The page picks the mirror nearest the visitor (same country, then same region) and falls back to the vendor's own server. Support dates come from endoflife.date (`eol.slug`); `eol.versions: true` also takes the product's release list from there.",
   "keep": 3,
   "platforms": [
     {
       "id": "windows",
-      "label": "Windows"
+      "label": "Microsoft"
     },
     {
       "id": "linux",
@@ -142,6 +142,9 @@
       },
       "mirrorPaths": {
         "releases": "ubuntu-releases/"
+      },
+      "eol": {
+        "slug": "ubuntu"
       }
     },
     {
@@ -159,6 +162,9 @@
       },
       "mirrorPaths": {
         "main": "centos-stream/"
+      },
+      "eol": {
+        "slug": "centos-stream"
       }
     },
     {
@@ -176,6 +182,9 @@
       },
       "mirrorPaths": {
         "main": "rocky/"
+      },
+      "eol": {
+        "slug": "rocky-linux"
       }
     },
     {
@@ -232,7 +241,10 @@
             }
           ]
         }
-      ]
+      ],
+      "eol": {
+        "slug": "rhel"
+      }
     },
     {
       "id": "deepin",
@@ -348,7 +360,7 @@
           "links": [
             {
               "label": "Evaluation Center",
-              "url": "https://www.microsoft.com/en-us/evalcenter/download-sql-server-2025"
+              "url": "https://www.microsoft.com/en-us/evalcenter/evaluate-sql-server-2025"
             },
             {
               "label": "Developer edition",
@@ -380,7 +392,15 @@
             }
           ]
         }
-      ]
+      ],
+      "eol": {
+        "slug": "mssqlserver",
+        "cycles": {
+          "2025": "17.0",
+          "2022": "16.0",
+          "2019": "15.0"
+        }
+      }
     },
     {
       "id": "workstation",
@@ -517,7 +537,11 @@
             }
           ]
         }
-      ]
+      ],
+      "eol": {
+        "slug": "vmware-esxi",
+        "versions": true
+      }
     },
     {
       "id": "vcenter",
@@ -562,7 +586,11 @@
             }
           ]
         }
-      ]
+      ],
+      "eol": {
+        "slug": "vmware-vcenter",
+        "versions": true
+      }
     }
   ]
 }

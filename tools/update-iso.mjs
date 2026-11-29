@@ -394,8 +394,78 @@ async function finishRelease(sources, release) {
 }
 
 function publicProduct(product) {
-    const { scraper, official, mirrorPaths, versions, ...rest } = product;
+    const { scraper, official, mirrorPaths, versions, eol, ...rest } = product;
     return rest;
+}
+
+/* ------------------------------------------------------- support dates */
+
+const eolCache = new Map();
+
+/** Release cycles from endoflife.date, or null when the service is unreachable. */
+async function eolCycles(slug) {
+    if (!eolCache.has(slug)) {
+        eolCache.set(slug, (async () => {
+            try {
+                const body = await text(`https://endoflife.date/api/${slug}.json`);
+                return body ? JSON.parse(body) : null;
+            } catch (error) {
+                console.error(`endoflife.date/${slug}: ${error.message}`);
+                return null;
+            }
+        })());
+    }
+    return eolCache.get(slug);
+}
+
+const isoDate = (value) => (typeof value === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(value) ? value : null);
+
+/**
+ * Adds released / eol / supported to each version. With `eol.versions`, the
+ * product's release list itself comes from endoflife.date (newest `keep` cycles
+ * that have shipped), keeping the portal links of the hand-written entries.
+ */
+async function withSupportDates(product, versions, keep) {
+    if (!product.eol?.slug) return versions;
+    const cycles = await eolCycles(product.eol.slug);
+    if (!cycles) return versions;
+
+    const today = new Date().toISOString().slice(0, 10);
+    let list = versions;
+    if (product.eol.versions) {
+        const links = versions[0]?.links ?? [];
+        list = cycles
+            .filter((cycle) => isoDate(cycle.releaseDate) && cycle.releaseDate <= today)
+            .slice(0, keep)
+            .map((cycle) => ({ id: String(cycle.cycle), label: String(cycle.cycle), links }));
+        if (list.length === 0) list = versions;
+    }
+
+    return list.map((version) => {
+        const key = product.eol.cycles?.[version.id] ?? version.id;
+        const cycle = cycles.find((entry) => String(entry.cycle) === String(key));
+        if (!cycle) return version;
+        const released = isoDate(cycle.releaseDate);
+        const eol = isoDate(cycle.eol);
+        const supported = eol ? eol >= today : cycle.eol === false;
+        return { ...version, ...(released ? { released } : {}), ...(eol ? { eol } : {}), supported };
+    });
+}
+
+/* -------------------------------------------------------- mirror health */
+
+/** Whether each mirror answers at all, and how fast from the CI runner (informational). */
+async function mirrorHealth(registry) {
+    const checked = new Date().toISOString();
+    return pool(registry, 8, async (mirror) => {
+        const started = Date.now();
+        try {
+            const response = await request(mirror.base, { method: 'HEAD', timeout: 15_000 });
+            return { id: mirror.id, ok: response.status < 500, status: response.status, ms: Date.now() - started, checked };
+        } catch (error) {
+            return { id: mirror.id, ok: false, status: 0, ms: null, checked, error: error.name === 'AbortError' ? 'timeout' : error.message };
+        }
+    });
 }
 
 async function main() {
@@ -415,7 +485,8 @@ async function main() {
 
     for (const product of config.products) {
         if (!product.scraper) {
-            products.push({ ...publicProduct(product), versions: product.versions.slice(0, keep) });
+            const versions = await withSupportDates(product, product.versions.slice(0, keep), keep);
+            products.push({ ...publicProduct(product), versions });
             continue;
         }
 
@@ -433,7 +504,7 @@ async function main() {
             // Publish only the sources that serve at least one release.
             const used = new Set(['official', ...releases.flatMap((release) => release.mirrors)]);
             const sources = Object.fromEntries(Object.entries(allSources).filter(([id]) => used.has(id)));
-            products.push({ ...publicProduct(product), sources, versions: releases });
+            products.push({ ...publicProduct(product), sources, versions: await withSupportDates(product, releases, keep) });
             console.error(`${product.id}: ${releases.map((release) => `${release.label} [${release.files.length} files; ${release.mirrors.join(', ')}]`).join(' · ')}`);
         } catch (error) {
             const kept = previousById.get(product.id);
@@ -447,11 +518,18 @@ async function main() {
         }
     }
 
+    const health = new Map((await mirrorHealth(config.mirrors)).map((entry) => [entry.id, entry]));
+    const down = [...health.values()].filter((entry) => !entry.ok).map((entry) => entry.id);
+    if (down.length) console.error(`mirrors not answering: ${down.join(', ')}`);
+
     const output = {
         updated: new Date().toISOString(),
         keep,
         platforms: config.platforms,
-        mirrors: config.mirrors.map(({ id, label, country, region }) => ({ id, label, country, region })),
+        mirrors: config.mirrors.map(({ id, label, country, region, base }) => {
+            const { ok, ms, checked } = health.get(id) ?? {};
+            return { id, label, country, region, base, health: { ok: Boolean(ok), ms: ms ?? null, checked } };
+        }),
         products,
     };
 

@@ -39,6 +39,9 @@ jobs:
           echo "Static site verified; skipping the upload."
           exit 0
 
+      - name: Stamp the build id into the footer
+        run: sed -i "s/__BUILD__/${GITHUB_SHA::7}/g" *.html sw.js
+
       - name: Publish to Cloudflare Pages
         if: env.CLOUDFLARE_API_TOKEN != ''
         uses: cloudflare/wrangler-action@v3

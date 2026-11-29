@@ -23,7 +23,8 @@ Pages
 
 | Page | What it does |
 | --- | --- |
-| `index.html` | Browse and download Windows, pick a product from the picker, copy a download link (`?family=windows-11` opens one family) |
+| `index.html` | Home hub: mirror-ring instrument, catalogue bento, and a web terminal (`help`, `ls`, `info <id>`, `mirrors`, `theme`) |
+| `windows.html` | Browse and download Windows, pick a product from the picker, copy a download link (`?family=windows-11` opens one family; old `/#<id>` links are forwarded here) |
 | `iso.html` | Every ISO by platform; `iso.html?id=ubuntu` shows a product's last three releases per architecture, served from the nearest mirror |
 | `chocolatey.html` | Install Chocolatey and build a `choco install` command from 150+ packages |
 | `office.html` | Download and install Office: ODT route, ready-made C2R images, checks |
@@ -163,6 +164,32 @@ differently); the next refresh probes it.
 The shared header (brand, ISO menu, page links) lives in `tools/sync-header.mjs`, which writes it
 into every page; CI fails when a page drifts (`node tools/sync-header.mjs --check`).
 
+Download tools
+--------------
+
+- **Nearest mirror, measured** — the page first ranks mirrors by the visitor's country and
+  region, then times a HEAD request to the closest few plus the vendor's server from the
+  visitor's own browser and uses the fastest. Mirrors the daily check found down are skipped.
+  Every mirror origin must be in the CSP `connect-src` (`validate-iso.mjs` enforces it).
+- **Copy command** — every ISO has `curl` and PowerShell one-liners that download it and
+  verify its SHA-256.
+- **Bootable USB** — Rufus/Ventoy, macOS and Linux `dd` steps on every product page.
+- **Support timeline** — release and end-of-support dates from
+  [endoflife.date](https://endoflife.date) (Ubuntu, CentOS Stream, Rocky, RHEL, SQL Server,
+  ESXi, vCenter). ESXi and vCenter take their three releases from there too.
+- **⌘K palette** — every page searches all products, releases and pages.
+- **Terminal** — the home page's `download <id> [version] [arch]` starts the ISO from the
+  nearest mirror and prints the checksum.
+- **New-release feed** — `tools/build-feed.mjs` keeps `data/releases.json` (when each version
+  first appeared) and writes `feed.xml` (Atom).
+- **Link check** — `tools/check-links.mjs` probes every published ISO and portal link daily;
+  404s open a *Broken download links* issue.
+- **Share cards** — `tools/build-og.mjs` renders `img/og/*.png` and the app icon with headless
+  Chrome. `functions/iso.js` (a Pages Function, routed only for `/iso` by `_routes.json`)
+  puts the product's title, description and card into `iso.html?id=…` for link previews.
+- **Offline** — `sw.js` precaches the shell and serves data network-first; with
+  `manifest.webmanifest` the site installs as an app.
+
 Chocolatey builder
 ------------------
 
@@ -185,20 +212,22 @@ exists.
 The design
 ----------
 
-Quiet surfaces and real typography, with the index's technical detail kept intact:
+Hardcore terminal × industrial precision, one dark system across every page:
 
-- **Type** — the system stack (SF on Apple platforms, Segoe UI on Windows) for the interface;
-  a self-hosted JetBrains Mono (latin subset, SIL OFL — see `fonts/LICENSE.txt`) for build
-  numbers, package ids, status readouts and code.
-- **Colour** — near-white `#fbfbfd` and true black, a single blue accent for anything
-  interactive, and a green dot used only for the live-catalogue signal. Both themes meet WCAG AA.
-- **Layout** — a two-column hero with the catalogue-status card, a product picker instead of a
-  long list, hairline cards and generous whitespace.
-- **State** — loading skeletons, empty states, a clear error panel when Microsoft rejects a
-  request, and a link to the manual download page.
-- **Keyboard** — `/` or `⌘K` focuses search, `↓` jumps into the picker, `esc` closes the detail.
-- `prefers-reduced-motion` and `prefers-color-scheme` are respected, and the chosen theme is
-  remembered.
+- **Colour** — obsidian `#09090B` with a 24 px dot matrix and a faint 96 px engineering grid;
+  glass panels `rgba(24,24,27,.7)` with 1 px `#27272A` edges. The accent is `MATRIX_GREEN`
+  (`#00FF66`) or `AMBER_CRT` (`#FF5E00`), switchable in the status bar and remembered; cyan
+  `#00F0FF` is reserved for data highlights and hover states.
+- **Type** — Space Grotesk for headings, JetBrains Mono for everything else with tabular
+  numbers. Both are self-hosted (SIL OFL, `fonts/LICENSE.txt`).
+- **Chrome** — a status bar (latency and region from one Cloudflare trace call) and a
+  telemetry footer (FPS, viewport, build id, uptime), written into every page by
+  `tools/sync-header.mjs`. The deploy workflow stamps the commit hash over `__BUILD__`.
+- **Menu** — one *ISO downloads* popover: Windows (installers, then Office, Chocolatey and
+  Activation), Linux, VMware. Office, Chocolatey and Activation are Windows-only, so they live
+  under Windows rather than in the top bar.
+- **Motion** — GPU-only (`transform` / `opacity`), the hero canvas pauses off-screen, and
+  `prefers-reduced-motion` turns every animation off.
 
 Deploying to Cloudflare Pages
 ----------------------------
@@ -239,7 +268,7 @@ python3 -m http.server 8000
 # open http://localhost:8000
 ```
 
-Any static file server works; the page only needs `index.html`, `chocolatey.html`, `css/`,
+Any static file server works; the pages only need the `*.html` files, `css/`,
 `js/`, `fonts/` and `data/`. Opening the files from disk will not work, because the pages fetch
 their JSON.
 
@@ -247,12 +276,14 @@ Layout
 ------
 
 ```
-index.html                  the Windows catalogue
+index.html                  home hub (css/hub.css, js/hub.js)
+windows.html                the Windows catalogue
 iso.html                    Linux / VMware / SQL Server images
 chocolatey.html             the package builder
 404.html                    self-contained not-found page
 css/style.css               design tokens, layout, components
 js/msdl.js                  catalogue, picker, routing, download flow
+js/ui.js                    accent switch, status bar, telemetry footer (all pages)
 js/nav.js                   ISO download menu (all pages)
 js/iso.js                   ISO pages and nearest-mirror choice
 js/choco.js                 Chocolatey builder

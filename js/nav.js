@@ -1,58 +1,49 @@
-/* ISO download menu, shared by every page.
-   Each page ships the trigger and an empty native popover (#iso-menu); this
-   script fills it from data/products.json (Windows) and data/iso.json (Linux,
-   VMware, SQL Server). The browser handles open/close, Esc and light dismiss. */
+/* Top menus, shared by every page: Linux, Microsoft and VMware.
+   Each page ships the three triggers with empty native popovers (#menu-linux,
+   #menu-microsoft, #menu-vmware) plus one combined sheet for phones (#menu-all).
+   This script fills them from data/iso.json and data/products.json. The browser
+   handles open/close, Esc, light dismiss, and closing one menu when another opens. */
 (() => {
     'use strict';
 
-    const menu = document.getElementById('iso-menu');
-    if (!menu) return;
+    const MENUS = ['linux', 'microsoft', 'vmware'];
+    const panels = Object.fromEntries(MENUS.map((id) => [id, document.getElementById(`menu-${id}`)]));
+    const sheet = document.getElementById('menu-all');
+    if (!sheet && !panels.linux) return;
 
-    const narrow = window.matchMedia('(max-width: 760px)');
-    const triggers = () => document.querySelectorAll('[popovertarget="iso-menu"]');
+    const narrow = window.matchMedia('(max-width: 640px)');
+    const here = new URL(window.location.href);
+    const page = here.pathname.split('/').pop().replace(/\.html$/, '') || 'index';
 
     const escapeHtml = (value) =>
         String(value ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 
     const ICONS = {
-        windows: '<svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M1 2.3 6.7 1.5v5.4H1zm6.4-.9L15 .3v6.6H7.4zM1 7.6h5.7V13L1 12.2zm6.4 0H15v6.6l-7.6-1.1z"/></svg>',
+        microsoft: '<svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M1 2.3 6.7 1.5v5.4H1zm6.4-.9L15 .3v6.6H7.4zM1 7.6h5.7V13L1 12.2zm6.4 0H15v6.6l-7.6-1.1z"/></svg>',
         linux: '<svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 1c-1.7 0-2.6 1.4-2.6 3.2 0 1-.2 1.6-.8 2.5C3.7 8 2.8 9.6 3 11.3c-.6.3-1 .9-.8 1.4.3.8 1.6.6 2.5 1.2.9.6 2 .6 2.5-.2h1.6c.5.8 1.6.8 2.5.2.9-.6 2.2-.4 2.5-1.2.2-.5-.2-1.1-.8-1.4.2-1.7-.7-3.3-1.6-4.6-.6-.9-.8-1.5-.8-2.5C10.6 2.4 9.7 1 8 1Z"/></svg>',
         vmware: '<svg viewBox="0 0 16 16" aria-hidden="true"><rect x="1.5" y="3" width="13" height="8.5" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M5 14h6" stroke="currentColor" stroke-width="1.5"/></svg>',
     };
+    const LABELS = { linux: 'Linux', microsoft: 'Microsoft', vmware: 'VMware' };
 
-    const here = new URL(window.location.href);
-    const page = here.pathname.split('/').pop().replace(/\.html$/, '') || 'index';
     const isCurrent = (href) => {
         const target = new URL(href, here);
-        const targetPage = target.pathname.split('/').pop().replace(/\.html$/, '') || 'index';
-        if (targetPage !== page) return false;
-        for (const key of ['id', 'family']) {
-            if ((target.searchParams.get(key) ?? '') !== (here.searchParams.get(key) ?? '')) return false;
-        }
-        return true;
+        if ((target.pathname.split('/').pop().replace(/\.html$/, '') || 'index') !== page) return false;
+        return ['id', 'family'].every((key) => (target.searchParams.get(key) ?? '') === (here.searchParams.get(key) ?? ''));
     };
 
-    function item({ href, name, version, sub, tags = [] }) {
+    const mark = (logo) => (logo && window.isoLogoFor ? window.isoLogoFor(logo, 'mega-logo') : '') || (logo ? '<span class="mega-logo mega-logo-empty" aria-hidden="true"></span>' : '');
+
+    function item({ href, name, version, sub, tags = [], logo }) {
         const current = isCurrent(href) ? ' aria-current="page"' : '';
         const badges = tags.map((tag) => `<span class="tag tag-${tag.kind}">${escapeHtml(tag.label)}</span>`).join('');
         return `<li><a class="mega-item" href="${escapeHtml(href)}"${current}>
-            <span class="mega-name">${escapeHtml(name)}${badges}</span>
+            <span class="mega-name">${mark(logo)}${escapeHtml(name)}${badges}</span>
             <span class="mega-ver">${escapeHtml(version ?? '')}</span>
             ${sub ? `<span class="mega-sub">${escapeHtml(sub)}</span>` : ''}
         </a></li>`;
     }
 
-    function column(id, label, count, unit, body) {
-        const open = !narrow.matches || id === 'linux' ? 'true' : 'false';
-        return `<section class="mega-col" aria-labelledby="mega-${id}">
-            <h2 class="mega-title"><button class="mega-head" type="button" id="mega-${id}" aria-expanded="${open}" aria-controls="mega-list-${id}" tabindex="${narrow.matches ? 0 : -1}">
-                <span class="plat plat-${id}">${ICONS[id]}</span>
-                <span>${escapeHtml(label)}</span>
-                <span class="mega-count">${count} <span>${escapeHtml(unit)}</span></span>
-            </button></h2>
-            <div class="mega-list" id="mega-list-${id}">${body}</div>
-        </section>`;
-    }
+    const group = (label, items) => (items.length ? `<p class="mega-group">${escapeHtml(label)}</p><ul>${items.join('')}</ul>` : '');
 
     const tagsFor = (product) => [
         ...(product.gated ? [{ kind: 'gated', label: 'Sign-in' }] : []),
@@ -67,13 +58,14 @@
             version: latest ? `${latest.label}${latest.lts ? ' LTS' : ''}` : '',
             sub: product.hosts,
             tags: tagsFor(product),
+            logo: product.id,
         });
     };
 
-    function render(windowsData, isoData) {
-        const isoProducts = isoData?.products ?? [];
-        const byPlatform = (platform) => isoProducts.filter((product) => product.platform === platform);
-
+    /** The three menus as { id, count, unit, body, more }. */
+    function sections(windowsData, isoData) {
+        const products = isoData?.products ?? [];
+        const of = (platform) => products.filter((product) => product.platform === platform);
         const families = windowsData?.families ?? [
             { id: 'windows-11', label: 'Windows 11' },
             { id: 'windows-10', label: 'Windows 10' },
@@ -81,29 +73,75 @@
         ];
         const latestOf = (familyId) => windowsData?.products?.find((product) => product.family === familyId)?.version ?? '';
 
-        const windowsItems = [
-            ...families.map((family) => item({ href: `index.html?family=${family.id}`, name: family.label, version: latestOf(family.id) })),
-            item({ href: 'office.html', name: 'Office', version: 'LTSC 2024' }),
-            ...byPlatform('windows').map(isoItem),
+        const windows = families.map((family) => item({ href: `windows.html?family=${family.id}`, name: family.label, version: latestOf(family.id), logo: family.id }));
+        const serverApps = of('windows').map(isoItem);
+        const office = [
+            item({ href: 'office.html', name: 'Office', version: 'LTSC 2024', sub: 'Deployment tool and C2R images', logo: 'office' }),
+            item({ href: 'chocolatey.html', name: 'Chocolatey', version: 'choco', sub: 'One command installs your software', logo: 'chocolatey' }),
+            item({ href: 'activation.html', name: 'Activation', version: 'MAS', sub: 'Windows and Office, step by step', logo: 'activation' }),
         ];
+        const linux = of('linux');
+        const vmware = of('vmware');
 
-        const linux = byPlatform('linux');
-        const vmware = byPlatform('vmware');
-        const vmwareGroup = (group, label) => {
-            const entries = vmware.filter((product) => product.group === group);
-            return entries.length ? `<p class="mega-group">${escapeHtml(label)}</p><ul>${entries.map(isoItem).join('')}</ul>` : '';
-        };
+        return [
+            {
+                id: 'linux',
+                count: linux.length,
+                unit: 'distributions',
+                body: `<ul>${linux.map(isoItem).join('')}</ul>`,
+                more: ['iso.html#linux', 'All Linux ISOs'],
+            },
+            {
+                id: 'microsoft',
+                count: windows.length + serverApps.length + office.length,
+                unit: 'entries',
+                body: group('Windows', windows) + group('Server apps', serverApps) + group('Office & post-install', office),
+                more: ['windows.html', 'Windows catalogue'],
+            },
+            {
+                id: 'vmware',
+                count: vmware.length,
+                unit: 'products',
+                body:
+                    group('Desktop hypervisors', vmware.filter((product) => product.group === 'desktop').map(isoItem)) +
+                    group('Servers', vmware.filter((product) => product.group === 'server').map(isoItem)),
+                more: ['iso.html#vmware', 'All VMware products'],
+            },
+        ];
+    }
 
-        menu.innerHTML = `
-            ${column('windows', 'Windows', windowsItems.length, 'products', `<ul>${windowsItems.join('')}</ul>`)}
-            ${column('linux', 'Linux', linux.length, 'distributions', `<ul>${linux.map(isoItem).join('')}</ul>`)}
-            ${column('vmware', 'VMware', vmware.length, 'products', vmwareGroup('desktop', 'Desktop hypervisors') + vmwareGroup('server', 'Servers'))}
-            <div class="mega-more"><a href="chocolatey.html">Chocolatey</a><a href="activation.html">Activation</a></div>
-            <div class="mega-foot">
-                <span class="dot" aria-hidden="true"></span>
-                <span class="mega-note">Links go to each vendor's own servers or the mirror nearest you, checked daily.</span>
-                <a href="iso.html">Browse all ISOs</a>
-            </div>`;
+    const title = (section) => `
+            <span class="plat plat-${section.id}">${ICONS[section.id]}</span>
+            <span>${escapeHtml(LABELS[section.id])}</span>
+            <span class="mega-count">${section.count} <span>${escapeHtml(section.unit)}</span></span>`;
+
+    function render(windowsData, isoData) {
+        const list = sections(windowsData, isoData);
+
+        // Desktop: one dropdown per menu.
+        for (const section of list) {
+            const panel = panels[section.id];
+            if (!panel) continue;
+            panel.innerHTML = `
+                <p class="drop-head mega-title">${title(section)}</p>
+                <div class="drop-body">${section.body}</div>
+                <div class="mega-foot"><span class="dot" aria-hidden="true"></span><a href="${section.more[0]}">${escapeHtml(section.more[1])}</a></div>`;
+        }
+
+        // Phones: one sheet, each menu an accordion section; the one for this page starts open.
+        if (sheet) {
+            const currentId = here.searchParams.get('id');
+            const currentPlatform = isoData?.products?.find((product) => product.id === currentId)?.platform;
+            const openId = ['windows', 'office', 'chocolatey', 'activation'].includes(page) || currentPlatform === 'windows'
+                ? 'microsoft'
+                : currentPlatform === 'vmware' ? 'vmware' : 'linux';
+            sheet.innerHTML = list.map((section) => `
+                <section class="mega-col" aria-labelledby="sheet-${section.id}">
+                    <h2 class="mega-title"><button class="mega-head" type="button" id="sheet-${section.id}" aria-expanded="${section.id === openId}" aria-controls="sheet-list-${section.id}">${title(section)}</button></h2>
+                    <div class="mega-list" id="sheet-list-${section.id}">${section.body}<p class="mega-more-link"><a href="${section.more[0]}">${escapeHtml(section.more[1])} →</a></p></div>
+                </section>`).join('') +
+                `<div class="mega-foot"><span class="dot" aria-hidden="true"></span><span>Links go to each vendor's own servers or the mirror nearest you, checked daily.</span></div>`;
+        }
     }
 
     async function load(url) {
@@ -115,43 +153,44 @@
         }
     }
 
-    let rendered = false;
-    async function fill() {
-        if (rendered) return;
-        rendered = true;
-        const [windowsData, isoData] = await Promise.all([load('data/products.json'), load('data/iso.json')]);
-        render(windowsData, isoData);
+    let filled = null;
+    const fill = () => {
+        filled ??= Promise.all([load('data/products.json'), load('data/iso.json')]).then(([windowsData, isoData]) => render(windowsData, isoData));
+        return filled;
+    };
+
+    for (const popover of [...Object.values(panels), sheet].filter(Boolean)) {
+        popover.addEventListener('toggle', (event) => {
+            const open = event.newState === 'open';
+            document.querySelectorAll(`[popovertarget="${popover.id}"]`).forEach((button) => button.setAttribute('aria-expanded', String(open)));
+            if (open) fill();
+        });
     }
 
-    menu.addEventListener('toggle', (event) => {
-        const open = event.newState === 'open';
-        triggers().forEach((button) => button.setAttribute('aria-expanded', String(open)));
-        if (open) fill();
-    });
-
-    // Narrow layout: platform headings are accordion buttons, one open at a time.
-    menu.addEventListener('click', (event) => {
-        const head = event.target.closest('.mega-head');
-        if (!head || !narrow.matches) return;
-        menu.querySelectorAll('.mega-head').forEach((other) => {
-            other.setAttribute('aria-expanded', String(other === head && head.getAttribute('aria-expanded') !== 'true'));
+    // Phone sheet: section headings are accordion buttons, one open at a time.
+    sheet?.addEventListener('click', (event) => {
+        const headButton = event.target.closest('.mega-head');
+        if (!headButton) return;
+        sheet.querySelectorAll('.mega-head').forEach((other) => {
+            other.setAttribute('aria-expanded', String(other === headButton && headButton.getAttribute('aria-expanded') !== 'true'));
         });
     });
 
+    // A menu left open while the window crosses the phone breakpoint would lose its trigger.
     narrow.addEventListener('change', () => {
-        menu.querySelectorAll('.mega-head').forEach((head) => {
-            head.setAttribute('aria-expanded', String(!narrow.matches || head.id === 'mega-linux'));
-            head.tabIndex = narrow.matches ? 0 : -1;
+        [...Object.values(panels), sheet].forEach((popover) => {
+            if (popover?.matches(':popover-open')) popover.hidePopover();
         });
     });
 
-    // Fetch ahead of the first open so the menu appears filled.
-    const warm = () => fill();
-    if ('requestIdleCallback' in window) window.requestIdleCallback(warm, { timeout: 2500 });
-    else window.setTimeout(warm, 1200);
+    // Fetch ahead of the first open so menus appear filled.
+    if ('requestIdleCallback' in window) window.requestIdleCallback(() => fill(), { timeout: 2500 });
+    else window.setTimeout(fill, 1200);
 
-    // Debug/preview hook: ?menu=open shows the menu on load.
-    if (here.searchParams.get('menu') === 'open') {
-        fill().then(() => menu.showPopover?.());
+    // Preview hook: ?menu=linux|microsoft|vmware|all shows that menu on load.
+    const preview = here.searchParams.get('menu');
+    if (preview) {
+        const id = `menu-${preview === 'open' ? 'linux' : preview}`;
+        fill().then(() => document.getElementById(id)?.showPopover?.({ source: document.querySelector(`[popovertarget="${id}"]`) }));
     }
 })();

@@ -69,6 +69,16 @@ for (const product of config.products) {
     check(ids.has(product.id), `${product.id}: listed in iso.config.json but missing from iso.json`);
 }
 
+// The in-browser mirror speed test fetches every source host; the CSP must allow each one.
+const headers = await readFile(path.join(ROOT, '_headers'), 'utf8');
+const connect = headers.match(/connect-src ([^;]+);/)?.[1].split(/\s+/) ?? [];
+const hosts = new Set();
+for (const product of data.products ?? []) {
+    for (const trees of Object.values(product.sources ?? {})) for (const url of Object.values(trees)) hosts.add(new URL(url).origin);
+}
+for (const mirror of data.mirrors ?? []) if (mirror.base) hosts.add(new URL(mirror.base).origin);
+for (const origin of hosts) check(connect.includes(origin), `_headers: connect-src is missing ${origin} (needed by the mirror speed test)`);
+
 if (errors.length > 0) {
     console.error(`data/iso.json failed validation:\n  - ${errors.join('\n  - ')}`);
     process.exit(1);
