@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-29T19:43:29.876Z",
-  "updated": "2026-11-29T19:10:50.363Z",
+  "generated": "2026-11-29T22:50:56.060Z",
+  "updated": "2026-11-29T22:50:55.369Z",
   "id": "alpine",
   "name": "Alpine Linux",
   "platform": "linux",
@@ -56,6 +56,12 @@
               "label": "xTom Japan",
               "region": "asia",
               "url": "https://mirrors.xtom.jp/alpine/v3.24/releases/x86_64/alpine-standard-3.24.4-x86_64.iso"
+            },
+            {
+              "id": "jaist",
+              "label": "JAIST",
+              "region": "asia",
+              "url": "https://ftp.jaist.ac.jp/pub/Linux/alpine/v3.24/releases/x86_64/alpine-standard-3.24.4-x86_64.iso"
             },
             {
               "id": "freedif",
@@ -141,6 +147,12 @@
               "url": "https://mirrors.xtom.jp/alpine/v3.24/releases/aarch64/alpine-standard-3.24.4-aarch64.iso"
             },
             {
+              "id": "jaist",
+              "label": "JAIST",
+              "region": "asia",
+              "url": "https://ftp.jaist.ac.jp/pub/Linux/alpine/v3.24/releases/aarch64/alpine-standard-3.24.4-aarch64.iso"
+            },
+            {
               "id": "freedif",
               "label": "Freedif Singapore",
               "region": "asia",
@@ -222,6 +234,12 @@
               "label": "xTom Japan",
               "region": "asia",
               "url": "https://mirrors.xtom.jp/alpine/v3.24/releases/x86_64/alpine-extended-3.24.4-x86_64.iso"
+            },
+            {
+              "id": "jaist",
+              "label": "JAIST",
+              "region": "asia",
+              "url": "https://ftp.jaist.ac.jp/pub/Linux/alpine/v3.24/releases/x86_64/alpine-extended-3.24.4-x86_64.iso"
             },
             {
               "id": "freedif",
@@ -307,6 +325,12 @@
               "url": "https://mirrors.xtom.jp/alpine/v3.24/releases/x86_64/alpine-virt-3.24.4-x86_64.iso"
             },
             {
+              "id": "jaist",
+              "label": "JAIST",
+              "region": "asia",
+              "url": "https://ftp.jaist.ac.jp/pub/Linux/alpine/v3.24/releases/x86_64/alpine-virt-3.24.4-x86_64.iso"
+            },
+            {
               "id": "freedif",
               "label": "Freedif Singapore",
               "region": "asia",
@@ -388,6 +412,12 @@
               "label": "xTom Japan",
               "region": "asia",
               "url": "https://mirrors.xtom.jp/alpine/v3.24/releases/aarch64/alpine-virt-3.24.4-aarch64.iso"
+            },
+            {
+              "id": "jaist",
+              "label": "JAIST",
+              "region": "asia",
+              "url": "https://ftp.jaist.ac.jp/pub/Linux/alpine/v3.24/releases/aarch64/alpine-virt-3.24.4-aarch64.iso"
             },
             {
               "id": "freedif",
@@ -484,6 +514,12 @@
               "url": "https://mirrors.xtom.jp/alpine/v3.23/releases/x86_64/alpine-standard-3.23.8-x86_64.iso"
             },
             {
+              "id": "jaist",
+              "label": "JAIST",
+              "region": "asia",
+              "url": "https://ftp.jaist.ac.jp/pub/Linux/alpine/v3.23/releases/x86_64/alpine-standard-3.23.8-x86_64.iso"
+            },
+            {
               "id": "freedif",
               "label": "Freedif Singapore",
               "region": "asia",
@@ -565,6 +601,12 @@
               "label": "xTom Japan",
               "region": "asia",
               "url": "https://mirrors.xtom.jp/alpine/v3.23/releases/aarch64/alpine-standard-3.23.8-aarch64.iso"
+            },
+            {
+              "id": "jaist",
+              "label": "JAIST",
+              "region": "asia",
+              "url": "https://ftp.jaist.ac.jp/pub/Linux/alpine/v3.23/releases/aarch64/alpine-standard-3.23.8-aarch64.iso"
             },
             {
               "id": "freedif",
@@ -650,6 +692,12 @@
               "url": "https://mirrors.xtom.jp/alpine/v3.23/releases/x86_64/alpine-extended-3.23.8-x86_64.iso"
             },
             {
+              "id": "jaist",
+              "label": "JAIST",
+              "region": "asia",
+              "url": "https://ftp.jaist.ac.jp/pub/Linux/alpine/v3.23/releases/x86_64/alpine-extended-3.23.8-x86_64.iso"
+            },
+            {
               "id": "freedif",
               "label": "Freedif Singapore",
               "region": "asia",
@@ -733,6 +781,12 @@
               "url": "https://mirrors.xtom.jp/alpine/v3.23/releases/x86_64/alpine-virt-3.23.8-x86_64.iso"
             },
             {
+              "id": "jaist",
+              "label": "JAIST",
+              "region": "asia",
+              "url": "https://ftp.jaist.ac.jp/pub/Linux/alpine/v3.23/releases/x86_64/alpine-virt-3.23.8-x86_64.iso"
+            },
+            {
               "id": "freedif",
               "label": "Freedif Singapore",
               "region": "asia",
@@ -814,6 +868,12 @@
               "label": "xTom Japan",
               "region": "asia",
               "url": "https://mirrors.xtom.jp/alpine/v3.23/releases/aarch64/alpine-virt-3.23.8-aarch64.iso"
+            },
+            {
+              "id": "jaist",
+              "label": "JAIST",
+              "region": "asia",
+              "url": "https://ftp.jaist.ac.jp/pub/Linux/alpine/v3.23/releases/aarch64/alpine-virt-3.23.8-aarch64.iso"
             },
             {
               "id": "freedif",
@@ -910,6 +970,12 @@
               "url": "https://mirrors.xtom.jp/alpine/v3.22/releases/x86_64/alpine-standard-3.22.8-x86_64.iso"
             },
             {
+              "id": "jaist",
+              "label": "JAIST",
+              "region": "asia",
+              "url": "https://ftp.jaist.ac.jp/pub/Linux/alpine/v3.22/releases/x86_64/alpine-standard-3.22.8-x86_64.iso"
+            },
+            {
               "id": "freedif",
               "label": "Freedif Singapore",
               "region": "asia",
@@ -991,6 +1057,12 @@
               "label": "xTom Japan",
               "region": "asia",
               "url": "https://mirrors.xtom.jp/alpine/v3.22/releases/aarch64/alpine-standard-3.22.8-aarch64.iso"
+            },
+            {
+              "id": "jaist",
+              "label": "JAIST",
+              "region": "asia",
+              "url": "https://ftp.jaist.ac.jp/pub/Linux/alpine/v3.22/releases/aarch64/alpine-standard-3.22.8-aarch64.iso"
             },
             {
               "id": "freedif",
@@ -1076,6 +1148,12 @@
               "url": "https://mirrors.xtom.jp/alpine/v3.22/releases/x86_64/alpine-extended-3.22.8-x86_64.iso"
             },
             {
+              "id": "jaist",
+              "label": "JAIST",
+              "region": "asia",
+              "url": "https://ftp.jaist.ac.jp/pub/Linux/alpine/v3.22/releases/x86_64/alpine-extended-3.22.8-x86_64.iso"
+            },
+            {
               "id": "freedif",
               "label": "Freedif Singapore",
               "region": "asia",
@@ -1159,6 +1237,12 @@
               "url": "https://mirrors.xtom.jp/alpine/v3.22/releases/x86_64/alpine-virt-3.22.8-x86_64.iso"
             },
             {
+              "id": "jaist",
+              "label": "JAIST",
+              "region": "asia",
+              "url": "https://ftp.jaist.ac.jp/pub/Linux/alpine/v3.22/releases/x86_64/alpine-virt-3.22.8-x86_64.iso"
+            },
+            {
               "id": "freedif",
               "label": "Freedif Singapore",
               "region": "asia",
@@ -1240,6 +1324,12 @@
               "label": "xTom Japan",
               "region": "asia",
               "url": "https://mirrors.xtom.jp/alpine/v3.22/releases/aarch64/alpine-virt-3.22.8-aarch64.iso"
+            },
+            {
+              "id": "jaist",
+              "label": "JAIST",
+              "region": "asia",
+              "url": "https://ftp.jaist.ac.jp/pub/Linux/alpine/v3.22/releases/aarch64/alpine-virt-3.22.8-aarch64.iso"
             },
             {
               "id": "freedif",

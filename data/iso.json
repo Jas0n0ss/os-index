@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T19:10:50.363Z",
+  "updated": "2026-11-29T22:50:55.369Z",
   "keep": 3,
   "platforms": [
     {
@@ -89,7 +89,7 @@
       "health": {
         "ok": false,
         "ms": null,
-        "checked": "2026-11-29T19:10:47.851Z"
+        "checked": "2026-11-29T22:50:40.363Z"
       }
     },
     {
@@ -99,9 +99,9 @@
       "region": "cn",
       "base": "https://mirrors.ustc.edu.cn/",
       "health": {
-        "ok": true,
-        "ms": 711,
-        "checked": "2026-11-29T19:10:47.851Z"
+        "ok": false,
+        "ms": null,
+        "checked": "2026-11-29T22:50:40.363Z"
       }
     },
     {
@@ -112,8 +112,8 @@
       "base": "https://mirrors.aliyun.com/",
       "health": {
         "ok": true,
-        "ms": 2509,
-        "checked": "2026-11-29T19:10:47.851Z"
+        "ms": 3445,
+        "checked": "2026-11-29T22:50:40.363Z"
       }
     },
     {
@@ -124,8 +124,8 @@
       "base": "https://mirror.xtom.com.hk/",
       "health": {
         "ok": true,
-        "ms": 565,
-        "checked": "2026-11-29T19:10:47.851Z"
+        "ms": 600,
+        "checked": "2026-11-29T22:50:40.363Z"
       }
     },
     {
@@ -136,8 +136,8 @@
       "base": "https://mirrors.xtom.jp/",
       "health": {
         "ok": true,
-        "ms": 542,
-        "checked": "2026-11-29T19:10:47.851Z"
+        "ms": 493,
+        "checked": "2026-11-29T22:50:40.363Z"
       }
     },
     {
@@ -147,9 +147,9 @@
       "region": "asia",
       "base": "https://ftp.jaist.ac.jp/pub/Linux/",
       "health": {
-        "ok": true,
-        "ms": 730,
-        "checked": "2026-11-29T19:10:47.851Z"
+        "ok": false,
+        "ms": null,
+        "checked": "2026-11-29T22:50:40.363Z"
       }
     },
     {
@@ -159,9 +159,9 @@
       "region": "asia",
       "base": "https://mirror.freedif.org/",
       "health": {
-        "ok": false,
-        "ms": null,
-        "checked": "2026-11-29T19:10:47.851Z"
+        "ok": true,
+        "ms": 662,
+        "checked": "2026-11-29T22:50:40.363Z"
       }
     },
     {
@@ -172,8 +172,8 @@
       "base": "https://mirrors.xtom.au/",
       "health": {
         "ok": true,
-        "ms": 575,
-        "checked": "2026-11-29T19:10:47.851Z"
+        "ms": 581,
+        "checked": "2026-11-29T22:50:40.363Z"
       }
     },
     {
@@ -184,8 +184,8 @@
       "base": "https://mirror.aarnet.edu.au/pub/",
       "health": {
         "ok": true,
-        "ms": 598,
-        "checked": "2026-11-29T19:10:47.851Z"
+        "ms": 587,
+        "checked": "2026-11-29T22:50:40.363Z"
       }
     },
     {
@@ -196,8 +196,8 @@
       "base": "https://mirrors.xtom.de/",
       "health": {
         "ok": true,
-        "ms": 282,
-        "checked": "2026-11-29T19:10:47.851Z"
+        "ms": 266,
+        "checked": "2026-11-29T22:50:40.363Z"
       }
     },
     {
@@ -208,8 +208,8 @@
       "base": "https://mirrors.xtom.nl/",
       "health": {
         "ok": true,
-        "ms": 284,
-        "checked": "2026-11-29T19:10:47.851Z"
+        "ms": 250,
+        "checked": "2026-11-29T22:50:40.363Z"
       }
     },
     {
@@ -220,8 +220,8 @@
       "base": "https://mirror.init7.net/",
       "health": {
         "ok": true,
-        "ms": 310,
-        "checked": "2026-11-29T19:10:47.851Z"
+        "ms": 279,
+        "checked": "2026-11-29T22:50:40.363Z"
       }
     },
     {
@@ -232,8 +232,8 @@
       "base": "https://mirrors.dotsrc.org/",
       "health": {
         "ok": true,
-        "ms": 319,
-        "checked": "2026-11-29T19:10:47.851Z"
+        "ms": 276,
+        "checked": "2026-11-29T22:50:40.363Z"
       }
     },
     {
@@ -244,8 +244,8 @@
       "base": "https://mirrors.xtom.com/",
       "health": {
         "ok": true,
-        "ms": 192,
-        "checked": "2026-11-29T19:10:47.851Z"
+        "ms": 213,
+        "checked": "2026-11-29T22:50:40.363Z"
       }
     },
     {
@@ -256,8 +256,8 @@
       "base": "https://mirrors.edge.kernel.org/",
       "health": {
         "ok": true,
-        "ms": 94,
-        "checked": "2026-11-29T19:10:47.851Z"
+        "ms": 470,
+        "checked": "2026-11-29T22:50:40.363Z"
       }
     }
   ],
@@ -754,8 +754,8 @@
         "xtom-jp": {
           "main": "https://mirrors.xtom.jp/fedora/releases/"
         },
-        "freedif": {
-          "main": "https://mirror.freedif.org/fedora/releases/"
+        "jaist": {
+          "main": "https://ftp.jaist.ac.jp/pub/Linux/fedora/releases/"
         },
         "xtom-au": {
           "main": "https://mirrors.xtom.au/fedora/releases/"
@@ -783,7 +783,7 @@
             "aliyun",
             "xtom-hk",
             "xtom-jp",
-            "freedif",
+            "jaist",
             "xtom-au",
             "xtom-de",
             "xtom-nl",
@@ -833,7 +833,7 @@
             "aliyun",
             "xtom-hk",
             "xtom-jp",
-            "freedif",
+            "jaist",
             "xtom-au",
             "xtom-de",
             "xtom-nl",
@@ -883,7 +883,7 @@
             "aliyun",
             "xtom-hk",
             "xtom-jp",
-            "freedif",
+            "jaist",
             "xtom-au",
             "xtom-de",
             "xtom-nl",
@@ -950,6 +950,9 @@
         "aliyun": {
           "main": "https://mirrors.aliyun.com/opensuse/distribution/leap/"
         },
+        "jaist": {
+          "main": "https://ftp.jaist.ac.jp/pub/Linux/opensuse/distribution/leap/"
+        },
         "freedif": {
           "main": "https://mirror.freedif.org/opensuse/distribution/leap/"
         },
@@ -968,6 +971,7 @@
             "tuna",
             "ustc",
             "aliyun",
+            "jaist",
             "freedif",
             "aarnet",
             "dotsrc"
@@ -1000,6 +1004,7 @@
             "tuna",
             "ustc",
             "aliyun",
+            "jaist",
             "freedif",
             "aarnet",
             "dotsrc"
@@ -1035,6 +1040,7 @@
             "tuna",
             "ustc",
             "aliyun",
+            "jaist",
             "freedif",
             "aarnet",
             "dotsrc"
@@ -1085,6 +1091,9 @@
         "xtom-jp": {
           "main": "https://mirrors.xtom.jp/archlinux/iso/"
         },
+        "jaist": {
+          "main": "https://ftp.jaist.ac.jp/pub/Linux/archlinux/iso/"
+        },
         "freedif": {
           "main": "https://mirror.freedif.org/archlinux/iso/"
         },
@@ -1121,6 +1130,7 @@
             "aliyun",
             "xtom-hk",
             "xtom-jp",
+            "jaist",
             "freedif",
             "aarnet",
             "xtom-de",
@@ -1152,6 +1162,7 @@
             "aliyun",
             "xtom-hk",
             "xtom-jp",
+            "jaist",
             "freedif",
             "aarnet",
             "xtom-de",
@@ -1183,6 +1194,7 @@
             "aliyun",
             "xtom-hk",
             "xtom-jp",
+            "jaist",
             "freedif",
             "aarnet",
             "xtom-de",
@@ -1236,6 +1248,9 @@
         "xtom-jp": {
           "main": "https://mirrors.xtom.jp/alpine/"
         },
+        "jaist": {
+          "main": "https://ftp.jaist.ac.jp/pub/Linux/alpine/"
+        },
         "freedif": {
           "main": "https://mirror.freedif.org/alpine/"
         },
@@ -1269,6 +1284,7 @@
             "aliyun",
             "xtom-hk",
             "xtom-jp",
+            "jaist",
             "freedif",
             "xtom-au",
             "aarnet",
@@ -1338,6 +1354,7 @@
             "aliyun",
             "xtom-hk",
             "xtom-jp",
+            "jaist",
             "freedif",
             "xtom-au",
             "aarnet",
@@ -1407,6 +1424,7 @@
             "aliyun",
             "xtom-hk",
             "xtom-jp",
+            "jaist",
             "freedif",
             "xtom-au",
             "aarnet",
@@ -1482,6 +1500,11 @@
       "gated": "Red Hat account",
       "directLink": "redhat-api",
       "linksOnly": true,
+      "alternatives": [
+        "rocky",
+        "almalinux",
+        "centos-stream"
+      ],
       "versions": [
         {
           "id": "10",
@@ -1585,11 +1608,6 @@
           "latest": "8.10",
           "supported": true
         }
-      ],
-      "alternatives": [
-        "rocky",
-        "almalinux",
-        "centos-stream"
       ]
     },
     {
@@ -1621,8 +1639,8 @@
         "xtom-jp": {
           "main": "https://mirrors.xtom.jp/centos-stream/"
         },
-        "freedif": {
-          "main": "https://mirror.freedif.org/centos-stream/"
+        "jaist": {
+          "main": "https://ftp.jaist.ac.jp/pub/Linux/centos-stream/"
         },
         "aarnet": {
           "main": "https://mirror.aarnet.edu.au/pub/centos-stream/"
@@ -1651,7 +1669,7 @@
             "aliyun",
             "xtom-hk",
             "xtom-jp",
-            "freedif",
+            "jaist",
             "aarnet",
             "xtom-de",
             "xtom-nl",
@@ -1710,7 +1728,7 @@
             "aliyun",
             "xtom-hk",
             "xtom-jp",
-            "freedif",
+            "jaist",
             "aarnet",
             "xtom-de",
             "xtom-nl",
@@ -1895,6 +1913,7 @@
           "id": "9",
           "label": "9.9",
           "mirrors": [
+            "tuna",
             "ustc",
             "aliyun",
             "xtom-hk",
@@ -1972,6 +1991,7 @@
           "id": "8",
           "label": "8.10",
           "mirrors": [
+            "tuna",
             "ustc",
             "aliyun",
             "xtom-hk",
@@ -2377,8 +2397,8 @@
         "aliyun": {
           "main": "https://mirrors.aliyun.com/linuxmint-cd/stable/"
         },
-        "freedif": {
-          "main": "https://mirror.freedif.org/linuxmint-cd/stable/"
+        "jaist": {
+          "main": "https://ftp.jaist.ac.jp/pub/Linux/linuxmint-cd/stable/"
         },
         "dotsrc": {
           "main": "https://mirrors.dotsrc.org/linuxmint-cd/stable/"
@@ -2395,7 +2415,7 @@
             "tuna",
             "ustc",
             "aliyun",
-            "freedif",
+            "jaist",
             "dotsrc",
             "kernel"
           ],
@@ -2439,7 +2459,7 @@
             "tuna",
             "ustc",
             "aliyun",
-            "freedif",
+            "jaist",
             "dotsrc",
             "kernel"
           ],
@@ -2483,7 +2503,7 @@
             "tuna",
             "ustc",
             "aliyun",
-            "freedif",
+            "jaist",
             "dotsrc",
             "kernel"
           ],
@@ -2704,8 +2724,17 @@
               "name": "kali-linux-2026.1-installer-amd64.iso",
               "tree": "old",
               "path": "kali-2026.1/kali-linux-2026.1-installer-amd64.iso",
-              "size": 4728471552,
+              "size": null,
               "sha256": "271477ad6ea2676c7346576971b9acc2d32fabd9c2bbaf0e6302397626149306"
+            },
+            {
+              "edition": "Installer",
+              "arch": "arm64",
+              "name": "kali-linux-2026.1-installer-arm64.iso",
+              "tree": "old",
+              "path": "kali-2026.1/kali-linux-2026.1-installer-arm64.iso",
+              "size": 3967463424,
+              "sha256": "c92c79d7267c93245962cf696c9da8105bf40855744513fbaaec41db17d307e1"
             }
           ]
         }
@@ -2738,9 +2767,6 @@
         "jaist": {
           "main": "https://ftp.jaist.ac.jp/pub/Linux/deepin-cd/"
         },
-        "freedif": {
-          "main": "https://mirror.freedif.org/deepin-cd/"
-        },
         "aarnet": {
           "main": "https://mirror.aarnet.edu.au/pub/deepin-cd/"
         },
@@ -2760,7 +2786,6 @@
             "ustc",
             "aliyun",
             "jaist",
-            "freedif",
             "aarnet",
             "dotsrc",
             "kernel"
@@ -2794,7 +2819,6 @@
             "ustc",
             "aliyun",
             "jaist",
-            "freedif",
             "aarnet",
             "dotsrc",
             "kernel"
@@ -2828,7 +2852,6 @@
             "ustc",
             "aliyun",
             "jaist",
-            "freedif",
             "aarnet",
             "dotsrc",
             "kernel"
@@ -3001,11 +3024,14 @@
         "aliyun": {
           "main": "https://mirrors.aliyun.com/openeuler/"
         },
-        "freedif": {
-          "main": "https://mirror.freedif.org/openeuler/"
+        "jaist": {
+          "main": "https://ftp.jaist.ac.jp/pub/Linux/openeuler/"
         },
         "xtom-de": {
           "main": "https://mirrors.xtom.de/openeuler/"
+        },
+        "kernel": {
+          "main": "https://mirrors.edge.kernel.org/openeuler/"
         }
       },
       "versions": [
@@ -3016,7 +3042,7 @@
             "tuna",
             "ustc",
             "aliyun",
-            "freedif"
+            "jaist"
           ],
           "files": [
             {
@@ -3064,7 +3090,7 @@
             "tuna",
             "ustc",
             "aliyun",
-            "freedif",
+            "jaist",
             "xtom-de"
           ],
           "files": [
@@ -3113,8 +3139,9 @@
             "tuna",
             "ustc",
             "aliyun",
-            "freedif",
-            "xtom-de"
+            "jaist",
+            "xtom-de",
+            "kernel"
           ],
           "files": [
             {
@@ -3471,8 +3498,8 @@
         "xtom-jp": {
           "main": "https://mirrors.xtom.jp/proxmox/iso/"
         },
-        "freedif": {
-          "main": "https://mirror.freedif.org/proxmox/iso/"
+        "jaist": {
+          "main": "https://ftp.jaist.ac.jp/pub/Linux/proxmox/iso/"
         },
         "xtom-au": {
           "main": "https://mirrors.xtom.au/proxmox/iso/"
@@ -3485,9 +3512,6 @@
         },
         "xtom-us": {
           "main": "https://mirrors.xtom.com/proxmox/iso/"
-        },
-        "kernel": {
-          "main": "https://mirrors.edge.kernel.org/proxmox/iso/"
         }
       },
       "versions": [
@@ -3500,7 +3524,7 @@
             "aliyun",
             "xtom-hk",
             "xtom-jp",
-            "freedif",
+            "jaist",
             "xtom-au",
             "xtom-de",
             "xtom-nl",
@@ -3530,7 +3554,7 @@
             "aliyun",
             "xtom-hk",
             "xtom-jp",
-            "freedif",
+            "jaist",
             "xtom-au",
             "xtom-de",
             "xtom-nl",
@@ -3560,12 +3584,11 @@
             "aliyun",
             "xtom-hk",
             "xtom-jp",
-            "freedif",
+            "jaist",
             "xtom-au",
             "xtom-de",
             "xtom-nl",
-            "xtom-us",
-            "kernel"
+            "xtom-us"
           ],
           "files": [
             {

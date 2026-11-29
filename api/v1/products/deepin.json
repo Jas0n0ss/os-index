@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-29T19:43:29.876Z",
-  "updated": "2026-11-29T19:10:50.363Z",
+  "generated": "2026-11-29T22:50:56.060Z",
+  "updated": "2026-11-29T22:50:55.369Z",
   "id": "deepin",
   "name": "Deepin",
   "platform": "linux",
@@ -50,12 +50,6 @@
               "label": "JAIST",
               "region": "asia",
               "url": "https://ftp.jaist.ac.jp/pub/Linux/deepin-cd/25.3.0/amd64/deepin-desktop-community-25.3.0-amd64.iso"
-            },
-            {
-              "id": "freedif",
-              "label": "Freedif Singapore",
-              "region": "asia",
-              "url": "https://mirror.freedif.org/deepin-cd/25.3.0/amd64/deepin-desktop-community-25.3.0-amd64.iso"
             },
             {
               "id": "aarnet",
@@ -109,12 +103,6 @@
               "label": "JAIST",
               "region": "asia",
               "url": "https://ftp.jaist.ac.jp/pub/Linux/deepin-cd/25.3.0/arm64/deepin-desktop-community-25.3.0-arm64.iso"
-            },
-            {
-              "id": "freedif",
-              "label": "Freedif Singapore",
-              "region": "asia",
-              "url": "https://mirror.freedif.org/deepin-cd/25.3.0/arm64/deepin-desktop-community-25.3.0-arm64.iso"
             },
             {
               "id": "aarnet",
@@ -181,12 +169,6 @@
               "url": "https://ftp.jaist.ac.jp/pub/Linux/deepin-cd/25.2.0/amd64/deepin-desktop-community-25.2.0-amd64.iso"
             },
             {
-              "id": "freedif",
-              "label": "Freedif Singapore",
-              "region": "asia",
-              "url": "https://mirror.freedif.org/deepin-cd/25.2.0/amd64/deepin-desktop-community-25.2.0-amd64.iso"
-            },
-            {
               "id": "aarnet",
               "label": "AARNet",
               "region": "oceania",
@@ -238,12 +220,6 @@
               "label": "JAIST",
               "region": "asia",
               "url": "https://ftp.jaist.ac.jp/pub/Linux/deepin-cd/25.2.0/arm64/deepin-desktop-community-25.2.0-arm64.iso"
-            },
-            {
-              "id": "freedif",
-              "label": "Freedif Singapore",
-              "region": "asia",
-              "url": "https://mirror.freedif.org/deepin-cd/25.2.0/arm64/deepin-desktop-community-25.2.0-arm64.iso"
             },
             {
               "id": "aarnet",
@@ -310,12 +286,6 @@
               "url": "https://ftp.jaist.ac.jp/pub/Linux/deepin-cd/25.1.0/amd64/deepin-desktop-community-25.1.0-amd64.iso"
             },
             {
-              "id": "freedif",
-              "label": "Freedif Singapore",
-              "region": "asia",
-              "url": "https://mirror.freedif.org/deepin-cd/25.1.0/amd64/deepin-desktop-community-25.1.0-amd64.iso"
-            },
-            {
               "id": "aarnet",
               "label": "AARNet",
               "region": "oceania",
@@ -367,12 +337,6 @@
               "label": "JAIST",
               "region": "asia",
               "url": "https://ftp.jaist.ac.jp/pub/Linux/deepin-cd/25.1.0/arm64/deepin-desktop-community-25.1.0-arm64.iso"
-            },
-            {
-              "id": "freedif",
-              "label": "Freedif Singapore",
-              "region": "asia",
-              "url": "https://mirror.freedif.org/deepin-cd/25.1.0/arm64/deepin-desktop-community-25.1.0-arm64.iso"
             },
             {
               "id": "aarnet",

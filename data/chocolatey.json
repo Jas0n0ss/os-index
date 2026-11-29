@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T19:08:28.479Z",
+  "updated": "2026-11-29T22:40:14.377Z",
   "source": "community.chocolatey.org",
   "installCommand": "Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://community.chocolatey.org/install.ps1'))",
   "categories": [
@@ -1120,7 +1120,7 @@
       "name": "Playnite",
       "summary": "Open source video game library manager and launcher with support for 3rd party libraries like Steam, GOG, Origin, Battle.net and Uplay. Including game emulation support, providing one unified interface for your games.",
       "category": "gaming",
-      "downloads": 93531
+      "downloads": 93542
     },
     {
       "id": "itch",

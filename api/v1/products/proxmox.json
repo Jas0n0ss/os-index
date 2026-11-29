@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-29T19:43:29.876Z",
-  "updated": "2026-11-29T19:10:50.363Z",
+  "generated": "2026-11-29T22:50:56.060Z",
+  "updated": "2026-11-29T22:50:55.369Z",
   "id": "proxmox",
   "name": "Proxmox VE",
   "platform": "virt",
@@ -58,10 +58,10 @@
               "url": "https://mirrors.xtom.jp/proxmox/iso/proxmox-ve_9.3-1.iso"
             },
             {
-              "id": "freedif",
-              "label": "Freedif Singapore",
+              "id": "jaist",
+              "label": "JAIST",
               "region": "asia",
-              "url": "https://mirror.freedif.org/proxmox/iso/proxmox-ve_9.3-1.iso"
+              "url": "https://ftp.jaist.ac.jp/pub/Linux/proxmox/iso/proxmox-ve_9.3-1.iso"
             },
             {
               "id": "xtom-au",
@@ -140,10 +140,10 @@
               "url": "https://mirrors.xtom.jp/proxmox/iso/proxmox-ve_9.2-1.iso"
             },
             {
-              "id": "freedif",
-              "label": "Freedif Singapore",
+              "id": "jaist",
+              "label": "JAIST",
               "region": "asia",
-              "url": "https://mirror.freedif.org/proxmox/iso/proxmox-ve_9.2-1.iso"
+              "url": "https://ftp.jaist.ac.jp/pub/Linux/proxmox/iso/proxmox-ve_9.2-1.iso"
             },
             {
               "id": "xtom-au",
@@ -222,10 +222,10 @@
               "url": "https://mirrors.xtom.jp/proxmox/iso/proxmox-ve_9.1-1.iso"
             },
             {
-              "id": "freedif",
-              "label": "Freedif Singapore",
+              "id": "jaist",
+              "label": "JAIST",
               "region": "asia",
-              "url": "https://mirror.freedif.org/proxmox/iso/proxmox-ve_9.1-1.iso"
+              "url": "https://ftp.jaist.ac.jp/pub/Linux/proxmox/iso/proxmox-ve_9.1-1.iso"
             },
             {
               "id": "xtom-au",
@@ -250,12 +250,6 @@
               "label": "xTom United States",
               "region": "americas",
               "url": "https://mirrors.xtom.com/proxmox/iso/proxmox-ve_9.1-1.iso"
-            },
-            {
-              "id": "kernel",
-              "label": "kernel.org",
-              "region": "americas",
-              "url": "https://mirrors.edge.kernel.org/proxmox/iso/proxmox-ve_9.1-1.iso"
             }
           ]
         }
