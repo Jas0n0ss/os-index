@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29T15:29:19.787Z",
+  "generated": "2026-11-29T16:22:12.276Z",
   "site": "https://os.404x.io",
   "products": [
     {
@@ -161,10 +161,10 @@
       "name": "UOS",
       "platform": "linux",
       "vendor": "UnionTech",
-      "signIn": "UOS account",
-      "homepage": "https://www.chinauos.com/",
+      "signIn": null,
+      "homepage": "https://www.chinauos.com/resource/download-professional",
       "page": "https://os.404x.io/iso.html?id=uos",
-      "latest": "Desktop Professional",
+      "latest": "V25 Professional 2500",
       "api": "https://os.404x.io/api/v1/products/uos.json"
     },
     {

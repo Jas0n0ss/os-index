@@ -517,6 +517,32 @@ const scrapers = {
         return [{ id: version, label: version, links: [{ label: 'Download from fnnas.com', url: product.homepage }] }];
     },
 
+    /**
+     * UOS desktop images. UnionTech publishes the file list and SHA-256 only inside its
+     * download page's script (behind a firewall that refuses scripts), so the list lives
+     * in the config (`product.releases`, copied from chinauos.com). Each file is checked
+     * daily through the public link API the download page itself uses; files that no
+     * longer resolve are dropped. Downloads go through the API worker's /uos/ route,
+     * which fetches a fresh, short-lived link on every click.
+     */
+    async uos(product, keep) {
+        product.official = { main: `${site.api}/uos/` };
+        const releases = [];
+        for (const release of product.releases ?? []) {
+            if (releases.length >= keep) break;
+            const files = await pool(release.files, 3, async (file) => {
+                const link = ((await text(`${product.linkApi}?${new URLSearchParams({ iso_name: file.path, file_name: file.path })}`)) ?? '').trim();
+                if (!/^https:\/\/cdimage-download\.chinauos\.com\//.test(link)) return null;
+                const size = await sizeOf(link);
+                if (!size) return null;
+                return { edition: file.edition ?? 'desktop', arch: file.arch, name: file.path.split('/').pop(), tree: 'main', path: file.path, sha256: file.sha256, size };
+            });
+            const found = files.filter(Boolean);
+            if (found.length > 0) releases.push({ id: release.id, label: release.label, released: release.released, files: found });
+        }
+        return releases;
+    },
+
     async deepin(product, keep) {
         const base = product.official.main;
         const versions = newestFirst((await listDirs(base)).filter((name) => /^\d+(\.\d+)+$/.test(name)));
@@ -616,6 +642,7 @@ const EDITIONS = {
     standard: 'Standard',
     extended: 'Extended',
     virt: 'Virtual',
+    education: 'Education',
 };
 
 // Most useful image first on every page.
@@ -676,7 +703,8 @@ async function finishRelease(sources, release) {
 }
 
 function publicProduct(product) {
-    const { scraper, official, mirrorPaths, versions, eol, ...rest } = product;
+    // Scraper inputs stay out of the published catalogue.
+    const { scraper, official, mirrorPaths, versions, eol, releases, linkApi, listing, ...rest } = product;
     return rest;
 }
 

@@ -5,8 +5,32 @@
   <subtitle>New Windows, Linux and virtualisation releases as they reach the index.</subtitle>
   <link rel="self" href="https://os.404x.io/feed.xml"/>
   <link rel="alternate" href="https://os.404x.io/"/>
-  <updated>2026-11-29T15:23:04.781Z</updated>
+  <updated>2026-11-29T16:22:12.352Z</updated>
   <author><name>os.404x.io</name></author>
+  <entry>
+    <id>tag:os.404x.io,2026:uos@20-1070</id>
+    <title>UOS V20 Professional 1070 is available</title>
+    <link href="https://os.404x.io/iso.html?id=uos&amp;v=20-1070"/>
+    <updated>2026-11-29T16:22:12.352Z</updated>
+    <category term="uos"/>
+    <summary>Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
+  <entry>
+    <id>tag:os.404x.io,2026:uos@25-2500</id>
+    <title>UOS V25 Professional 2500 is available</title>
+    <link href="https://os.404x.io/iso.html?id=uos&amp;v=25-2500"/>
+    <updated>2026-11-29T16:22:12.352Z</updated>
+    <category term="uos"/>
+    <summary>Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
+  <entry>
+    <id>tag:os.404x.io,2026:uos@25-2500-edu</id>
+    <title>UOS V25 Education 2500 is available</title>
+    <link href="https://os.404x.io/iso.html?id=uos&amp;v=25-2500-edu"/>
+    <updated>2026-11-29T16:22:12.352Z</updated>
+    <category term="uos"/>
+    <summary>Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
   <entry>
     <id>tag:os.404x.io,2026:alpine@3.22</id>
     <title>Alpine Linux 3.22.8 is available</title>
@@ -302,29 +326,5 @@
     <updated>2026-11-29T14:45:37.076Z</updated>
     <category term="virtio"/>
     <summary>Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:os.404x.io,2026:virtio@0.1.302</id>
-    <title>VirtIO drivers for Windows 0.1.302 is available</title>
-    <link href="https://iso.404x.io/iso.html?id=virtio&amp;v=0.1.302"/>
-    <updated>2026-11-29T14:45:37.076Z</updated>
-    <category term="virtio"/>
-    <summary>Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:os.404x.io,2026:atlas@0.6.0</id>
-    <title>Atlas OS 0.6.0 is available</title>
-    <link href="https://iso.404x.io/iso.html?id=atlas&amp;v=0.6.0"/>
-    <updated>2026-11-29T13:44:55.312Z</updated>
-    <category term="atlas"/>
-    <summary>Released 2026-11-22. Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:os.404x.io,2026:atlas@0.6.1</id>
-    <title>Atlas OS 0.6.1 is available</title>
-    <link href="https://iso.404x.io/iso.html?id=atlas&amp;v=0.6.1"/>
-    <updated>2026-11-29T13:44:55.312Z</updated>
-    <category term="atlas"/>
-    <summary>Released 2026-11-22. Checksums and the nearest download mirror are on the product page.</summary>
   </entry>
 </feed>

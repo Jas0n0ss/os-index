@@ -1,6 +1,36 @@
 {
-  "updated": "2026-11-29T15:29:19.856Z",
+  "updated": "2026-11-29T16:22:12.352Z",
   "entries": [
+    {
+      "key": "uos@20-1070",
+      "product": "uos",
+      "name": "UOS",
+      "version": "V20 Professional 1070",
+      "url": "https://os.404x.io/iso.html?id=uos&v=20-1070",
+      "released": null,
+      "eol": null,
+      "seen": "2026-11-29T16:22:12.352Z"
+    },
+    {
+      "key": "uos@25-2500",
+      "product": "uos",
+      "name": "UOS",
+      "version": "V25 Professional 2500",
+      "url": "https://os.404x.io/iso.html?id=uos&v=25-2500",
+      "released": null,
+      "eol": null,
+      "seen": "2026-11-29T16:22:12.352Z"
+    },
+    {
+      "key": "uos@25-2500-edu",
+      "product": "uos",
+      "name": "UOS",
+      "version": "V25 Education 2500",
+      "url": "https://os.404x.io/iso.html?id=uos&v=25-2500-edu",
+      "released": null,
+      "eol": null,
+      "seen": "2026-11-29T16:22:12.352Z"
+    },
     {
       "key": "alpine@3.22",
       "product": "alpine",

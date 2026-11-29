@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T15:22:52.649Z",
+  "updated": "2026-11-29T16:22:06.078Z",
   "keep": 3,
   "platforms": [
     {
@@ -78,8 +78,8 @@
       "base": "https://mirrors.tuna.tsinghua.edu.cn/",
       "health": {
         "ok": true,
-        "ms": 633,
-        "checked": "2026-11-29T15:22:51.115Z"
+        "ms": 179,
+        "checked": "2026-11-29T16:22:04.664Z"
       }
     },
     {
@@ -90,8 +90,8 @@
       "base": "https://mirrors.ustc.edu.cn/",
       "health": {
         "ok": true,
-        "ms": 1216,
-        "checked": "2026-11-29T15:22:51.115Z"
+        "ms": 386,
+        "checked": "2026-11-29T16:22:04.664Z"
       }
     },
     {
@@ -102,8 +102,8 @@
       "base": "https://mirrors.aliyun.com/",
       "health": {
         "ok": true,
-        "ms": 1298,
-        "checked": "2026-11-29T15:22:51.115Z"
+        "ms": 1414,
+        "checked": "2026-11-29T16:22:04.664Z"
       }
     },
     {
@@ -114,8 +114,8 @@
       "base": "https://mirror.xtom.com.hk/",
       "health": {
         "ok": true,
-        "ms": 447,
-        "checked": "2026-11-29T15:22:51.115Z"
+        "ms": 523,
+        "checked": "2026-11-29T16:22:04.664Z"
       }
     },
     {
@@ -126,8 +126,8 @@
       "base": "https://mirrors.xtom.jp/",
       "health": {
         "ok": true,
-        "ms": 619,
-        "checked": "2026-11-29T15:22:51.115Z"
+        "ms": 177,
+        "checked": "2026-11-29T16:22:04.664Z"
       }
     },
     {
@@ -138,8 +138,8 @@
       "base": "https://ftp.jaist.ac.jp/pub/Linux/",
       "health": {
         "ok": true,
-        "ms": 689,
-        "checked": "2026-11-29T15:22:51.115Z"
+        "ms": 747,
+        "checked": "2026-11-29T16:22:04.664Z"
       }
     },
     {
@@ -150,8 +150,8 @@
       "base": "https://mirror.freedif.org/",
       "health": {
         "ok": true,
-        "ms": 277,
-        "checked": "2026-11-29T15:22:51.115Z"
+        "ms": 85,
+        "checked": "2026-11-29T16:22:04.664Z"
       }
     },
     {
@@ -162,8 +162,8 @@
       "base": "https://mirrors.xtom.au/",
       "health": {
         "ok": true,
-        "ms": 631,
-        "checked": "2026-11-29T15:22:51.115Z"
+        "ms": 184,
+        "checked": "2026-11-29T16:22:04.664Z"
       }
     },
     {
@@ -174,8 +174,8 @@
       "base": "https://mirror.aarnet.edu.au/pub/",
       "health": {
         "ok": true,
-        "ms": 849,
-        "checked": "2026-11-29T15:22:51.115Z"
+        "ms": 281,
+        "checked": "2026-11-29T16:22:04.664Z"
       }
     },
     {
@@ -186,8 +186,8 @@
       "base": "https://mirrors.xtom.de/",
       "health": {
         "ok": true,
-        "ms": 370,
-        "checked": "2026-11-29T15:22:51.115Z"
+        "ms": 168,
+        "checked": "2026-11-29T16:22:04.664Z"
       }
     },
     {
@@ -198,8 +198,8 @@
       "base": "https://mirrors.xtom.nl/",
       "health": {
         "ok": true,
-        "ms": 349,
-        "checked": "2026-11-29T15:22:51.115Z"
+        "ms": 127,
+        "checked": "2026-11-29T16:22:04.664Z"
       }
     },
     {
@@ -210,8 +210,8 @@
       "base": "https://mirror.init7.net/",
       "health": {
         "ok": true,
-        "ms": 346,
-        "checked": "2026-11-29T15:22:51.115Z"
+        "ms": 126,
+        "checked": "2026-11-29T16:22:04.664Z"
       }
     },
     {
@@ -222,8 +222,8 @@
       "base": "https://mirrors.dotsrc.org/",
       "health": {
         "ok": true,
-        "ms": 501,
-        "checked": "2026-11-29T15:22:51.115Z"
+        "ms": 217,
+        "checked": "2026-11-29T16:22:04.664Z"
       }
     },
     {
@@ -234,8 +234,8 @@
       "base": "https://mirrors.xtom.com/",
       "health": {
         "ok": true,
-        "ms": 838,
-        "checked": "2026-11-29T15:22:51.115Z"
+        "ms": 307,
+        "checked": "2026-11-29T16:22:04.664Z"
       }
     },
     {
@@ -246,8 +246,8 @@
       "base": "https://mirrors.edge.kernel.org/",
       "health": {
         "ok": true,
-        "ms": 410,
-        "checked": "2026-11-29T15:22:51.115Z"
+        "ms": 176,
+        "checked": "2026-11-29T16:22:04.664Z"
       }
     }
   ],
@@ -1729,9 +1729,6 @@
         "xtom-nl": {
           "main": "https://mirrors.xtom.nl/rocky/"
         },
-        "dotsrc": {
-          "main": "https://mirrors.dotsrc.org/rocky/"
-        },
         "xtom-us": {
           "main": "https://mirrors.xtom.com/rocky/"
         }
@@ -1751,7 +1748,6 @@
             "aarnet",
             "xtom-de",
             "xtom-nl",
-            "dotsrc",
             "xtom-us"
           ],
           "files": [
@@ -2438,7 +2434,6 @@
       "monogram": "M",
       "color": "#35bf5c",
       "homepage": "https://manjaro.org/products/download/x86",
-      "listing": "https://manjaro.org/products/download/x86",
       "sources": {
         "official": {
           "main": "https://download.manjaro.org/"
@@ -2620,7 +2615,7 @@
               "name": "kali-linux-2026.1-installer-arm64.iso",
               "tree": "old",
               "path": "kali-2026.1/kali-linux-2026.1-installer-arm64.iso",
-              "size": null,
+              "size": 3967463424,
               "sha256": "c92c79d7267c93245962cf696c9da8105bf40855744513fbaaec41db17d307e1"
             }
           ]
@@ -2766,40 +2761,116 @@
       "group": "china",
       "name": "UOS",
       "vendor": "UnionTech",
-      "summary": "UnionTech's commercial distribution. Images are handed out from the UOS site after you sign in and accept its licence.",
+      "summary": "UnionTech’s desktop distribution (统信 UOS), free to download and use with a trial activation. Links are issued by UnionTech per download; server images need registration on chinauos.com.",
       "monogram": "U",
       "color": "#2a6df4",
-      "homepage": "https://www.chinauos.com/",
+      "homepage": "https://www.chinauos.com/resource/download-professional",
       "tag": "cn",
-      "gated": "UOS account",
+      "sources": {
+        "official": {
+          "main": "https://api.os.404x.io/uos/"
+        }
+      },
       "versions": [
         {
-          "id": "professional",
-          "label": "Desktop Professional",
-          "links": [
+          "id": "25-2500",
+          "label": "V25 Professional 2500",
+          "mirrors": [],
+          "files": [
             {
-              "label": "UOS download page",
-              "url": "https://www.chinauos.com/resource/download-professional"
+              "edition": "Desktop",
+              "arch": "amd64",
+              "name": "uos-desktop-25-professional-2500-amd64-202611.iso",
+              "tree": "main",
+              "path": "desktop-professional/2500u2/release/uos-desktop-25-professional-2500-amd64-202611.iso",
+              "size": 7711494144,
+              "sha256": "2fe7ced00ff69c16d4287768eddd853f21ec71a04ed8298d03f0cafe46e2d6ec"
+            },
+            {
+              "edition": "Desktop",
+              "arch": "arm64",
+              "name": "uos-desktop-25-professional-2500-arm64-202611.iso",
+              "tree": "main",
+              "path": "desktop-professional/2500u2/release/uos-desktop-25-professional-2500-arm64-202611.iso",
+              "size": 6566252544,
+              "sha256": "d61d3a77f914ce299fb7a642bc7de142b5d6ae4edd799cc9fb7e6c9ca11e796b"
+            },
+            {
+              "edition": "Desktop",
+              "arch": "loong64",
+              "name": "uos-desktop-25-professional-2500-loong64-202611.iso",
+              "tree": "main",
+              "path": "desktop-professional/2500u2/release/uos-desktop-25-professional-2500-loong64-202611.iso",
+              "size": 6702501888,
+              "sha256": "8f0130e59a04319045dc2d58ac39bf1a2ccd78870c31d632aa95b9db39067cf3"
             }
           ]
         },
         {
-          "id": "home",
-          "label": "Desktop Home",
-          "links": [
+          "id": "20-1070",
+          "label": "V20 Professional 1070",
+          "mirrors": [],
+          "files": [
             {
-              "label": "UOS download page",
-              "url": "https://www.chinauos.com/resource/download-home"
+              "edition": "Desktop",
+              "arch": "amd64",
+              "name": "uos-desktop-20-professional-1070-amd64-202610-fix.iso",
+              "tree": "main",
+              "path": "desktop-professional/1076/release/uos-desktop-20-professional-1070-amd64-202610-fix.iso",
+              "size": 5609060352,
+              "sha256": "685a2b20269933d0cad6b9d4e845e6c3065ff9cea8854449329350b2d14ba65a"
+            },
+            {
+              "edition": "Desktop",
+              "arch": "arm64",
+              "name": "uos-desktop-20-professional-1070-arm64-202610-fix.iso",
+              "tree": "main",
+              "path": "desktop-professional/1076/release/uos-desktop-20-professional-1070-arm64-202610-fix.iso",
+              "size": 4912238592,
+              "sha256": "50049a062f67144e794495248f3ce9b1b2159087f03ec6efe6f1497ea85357ed"
+            },
+            {
+              "edition": "Desktop",
+              "arch": "loongarch64",
+              "name": "uos-desktop-20-professional-1070-loongarch64-202610-fix.iso",
+              "tree": "main",
+              "path": "desktop-professional/1076/release/uos-desktop-20-professional-1070-loongarch64-202610-fix.iso",
+              "size": 4137699328,
+              "sha256": "db4a83633eaf12c28629eeaefddcaf860c03ea1edacba79bd2595d19c1ff8df4"
             }
           ]
         },
         {
-          "id": "server",
-          "label": "Server",
-          "links": [
+          "id": "25-2500-edu",
+          "label": "V25 Education 2500",
+          "mirrors": [],
+          "files": [
             {
-              "label": "UOS download page",
-              "url": "https://www.chinauos.com/resource/download-server"
+              "edition": "Education",
+              "arch": "amd64",
+              "name": "uos-desktop-25-e-2500-amd64-202611.iso",
+              "tree": "main",
+              "path": "education/edu/2500u2/release/uos-desktop-25-e-2500-amd64-202611.iso",
+              "size": 7711498240,
+              "sha256": "d0f2456403be58b91d7404d828809eb2dc3411e6b92dc8ba92597c43e03e61f1"
+            },
+            {
+              "edition": "Education",
+              "arch": "arm64",
+              "name": "uos-desktop-25-e-2500-arm64-202611.iso",
+              "tree": "main",
+              "path": "education/edu/2500u2/release/uos-desktop-25-e-2500-arm64-202611.iso",
+              "size": 6566240256,
+              "sha256": "874a9c54e7bc607841eeab7f76f518cfa666907285e86d7ed70bf93eec50bd23"
+            },
+            {
+              "edition": "Education",
+              "arch": "loong64",
+              "name": "uos-desktop-25-e-2500-loong64-202611.iso",
+              "tree": "main",
+              "path": "education/edu/2500u2/release/uos-desktop-25-e-2500-loong64-202611.iso",
+              "size": 6702505984,
+              "sha256": "63b62420b6ed433622b12ce74c28aef5ad4341483aca23348f16a81dddd1fe7d"
             }
           ]
         }

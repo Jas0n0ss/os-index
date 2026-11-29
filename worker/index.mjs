@@ -8,6 +8,7 @@
  *   GET /skuinfo?product_id=3813&family=windows-11&arch=x64
  *   GET /proxy?product_id=3813&sku_id=27160&family=windows-11&arch=x64
  *   GET /health
+ *   GET /uos/<path>.iso   302 to a fresh download link for a public UOS desktop image
  */
 
 export { Coordinator } from './coordinator.mjs';
@@ -29,6 +30,26 @@ const failure = (message, status = 502) =>
     json({ Errors: [{ Key: 'ProxyError', Value: message, Type: 8 }] }, status);
 
 const TIMEOUT_MS = 55_000;
+
+/* UOS desktop images are public, but UnionTech hands out each download link with a
+   token that expires after about two hours, from the same API its own download page
+   calls. This route asks that API for a fresh link and redirects to it. Only desktop
+   images are accepted: UOS server images need registration on chinauos.com first. */
+const UOS_FILE = /^(desktop-professional|education)\/[A-Za-z0-9._\/-]+\.iso$/;
+const UOS_API = 'https://www.chinauos.com/api/v1/download/os';
+const UOS_HOST = /^https:\/\/cdimage-download\.chinauos\.com\//;
+
+async function uosRedirect(path) {
+    const file = decodeURIComponent(path);
+    if (!UOS_FILE.test(file) || file.includes('..')) return failure('Not a public UOS desktop image', 404);
+    const api = new URL(UOS_API);
+    api.searchParams.set('iso_name', file);
+    api.searchParams.set('file_name', file);
+    const response = await fetch(api, { headers: { accept: 'text/plain' } });
+    const link = (await response.text()).trim();
+    if (!response.ok || !UOS_HOST.test(link)) return failure('UOS did not return a download link', 502);
+    return new Response(null, { status: 302, headers: { location: link, ...CORS } });
+}
 
 async function coordinate(env, task) {
     const id = env.COORDINATOR.idFromName('msdl');
@@ -52,12 +73,15 @@ export default {
         const url = new URL(request.url);
 
         if (request.method === 'OPTIONS') return new Response(null, { status: 204, headers: CORS });
-        if (request.method !== 'GET') return failure('Use GET', 405);
+        const isUos = url.pathname.startsWith('/uos/');
+        if (request.method !== 'GET' && !(isUos && request.method === 'HEAD')) return failure('Use GET', 405);
 
         try {
             if (url.pathname === '/health') {
                 return json({ ok: true, service: 'iso-api' });
             }
+
+            if (isUos) return await uosRedirect(url.pathname.slice(5));
 
             if (url.pathname === '/skuinfo') {
                 const productId = url.searchParams.get('product_id');
