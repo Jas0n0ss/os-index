@@ -650,7 +650,6 @@ const scrapers = {
             if (!response.ok) return [];
             return ((await response.json()).body ?? []).filter((image) => /\.iso$/.test(image.filename ?? '') && /^[0-9a-f]{64}$/.test(image.checksum ?? ''));
         };
-        const portal = product.versions[0]?.links ?? [];
         const releases = [];
         for (const major of product.versions.map((version) => Number(version.id)).slice(0, keep)) {
             for (let minor = 12; minor >= 0; minor -= 1) {
@@ -661,6 +660,7 @@ const scrapers = {
                     id: String(major),
                     label: version,
                     released: found.map((image) => image.datePublished?.slice(0, 10)).filter(Boolean).sort()[0],
+                    // Only the per-file links: each one already leads to Red Hat's sign-in and the download.
                     links: [
                         ...found
                             .filter((image) => /^rhel-\d+\.\d+-(x86_64|aarch64)-(dvd|boot)\.iso$/.test(image.filename))
@@ -672,7 +672,6 @@ const scrapers = {
                                 sha256: image.checksum,
                                 direct: true,
                             })),
-                        ...portal,
                     ],
                 });
                 break;

@@ -1519,14 +1519,6 @@
               "url": "https://developers.redhat.com/content-gateway/file/rhel/Red_Hat_Enterprise_Linux_10.3/rhel-10.3-aarch64-dvd.iso",
               "sha256": "2cc3e29511d9fa0a85f97ffc3ef99688500c77239e9a12cbc77fe6bc48da5f7b",
               "direct": true
-            },
-            {
-              "label": "Developer Subscription",
-              "url": "https://developers.redhat.com/products/rhel/download"
-            },
-            {
-              "label": "Red Hat Customer Portal",
-              "url": "https://access.redhat.com/downloads/content/rhel"
             }
           ],
           "eol": "2035-05-31",
@@ -1561,14 +1553,6 @@
               "url": "https://developers.redhat.com/content-gateway/file/rhel/Red_Hat_Enterprise_Linux_9.9/rhel-9.9-aarch64-dvd.iso",
               "sha256": "54ee36b11b18e0b419856af603cff66880e500b4b804645c74cee62ac7cf66ed",
               "direct": true
-            },
-            {
-              "label": "Developer Subscription",
-              "url": "https://developers.redhat.com/products/rhel/download"
-            },
-            {
-              "label": "Red Hat Customer Portal",
-              "url": "https://access.redhat.com/downloads/content/rhel"
             }
           ],
           "eol": "2032-05-31",
@@ -1603,14 +1587,6 @@
               "url": "https://developers.redhat.com/content-gateway/file/rhel/Red_Hat_Enterprise_Linux_8.10/rhel-8.10-aarch64-dvd.iso",
               "sha256": "eb844f479ac369ef31a2670485c33c2cb851f6186af3e2ba5c990a23f9d715c2",
               "direct": true
-            },
-            {
-              "label": "Developer Subscription",
-              "url": "https://developers.redhat.com/products/rhel/download"
-            },
-            {
-              "label": "Red Hat Customer Portal",
-              "url": "https://access.redhat.com/downloads/content/rhel"
             }
           ],
           "eol": "2029-05-31",
