@@ -664,8 +664,15 @@ const scrapers = {
                     links: [
                         ...found
                             .filter((image) => /^rhel-\d+\.\d+-(x86_64|aarch64)-(dvd|boot)\.iso$/.test(image.filename))
-                            .map((image) => ({ label: image.filename, url: portal[0]?.url, sha256: image.checksum })),
-                        ...portal.slice(1),
+                            // Red Hat's per-file Developer link: it asks the visitor to sign in with their
+                            // own account, then downloads exactly this ISO.
+                            .map((image) => ({
+                                label: image.filename,
+                                url: `https://developers.redhat.com/content-gateway/file/rhel/Red_Hat_Enterprise_Linux_${version}/${image.filename}`,
+                                sha256: image.checksum,
+                                direct: true,
+                            })),
+                        ...portal,
                     ],
                 });
                 break;

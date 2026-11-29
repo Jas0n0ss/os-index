@@ -2748,6 +2748,65 @@ button.nav-link:hover {
     margin-top: 16px;
 }
 
+/* RHEL page: compatible systems that download without an account. */
+.iso-alts {
+    margin-top: 22px;
+    padding: 22px;
+    border: 1px dashed var(--hairline);
+    border-radius: 16px;
+}
+
+.iso-alt-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 12px;
+    margin-top: 14px;
+}
+
+.iso-alt {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    min-width: 0;
+    padding: 14px;
+    border: 1px solid var(--hairline);
+    border-radius: 12px;
+    background: var(--bg-elevated);
+}
+
+.iso-alt-head {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--text);
+    text-decoration: none;
+}
+
+.iso-alt-head > span:last-child {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.iso-alt-head > span:last-child > span {
+    color: var(--text-3);
+    font-size: 12px;
+}
+
+.iso-alt .button {
+    max-width: 100%;
+    overflow: hidden;
+    font-size: 12px;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.iso-alt-more {
+    color: var(--accent);
+    font-size: 12px;
+    text-decoration: none;
+}
+
 /* A direct download with its published hash underneath. */
 .iso-gated-file {
     display: inline-flex;

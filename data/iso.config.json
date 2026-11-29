@@ -390,7 +390,12 @@
       },
       "directLink": "redhat-api",
       "scraper": "rhel",
-      "linksOnly": true
+      "linksOnly": true,
+      "alternatives": [
+        "rocky",
+        "almalinux",
+        "centos-stream"
+      ]
     },
     {
       "id": "centos-stream",

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29T19:11:56.557Z",
+  "generated": "2026-11-29T19:21:03.454Z",
   "updated": "2026-11-29T19:10:50.363Z",
   "id": "rhel",
   "name": "Red Hat Enterprise Linux",
@@ -21,27 +21,35 @@
       "links": [
         {
           "label": "rhel-10.3-x86_64-boot.iso",
-          "url": "https://access.redhat.com/downloads/content/rhel",
-          "sha256": "a7d65755139a526b3fb62c012d41b14c1f247546419e831bebb564f91451a967"
+          "url": "https://developers.redhat.com/content-gateway/file/rhel/Red_Hat_Enterprise_Linux_10.3/rhel-10.3-x86_64-boot.iso",
+          "sha256": "a7d65755139a526b3fb62c012d41b14c1f247546419e831bebb564f91451a967",
+          "direct": true
         },
         {
           "label": "rhel-10.3-x86_64-dvd.iso",
-          "url": "https://access.redhat.com/downloads/content/rhel",
-          "sha256": "e75131f850de8baef88d3822c63abe1f66434992be168afed30506906a69ceff"
+          "url": "https://developers.redhat.com/content-gateway/file/rhel/Red_Hat_Enterprise_Linux_10.3/rhel-10.3-x86_64-dvd.iso",
+          "sha256": "e75131f850de8baef88d3822c63abe1f66434992be168afed30506906a69ceff",
+          "direct": true
         },
         {
           "label": "rhel-10.3-aarch64-boot.iso",
-          "url": "https://access.redhat.com/downloads/content/rhel",
-          "sha256": "2e4a85e43e940ad3458e5a687e1b3a4786f0f2d1d8ca001da5a235b536d00011"
+          "url": "https://developers.redhat.com/content-gateway/file/rhel/Red_Hat_Enterprise_Linux_10.3/rhel-10.3-aarch64-boot.iso",
+          "sha256": "2e4a85e43e940ad3458e5a687e1b3a4786f0f2d1d8ca001da5a235b536d00011",
+          "direct": true
         },
         {
           "label": "rhel-10.3-aarch64-dvd.iso",
-          "url": "https://access.redhat.com/downloads/content/rhel",
-          "sha256": "2cc3e29511d9fa0a85f97ffc3ef99688500c77239e9a12cbc77fe6bc48da5f7b"
+          "url": "https://developers.redhat.com/content-gateway/file/rhel/Red_Hat_Enterprise_Linux_10.3/rhel-10.3-aarch64-dvd.iso",
+          "sha256": "2cc3e29511d9fa0a85f97ffc3ef99688500c77239e9a12cbc77fe6bc48da5f7b",
+          "direct": true
         },
         {
           "label": "Developer Subscription",
           "url": "https://developers.redhat.com/products/rhel/download"
+        },
+        {
+          "label": "Red Hat Customer Portal",
+          "url": "https://access.redhat.com/downloads/content/rhel"
         }
       ]
     },
@@ -56,27 +64,35 @@
       "links": [
         {
           "label": "rhel-9.9-x86_64-boot.iso",
-          "url": "https://access.redhat.com/downloads/content/rhel",
-          "sha256": "5b285d3634227ca1ceb5d5b8a6c0c046dee867b555770bd01f8564158b44a77e"
+          "url": "https://developers.redhat.com/content-gateway/file/rhel/Red_Hat_Enterprise_Linux_9.9/rhel-9.9-x86_64-boot.iso",
+          "sha256": "5b285d3634227ca1ceb5d5b8a6c0c046dee867b555770bd01f8564158b44a77e",
+          "direct": true
         },
         {
           "label": "rhel-9.9-x86_64-dvd.iso",
-          "url": "https://access.redhat.com/downloads/content/rhel",
-          "sha256": "9833bfb1888a307228cc2487912c0529d5253ffe96c79ef1a5219011e4ab067e"
+          "url": "https://developers.redhat.com/content-gateway/file/rhel/Red_Hat_Enterprise_Linux_9.9/rhel-9.9-x86_64-dvd.iso",
+          "sha256": "9833bfb1888a307228cc2487912c0529d5253ffe96c79ef1a5219011e4ab067e",
+          "direct": true
         },
         {
           "label": "rhel-9.9-aarch64-boot.iso",
-          "url": "https://access.redhat.com/downloads/content/rhel",
-          "sha256": "3dfaf6500035995886ca22b4e82f1c71d978974cc2246884c671c7d1236fb496"
+          "url": "https://developers.redhat.com/content-gateway/file/rhel/Red_Hat_Enterprise_Linux_9.9/rhel-9.9-aarch64-boot.iso",
+          "sha256": "3dfaf6500035995886ca22b4e82f1c71d978974cc2246884c671c7d1236fb496",
+          "direct": true
         },
         {
           "label": "rhel-9.9-aarch64-dvd.iso",
-          "url": "https://access.redhat.com/downloads/content/rhel",
-          "sha256": "54ee36b11b18e0b419856af603cff66880e500b4b804645c74cee62ac7cf66ed"
+          "url": "https://developers.redhat.com/content-gateway/file/rhel/Red_Hat_Enterprise_Linux_9.9/rhel-9.9-aarch64-dvd.iso",
+          "sha256": "54ee36b11b18e0b419856af603cff66880e500b4b804645c74cee62ac7cf66ed",
+          "direct": true
         },
         {
           "label": "Developer Subscription",
           "url": "https://developers.redhat.com/products/rhel/download"
+        },
+        {
+          "label": "Red Hat Customer Portal",
+          "url": "https://access.redhat.com/downloads/content/rhel"
         }
       ]
     },
@@ -91,27 +107,35 @@
       "links": [
         {
           "label": "rhel-8.10-x86_64-boot.iso",
-          "url": "https://access.redhat.com/downloads/content/rhel",
-          "sha256": "6ced368628750ff3ea8a2fc52a371ba368d3377b8307caafda69070849a9e4e7"
+          "url": "https://developers.redhat.com/content-gateway/file/rhel/Red_Hat_Enterprise_Linux_8.10/rhel-8.10-x86_64-boot.iso",
+          "sha256": "6ced368628750ff3ea8a2fc52a371ba368d3377b8307caafda69070849a9e4e7",
+          "direct": true
         },
         {
           "label": "rhel-8.10-x86_64-dvd.iso",
-          "url": "https://access.redhat.com/downloads/content/rhel",
-          "sha256": "9b3c8e31bc2cdd2de9cf96abb3726347f5840ff3b176270647b3e66639af291b"
+          "url": "https://developers.redhat.com/content-gateway/file/rhel/Red_Hat_Enterprise_Linux_8.10/rhel-8.10-x86_64-dvd.iso",
+          "sha256": "9b3c8e31bc2cdd2de9cf96abb3726347f5840ff3b176270647b3e66639af291b",
+          "direct": true
         },
         {
           "label": "rhel-8.10-aarch64-boot.iso",
-          "url": "https://access.redhat.com/downloads/content/rhel",
-          "sha256": "9faafdabba57b4bafc96304ba1d702d284d2c7cc35ec8d222aee8b37f481566d"
+          "url": "https://developers.redhat.com/content-gateway/file/rhel/Red_Hat_Enterprise_Linux_8.10/rhel-8.10-aarch64-boot.iso",
+          "sha256": "9faafdabba57b4bafc96304ba1d702d284d2c7cc35ec8d222aee8b37f481566d",
+          "direct": true
         },
         {
           "label": "rhel-8.10-aarch64-dvd.iso",
-          "url": "https://access.redhat.com/downloads/content/rhel",
-          "sha256": "eb844f479ac369ef31a2670485c33c2cb851f6186af3e2ba5c990a23f9d715c2"
+          "url": "https://developers.redhat.com/content-gateway/file/rhel/Red_Hat_Enterprise_Linux_8.10/rhel-8.10-aarch64-dvd.iso",
+          "sha256": "eb844f479ac369ef31a2670485c33c2cb851f6186af3e2ba5c990a23f9d715c2",
+          "direct": true
         },
         {
           "label": "Developer Subscription",
           "url": "https://developers.redhat.com/products/rhel/download"
+        },
+        {
+          "label": "Red Hat Customer Portal",
+          "url": "https://access.redhat.com/downloads/content/rhel"
         }
       ]
     }

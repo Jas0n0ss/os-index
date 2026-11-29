@@ -346,6 +346,7 @@
                     <ul>${versions}</ul>
                 </aside>
                 <section class="iso-pane" aria-live="polite">${product.gated || !release.files?.length ? gatedPane(product, release) : filesPane(product, release)}
+                    ${alternativesPane(product, release)}
                     ${timeline(product.versions.map((entry) => ({ name: entry.label, released: entry.released, eol: entry.eol })), { caption: 'Support timeline' })}
                 </section>
             </div>`;
@@ -359,6 +360,38 @@
         return `<span class="iso-hash">${kind} <span title="${escapeHtml(value)}">${escapeHtml(value.slice(0, 8))}…${escapeHtml(value.slice(-4))}</span> <button class="link-button" type="button" data-copy="${escapeHtml(value)}">${escapeHtml(tr('Copy'))}</button></span>`;
     }
 
+    /**
+     * For a product that needs an account (RHEL), the compatible rebuilds in this index
+     * that download directly: same major version, DVD image for the chosen architecture.
+     */
+    function alternativesPane(product, release) {
+        const alternatives = (product.alternatives ?? [])
+            .map((id) => state.data.products.find((entry) => entry.id === id))
+            .filter((entry) => entry?.versions?.length);
+        if (!alternatives.length) return '';
+        const major = String(release.id).split('.')[0];
+        const wantArm = /aarch64|arm64/.test(state.arch ?? '');
+        const cards = alternatives.map((alt) => {
+            const version = alt.versions.find((entry) => String(entry.id).split('.')[0] === major || String(entry.label).split('.')[0] === major) ?? alt.versions[0];
+            const files = version.files ?? [];
+            const onArch = files.filter((file) => /aarch64|arm64/.test(file.arch) === wantArm);
+            const file = onArch.find((entry) => /dvd/i.test(entry.edition)) ?? onArch[0] ?? files[0];
+            const page = `iso.html?id=${encodeURIComponent(alt.id)}&v=${encodeURIComponent(version.id)}`;
+            return `
+                <div class="iso-alt">
+                    <a class="iso-alt-head" href="${escapeHtml(page)}">${logo(alt)}<span><strong>${escapeHtml(alt.shortName ?? alt.name)} ${escapeHtml(version.label)}</strong><span>${escapeHtml(alt.vendor)}</span></span></a>
+                    ${file ? `<span class="iso-gated-file"><a class="button" href="${escapeHtml(safeUrl(fileUrl(alt, 'official', file)))}" rel="noreferrer noopener">${ICON_DOWNLOAD} ${escapeHtml(file.name)}</a>${hashLine({ sha256: file.sha256 })}</span>` : ''}
+                    <a class="iso-alt-more" href="${escapeHtml(page)}">${escapeHtml(tr('Nearest mirror and other images'))} →</a>
+                </div>`;
+        }).join('');
+        return `
+            <section class="iso-alts" aria-labelledby="alts-title">
+                <h2 class="iso-label" id="alts-title">${escapeHtml(tr('No account? These are built from the same source'))}</h2>
+                <p class="iso-mirror-note">${escapeHtml(tr('Rocky Linux and AlmaLinux rebuild RHEL from Red Hat’s published source, so packages and behaviour match; CentOS Stream is where the next RHEL release is developed. All three download directly, no sign-in.'))}</p>
+                <div class="iso-alt-grid">${cards}</div>
+            </section>`;
+    }
+
     function gatedPane(product, release) {
         const links = (release.links ?? [])
             .map((link, index) => link.direct
@@ -367,7 +400,10 @@
                     ? `<span class="iso-gated-file"><a class="button button-secondary" href="${escapeHtml(safeUrl(link.url))}" target="_blank" rel="noreferrer noopener">${escapeHtml(link.label)} ${ICON_EXTERNAL}</a>${hashLine(link)}</span>`
                     : `<a class="button${index ? ' button-secondary' : ''}" href="${escapeHtml(safeUrl(link.url))}" target="_blank" rel="noreferrer noopener">${escapeHtml(tr(link.label))} ${ICON_EXTERNAL}</a>`)
             .join('');
-        const intro = product.gated
+        const signInLinks = product.gated && (release.links ?? []).some((link) => link.direct);
+        const intro = signInLinks
+            ? tr('Each button opens the vendor’s sign-in with your own {account}, then downloads that file.').replace('{account}', tr(product.gated))
+            : product.gated
             ? tr('This vendor only hands out its images after you sign in with a {account}. Pick a release here, then download it from the vendor’s portal.').replace('{account}', tr(product.gated))
             : product.vendor === 'Microsoft'
                 ? tr('Microsoft hands these installers out from its own pages. Pick a release here, then download it from Microsoft.')
