@@ -15,7 +15,6 @@ window.isoLogos = {
     'sql-server': 'sql-server.svg',
     office: 'office.svg',
     chocolatey: 'chocolatey.svg',
-    vmware: 'vmware.png',
     almalinux: 'almalinux.png',
     debian: 'debian.svg',
     fedora: 'fedora.png',
@@ -50,10 +49,6 @@ window.isoLogoFor = (() => {
         'windows-10': 'windows',
         'windows-server': 'windows',
         activation: 'windows',
-        workstation: 'vmware',
-        fusion: 'vmware',
-        esxi: 'vmware',
-        vcenter: 'vmware',
     };
     /** An <img> for an id, or '' when there is no logo (the caller shows a monogram). */
     return (id, className = 'logo') => {

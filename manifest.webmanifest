@@ -1,7 +1,7 @@
 {
   "name": "os.404x.io — every OS image, one index",
   "short_name": "os.404x.io",
-  "description": "Official Windows, Linux and VMware ISO images: the latest three releases of each, verified daily, served from the mirror nearest you.",
+  "description": "Official Windows, Linux and virtualisation ISO images: the latest three releases of each, verified daily, served from the mirror nearest you.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",

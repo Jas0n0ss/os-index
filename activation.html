@@ -75,7 +75,10 @@
     </header>
 
     <main id="main">
-        <section class="hero shell" aria-labelledby="hero-title">
+
+        <div class="shell doc-layout">
+      <div class="doc-main">
+        <section class="hero" aria-labelledby="hero-title">
             <div class="hero-copy hero-copy-wide">
                 <p class="eyebrow"><span class="eyebrow-index">03</span><span>Activation</span></p>
                 <h1 class="hero-title" id="hero-title">One command activates
@@ -88,8 +91,7 @@
                 </p>
             </div>
         </section>
-
-        <section class="choco shell" aria-labelledby="cmd-title">
+<section class="choco" aria-labelledby="cmd-title">
             <div class="panel">
                 <div class="panel-head">
                     <div>
@@ -107,7 +109,7 @@
             </div>
         </section>
 
-        <section class="choco shell" aria-labelledby="menu-title">
+        <section class="choco" aria-labelledby="menu-title">
             <div class="panel">
                 <div class="panel-head">
                     <div>
@@ -132,7 +134,7 @@
             </div>
         </section>
 
-        <section class="choco shell" aria-labelledby="win-title">
+        <section class="choco" aria-labelledby="win-title">
             <h2 class="act-heading" id="win-title">Windows — which method?</h2>
             <div class="act-grid">
                 <article class="panel act-panel"><h3 class="act-title">HWID</h3><p class="act-blurb">Locks the licence to the machine’s hardware ID. Survives reinstalls and updates; stays permanent as long as the motherboard does not change.</p><p class="act-tag">Best for: Windows 10 / 11 · permanent</p></article>
@@ -142,7 +144,7 @@
             </div>
         </section>
 
-        <section class="choco shell" id="office" aria-labelledby="off-title">
+        <section class="choco" id="office" aria-labelledby="off-title">
             <h2 class="act-heading" id="off-title">Office — which method?</h2>
             <div class="act-grid">
                 <article class="panel act-panel"><h3 class="act-title">Ohook</h3><p class="act-blurb">Hooks the Office activation check on the machine instead of editing licence files. Permanent, and it never contacts a licence server.</p><p class="act-tag">Best for: Office 2013–2024 / 365 (click-to-run) · permanent</p></article>
@@ -151,7 +153,7 @@
             <p class="note"><span>Office must be the <strong>click-to-run (C2R)</strong> build. MSI installs and the Mac version are not covered — see the source page for those.</span></p>
         </section>
 
-        <section class="choco shell" aria-labelledby="check-title">
+        <section class="choco" aria-labelledby="check-title">
             <div class="panel">
                 <h2 class="panel-title" id="check-title">3 · Confirm it worked</h2>
                 <div class="code-block"><code>slmgr /xpr</code><button class="copy copy-lg" type="button" data-copy="slmgr /xpr" aria-label="Copy the check command">Copy</button></div>
@@ -159,7 +161,7 @@
             </div>
         </section>
 
-        <section class="choco shell" aria-labelledby="note-title">
+        <section class="choco" aria-labelledby="note-title">
             <div class="panel">
                 <h2 class="panel-title" id="note-title">Good to know</h2>
                 <ul class="act-list">
@@ -171,7 +173,13 @@
                 <p class="choco-meta mono">Method and script: massgrave.dev · this page is an independent explanation</p>
             </div>
         </section>
-    </main>
+      </div>
+      <aside class="doc-rail" aria-label="On this page">
+        <nav class="doc-toc"><p class="doc-rail-title">On this page</p><ol><li><a href="#cmd-title">Run the command</a></li><li><a href="#menu-title">Pick from the menu</a></li><li><a href="#win-title">Windows — which method?</a></li><li><a href="#off-title">Office — which method?</a></li><li><a href="#check-title">Confirm it worked</a></li><li><a href="#note-title">Good to know</a></li></ol></nav>
+        <div class="doc-next"><p class="doc-rail-title">Before you start</p><p>Install Windows and Office first; the script only activates what is already there.</p><a class="button" href="office.html">Install Office</a><a class="doc-link" href="windows.html">Windows ISOs</a></div>
+      </aside>
+    </div>
+</main>
 
     <footer class="site-footer tele">
         <div class="shell">

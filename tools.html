@@ -73,14 +73,16 @@
     </header>
 
     <main id="main" class="shell tools">
-        <section class="iso-hero" aria-labelledby="tools-title">
-            <h1 id="tools-title">Toolbox.</h1>
-            <p>Everything between the download and a working machine: check the ISO, install unattended and set up your software. All of it runs in your browser.</p>
-            <nav class="tools-nav" aria-label="Tools">
-                <a href="#verify">Verify an ISO</a>
-                <a href="#unattend">Unattended Windows install</a>
-                <a href="#postinstall">Post-install commands</a>
-                <a href="#api">JSON API</a>
+        <section class="iso-hero tools-hero" aria-labelledby="tools-title">
+            <div>
+                <h1 id="tools-title">Toolbox.</h1>
+                <p>Everything between the download and a working machine: check the ISO, install unattended and set up your software. All of it runs in your browser.</p>
+            </div>
+            <nav class="tools-cards" aria-label="Tools">
+                <a href="#verify"><strong>Verify an ISO</strong><span>Hash a download locally and match it against the index.</span></a>
+                <a href="#unattend"><strong>Unattended Windows install</strong><span>Build an autounattend.xml that skips the setup questions.</span></a>
+                <a href="#postinstall"><strong>Post-install commands</strong><span>One winget, apt, dnf, pacman or zypper line for your software.</span></a>
+                <a href="#api"><strong>JSON API</strong><span>The whole catalogue as static JSON for scripts.</span></a>
             </nav>
         </section>
 

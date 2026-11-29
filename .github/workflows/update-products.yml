@@ -52,7 +52,7 @@ jobs:
         if: ${{ !inputs.dry_run }}
         run: node tools/update-chocolatey.mjs
 
-      - name: Regenerate the Linux and VMware catalogue
+      - name: Regenerate the Linux, virtualisation and tools catalogue
         if: ${{ !inputs.dry_run }}
         env:
           GITHUB_TOKEN: ${{ github.token }}

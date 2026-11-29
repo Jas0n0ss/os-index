@@ -313,61 +313,29 @@
         const families = state.data.families ?? [];
         const latest = latestIds();
 
-        const options = families
+        // Every release on the page at once, grouped by family; a card opens its download panel.
+        el.catalogBody.innerHTML = families
             .map((family) => {
                 const items = products.filter((product) => product.family === family.id);
                 if (items.length === 0) return '';
-
-                const rows = items
+                const cards = items
                     .map((product) => {
                         const { title } = splitName(product.name);
                         const build = buildOf(product);
                         const arch = archLabel(product.arch);
-                        const meta = [build, arch].filter(Boolean).join(' · ');
-                        const suffix = meta ? ` — ${meta}` : '';
-
-                        return `<option value="${escapeHtml(product.id)}">${escapeHtml(title)}${escapeHtml(suffix)}${
-                            latest.has(product.id) ? ' · latest' : ''
-                        }</option>`;
+                        return `<a class="release-card" href="#${encodeURIComponent(product.id)}">
+                            <span class="release-card-title">${escapeHtml(title)}${latest.has(product.id) ? ` <span class="release-card-tag">${escapeHtml(tr('latest'))}</span>` : ''}</span>
+                            <span class="release-card-meta">${[build && `${escapeHtml(tr('Build'))} ${escapeHtml(build)}`, arch && escapeHtml(arch)].filter(Boolean).join(' · ')}</span>
+                        </a>`;
                     })
                     .join('');
-
-                return `<optgroup label="${escapeHtml(family.label)}">${rows}</optgroup>`;
+                return `
+                    <section class="release-family" aria-label="${escapeHtml(family.label)}">
+                        <h3 class="release-family-title">${escapeHtml(family.label)} <span>${pad2(items.length)}</span></h3>
+                        <div class="release-grid">${cards}</div>
+                    </section>`;
             })
             .join('');
-
-        // One quick entry per family, so the common cases stay one click away.
-        const quick = families
-            .map((family) => state.data.products.find((product) => product.family === family.id))
-            .filter(Boolean);
-
-        el.catalogBody.innerHTML = `
-            <div class="picker">
-                <div class="picker-main">
-                    <label class="picker-label" for="product-select">Choose a product</label>
-                    <div class="select-wrap">
-                        <select class="select" id="product-select">
-                            <option value="" selected>Select a release…</option>
-                            ${options}
-                        </select>
-                        <svg class="select-chevron" viewBox="0 0 20 20" aria-hidden="true" focusable="false">${ICON_PATHS['chevron-down'] ?? ''}</svg>
-                    </div>
-                </div>
-                <div class="quick-picks">
-                    <span class="picker-label">Jump to</span>
-                    <div class="quick-pick-row">
-                        ${quick
-                            .map((product) => {
-                                const { title } = splitName(product.name);
-                                const build = buildOf(product);
-                                return `<a class="quick-pick" href="#${encodeURIComponent(product.id)}">${escapeHtml(title)}${
-                                    build ? `<span>${escapeHtml(build)}</span>` : ''
-                                }</a>`;
-                            })
-                            .join('')}
-                    </div>
-                </div>
-            </div>`;
     }
 
     function skeletonCatalog() {
@@ -985,11 +953,11 @@
                 return;
             }
             if (event.key === 'ArrowDown') {
-                const select = document.getElementById('product-select');
-                if (select) {
+                const first = el.catalogBody.querySelector('.release-card');
+                if (first) {
                     event.preventDefault();
                     event.stopPropagation();
-                    select.focus();
+                    first.focus();
                 }
             }
         });
@@ -1012,10 +980,10 @@
             }
 
             if (event.key === 'ArrowDown' && !typing && el.detail.hidden && document.activeElement === el.search) {
-                const select = document.getElementById('product-select');
-                if (select) {
+                const first = el.catalogBody.querySelector('.release-card');
+                if (first) {
                     event.preventDefault();
-                    select.focus();
+                    first.focus();
                 }
                 return;
             }

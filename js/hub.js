@@ -1,6 +1,6 @@
 /* ==========================================================================
    Home hub (index.html)
-   Mirror-ring instrument, catalogue bento and the web terminal, all fed from
+   Image finder, catalogue, release list and the web terminal, all fed from
    data/iso.json and data/products.json. Accent, telemetry and the status bar
    live in ui.js; location lookup is shared through window.isoUi.
    ========================================================================== */
@@ -43,6 +43,7 @@
             products: iso.products.map((product) => ({
                 id: product.id,
                 platform: product.platform,
+                group: product.group,
                 name: product.shortName ?? product.name,
                 vendor: product.vendor,
                 gated: Boolean(product.gated),
@@ -52,6 +53,7 @@
                 mirrored: (product.versions[0].mirrors ?? []).length,
             })),
             mirrors: iso.mirrors ?? [],
+            platforms: iso.platforms ?? [],
         };
     }
 
@@ -63,61 +65,123 @@
 
     /* --------------------------------------------------------------- render */
 
-    const chips = (product) =>
-        (product.gated ? '<span class="chip warn">SIGN-IN</span>' : '') + (product.cn ? '<span class="chip cn">CN</span>' : '');
-    const row = (href, name, version, logo) =>
-        `<li><a class="bc-row" href="${esc(href)}"><span>${(logo && window.isoLogoFor?.(logo, 'mega-logo')) || (logo ? '<span class="mega-logo mega-logo-empty" aria-hidden="true"></span>' : '')}${name}</span><span class="v">${esc(version)}</span></a></li>`;
+    const PLATFORM_NAME = { linux: 'Linux', windows: 'Microsoft', virt: 'Virtualisation', tools: 'Tools' };
+    const PAGES = [
+        { id: 'office', name: 'Office', version: 'LTSC 2024', href: 'office.html', platform: 'windows', keys: 'office word excel' },
+        { id: 'chocolatey', name: 'Chocolatey', version: 'choco', href: 'chocolatey.html', platform: 'windows', keys: 'chocolatey choco packages' },
+        { id: 'activation', name: 'Activation', version: 'guide', href: 'activation.html', platform: 'windows', keys: 'activation activate' },
+    ];
+    const POPULAR = ['windows-11', 'ubuntu', 'debian', 'fedora', 'rocky', 'linuxmint', 'proxmox', 'ventoy'];
+    const mark = (id) => window.isoLogoFor?.(id, 'mega-logo') || '<span class="mega-logo mega-logo-empty" aria-hidden="true"></span>';
+    const gatedTag = (entry) => (entry.gated ? `<span class="tag tag-gated">Sign-in</span>` : '');
 
-    function render() {
-        const products = data.products;
-        const linux = products.filter((product) => product.platform === 'linux');
-        const virt = products.filter((product) => product.platform === 'virt');
-        const sql = products.filter((product) => product.platform === 'windows');
-
-        $('#win-rows').innerHTML = [
-            ...data.windows.map((entry) => row(entry.href, esc(entry.name), entry.versions[0] ?? '', entry.id)),
-            ...sql.map((product) => row(productHref(product.id), esc(product.name), product.versions[0], product.id)),
-            row('office.html', 'Office', 'LTSC 2024', 'office'),
-        ].join('');
-        $('#lin-rows').innerHTML = linux.map((product) => row(productHref(product.id), esc(product.name) + chips(product), product.versions[0], product.id)).join('');
-        $('#vm-rows').innerHTML = virt.map((product) => row(productHref(product.id), esc(product.name) + chips(product), product.versions[0], product.id)).join('');
-
-        $('#matrix tbody').innerHTML = linux
-            .map((product) => `<tr><td><a href="${esc(productHref(product.id))}">${esc(product.name)}</a></td>${[0, 1, 2]
-                .map((index) => `<td class="${product.versions[index] ? (index === 0 ? 'n0' : '') : 'na'}">${esc(product.versions[index] ?? '—')}</td>`)
-                .join('')}<td class="opt dim">${esc(product.vendor)}</td></tr>`)
-            .join('');
-
-        $('#lin-files').textContent = String(linux.reduce((count, product) => count + product.files, 0));
-        $('#lin-mir').textContent = `${linux.filter((product) => product.mirrored > 0).length}/${linux.length}`;
-        const images = products.reduce((count, product) => count + product.files, 0) + data.windows.reduce((count, entry) => count + entry.versions.length, 0);
-        $('#m-images').textContent = String(images);
-        $('#m-mirrors').textContent = String(data.mirrors.length + 1);
-        $('#mir-count').textContent = String(data.mirrors.length).padStart(2, '0');
-        const updated = new Date(data.updated).toISOString();
-        $('#sync-line').textContent = `SNAPSHOT // ${updated.slice(0, 10)} ${updated.slice(11, 16)} UTC`;
-        renderMirrors();
+    /** One searchable list: Windows families, every catalogue product and the Windows helper pages. */
+    let entries = [];
+    function buildEntries() {
+        entries = [
+            ...data.windows.map((entry) => ({ id: entry.id, name: entry.name, version: entry.versions[0] ?? '', href: entry.href, platform: 'windows', keys: `${entry.id} windows microsoft` })),
+            ...data.products.map((product) => ({ id: product.id, name: product.name, version: product.versions[0] ?? '', href: productHref(product.id), platform: product.platform, gated: product.gated, keys: `${product.id} ${product.vendor}` })),
+            ...PAGES,
+        ];
     }
 
-    function renderMirrors() {
-        const counts = Object.fromEntries(REGIONS.map((region) => [region, data.mirrors.filter((mirror) => mirror.region === region).length]));
-        const max = Math.max(1, ...Object.values(counts));
-        $('#mir-bars').innerHTML = REGIONS.map((region) => `
-            <div class="bar${region === where.region ? ' you' : ''}">
-                <span>${REGION_LABEL[region]}</span>
-                <span class="track"><span class="fill" data-w="${counts[region] / max}"></span></span>
-                <span class="n">${counts[region]}</span>
-            </div>`).join('');
-        requestAnimationFrame(() => $$('#mir-bars .fill').forEach((fill) => fill.style.setProperty('--w', fill.dataset.w)));
+    const listItem = (entry, extra = '') => `
+        <li><a class="home-row" href="${esc(entry.href)}">
+            <span class="home-row-name">${mark(entry.id)}<span>${esc(entry.name)}</span>${gatedTag(entry)}</span>
+            ${extra}<span class="home-row-ver">${esc(entry.version)}</span>
+        </a></li>`;
 
-        const near = nearestMirror();
-        const up = data.mirrors.filter((mirror) => mirror.health?.ok !== false).length;
-        const health = `<span class="${up === data.mirrors.length ? 'acc' : 'warn'}">UP ${up}/${data.mirrors.length}</span> // `;
-        $('#mir-you').innerHTML = health + (where.region
-            ? `YOU → <span class="cy">${esc(REGION_LABEL[where.region])}</span>${near ? ` // LOCK <span class="hi">${esc(near.label)}</span>` : ' // VENDOR ORIGIN'}`
-            : 'REGION UNKNOWN // VENDOR ORIGIN');
-        $('#hud-near').textContent = `LOCK → ${near ? near.label.toUpperCase() : 'VENDOR ORIGIN'}`;
-        scope.setNear(near);
+    function renderFinder(query = '') {
+        const q = query.trim().toLowerCase();
+        const words = q.split(/\s+/).filter(Boolean);
+        const found = q
+            ? entries.filter((entry) => words.every((word) => `${entry.name} ${entry.keys}`.toLowerCase().includes(word)))
+            : POPULAR.map((id) => entries.find((entry) => entry.id === id)).filter(Boolean);
+        $('#finder-list').innerHTML = found.length
+            ? found.slice(0, 8).map((entry) => listItem(entry, `<span class="home-row-plat">${esc(PLATFORM_NAME[entry.platform] ?? '')}</span>`)).join('')
+            : `<li class="finder-empty">Nothing matches “${esc(query.trim())}”. Try a vendor name, or <a href="iso.html">browse every image</a>.</li>`;
+    }
+
+    function renderCatalog() {
+        const productsIn = (platform, group) => data.products.filter((product) => product.platform === platform && product.group === group)
+            .map((product) => entries.find((entry) => entry.id === product.id));
+        const groupsOf = (platform) => data.platforms.find((entry) => entry.id === platform)?.groups ?? [];
+        const block = (label, items) => (items.length ? `<h4>${esc(label)}</h4><ul>${items.map((entry) => listItem(entry)).join('')}</ul>` : '');
+        const column = (platform, body, href) => `
+            <div class="home-col home-col-${platform}">
+                <h3><a href="${esc(href)}">${esc(PLATFORM_NAME[platform])}</a></h3>
+                ${body}
+            </div>`;
+        const microsoft = groupsOf('windows').map((group) => block(group.label, [
+            ...(group.id === 'windows' ? entries.filter((entry) => data.windows.some((family) => family.id === entry.id)) : []),
+            ...productsIn('windows', group.id),
+        ])).join('') + block('Office and setup', PAGES);
+        const grouped = (platform) => groupsOf(platform).map((group) => block(group.label, productsIn(platform, group.id))).join('');
+        $('#home-catalog').innerHTML =
+            column('linux', grouped('linux'), 'iso.html#linux') +
+            `<div class="home-col-stack">${column('windows', microsoft, 'windows.html')}${column('virt', grouped('virt'), 'iso.html#virt')}</div>` +
+            column('tools', grouped('tools'), 'iso.html#tools');
+    }
+
+    async function renderRecent() {
+        try {
+            const log = await fetch('data/releases.json', { cache: 'no-cache' }).then((response) => response.json());
+            const known = new Set(data.products.map((product) => product.id));
+            const seen = new Set();
+            const rows = (log.entries ?? [])
+                // Newest by the vendor's own release date; entries without one were only first seen here.
+                .filter((entry) => known.has(entry.product) && entry.released)
+                .sort((a, b) => b.released.localeCompare(a.released))
+                .filter((entry) => !seen.has(entry.product) && seen.add(entry.product))
+                .slice(0, 8);
+            $('#home-recent').innerHTML = rows.map((entry) => {
+                const date = entry.released.slice(0, 10);
+                return `<li><a href="${esc(productHref(entry.product))}&amp;v=${esc(encodeURIComponent(entry.key.split('@')[1] ?? ''))}">
+                    <span class="home-row-name">${mark(entry.product)}<span>${esc(entry.name)}</span></span>
+                    <span class="home-row-ver">${esc(entry.version)}</span>
+                    <time datetime="${esc(date)}">${esc(date)}</time>
+                </a></li>`;
+            }).join('');
+        } catch {
+            $('#home-recent').innerHTML = '<li class="finder-empty">The release log could not be loaded. <a href="feed.xml">Open the feed</a> instead.</li>';
+        }
+    }
+
+    function render() {
+        buildEntries();
+        renderFinder($('#finder-input').value);
+        renderCatalog();
+        renderRecent();
+        const images = data.products.reduce((count, product) => count + product.files, 0) + data.windows.reduce((count, entry) => count + entry.versions.length, 0);
+        const updated = new Date(data.updated);
+        const when = `${updated.toISOString().slice(0, 10)} ${updated.toISOString().slice(11, 16)} UTC`;
+        $('#home-counts').textContent = `${images} images from ${entries.length - PAGES.length} products, ${data.mirrors.length} mirrors. Last checked ${when}.`;
+    }
+
+    /* Finder keyboard: Enter opens the first match, arrows move between results. */
+    function wireFinder() {
+        const input = $('#finder-input');
+        const list = $('#finder-list');
+        input.addEventListener('input', () => renderFinder(input.value));
+        input.addEventListener('keydown', (event) => {
+            const first = $('a', list);
+            if (event.key === 'Enter' && first) {
+                event.preventDefault();
+                location.href = first.href;
+            } else if (event.key === 'ArrowDown' && first) {
+                event.preventDefault();
+                first.focus();
+            }
+        });
+        list.addEventListener('keydown', (event) => {
+            if (!['ArrowDown', 'ArrowUp'].includes(event.key)) return;
+            const links = $$('a.home-row', list);
+            const index = links.indexOf(document.activeElement);
+            if (index < 0) return;
+            event.preventDefault();
+            if (event.key === 'ArrowUp' && index === 0) input.focus();
+            else links[Math.min(links.length - 1, Math.max(0, index + (event.key === 'ArrowDown' ? 1 : -1)))].focus();
+        });
     }
 
     /* ------------------------------------------------------------- scramble */
@@ -155,178 +219,6 @@
         }, 2600 + delay);
     }
 
-    /* ------------------------------------------------------ the mirror ring */
-
-    const scope = (() => {
-        const canvas = $('#scope');
-        const ctx = canvas.getContext('2d');
-        const cyan = '0, 240, 255';
-        let w = 0;
-        let h = 0;
-        let rx = -0.95;
-        let ry = 0;
-        let tx = 0;
-        let ty = 0;
-        let t = 0;
-        let mx = 0;
-        let my = 0;
-        let near = null;
-        let nodes = [];
-        let raf = 0;
-        let last = 0;
-        const accent = () => getComputedStyle(document.documentElement).getPropertyValue('--accent-rgb').trim() || '0, 255, 102';
-
-        function resize() {
-            const rect = canvas.getBoundingClientRect();
-            const dpr = Math.min(devicePixelRatio || 1, 2);
-            w = rect.width;
-            h = rect.height;
-            canvas.width = Math.round(w * dpr);
-            canvas.height = Math.round(h * dpr);
-            ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-        }
-
-        function project([x, y, z]) {
-            const cy = Math.cos(ry);
-            const sy = Math.sin(ry);
-            const cx = Math.cos(rx + ty);
-            const sx = Math.sin(rx + ty);
-            let X = x * cy - z * sy;
-            let Z = x * sy + z * cy;
-            const Y = y * cx - Z * sx;
-            Z = y * sx + Z * cx;
-            X += tx * 0.4;
-            const f = 3.2 / (3.2 + Z);
-            const s = Math.min(w, h) * 0.34;
-            return [w / 2 + X * s * f, h / 2 + Y * s * f, Z, f];
-        }
-
-        const ring = (r, y = 0, segments = 96) =>
-            Array.from({ length: segments + 1 }, (_, i) => {
-                const a = (i / segments) * Math.PI * 2;
-                return [Math.cos(a) * r, y, Math.sin(a) * r];
-            });
-
-        function line(points, rgb, alpha, width = 1) {
-            ctx.beginPath();
-            points.forEach((point, index) => {
-                const [X, Y] = project(point);
-                if (index) ctx.lineTo(X, Y);
-                else ctx.moveTo(X, Y);
-            });
-            ctx.strokeStyle = `rgba(${rgb}, ${alpha})`;
-            ctx.lineWidth = width;
-            ctx.stroke();
-        }
-
-        function draw() {
-            if (!w) return;
-            const acc = accent();
-            ctx.clearRect(0, 0, w, h);
-            for (let i = 0; i <= 9; i += 1) {
-                const r = 0.18 + (i / 9) * 0.82;
-                line(ring(r), acc, i === 9 ? 0.85 : 0.16 + r * 0.18, i === 9 ? 1.4 : 1);
-            }
-            line(ring(0.14), acc, 0.9, 1.2);
-            line(ring(0.14, -0.06), acc, 0.35);
-            for (let i = 0; i < 24; i += 1) {
-                const a = (i / 24) * Math.PI * 2;
-                line([[Math.cos(a) * 0.18, 0, Math.sin(a) * 0.18], [Math.cos(a), 0, Math.sin(a)]], acc, 0.07);
-            }
-            const sweep = t * 0.9;
-            line([[0, 0, 0], [Math.cos(sweep) * 1.18, 0, Math.sin(sweep) * 1.18]], cyan, 0.35);
-
-            const b = 1.28;
-            const yb = 0.42;
-            line([[-b, yb, -b], [b, yb, -b], [b, yb, b], [-b, yb, b], [-b, yb, -b]], acc, 0.22);
-            for (let i = -4; i <= 4; i += 1) {
-                const k = (i / 4) * b;
-                line([[k, yb, -b], [k, yb, b]], acc, 0.06);
-                line([[-b, yb, k], [b, yb, k]], acc, 0.06);
-            }
-            [[-b, -b], [b, -b], [b, b], [-b, b]].forEach(([x, z]) => line([[x, yb, z], [x, yb - 0.14, z]], acc, 0.3));
-
-            ctx.font = '10px "JetBrains Mono", monospace';
-            const [ox, oy] = project([0, -0.28, 0]);
-            nodes.forEach(({ mirror, angle }) => {
-                const [X, Y, Z, f] = project([Math.cos(angle), 0, Math.sin(angle)]);
-                const isNear = near && near.id === mirror.id;
-                const size = isNear ? 3 + Math.sin(t * 4) * 1.5 : 2;
-                ctx.fillStyle = `rgba(${isNear ? cyan : acc}, ${isNear ? 1 : 0.5 + f * 0.25})`;
-                ctx.fillRect(X - size, Y - size, size * 2, size * 2);
-                if (isNear) {
-                    ctx.beginPath();
-                    ctx.moveTo(ox, oy);
-                    ctx.lineTo(X, Y);
-                    ctx.setLineDash([4, 4]);
-                    ctx.strokeStyle = `rgba(${cyan}, 0.9)`;
-                    ctx.lineWidth = 1;
-                    ctx.stroke();
-                    ctx.setLineDash([]);
-                    ctx.strokeRect(X - 9, Y - 9, 18, 18);
-                    ctx.fillStyle = `rgba(${cyan}, 1)`;
-                    ctx.fillText(mirror.label.toUpperCase(), X + 14, Y - 10);
-                } else if (Z < -0.2 && w > 440) {
-                    ctx.fillStyle = 'rgba(161, 161, 170, 0.55)';
-                    ctx.fillText(mirror.id.toUpperCase(), X + 6, Y - 6);
-                }
-            });
-            ctx.fillStyle = `rgba(${acc}, 1)`;
-            ctx.fillRect(ox - 2, oy - 2, 4, 4);
-            line([[0, 0, 0], [0, -0.28, 0]], acc, 0.6);
-            const deg = (value) => (((value * 57.3) % 360) + 360) % 360;
-            $('#hud-rot').textContent = `RX ${deg(rx + ty).toFixed(1).padStart(5, '0')}° RY ${deg(ry).toFixed(1).padStart(5, '0')}°`;
-        }
-
-        function loop(now) {
-            const dt = Math.min(0.05, (now - last) / 1000 || 0);
-            last = now;
-            t += dt;
-            ry += dt * 0.18;
-            tx += (mx - tx) * 0.06;
-            ty += (my - ty) * 0.06;
-            draw();
-            raf = requestAnimationFrame(loop);
-        }
-
-        function start() {
-            resize();
-            if (reduced) {
-                draw();
-                return;
-            }
-            cancelAnimationFrame(raf);
-            raf = requestAnimationFrame(loop);
-        }
-
-        addEventListener('resize', () => {
-            resize();
-            draw();
-        });
-        addEventListener('pointermove', (event) => {
-            mx = (event.clientX / innerWidth - 0.5) * 0.5;
-            my = (event.clientY / innerHeight - 0.5) * 0.35;
-        }, { passive: true });
-        document.addEventListener('iso:accent', draw);
-        new IntersectionObserver(([entry]) => {
-            if (reduced) return;
-            if (entry.isIntersecting) start();
-            else cancelAnimationFrame(raf);
-        }).observe(canvas);
-
-        return {
-            start,
-            setNodes(mirrors) {
-                nodes = mirrors.map((mirror, index) => ({ mirror, angle: (index / mirrors.length) * Math.PI * 2 }));
-                $('#hud-nodes').textContent = `NODES ${String(nodes.length).padStart(2, '0')}`;
-            },
-            setNear(mirror) {
-                near = mirror;
-                draw();
-            },
-        };
-    })();
-
     /* ------------------------------------------------------------- terminal */
 
     const out = $('#term-out');
@@ -361,7 +253,7 @@
         about: {
             about: 'what this is',
             run() {
-                print(`${esc(SITE_NAME)} — an unofficial index of official OS images.\nWindows via Microsoft\'s own download service; Linux read from each vendor\'s\ndownload tree daily; VMware and RHEL link to the vendor portal.\nEvery product keeps its latest three releases (N, N-1, N-2).`);
+                print(`${esc(SITE_NAME)} — an unofficial index of official OS images.\nWindows via Microsoft\'s own download service; Linux read from each vendor\'s\ndownload tree daily; RHEL links to Red Hat's own download.\nEvery product keeps its latest three releases (N, N-1, N-2).`);
             },
         },
         ls: {
@@ -611,27 +503,11 @@
         $('#term-clock').textContent = `${new Date().toISOString().slice(11, 19)}Z`;
     }, 1000);
 
-    /* ------------------------------------------------------------- bento fx */
-
-    function decorate() {
-        $$('.bcard').forEach((card) => {
-            ['-5px', 'calc(100% - 4px)'].forEach((top) =>
-                ['-5px', 'calc(100% - 4px)'].forEach((left) => {
-                    const mark = document.createElement('i');
-                    mark.className = 'hud-x';
-                    mark.setAttribute('aria-hidden', 'true');
-                    mark.style.top = top;
-                    mark.style.left = left;
-                    card.appendChild(mark);
-                }));
-        });
-    }
-
     /* ----------------------------------------------------------------- boot */
 
     async function boot() {
         $$('[data-scramble]').forEach((element, index) => scramble(element, 120 + index * 260));
-        decorate();
+        wireFinder();
         print(`<span class="acc">${esc(SITE_NAME)}</span> terminal v2.0 — type <span class="acc">help</span> to begin.`);
         try {
             const [iso, win] = await Promise.all([
@@ -641,9 +517,7 @@
             raw = iso;
             data = shape(iso, win);
             where = (await window.isoUi?.location) ?? where;
-            scope.setNodes(data.mirrors);
             render();
-            scope.start();
             print(`<span class="dim">last sync ${esc(new Date(data.updated).toISOString().slice(0, 16).replace('T', ' '))} UTC // ${data.mirrors.length} mirrors online</span>`);
         } catch (error) {
             print(`catalogue unavailable: ${esc(error.message)}`, 'err');

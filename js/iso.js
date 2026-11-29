@@ -258,9 +258,12 @@
         const section = (id, groups) => `
             <section class="iso-platform" id="${id}" aria-labelledby="platform-${id}">
                 <header><h2 id="platform-${id}">${escapeHtml(tr(PLATFORM_LABELS[id]))}</h2></header>
-                ${groups.filter((entry) => entry.cards.length).map((entry) => `
-                    <h3 class="iso-group-title">${escapeHtml(tr(entry.label))}</h3>
-                    <div class="iso-grid">${entry.cards.join('')}</div>`).join('')}
+                <div class="iso-groups">${groups.filter((entry) => entry.cards.length).map((entry) => `
+                    <div class="iso-group">
+                        <h3 class="iso-group-title">${escapeHtml(tr(entry.label))}</h3>
+                        <div class="iso-group-list">${entry.cards.join('')}</div>
+                    </div>`).join('')}
+                </div>
             </section>`;
         const platformGroups = (platform, extra = {}) => groupsOf(platform).map((entry) => ({
             label: entry.label,
@@ -344,6 +347,8 @@
                 <aside class="iso-versions" aria-labelledby="versions-label">
                     <h2 class="iso-label" id="versions-label">${escapeHtml(tr('Releases'))}</h2>
                     <ul>${versions}</ul>
+                    ${releaseFacts(product, release)}
+                    ${relatedProducts(product)}
                 </aside>
                 <section class="iso-pane" aria-live="polite">${product.gated || !release.files?.length ? gatedPane(product, release) : filesPane(product, release)}
                     ${alternativesPane(product, release)}
@@ -351,6 +356,38 @@
                 </section>
             </div>`;
         if (!product.gated && release.files?.length) measureMirrors(product, release);
+    }
+
+    /** Facts about the selected release, shown under the release list. */
+    function releaseFacts(product, release) {
+        const archs = [...new Set((release.files ?? []).map((file) => file.arch))];
+        const rows = [
+            [tr('Vendor'), escapeHtml(product.vendor)],
+            release.released && [tr('Released'), escapeHtml(release.released)],
+            release.eol && [tr('Supported until'), `${escapeHtml(release.eol)}${release.supported === false ? ` <span class="tag tag-gated">EOL</span>` : ''}`],
+            archs.length && [tr('Architectures'), escapeHtml(archs.join(', '))],
+            release.files?.length && [tr('Files'), String(release.files.length)],
+        ].filter(Boolean);
+        return `
+            <div class="iso-rail-block iso-facts">
+                <h2 class="iso-label">${escapeHtml(tr('This release'))}</h2>
+                <dl>${rows.map(([key, value]) => `<div><dt>${escapeHtml(key)}</dt><dd>${value}</dd></div>`).join('')}</dl>
+                <a class="iso-rail-link" href="${escapeHtml(safeUrl(product.homepage))}" target="_blank" rel="noreferrer noopener">${escapeHtml(tr('Official page'))} ${ICON_EXTERNAL}</a>
+            </div>`;
+    }
+
+    /** Other products from the same menu group, so a short page still leads somewhere. */
+    function relatedProducts(product) {
+        const group = state.data.platforms?.find((entry) => entry.id === product.platform)?.groups?.find((entry) => entry.id === product.group);
+        const others = state.data.products.filter((entry) => entry.platform === product.platform && entry.group === product.group && entry.id !== product.id).slice(0, 6);
+        if (!group || !others.length) return '';
+        return `
+            <div class="iso-rail-block iso-related">
+                <h2 class="iso-label">${escapeHtml(tr('Also in {group}').replace('{group}', tr(group.label)))}</h2>
+                <ul>${others.map((entry) => `
+                    <li><a href="?id=${encodeURIComponent(entry.id)}">${tile(entry.id, entry.color, entry.monogram ?? entry.name[0], ' iso-logo-xs')}<span>${escapeHtml(entry.shortName ?? entry.name)}</span><span class="iso-ver-note">${escapeHtml(entry.versions[0]?.label ?? '')}</span></a></li>`).join('')}
+                </ul>
+            </div>`;
     }
 
     /** The checksum a vendor publishes next to a plain link (SHA-256 preferred, else MD5). */

@@ -4,5 +4,5 @@
 /choco      /chocolatey  301
 /activate   /activation  301
 /linux      /iso#linux   301
-/vmware     /iso#vmware  301
+/vmware     /iso#virt    301
 /isos       /iso         301

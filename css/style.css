@@ -4791,3 +4791,378 @@ img.mega-logo {
         box-shadow: none;
     }
 }
+
+/* ---------------------------------------------- guides (Office, Activation) */
+/* Steps on the left, a sticky rail on the right with the step list and what to do next. */
+.doc-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 260px;
+    gap: 40px;
+    align-items: start;
+}
+
+.doc-main {
+    min-width: 0;
+}
+
+.doc-rail {
+    position: sticky;
+    top: 76px;
+    display: grid;
+    gap: 16px;
+    padding-top: 18px;
+}
+
+.doc-toc,
+.doc-next {
+    padding: 16px 18px;
+    border: 1px solid var(--hairline);
+    background: var(--bg-elevated);
+}
+
+.doc-rail-title {
+    margin-bottom: 10px;
+    color: var(--text);
+    font: 600 14px var(--font-display);
+}
+
+.doc-toc ol {
+    margin: 0;
+    padding-left: 18px;
+    color: var(--text-3);
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.doc-toc li + li {
+    margin-top: 8px;
+}
+
+.doc-toc a {
+    color: var(--text-2);
+    text-decoration: none;
+}
+
+.doc-toc a:hover,
+.doc-toc a:focus-visible {
+    color: var(--accent);
+}
+
+.doc-next p:not(.doc-rail-title) {
+    margin-bottom: 14px;
+    color: var(--text-2);
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.doc-next .button {
+    width: 100%;
+    justify-content: center;
+}
+
+.doc-link {
+    display: block;
+    margin-top: 12px;
+    color: var(--accent);
+    font-size: 12px;
+    text-decoration: none;
+}
+
+@media (max-width: 1080px) {
+    .doc-layout {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .doc-rail {
+        position: static;
+        grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+        order: -1;
+    }
+}
+
+/* ------------------------------------------- product page: the left rail */
+/* Under the release list: facts about the chosen release and the rest of its group. */
+.iso-rail-block {
+    margin-top: 28px;
+    padding-top: 18px;
+    border-top: 1px dashed var(--hairline);
+}
+
+.iso-facts dl {
+    display: grid;
+    gap: 10px;
+    margin: 0;
+}
+
+.iso-facts dt {
+    color: var(--text-3);
+    font-size: 11px;
+}
+
+.iso-facts dd {
+    margin: 2px 0 0;
+    color: var(--text);
+    font-size: 13px;
+    overflow-wrap: anywhere;
+}
+
+.iso-versions .iso-rail-link {
+    display: inline-flex;
+    padding: 0;
+    border: 0;
+    background: none;
+    align-items: center;
+    gap: 6px;
+    margin-top: 14px;
+    color: var(--accent);
+    font-size: 12px;
+    text-decoration: none;
+}
+
+.iso-versions .iso-rail-link .icon {
+    width: 12px;
+    height: 12px;
+}
+
+.iso-related ul {
+    display: grid;
+    gap: 2px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.iso-versions .iso-related a {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 10px;
+    padding: 7px 8px;
+    border: 0;
+    font-size: 13px;
+}
+
+.iso-versions .iso-related a > span:nth-of-type(2) {
+    flex: 1;
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.iso-logo.iso-logo-xs {
+    width: 22px;
+    height: 22px;
+    flex: none;
+    border-radius: 6px;
+    font-size: 10px;
+}
+
+@media (min-width: 761px) {
+    .iso-versions {
+        position: sticky;
+        top: 76px;
+        align-self: start;
+    }
+}
+
+/* Phones: the release chips stay on top, the facts and related list move under the downloads. */
+@media (max-width: 760px) {
+    .iso-versions {
+        display: contents;
+    }
+
+    .iso-versions > .iso-label,
+    .iso-versions > ul {
+        order: 1;
+    }
+
+    .iso-pane {
+        order: 2;
+    }
+
+    .iso-rail-block {
+        order: 3;
+        margin-top: 0;
+    }
+
+    .iso-versions .iso-related ul {
+        display: grid;
+        overflow: visible;
+    }
+}
+
+/* ---------------------------------------------- overview: groups side by side */
+/* Each menu group is a column of products, so a group of one or two no longer leaves
+   an almost empty row. */
+.iso-groups {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 8px 28px;
+    align-items: start;
+}
+
+.iso-group .iso-group-title,
+.iso-platform header + .iso-groups .iso-group-title {
+    margin: 8px 0 6px;
+    padding-top: 0;
+    border-top: 0;
+}
+
+.iso-group-list {
+    display: grid;
+    gap: 2px;
+}
+
+/* ------------------------------------------------ Windows: every release, as cards */
+.release-family + .release-family {
+    margin-top: 28px;
+}
+
+.release-family-title {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+    margin-bottom: 12px;
+    color: var(--text);
+    font: 600 17px var(--font-display);
+}
+
+.release-family-title span {
+    color: var(--text-4);
+    font: 12px var(--font-mono);
+}
+
+.release-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 10px;
+}
+
+.release-card {
+    display: grid;
+    gap: 6px;
+    padding: 14px 16px;
+    border: 1px solid var(--hairline);
+    background: var(--bg-elevated);
+    color: var(--text);
+    text-decoration: none;
+    transition: border-color var(--fast) var(--ease), background-color var(--fast) var(--ease);
+}
+
+.release-card:hover,
+.release-card:focus-visible {
+    border-color: var(--accent);
+    background: rgba(var(--accent-rgb), 0.06);
+    outline: none;
+}
+
+.release-card-title {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.release-card-tag {
+    margin-left: 6px;
+    padding: 1px 6px;
+    border: 1px solid rgba(var(--accent-rgb), 0.5);
+    color: var(--accent);
+    font-size: 10px;
+    font-weight: 500;
+    vertical-align: 2px;
+}
+
+.release-card-meta {
+    color: var(--text-3);
+    font-size: 12px;
+}
+
+/* ------------------------------------- heroes with something on the right */
+/* Chocolatey: the install step sits beside the headline. */
+.hero-split {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: clamp(28px, 4vw, 56px);
+    align-items: end;
+}
+
+.hero-split .choco-install {
+    margin: 0;
+}
+
+/* Guides: the hero is the first block of the main column, next to the rail. */
+.doc-main > .hero {
+    padding-top: 18px;
+    padding-bottom: 8px;
+}
+
+.doc-layout {
+    padding-top: clamp(24px, 4vw, 48px);
+}
+
+/* Toolbox: the four tools as described links beside the headline. */
+.tools-hero {
+    display: grid;
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+    gap: clamp(28px, 4vw, 56px);
+    align-items: end;
+}
+
+.tools-cards {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+}
+
+.tools-cards a {
+    display: grid;
+    gap: 6px;
+    padding: 14px 16px;
+    border: 1px solid var(--hairline);
+    background: var(--bg-elevated);
+    color: var(--text);
+    text-decoration: none;
+}
+
+.tools-cards a:hover,
+.tools-cards a:focus-visible {
+    border-color: var(--accent);
+    outline: none;
+}
+
+.tools-cards strong {
+    font-size: 14px;
+}
+
+.tools-cards span {
+    color: var(--text-3);
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+@media (max-width: 960px) {
+    .hero-split,
+    .tools-hero {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 560px) {
+    .tools-cards {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Phones: the Windows catalogue-status box would push the releases below the fold. */
+@media (max-width: 640px) {
+    .hero-grid > .manifest {
+        display: none;
+    }
+}
+
+/* Toolbox: the package-manager switch wraps on phones instead of overflowing. */
+.tools .seg {
+    flex-wrap: wrap;
+    max-width: 100%;
+}

@@ -21,7 +21,6 @@ to the symbol.
 | sql-server.svg | https://learn.microsoft.com/en-us/media/logos/logo_sql.svg |
 | office.svg | https://learn.microsoft.com/en-us/media/logos/logo_office.svg |
 | chocolatey.svg | https://img.chocolatey.org/logos/chocolatey-icon.svg |
-| vmware.png | https://www.vmware.com/vm-favicon-96x96.png |
 | atlas.svg | https://atlasos.net/favicon.svg |
 | almalinux.png | https://almalinux.org/fav/favicon.ico |
 | debian.svg | https://www.debian.org/logos/openlogo-nd.svg |

@@ -3,7 +3,7 @@
  * Checks that every direct download link the site publishes still answers.
  *
  *   - every ISO in data/iso.json, on its official server;
- *   - the vendor portal links of sign-in products (RHEL, UOS, VMware, SQL Server);
+ *   - the vendor portal links of sign-in products (RHEL, SQL Server);
  *   - the Evaluation Center links in data/products.json.
  *
  * A 404 / 410 is broken. Portals often answer bots with 401 / 403 / 429, which

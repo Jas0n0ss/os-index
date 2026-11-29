@@ -51,7 +51,7 @@ const logoData = async (file) => {
     return `data:${type};base64,${(await readFile(path.join(ROOT, 'img', 'logos', file))).toString('base64')}`;
 };
 const logoUris = Object.fromEntries(await Promise.all(Object.entries(logos).map(async ([id, file]) => [id, await logoData(file)])));
-const alias = { 'windows-11': 'windows', 'windows-10': 'windows', 'windows-server': 'windows', activation: 'windows', workstation: 'vmware', fusion: 'vmware', esxi: 'vmware', vcenter: 'vmware' };
+const alias = { 'windows-11': 'windows', 'windows-10': 'windows', 'windows-server': 'windows', activation: 'windows' };
 const fontData = async (file) => (await readFile(path.join(ROOT, 'fonts', file))).toString('base64');
 const [mono, display] = await Promise.all([fontData('jetbrains-mono-latin.woff2'), fontData('space-grotesk-latin.woff2')]);
 
@@ -110,7 +110,7 @@ const siteCard = `<!doctype html><meta charset="utf-8"><style>${style}</style>
   <div class="top"><span>[ OFFICIAL IMAGES // VERIFIED DAILY // NEAREST MIRROR ]</span><span>● ONLINE</span></div>
   <div style="margin-top:auto"><h1>Every OS image.<br><em>One index.</em></h1>
   <p class="vendor">Windows · Linux · Virtualisation — the latest three releases of each.</p></div>
-  <div class="foot"><span class="brand">${esc(site.name)}<i>_</i></span><span class="tag">UBUNTU · ROCKY · KALI · WINDOWS 11 · ESXI …</span></div>
+  <div class="foot"><span class="brand">${esc(site.name)}<i>_</i></span><span class="tag">UBUNTU · ROCKY · KALI · WINDOWS 11 · PROXMOX …</span></div>
 </div>`;
 
 const iconPage = `<!doctype html><meta charset="utf-8"><style>html,body{margin:0;width:512px;height:512px;background:#09090b}

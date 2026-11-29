@@ -8,7 +8,7 @@ official operating system images:
   SQL Server;
 - **Linux** — Ubuntu, CentOS Stream, Rocky Linux, Red Hat Enterprise Linux, Deepin, UOS,
   openEuler and Kali;
-- **VMware** — Workstation Pro and Fusion Pro (desktop), ESXi and vCenter Server (server).
+- **Virtualisation** — Proxmox VE and VirtIO drivers.
 
 Every product lists its **latest three releases**. Linux downloads come from the mirror nearest
 the visitor, worldwide, with the vendor's SHA-256 next to every file. There is also a Chocolatey
@@ -133,8 +133,8 @@ in `index.html`:
 Without a proxy the site still works — it shows a clear error plus a link to Microsoft's own
 download page.
 
-Linux, VMware and SQL Server
-----------------------------
+Linux, virtualisation, tools and SQL Server
+-------------------------------------------
 
 `data/iso.json` is **generated** by `tools/update-iso.mjs` from `data/iso.config.json`:
 
@@ -148,7 +148,7 @@ node tools/validate-iso.mjs          # structural check (runs in CI)
   the vendor's own download tree: the directory listing gives the releases, the vendor's
   checksum file gives each ISO's SHA-256, and the checksum file or a HEAD request gives its size.
   Images the server no longer hosts are dropped.
-- Products behind a vendor sign-in (RHEL, UOS, VMware) and SQL Server keep their three
+- Products behind a vendor sign-in (RHEL without a token) and SQL Server keep their three
   releases in the config by hand and link to the vendor's portal.
 - If a vendor is unreachable the previous entry is kept, so one flaky server never empties a page.
 
@@ -202,7 +202,7 @@ General purpose, Enterprise (RHEL family), Desktop & security, China, NAS & stor
 | fnOS (飞牛 NAS) | fnnas.com download page | current version only; the vendor blocks downloads linked from other sites, so the page links to its download page |
 | SQL Server 2022 / 2019 | Microsoft fwlinks | direct Developer installers |
 | RHEL | Red Hat Customer Portal API | optional `RH_OFFLINE_TOKEN` secret: the daily job reads point releases and SHA-256 (metadata only); downloads stay on Red Hat's portal with each visitor's own login, plus a bring-your-own-token script |
-| VMware Workstation/Fusion, ESXi/vCenter, UOS server | vendor portals | sign-in or registration required; no official public route |
+| UOS server | vendor portal | sign-in or registration required; no official public route |
 
 Download tools
 --------------
@@ -216,7 +216,7 @@ Download tools
 - **Bootable USB** — Rufus/Ventoy, macOS and Linux `dd` steps on every product page.
 - **Support timeline** — release and end-of-support dates from
   [endoflife.date](https://endoflife.date) (Ubuntu, CentOS Stream, Rocky, RHEL, SQL Server,
-  ESXi, vCenter). ESXi and vCenter take their three releases from there too.
+  Alpine, Linux Mint and more).
 - **⌘K palette** — every page searches all products, releases and pages.
 - **Terminal** — the home page's `download <id> [version] [arch]` starts the ISO from the
   nearest mirror and prints the checksum.
@@ -264,7 +264,7 @@ Hardcore terminal × industrial precision, one dark system across every page:
   telemetry footer (FPS, viewport, build id, uptime), written into every page by
   `tools/sync-header.mjs`. The deploy workflow stamps the commit hash over `__BUILD__`.
 - **Menu** — one *ISO downloads* popover: Windows (installers, then Office, Chocolatey and
-  Activation), Linux, VMware. Office, Chocolatey and Activation are Windows-only, so they live
+  Activation), Linux, Virtualisation, Tools. Office, Chocolatey and Activation are Windows-only, so they live
   under Windows rather than in the top bar.
 - **Motion** — GPU-only (`transform` / `opacity`), the hero canvas pauses off-screen, and
   `prefers-reduced-motion` turns every animation off.
@@ -337,7 +337,7 @@ Layout
 ```
 index.html                  home hub (css/hub.css, js/hub.js)
 windows.html                the Windows catalogue
-iso.html                    Linux / VMware / SQL Server images
+iso.html                    Linux / virtualisation / tools / SQL Server images
 chocolatey.html             the package builder
 404.html                    self-contained not-found page
 css/style.css               design tokens, layout, components
@@ -348,7 +348,7 @@ js/iso.js                   ISO pages and nearest-mirror choice
 js/choco.js                 Chocolatey builder
 data/products.json          generated Windows catalogue
 data/catalog.config.json    curation policy
-data/iso.json               generated Linux / VMware catalogue
+data/iso.json               generated Linux / virtualisation / tools catalogue
 data/iso.config.json        its products, mirrors and curation policy
 data/chocolatey.json        generated package catalogue
 data/chocolatey.config.json package curation policy

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T19:10:50.478Z",
+  "updated": "2026-11-29T19:43:29.942Z",
   "entries": [
     {
       "key": "clonezilla@3.3.5-3",
@@ -712,36 +712,6 @@
       "seen": "2026-11-29T11:22:35.151Z"
     },
     {
-      "key": "fusion@13.5",
-      "product": "fusion",
-      "name": "VMware Fusion Pro",
-      "version": "13.5",
-      "url": "https://iso.404x.io/iso.html?id=fusion&v=13.5",
-      "released": null,
-      "eol": null,
-      "seen": "2026-11-29T11:22:35.151Z"
-    },
-    {
-      "key": "fusion@13.6",
-      "product": "fusion",
-      "name": "VMware Fusion Pro",
-      "version": "13.6",
-      "url": "https://iso.404x.io/iso.html?id=fusion&v=13.6",
-      "released": null,
-      "eol": null,
-      "seen": "2026-11-29T11:22:35.151Z"
-    },
-    {
-      "key": "fusion@25h2",
-      "product": "fusion",
-      "name": "VMware Fusion Pro",
-      "version": "25H2",
-      "url": "https://iso.404x.io/iso.html?id=fusion&v=25h2",
-      "released": null,
-      "eol": null,
-      "seen": "2026-11-29T11:22:35.151Z"
-    },
-    {
       "key": "kali@2026.1",
       "product": "kali",
       "name": "Kali Linux",
@@ -902,36 +872,6 @@
       "seen": "2026-11-29T11:22:35.151Z"
     },
     {
-      "key": "workstation@17.5",
-      "product": "workstation",
-      "name": "VMware Workstation Pro",
-      "version": "17.5",
-      "url": "https://iso.404x.io/iso.html?id=workstation&v=17.5",
-      "released": null,
-      "eol": null,
-      "seen": "2026-11-29T11:22:35.151Z"
-    },
-    {
-      "key": "workstation@17.6",
-      "product": "workstation",
-      "name": "VMware Workstation Pro",
-      "version": "17.6",
-      "url": "https://iso.404x.io/iso.html?id=workstation&v=17.6",
-      "released": null,
-      "eol": null,
-      "seen": "2026-11-29T11:22:35.151Z"
-    },
-    {
-      "key": "workstation@25h2",
-      "product": "workstation",
-      "name": "VMware Workstation Pro",
-      "version": "25H2",
-      "url": "https://iso.404x.io/iso.html?id=workstation&v=25h2",
-      "released": null,
-      "eol": null,
-      "seen": "2026-11-29T11:22:35.151Z"
-    },
-    {
       "key": "ubuntu@26.10",
       "product": "ubuntu",
       "name": "Ubuntu",
@@ -940,26 +880,6 @@
       "released": "2026-10-15",
       "eol": "2027-07-15",
       "seen": "2026-10-15T00:00:00.000Z"
-    },
-    {
-      "key": "esxi@9.1",
-      "product": "esxi",
-      "name": "VMware ESXi",
-      "version": "9.1",
-      "url": "https://iso.404x.io/iso.html?id=esxi&v=9.1",
-      "released": "2026-05-12",
-      "eol": "2028-08-12",
-      "seen": "2026-05-12T00:00:00.000Z"
-    },
-    {
-      "key": "vcenter@9.1",
-      "product": "vcenter",
-      "name": "VMware vCenter Server",
-      "version": "9.1",
-      "url": "https://iso.404x.io/iso.html?id=vcenter&v=9.1",
-      "released": "2026-05-12",
-      "eol": "2028-08-12",
-      "seen": "2026-05-12T00:00:00.000Z"
     },
     {
       "key": "ubuntu@26.04",
@@ -990,26 +910,6 @@
       "released": "2025-10-09",
       "eol": "2026-07-01",
       "seen": "2025-10-09T00:00:00.000Z"
-    },
-    {
-      "key": "esxi@9.0",
-      "product": "esxi",
-      "name": "VMware ESXi",
-      "version": "9.0",
-      "url": "https://iso.404x.io/iso.html?id=esxi&v=9.0",
-      "released": "2025-06-17",
-      "eol": "2027-09-17",
-      "seen": "2025-06-17T00:00:00.000Z"
-    },
-    {
-      "key": "vcenter@9.0",
-      "product": "vcenter",
-      "name": "VMware vCenter Server",
-      "version": "9.0",
-      "url": "https://iso.404x.io/iso.html?id=vcenter&v=9.0",
-      "released": "2025-06-17",
-      "eol": "2027-09-17",
-      "seen": "2025-06-17T00:00:00.000Z"
     },
     {
       "key": "rocky@10",
@@ -1050,26 +950,6 @@
       "released": "2022-11-16",
       "eol": "2033-01-11",
       "seen": "2022-11-16T00:00:00.000Z"
-    },
-    {
-      "key": "esxi@8.0",
-      "product": "esxi",
-      "name": "VMware ESXi",
-      "version": "8.0",
-      "url": "https://iso.404x.io/iso.html?id=esxi&v=8.0",
-      "released": "2022-10-11",
-      "eol": "2027-10-11",
-      "seen": "2022-10-11T00:00:00.000Z"
-    },
-    {
-      "key": "vcenter@8.0",
-      "product": "vcenter",
-      "name": "VMware vCenter Server",
-      "version": "8.0",
-      "url": "https://iso.404x.io/iso.html?id=vcenter&v=8.0",
-      "released": "2022-10-11",
-      "eol": "2027-10-11",
-      "seen": "2022-10-11T00:00:00.000Z"
     },
     {
       "key": "rocky@9",

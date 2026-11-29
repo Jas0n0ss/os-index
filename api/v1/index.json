@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29T19:31:57.254Z",
+  "generated": "2026-11-29T19:43:29.876Z",
   "site": "https://os.404x.io",
   "products": [
     {
@@ -223,17 +223,6 @@
       "api": "https://os.404x.io/api/v1/products/sql-server.json"
     },
     {
-      "id": "esxi",
-      "name": "VMware ESXi",
-      "platform": "virt",
-      "vendor": "Broadcom",
-      "signIn": "Broadcom account",
-      "homepage": "https://www.vmware.com/products/cloud-infrastructure/vsphere",
-      "page": "https://os.404x.io/iso.html?id=esxi",
-      "latest": "9.1",
-      "api": "https://os.404x.io/api/v1/products/esxi.json"
-    },
-    {
       "id": "proxmox",
       "name": "Proxmox VE",
       "platform": "virt",
@@ -243,39 +232,6 @@
       "page": "https://os.404x.io/iso.html?id=proxmox",
       "latest": "9.3",
       "api": "https://os.404x.io/api/v1/products/proxmox.json"
-    },
-    {
-      "id": "workstation",
-      "name": "VMware Workstation Pro",
-      "platform": "virt",
-      "vendor": "Broadcom",
-      "signIn": "Broadcom account",
-      "homepage": "https://www.vmware.com/products/desktop-hypervisor/workstation-and-fusion",
-      "page": "https://os.404x.io/iso.html?id=workstation",
-      "latest": "25H2",
-      "api": "https://os.404x.io/api/v1/products/workstation.json"
-    },
-    {
-      "id": "fusion",
-      "name": "VMware Fusion Pro",
-      "platform": "virt",
-      "vendor": "Broadcom",
-      "signIn": "Broadcom account",
-      "homepage": "https://www.vmware.com/products/desktop-hypervisor/workstation-and-fusion",
-      "page": "https://os.404x.io/iso.html?id=fusion",
-      "latest": "25H2",
-      "api": "https://os.404x.io/api/v1/products/fusion.json"
-    },
-    {
-      "id": "vcenter",
-      "name": "VMware vCenter Server",
-      "platform": "virt",
-      "vendor": "Broadcom",
-      "signIn": "Broadcom account",
-      "homepage": "https://www.vmware.com/products/cloud-infrastructure/vsphere",
-      "page": "https://os.404x.io/iso.html?id=vcenter",
-      "latest": "9.1",
-      "api": "https://os.404x.io/api/v1/products/vcenter.json"
     },
     {
       "id": "virtio",
