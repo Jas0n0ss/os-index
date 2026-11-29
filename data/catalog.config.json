@@ -23,16 +23,10 @@
       "source": "evalcenter",
       "match": "^Windows Server\\b",
       "retain": 3
-    },
-    {
-      "id": "windows-7",
-      "label": "Windows 7",
-      "source": "connector",
-      "match": "^Windows 7\\b",
-      "retain": 10
     }
   ],
   "exclude": [
+    "Windows 7",
     "Windows 8",
     "Windows 8\\.1",
     "Insider Preview",

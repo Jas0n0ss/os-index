@@ -43,7 +43,6 @@ Products listed
 | --- | --- | --- |
 | Windows 11 | Software Download connector | x64 and Arm64, retail channel |
 | Windows 10 | Software Download connector | The editions Microsoft still publishes |
-| Windows 7 | Software Download connector | All remaining retail editions |
 | Windows Server | Microsoft Evaluation Center | 180-day evaluation ISOs, linked per language |
 
 **Windows 8 / 8.1 is deliberately excluded.** The curation policy in
@@ -86,8 +85,8 @@ node tools/validate-products.mjs           # structure + curation policy check
 node tools/check-assets.mjs                # every local href/src/font resolves
 ```
 
-Pinned products (`"pinned": true`) survive automatic pruning — that is how the Windows 7 and
-Windows 10 entries stay listed.
+Pinned products (`"pinned": true`) survive automatic pruning — that is how the Windows 10
+entries stay listed.
 
 ### How the catalogues stay current
 

@@ -4,7 +4,7 @@
  *
  * Sources
  *   1. The Microsoft software download connector (through the public MSDL API),
- *      which serves the retail Windows 7 / 10 / 11 products.
+ *      which serves the retail Windows 10 / 11 products.
  *   2. The Microsoft Evaluation Center, which serves the stable Windows Server
  *      evaluation ISOs (the connector only carries Server preview builds).
  *
@@ -74,7 +74,6 @@ const clean = (value) => String(value ?? '').replace(/\s+/g, ' ').trim();
  *   "Windows 11 ARM 64 26H2 26300.9457"         -> "Windows 11 26H2 Arm64 (26300.9457)"
  *   "Windows 11 China Only - Build 26300.9457"  -> "Windows 11 26H2 Home China (26300.9457)"
  *   "Windows 10 22H2_v1"                        -> "Windows 10 22H2 v1"
- *   "Windows 7 Professional SP1"                -> "Windows 7 Professional SP1"
  */
 function labelOf(rawName, { build, version, family }) {
     let text = clean(rawName).replace(/[_]+/g, ' ').replace(/\bV(\d+)\b/g, 'v$1');
@@ -98,14 +97,8 @@ function labelOf(rawName, { build, version, family }) {
     );
     if (version) rest = clean(rest.replace(new RegExp(`\\b${version}\\b`, 'gi'), ' '));
 
-    let name;
-    if (family === 'windows-7') {
-        // "Windows 7 Professional SP1"
-        name = clean([head, rest, version].filter(Boolean).join(' '));
-    } else {
-        // "Windows 11 26H2", "Windows 11 26H2 Arm64", "Windows 10 22H2 Home China"
-        name = clean([head, version, family === 'windows-11' && arm ? 'Arm64' : '', rest].filter(Boolean).join(' '));
-    }
+    // "Windows 11 26H2", "Windows 11 26H2 Arm64", "Windows 10 22H2 Home China"
+    const name = clean([head, version, family === 'windows-11' && arm ? 'Arm64' : '', rest].filter(Boolean).join(' '));
 
     return build ? `${name} (${build})` : name;
 }
@@ -119,8 +112,7 @@ function versionOf(rawName, build, config) {
     return '';
 }
 
-function archOf(rawName, family) {
-    if (family === 'windows-7') return null;
+function archOf(rawName) {
     return /\barm ?64\b/i.test(rawName) ? 'arm64' : 'x64';
 }
 
@@ -182,7 +174,7 @@ function buildProduct(id, family, rawName, { skuCount, config }) {
         name: labelOf(raw, { build, version, family: family.id }),
         version,
         build,
-        arch: archOf(raw, family.id),
+        arch: archOf(raw),
         source: 'connector',
         skus: skuCount,
     };
@@ -218,6 +210,7 @@ async function collectConnector(config, current) {
             }
             return next;
         } catch (error) {
+            if (!config.families.some((entry) => entry.id === product.family)) return null;
             warn(`kept ${product.id} (${product.name}) — could not verify: ${error.message}`);
             return { ...product };
         }

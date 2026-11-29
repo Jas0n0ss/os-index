@@ -13,10 +13,6 @@
     {
       "id": "windows-server",
       "label": "Windows Server"
-    },
-    {
-      "id": "windows-7",
-      "label": "Windows 7"
     }
   ],
   "products": [
@@ -244,94 +240,6 @@
           "url": "https://go.microsoft.com/fwlink/p/?LinkID=2195167&clcid=0x40a&culture=es-es&country=ES"
         }
       ],
-      "pinned": true
-    },
-    {
-      "id": "2",
-      "family": "windows-7",
-      "name": "Windows 7 Home Basic SP1",
-      "version": "SP1",
-      "build": null,
-      "arch": null,
-      "source": "connector",
-      "skus": 11,
-      "pinned": true
-    },
-    {
-      "id": "10",
-      "family": "windows-7",
-      "name": "Windows 7 Home Premium N SP1",
-      "version": "SP1",
-      "build": null,
-      "arch": null,
-      "source": "connector",
-      "skus": 23,
-      "pinned": true
-    },
-    {
-      "id": "6",
-      "family": "windows-7",
-      "name": "Windows 7 Home Premium SP1",
-      "version": "SP1",
-      "build": null,
-      "arch": null,
-      "source": "connector",
-      "skus": 35,
-      "pinned": true
-    },
-    {
-      "id": "12",
-      "family": "windows-7",
-      "name": "Windows 7 Professional N SP1",
-      "version": "SP1",
-      "build": null,
-      "arch": null,
-      "source": "connector",
-      "skus": 27,
-      "pinned": true
-    },
-    {
-      "id": "4",
-      "family": "windows-7",
-      "name": "Windows 7 Professional SP1",
-      "version": "SP1",
-      "build": null,
-      "arch": null,
-      "source": "connector",
-      "skus": 35,
-      "pinned": true
-    },
-    {
-      "id": "28",
-      "family": "windows-7",
-      "name": "Windows 7 Starter SP1",
-      "version": "SP1",
-      "build": null,
-      "arch": null,
-      "source": "connector",
-      "skus": 10,
-      "pinned": true
-    },
-    {
-      "id": "14",
-      "family": "windows-7",
-      "name": "Windows 7 Ultimate N SP1",
-      "version": "SP1",
-      "build": null,
-      "arch": null,
-      "source": "connector",
-      "skus": 23,
-      "pinned": true
-    },
-    {
-      "id": "8",
-      "family": "windows-7",
-      "name": "Windows 7 Ultimate SP1",
-      "version": "SP1",
-      "build": null,
-      "arch": null,
-      "source": "connector",
-      "skus": 35,
       "pinned": true
     }
   ]

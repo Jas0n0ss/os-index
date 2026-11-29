@@ -16,7 +16,6 @@
         'windows-11': 'https://www.microsoft.com/software-download/windows11',
         'windows-10': 'https://www.microsoft.com/software-download/windows10',
         'windows-server': 'https://www.microsoft.com/en-us/evalcenter/download-windows-server-2025',
-        'windows-7': 'https://www.microsoft.com/software-download',
     };
     const msPageFor = (product) => MS_PAGES[product?.family] ?? MICROSOFT_DOWNLOAD_PAGE;
     const THEME_KEY = 'msdl-theme';
@@ -228,7 +227,6 @@
         const seen = new Set();
         const ids = new Set();
         for (const product of state.data?.products ?? []) {
-            if (product.family === 'windows-7') continue;
             if (seen.has(product.family)) continue;
             seen.add(product.family);
             ids.add(product.id);
@@ -340,7 +338,6 @@
 
         // One quick entry per family, so the common cases stay one click away.
         const quick = families
-            .filter((family) => family.id !== 'windows-7')
             .map((family) => state.data.products.find((product) => product.family === family.id))
             .filter(Boolean);
 

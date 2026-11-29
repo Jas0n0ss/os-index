@@ -85,7 +85,11 @@ for (const product of data.products ?? []) {
         fail(`${label}: Windows 8.x is intentionally excluded from this catalog`);
     }
 
-    if (!product.build && product.family !== 'windows-7' && product.id !== 'windows-server-2022') {
+    if (/windows\s*7\b/i.test(product.name ?? '') || product.family === 'windows-7') {
+        fail(`${label}: Windows 7 has been removed from this catalog`);
+    }
+
+    if (!product.build && product.id !== 'windows-server-2022') {
         warnings.push(`${label}: no build number`);
     }
 }
@@ -97,7 +101,7 @@ for (const familyId of familyIds) {
     check(count > 0, `family ${familyId}: no products`);
 }
 
-for (const required of ['windows-11', 'windows-10', 'windows-server', 'windows-7']) {
+for (const required of ['windows-11', 'windows-10', 'windows-server']) {
     if (!familyIds.has(required)) warnings.push(`families: "${required}" is missing`);
 }
 

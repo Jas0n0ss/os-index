@@ -78,7 +78,6 @@
             { id: 'windows-11', label: 'Windows 11' },
             { id: 'windows-10', label: 'Windows 10' },
             { id: 'windows-server', label: 'Windows Server' },
-            { id: 'windows-7', label: 'Windows 7' },
         ];
         const latestOf = (familyId) => windowsData?.products?.find((product) => product.family === familyId)?.version ?? '';
 
