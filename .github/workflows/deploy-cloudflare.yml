@@ -3,6 +3,11 @@ name: Deploy to Cloudflare Pages
 on:
   push:
     branches: [main]
+  # The daily refresh pushes with GITHUB_TOKEN, which does not trigger push workflows.
+  workflow_run:
+    workflows: ['Update product catalog']
+    types: [completed]
+    branches: [main]
   workflow_dispatch:
 
 permissions:
@@ -15,6 +20,7 @@ concurrency:
 
 jobs:
   deploy:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     name: Deploy the site (names from site.config.json)
     runs-on: ubuntu-latest
     timeout-minutes: 10

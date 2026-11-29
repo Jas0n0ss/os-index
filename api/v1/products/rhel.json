@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29T19:10:50.513Z",
+  "generated": "2026-11-29T19:11:56.557Z",
   "updated": "2026-11-29T19:10:50.363Z",
   "id": "rhel",
   "name": "Red Hat Enterprise Linux",
@@ -30,11 +30,6 @@
           "sha256": "e75131f850de8baef88d3822c63abe1f66434992be168afed30506906a69ceff"
         },
         {
-          "label": "rhel-rt-10.3-x86_64-dvd.iso",
-          "url": "https://access.redhat.com/downloads/content/rhel",
-          "sha256": "aeed8ff9c8e1327010f08eb46b992a718eb4ed04d3a735922e2adfd10d0c87fe"
-        },
-        {
           "label": "rhel-10.3-aarch64-boot.iso",
           "url": "https://access.redhat.com/downloads/content/rhel",
           "sha256": "2e4a85e43e940ad3458e5a687e1b3a4786f0f2d1d8ca001da5a235b536d00011"
@@ -43,21 +38,6 @@
           "label": "rhel-10.3-aarch64-dvd.iso",
           "url": "https://access.redhat.com/downloads/content/rhel",
           "sha256": "2cc3e29511d9fa0a85f97ffc3ef99688500c77239e9a12cbc77fe6bc48da5f7b"
-        },
-        {
-          "label": "rhel-rt-10.3-aarch64-dvd.iso",
-          "url": "https://access.redhat.com/downloads/content/rhel",
-          "sha256": "00077c50f52972c9d9c33a00d939eb060f25233928b67ce66a2b2139f699a01e"
-        },
-        {
-          "label": "rhel4nv-26.03-aarch64-boot.iso",
-          "url": "https://access.redhat.com/downloads/content/rhel",
-          "sha256": "ef5730ab9b5ef7656a1cd1b8ef0c30457900ea3482988e4ac746e4cfb2ad12a9"
-        },
-        {
-          "label": "rhel4nv-26.03-aarch64-dvd.iso",
-          "url": "https://access.redhat.com/downloads/content/rhel",
-          "sha256": "eb57b08c4a2d80bdec657bdf2c79e8d24cfbbf5ee08136701663e7bad32c91d8"
         },
         {
           "label": "Developer Subscription",
@@ -85,11 +65,6 @@
           "sha256": "9833bfb1888a307228cc2487912c0529d5253ffe96c79ef1a5219011e4ab067e"
         },
         {
-          "label": "rhel-rt-9.9-x86_64-dvd.iso",
-          "url": "https://access.redhat.com/downloads/content/rhel",
-          "sha256": "676fc6ca44fd2a800e0192153575e45b2bab1ed09b819b8b2aef2a39df502e8f"
-        },
-        {
           "label": "rhel-9.9-aarch64-boot.iso",
           "url": "https://access.redhat.com/downloads/content/rhel",
           "sha256": "3dfaf6500035995886ca22b4e82f1c71d978974cc2246884c671c7d1236fb496"
@@ -98,11 +73,6 @@
           "label": "rhel-9.9-aarch64-dvd.iso",
           "url": "https://access.redhat.com/downloads/content/rhel",
           "sha256": "54ee36b11b18e0b419856af603cff66880e500b4b804645c74cee62ac7cf66ed"
-        },
-        {
-          "label": "rhel-rt-9.9-aarch64-dvd.iso",
-          "url": "https://access.redhat.com/downloads/content/rhel",
-          "sha256": "1bb87f6f73098feaf1e1d8eb3fafb6709558d33a6b4a6313c9486266eb9b75ed"
         },
         {
           "label": "Developer Subscription",
@@ -128,11 +98,6 @@
           "label": "rhel-8.10-x86_64-dvd.iso",
           "url": "https://access.redhat.com/downloads/content/rhel",
           "sha256": "9b3c8e31bc2cdd2de9cf96abb3726347f5840ff3b176270647b3e66639af291b"
-        },
-        {
-          "label": "supp-supplementary-8.10-rhel-8-x86_64-dvd.iso",
-          "url": "https://access.redhat.com/downloads/content/rhel",
-          "sha256": "91c7e844993783e785d66156916dc180ef87ee51a3e0f466c22aa4c567168584"
         },
         {
           "label": "rhel-8.10-aarch64-boot.iso",

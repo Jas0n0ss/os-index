@@ -663,7 +663,7 @@ const scrapers = {
                     released: found.map((image) => image.datePublished?.slice(0, 10)).filter(Boolean).sort()[0],
                     links: [
                         ...found
-                            .filter((image) => /(dvd|boot)\.iso$/.test(image.filename))
+                            .filter((image) => /^rhel-\d+\.\d+-(x86_64|aarch64)-(dvd|boot)\.iso$/.test(image.filename))
                             .map((image) => ({ label: image.filename, url: portal[0]?.url, sha256: image.checksum })),
                         ...portal.slice(1),
                     ],
