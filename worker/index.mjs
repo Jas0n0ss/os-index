@@ -1,5 +1,5 @@
 /**
- * iso.404x.io download API — Cloudflare Worker + Browser Rendering.
+ * os.404x.io download API — Cloudflare Worker + Browser Rendering.
  *
  * Requests are forwarded to a single Durable Object that owns the browser work,
  * the cache and the queue, so parallel visitors never trip the Browser

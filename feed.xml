@@ -1,330 +1,330 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-  <id>https://iso.404x.io/feed.xml</id>
-  <title>iso.404x.io — new OS images</title>
-  <subtitle>New Windows, Linux and VMware releases as they reach the index.</subtitle>
-  <link rel="self" href="https://iso.404x.io/feed.xml"/>
-  <link rel="alternate" href="https://iso.404x.io/"/>
-  <updated>2026-11-29T11:22:35.151Z</updated>
-  <author><name>iso.404x.io</name></author>
+  <id>https://os.404x.io/feed.xml</id>
+  <title>os.404x.io — new OS images</title>
+  <subtitle>New Windows, Linux and virtualisation releases as they reach the index.</subtitle>
+  <link rel="self" href="https://os.404x.io/feed.xml"/>
+  <link rel="alternate" href="https://os.404x.io/"/>
+  <updated>2026-11-29T15:23:04.781Z</updated>
+  <author><name>os.404x.io</name></author>
   <entry>
-    <id>tag:iso.404x.io,2026:deepin@25.1.0</id>
-    <title>Deepin 25.1.0 is available</title>
-    <link href="https://iso.404x.io/iso.html?id=deepin&amp;v=25.1.0"/>
-    <updated>2026-11-29T11:22:35.151Z</updated>
-    <category term="deepin"/>
+    <id>tag:os.404x.io,2026:alpine@3.22</id>
+    <title>Alpine Linux 3.22.8 is available</title>
+    <link href="https://os.404x.io/iso.html?id=alpine&amp;v=3.22"/>
+    <updated>2026-11-29T15:23:04.781Z</updated>
+    <category term="alpine"/>
+    <summary>Released 2025-05-30. Supported until 2027-05-01. Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
+  <entry>
+    <id>tag:os.404x.io,2026:alpine@3.23</id>
+    <title>Alpine Linux 3.23.8 is available</title>
+    <link href="https://os.404x.io/iso.html?id=alpine&amp;v=3.23"/>
+    <updated>2026-11-29T15:23:04.781Z</updated>
+    <category term="alpine"/>
+    <summary>Released 2025-12-04. Supported until 2027-11-01. Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
+  <entry>
+    <id>tag:os.404x.io,2026:alpine@3.24</id>
+    <title>Alpine Linux 3.24.4 is available</title>
+    <link href="https://os.404x.io/iso.html?id=alpine&amp;v=3.24"/>
+    <updated>2026-11-29T15:23:04.781Z</updated>
+    <category term="alpine"/>
+    <summary>Released 2026-06-09. Supported until 2028-06-01. Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
+  <entry>
+    <id>tag:os.404x.io,2026:fnos@1.2.1011</id>
+    <title>fnOS (飞牛 NAS) 1.2.1011 is available</title>
+    <link href="https://os.404x.io/iso.html?id=fnos&amp;v=1.2.1011"/>
+    <updated>2026-11-29T15:23:04.781Z</updated>
+    <category term="fnos"/>
     <summary>Checksums and the nearest download mirror are on the product page.</summary>
   </entry>
   <entry>
-    <id>tag:iso.404x.io,2026:deepin@25.2.0</id>
-    <title>Deepin 25.2.0 is available</title>
-    <link href="https://iso.404x.io/iso.html?id=deepin&amp;v=25.2.0"/>
-    <updated>2026-11-29T11:22:35.151Z</updated>
-    <category term="deepin"/>
+    <id>tag:os.404x.io,2026:linuxmint@22.1</id>
+    <title>Linux Mint 22.1 is available</title>
+    <link href="https://os.404x.io/iso.html?id=linuxmint&amp;v=22.1"/>
+    <updated>2026-11-29T15:23:04.781Z</updated>
+    <category term="linuxmint"/>
+    <summary>Released 2025-01-16. Supported until 2029-04-30. Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
+  <entry>
+    <id>tag:os.404x.io,2026:linuxmint@22.2</id>
+    <title>Linux Mint 22.2 is available</title>
+    <link href="https://os.404x.io/iso.html?id=linuxmint&amp;v=22.2"/>
+    <updated>2026-11-29T15:23:04.781Z</updated>
+    <category term="linuxmint"/>
+    <summary>Released 2025-09-04. Supported until 2029-04-30. Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
+  <entry>
+    <id>tag:os.404x.io,2026:linuxmint@22.3</id>
+    <title>Linux Mint 22.3 is available</title>
+    <link href="https://os.404x.io/iso.html?id=linuxmint&amp;v=22.3"/>
+    <updated>2026-11-29T15:23:04.781Z</updated>
+    <category term="linuxmint"/>
+    <summary>Released 2026-01-11. Supported until 2029-04-30. Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
+  <entry>
+    <id>tag:os.404x.io,2026:manjaro@26.1.0</id>
+    <title>Manjaro 26.1.0 is available</title>
+    <link href="https://os.404x.io/iso.html?id=manjaro&amp;v=26.1.0"/>
+    <updated>2026-11-29T15:23:04.781Z</updated>
+    <category term="manjaro"/>
     <summary>Checksums and the nearest download mirror are on the product page.</summary>
   </entry>
   <entry>
-    <id>tag:iso.404x.io,2026:deepin@25.3.0</id>
-    <title>Deepin 25.3.0 is available</title>
-    <link href="https://iso.404x.io/iso.html?id=deepin&amp;v=25.3.0"/>
-    <updated>2026-11-29T11:22:35.151Z</updated>
-    <category term="deepin"/>
+    <id>tag:os.404x.io,2026:macos@15.8.3</id>
+    <title>macOS Sequoia 15.8.3 is available</title>
+    <link href="https://iso.404x.io/iso.html?id=macos&amp;v=15.8.3"/>
+    <updated>2026-11-29T15:07:14.989Z</updated>
+    <category term="macos"/>
+    <summary>Released 2024-09-16. Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
+  <entry>
+    <id>tag:os.404x.io,2026:macos@26.7.3</id>
+    <title>macOS Tahoe 26.7.3 is available</title>
+    <link href="https://iso.404x.io/iso.html?id=macos&amp;v=26.7.3"/>
+    <updated>2026-11-29T15:07:14.989Z</updated>
+    <category term="macos"/>
+    <summary>Released 2025-09-15. Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
+  <entry>
+    <id>tag:os.404x.io,2026:macos@27.2.1</id>
+    <title>macOS Golden Gate 27.2.1 is available</title>
+    <link href="https://iso.404x.io/iso.html?id=macos&amp;v=27.2.1"/>
+    <updated>2026-11-29T15:07:14.989Z</updated>
+    <category term="macos"/>
+    <summary>Released 2026-09-14. Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
+  <entry>
+    <id>tag:os.404x.io,2026:almalinux@10</id>
+    <title>AlmaLinux 10.3 is available</title>
+    <link href="https://iso.404x.io/iso.html?id=almalinux&amp;v=10"/>
+    <updated>2026-11-29T14:45:37.076Z</updated>
+    <category term="almalinux"/>
+    <summary>Released 2025-05-27. Supported until 2035-05-31. Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
+  <entry>
+    <id>tag:os.404x.io,2026:almalinux@8</id>
+    <title>AlmaLinux 8.10 is available</title>
+    <link href="https://iso.404x.io/iso.html?id=almalinux&amp;v=8"/>
+    <updated>2026-11-29T14:45:37.076Z</updated>
+    <category term="almalinux"/>
+    <summary>Released 2021-03-30. Supported until 2029-05-31. Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
+  <entry>
+    <id>tag:os.404x.io,2026:almalinux@9</id>
+    <title>AlmaLinux 9.9 is available</title>
+    <link href="https://iso.404x.io/iso.html?id=almalinux&amp;v=9"/>
+    <updated>2026-11-29T14:45:37.076Z</updated>
+    <category term="almalinux"/>
+    <summary>Released 2022-05-26. Supported until 2032-05-31. Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
+  <entry>
+    <id>tag:os.404x.io,2026:arch@2026.09.01</id>
+    <title>Arch Linux 2026.09.01 is available</title>
+    <link href="https://iso.404x.io/iso.html?id=arch&amp;v=2026.09.01"/>
+    <updated>2026-11-29T14:45:37.076Z</updated>
+    <category term="arch"/>
+    <summary>Released 2026-09-01. Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
+  <entry>
+    <id>tag:os.404x.io,2026:arch@2026.10.01</id>
+    <title>Arch Linux 2026.10.01 is available</title>
+    <link href="https://iso.404x.io/iso.html?id=arch&amp;v=2026.10.01"/>
+    <updated>2026-11-29T14:45:37.076Z</updated>
+    <category term="arch"/>
+    <summary>Released 2026-10-01. Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
+  <entry>
+    <id>tag:os.404x.io,2026:arch@2026.11.01</id>
+    <title>Arch Linux 2026.11.01 is available</title>
+    <link href="https://iso.404x.io/iso.html?id=arch&amp;v=2026.11.01"/>
+    <updated>2026-11-29T14:45:37.076Z</updated>
+    <category term="arch"/>
+    <summary>Released 2026-11-01. Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
+  <entry>
+    <id>tag:os.404x.io,2026:debian@11.11.0</id>
+    <title>Debian 11.11.0 is available</title>
+    <link href="https://iso.404x.io/iso.html?id=debian&amp;v=11.11.0"/>
+    <updated>2026-11-29T14:45:37.076Z</updated>
+    <category term="debian"/>
+    <summary>Released 2021-08-14. Supported until 2026-08-31. Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
+  <entry>
+    <id>tag:os.404x.io,2026:debian@12.15.0</id>
+    <title>Debian 12.15.0 is available</title>
+    <link href="https://iso.404x.io/iso.html?id=debian&amp;v=12.15.0"/>
+    <updated>2026-11-29T14:45:37.076Z</updated>
+    <category term="debian"/>
+    <summary>Released 2023-06-10. Supported until 2028-06-30. Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
+  <entry>
+    <id>tag:os.404x.io,2026:debian@13.8.0</id>
+    <title>Debian 13.8.0 is available</title>
+    <link href="https://iso.404x.io/iso.html?id=debian&amp;v=13.8.0"/>
+    <updated>2026-11-29T14:45:37.076Z</updated>
+    <category term="debian"/>
+    <summary>Released 2025-08-09. Supported until 2030-06-30. Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
+  <entry>
+    <id>tag:os.404x.io,2026:fedora@43</id>
+    <title>Fedora 43 is available</title>
+    <link href="https://iso.404x.io/iso.html?id=fedora&amp;v=43"/>
+    <updated>2026-11-29T14:45:37.076Z</updated>
+    <category term="fedora"/>
+    <summary>Released 2025-10-28. Supported until 2026-12-01. Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
+  <entry>
+    <id>tag:os.404x.io,2026:fedora@44</id>
+    <title>Fedora 44 is available</title>
+    <link href="https://iso.404x.io/iso.html?id=fedora&amp;v=44"/>
+    <updated>2026-11-29T14:45:37.076Z</updated>
+    <category term="fedora"/>
+    <summary>Released 2026-04-28. Supported until 2027-06-02. Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
+  <entry>
+    <id>tag:os.404x.io,2026:fedora@45</id>
+    <title>Fedora 45 is available</title>
+    <link href="https://iso.404x.io/iso.html?id=fedora&amp;v=45"/>
+    <updated>2026-11-29T14:45:37.076Z</updated>
+    <category term="fedora"/>
+    <summary>Released 2026-11-03. Supported until 2027-12-08. Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
+  <entry>
+    <id>tag:os.404x.io,2026:opensuse@15.6</id>
+    <title>openSUSE Leap Leap 15.6 is available</title>
+    <link href="https://iso.404x.io/iso.html?id=opensuse&amp;v=15.6"/>
+    <updated>2026-11-29T14:45:37.076Z</updated>
+    <category term="opensuse"/>
+    <summary>Released 2024-06-12. Supported until 2026-04-30. Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
+  <entry>
+    <id>tag:os.404x.io,2026:opensuse@16.0</id>
+    <title>openSUSE Leap Leap 16.0 is available</title>
+    <link href="https://iso.404x.io/iso.html?id=opensuse&amp;v=16.0"/>
+    <updated>2026-11-29T14:45:37.076Z</updated>
+    <category term="opensuse"/>
+    <summary>Released 2025-10-01. Supported until 2027-10-31. Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
+  <entry>
+    <id>tag:os.404x.io,2026:opensuse@16.1</id>
+    <title>openSUSE Leap Leap 16.1 is available</title>
+    <link href="https://iso.404x.io/iso.html?id=opensuse&amp;v=16.1"/>
+    <updated>2026-11-29T14:45:37.076Z</updated>
+    <category term="opensuse"/>
     <summary>Checksums and the nearest download mirror are on the product page.</summary>
   </entry>
   <entry>
-    <id>tag:iso.404x.io,2026:fusion@13.5</id>
-    <title>VMware Fusion Pro 13.5 is available</title>
-    <link href="https://iso.404x.io/iso.html?id=fusion&amp;v=13.5"/>
-    <updated>2026-11-29T11:22:35.151Z</updated>
-    <category term="fusion"/>
+    <id>tag:os.404x.io,2026:proxmox@9.1-1</id>
+    <title>Proxmox VE 9.1 is available</title>
+    <link href="https://iso.404x.io/iso.html?id=proxmox&amp;v=9.1-1"/>
+    <updated>2026-11-29T14:45:37.076Z</updated>
+    <category term="proxmox"/>
+    <summary>Released 2025-08-05. Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
+  <entry>
+    <id>tag:os.404x.io,2026:proxmox@9.2-1</id>
+    <title>Proxmox VE 9.2 is available</title>
+    <link href="https://iso.404x.io/iso.html?id=proxmox&amp;v=9.2-1"/>
+    <updated>2026-11-29T14:45:37.076Z</updated>
+    <category term="proxmox"/>
+    <summary>Released 2025-08-05. Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
+  <entry>
+    <id>tag:os.404x.io,2026:proxmox@9.3-1</id>
+    <title>Proxmox VE 9.3 is available</title>
+    <link href="https://iso.404x.io/iso.html?id=proxmox&amp;v=9.3-1"/>
+    <updated>2026-11-29T14:45:37.076Z</updated>
+    <category term="proxmox"/>
+    <summary>Released 2025-08-05. Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
+  <entry>
+    <id>tag:os.404x.io,2026:truenas@24.10.2.4</id>
+    <title>TrueNAS Community Edition 24.10.2.4 (ElectricEel) is available</title>
+    <link href="https://iso.404x.io/iso.html?id=truenas&amp;v=24.10.2.4"/>
+    <updated>2026-11-29T14:45:37.076Z</updated>
+    <category term="truenas"/>
     <summary>Checksums and the nearest download mirror are on the product page.</summary>
   </entry>
   <entry>
-    <id>tag:iso.404x.io,2026:fusion@13.6</id>
-    <title>VMware Fusion Pro 13.6 is available</title>
-    <link href="https://iso.404x.io/iso.html?id=fusion&amp;v=13.6"/>
-    <updated>2026-11-29T11:22:35.151Z</updated>
-    <category term="fusion"/>
+    <id>tag:os.404x.io,2026:truenas@25.04.2.6</id>
+    <title>TrueNAS Community Edition 25.04.2.6 (Fangtooth) is available</title>
+    <link href="https://iso.404x.io/iso.html?id=truenas&amp;v=25.04.2.6"/>
+    <updated>2026-11-29T14:45:37.076Z</updated>
+    <category term="truenas"/>
     <summary>Checksums and the nearest download mirror are on the product page.</summary>
   </entry>
   <entry>
-    <id>tag:iso.404x.io,2026:fusion@25h2</id>
-    <title>VMware Fusion Pro 25H2 is available</title>
-    <link href="https://iso.404x.io/iso.html?id=fusion&amp;v=25h2"/>
-    <updated>2026-11-29T11:22:35.151Z</updated>
-    <category term="fusion"/>
+    <id>tag:os.404x.io,2026:truenas@25.10.8</id>
+    <title>TrueNAS Community Edition 25.10.8 (Goldeye) is available</title>
+    <link href="https://iso.404x.io/iso.html?id=truenas&amp;v=25.10.8"/>
+    <updated>2026-11-29T14:45:37.076Z</updated>
+    <category term="truenas"/>
     <summary>Checksums and the nearest download mirror are on the product page.</summary>
   </entry>
   <entry>
-    <id>tag:iso.404x.io,2026:kali@2026.1</id>
-    <title>Kali Linux 2026.1 is available</title>
-    <link href="https://iso.404x.io/iso.html?id=kali&amp;v=2026.1"/>
-    <updated>2026-11-29T11:22:35.151Z</updated>
-    <category term="kali"/>
+    <id>tag:os.404x.io,2026:ventoy@v1.1.16</id>
+    <title>Ventoy 1.1.16 is available</title>
+    <link href="https://iso.404x.io/iso.html?id=ventoy&amp;v=v1.1.16"/>
+    <updated>2026-11-29T14:45:37.076Z</updated>
+    <category term="ventoy"/>
+    <summary>Released 2026-06-25. Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
+  <entry>
+    <id>tag:os.404x.io,2026:ventoy@v1.1.17</id>
+    <title>Ventoy 1.1.17 is available</title>
+    <link href="https://iso.404x.io/iso.html?id=ventoy&amp;v=v1.1.17"/>
+    <updated>2026-11-29T14:45:37.076Z</updated>
+    <category term="ventoy"/>
+    <summary>Released 2026-07-24. Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
+  <entry>
+    <id>tag:os.404x.io,2026:ventoy@v1.1.18</id>
+    <title>Ventoy 1.1.18 is available</title>
+    <link href="https://iso.404x.io/iso.html?id=ventoy&amp;v=v1.1.18"/>
+    <updated>2026-11-29T14:45:37.076Z</updated>
+    <category term="ventoy"/>
+    <summary>Released 2026-10-09. Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
+  <entry>
+    <id>tag:os.404x.io,2026:virtio@0.1.271</id>
+    <title>VirtIO drivers for Windows 0.1.271 is available</title>
+    <link href="https://iso.404x.io/iso.html?id=virtio&amp;v=0.1.271"/>
+    <updated>2026-11-29T14:45:37.076Z</updated>
+    <category term="virtio"/>
     <summary>Checksums and the nearest download mirror are on the product page.</summary>
   </entry>
   <entry>
-    <id>tag:iso.404x.io,2026:kali@2026.2</id>
-    <title>Kali Linux 2026.2 is available</title>
-    <link href="https://iso.404x.io/iso.html?id=kali&amp;v=2026.2"/>
-    <updated>2026-11-29T11:22:35.151Z</updated>
-    <category term="kali"/>
+    <id>tag:os.404x.io,2026:virtio@0.1.285</id>
+    <title>VirtIO drivers for Windows 0.1.285 is available</title>
+    <link href="https://iso.404x.io/iso.html?id=virtio&amp;v=0.1.285"/>
+    <updated>2026-11-29T14:45:37.076Z</updated>
+    <category term="virtio"/>
     <summary>Checksums and the nearest download mirror are on the product page.</summary>
   </entry>
   <entry>
-    <id>tag:iso.404x.io,2026:kali@2026.3</id>
-    <title>Kali Linux 2026.3 is available</title>
-    <link href="https://iso.404x.io/iso.html?id=kali&amp;v=2026.3"/>
-    <updated>2026-11-29T11:22:35.151Z</updated>
-    <category term="kali"/>
+    <id>tag:os.404x.io,2026:virtio@0.1.302</id>
+    <title>VirtIO drivers for Windows 0.1.302 is available</title>
+    <link href="https://iso.404x.io/iso.html?id=virtio&amp;v=0.1.302"/>
+    <updated>2026-11-29T14:45:37.076Z</updated>
+    <category term="virtio"/>
     <summary>Checksums and the nearest download mirror are on the product page.</summary>
   </entry>
   <entry>
-    <id>tag:iso.404x.io,2026:openeuler@25.03</id>
-    <title>openEuler 25.03 is available</title>
-    <link href="https://iso.404x.io/iso.html?id=openeuler&amp;v=25.03"/>
-    <updated>2026-11-29T11:22:35.151Z</updated>
-    <category term="openeuler"/>
-    <summary>Checksums and the nearest download mirror are on the product page.</summary>
+    <id>tag:os.404x.io,2026:atlas@0.6.0</id>
+    <title>Atlas OS 0.6.0 is available</title>
+    <link href="https://iso.404x.io/iso.html?id=atlas&amp;v=0.6.0"/>
+    <updated>2026-11-29T13:44:55.312Z</updated>
+    <category term="atlas"/>
+    <summary>Released 2026-11-22. Checksums and the nearest download mirror are on the product page.</summary>
   </entry>
   <entry>
-    <id>tag:iso.404x.io,2026:openeuler@25.09</id>
-    <title>openEuler 25.09 is available</title>
-    <link href="https://iso.404x.io/iso.html?id=openeuler&amp;v=25.09"/>
-    <updated>2026-11-29T11:22:35.151Z</updated>
-    <category term="openeuler"/>
-    <summary>Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:iso.404x.io,2026:openeuler@26.09</id>
-    <title>openEuler 26.09 is available</title>
-    <link href="https://iso.404x.io/iso.html?id=openeuler&amp;v=26.09"/>
-    <updated>2026-11-29T11:22:35.151Z</updated>
-    <category term="openeuler"/>
-    <summary>Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:iso.404x.io,2026:uos@home</id>
-    <title>UOS Desktop Home is available</title>
-    <link href="https://iso.404x.io/iso.html?id=uos&amp;v=home"/>
-    <updated>2026-11-29T11:22:35.151Z</updated>
-    <category term="uos"/>
-    <summary>Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:iso.404x.io,2026:uos@professional</id>
-    <title>UOS Desktop Professional is available</title>
-    <link href="https://iso.404x.io/iso.html?id=uos&amp;v=professional"/>
-    <updated>2026-11-29T11:22:35.151Z</updated>
-    <category term="uos"/>
-    <summary>Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:iso.404x.io,2026:uos@server</id>
-    <title>UOS Server is available</title>
-    <link href="https://iso.404x.io/iso.html?id=uos&amp;v=server"/>
-    <updated>2026-11-29T11:22:35.151Z</updated>
-    <category term="uos"/>
-    <summary>Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:iso.404x.io,2026:windows-10@22H2</id>
-    <title>Windows 10 22H2 is available</title>
-    <link href="https://iso.404x.io/windows.html?family=windows-10"/>
-    <updated>2026-11-29T11:22:35.151Z</updated>
-    <category term="windows-10"/>
-    <summary>Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:iso.404x.io,2026:windows-11@24H2</id>
-    <title>Windows 11 24H2 is available</title>
-    <link href="https://iso.404x.io/windows.html?family=windows-11"/>
-    <updated>2026-11-29T11:22:35.151Z</updated>
-    <category term="windows-11"/>
-    <summary>Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:iso.404x.io,2026:windows-11@25H2</id>
-    <title>Windows 11 25H2 is available</title>
-    <link href="https://iso.404x.io/windows.html?family=windows-11"/>
-    <updated>2026-11-29T11:22:35.151Z</updated>
-    <category term="windows-11"/>
-    <summary>Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:iso.404x.io,2026:windows-11@26H2</id>
-    <title>Windows 11 26H2 is available</title>
-    <link href="https://iso.404x.io/windows.html?family=windows-11"/>
-    <updated>2026-11-29T11:22:35.151Z</updated>
-    <category term="windows-11"/>
-    <summary>Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:iso.404x.io,2026:windows-server@2019</id>
-    <title>Windows Server 2019 is available</title>
-    <link href="https://iso.404x.io/windows.html?family=windows-server"/>
-    <updated>2026-11-29T11:22:35.151Z</updated>
-    <category term="windows-server"/>
-    <summary>Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:iso.404x.io,2026:windows-server@2022</id>
-    <title>Windows Server 2022 is available</title>
-    <link href="https://iso.404x.io/windows.html?family=windows-server"/>
-    <updated>2026-11-29T11:22:35.151Z</updated>
-    <category term="windows-server"/>
-    <summary>Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:iso.404x.io,2026:windows-server@2025</id>
-    <title>Windows Server 2025 is available</title>
-    <link href="https://iso.404x.io/windows.html?family=windows-server"/>
-    <updated>2026-11-29T11:22:35.151Z</updated>
-    <category term="windows-server"/>
-    <summary>Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:iso.404x.io,2026:workstation@17.5</id>
-    <title>VMware Workstation Pro 17.5 is available</title>
-    <link href="https://iso.404x.io/iso.html?id=workstation&amp;v=17.5"/>
-    <updated>2026-11-29T11:22:35.151Z</updated>
-    <category term="workstation"/>
-    <summary>Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:iso.404x.io,2026:workstation@17.6</id>
-    <title>VMware Workstation Pro 17.6 is available</title>
-    <link href="https://iso.404x.io/iso.html?id=workstation&amp;v=17.6"/>
-    <updated>2026-11-29T11:22:35.151Z</updated>
-    <category term="workstation"/>
-    <summary>Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:iso.404x.io,2026:workstation@25h2</id>
-    <title>VMware Workstation Pro 25H2 is available</title>
-    <link href="https://iso.404x.io/iso.html?id=workstation&amp;v=25h2"/>
-    <updated>2026-11-29T11:22:35.151Z</updated>
-    <category term="workstation"/>
-    <summary>Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:iso.404x.io,2026:ubuntu@26.10</id>
-    <title>Ubuntu 26.10 is available</title>
-    <link href="https://iso.404x.io/iso.html?id=ubuntu&amp;v=26.10"/>
-    <updated>2026-10-15T00:00:00.000Z</updated>
-    <category term="ubuntu"/>
-    <summary>Released 2026-10-15. Supported until 2027-07-15. Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:iso.404x.io,2026:esxi@9.1</id>
-    <title>VMware ESXi 9.1 is available</title>
-    <link href="https://iso.404x.io/iso.html?id=esxi&amp;v=9.1"/>
-    <updated>2026-05-12T00:00:00.000Z</updated>
-    <category term="esxi"/>
-    <summary>Released 2026-05-12. Supported until 2028-08-12. Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:iso.404x.io,2026:vcenter@9.1</id>
-    <title>VMware vCenter Server 9.1 is available</title>
-    <link href="https://iso.404x.io/iso.html?id=vcenter&amp;v=9.1"/>
-    <updated>2026-05-12T00:00:00.000Z</updated>
-    <category term="vcenter"/>
-    <summary>Released 2026-05-12. Supported until 2028-08-12. Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:iso.404x.io,2026:ubuntu@26.04</id>
-    <title>Ubuntu 26.04.1 LTS is available</title>
-    <link href="https://iso.404x.io/iso.html?id=ubuntu&amp;v=26.04"/>
-    <updated>2026-04-23T00:00:00.000Z</updated>
-    <category term="ubuntu"/>
-    <summary>Released 2026-04-23. Supported until 2031-05-29. Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:iso.404x.io,2026:sql-server@2025</id>
-    <title>SQL Server 2025 is available</title>
-    <link href="https://iso.404x.io/iso.html?id=sql-server&amp;v=2025"/>
-    <updated>2025-11-18T00:00:00.000Z</updated>
-    <category term="sql-server"/>
-    <summary>Released 2025-11-18. Supported until 2036-01-06. Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:iso.404x.io,2026:ubuntu@25.10</id>
-    <title>Ubuntu 25.10 is available</title>
-    <link href="https://iso.404x.io/iso.html?id=ubuntu&amp;v=25.10"/>
-    <updated>2025-10-09T00:00:00.000Z</updated>
-    <category term="ubuntu"/>
-    <summary>Released 2025-10-09. Supported until 2026-07-01. Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:iso.404x.io,2026:esxi@9.0</id>
-    <title>VMware ESXi 9.0 is available</title>
-    <link href="https://iso.404x.io/iso.html?id=esxi&amp;v=9.0"/>
-    <updated>2025-06-17T00:00:00.000Z</updated>
-    <category term="esxi"/>
-    <summary>Released 2025-06-17. Supported until 2027-09-17. Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:iso.404x.io,2026:vcenter@9.0</id>
-    <title>VMware vCenter Server 9.0 is available</title>
-    <link href="https://iso.404x.io/iso.html?id=vcenter&amp;v=9.0"/>
-    <updated>2025-06-17T00:00:00.000Z</updated>
-    <category term="vcenter"/>
-    <summary>Released 2025-06-17. Supported until 2027-09-17. Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:iso.404x.io,2026:rocky@10</id>
-    <title>Rocky Linux 10.3 is available</title>
-    <link href="https://iso.404x.io/iso.html?id=rocky&amp;v=10"/>
-    <updated>2025-06-11T00:00:00.000Z</updated>
-    <category term="rocky"/>
-    <summary>Released 2025-06-11. Supported until 2035-05-31. Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:iso.404x.io,2026:rhel@10</id>
-    <title>Red Hat Enterprise Linux 10 is available</title>
-    <link href="https://iso.404x.io/iso.html?id=rhel&amp;v=10"/>
-    <updated>2025-05-20T00:00:00.000Z</updated>
-    <category term="rhel"/>
-    <summary>Released 2025-05-20. Supported until 2035-05-31. Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:iso.404x.io,2026:centos-stream@10</id>
-    <title>CentOS Stream 10 is available</title>
-    <link href="https://iso.404x.io/iso.html?id=centos-stream&amp;v=10"/>
-    <updated>2024-12-12T00:00:00.000Z</updated>
-    <category term="centos-stream"/>
-    <summary>Released 2024-12-12. Supported until 2030-05-31. Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:iso.404x.io,2026:sql-server@2022</id>
-    <title>SQL Server 2022 is available</title>
-    <link href="https://iso.404x.io/iso.html?id=sql-server&amp;v=2022"/>
-    <updated>2022-11-16T00:00:00.000Z</updated>
-    <category term="sql-server"/>
-    <summary>Released 2022-11-16. Supported until 2033-01-11. Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:iso.404x.io,2026:esxi@8.0</id>
-    <title>VMware ESXi 8.0 is available</title>
-    <link href="https://iso.404x.io/iso.html?id=esxi&amp;v=8.0"/>
-    <updated>2022-10-11T00:00:00.000Z</updated>
-    <category term="esxi"/>
-    <summary>Released 2022-10-11. Supported until 2027-10-11. Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:iso.404x.io,2026:vcenter@8.0</id>
-    <title>VMware vCenter Server 8.0 is available</title>
-    <link href="https://iso.404x.io/iso.html?id=vcenter&amp;v=8.0"/>
-    <updated>2022-10-11T00:00:00.000Z</updated>
-    <category term="vcenter"/>
-    <summary>Released 2022-10-11. Supported until 2027-10-11. Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:iso.404x.io,2026:rocky@9</id>
-    <title>Rocky Linux 9.9 is available</title>
-    <link href="https://iso.404x.io/iso.html?id=rocky&amp;v=9"/>
-    <updated>2022-07-14T00:00:00.000Z</updated>
-    <category term="rocky"/>
-    <summary>Released 2022-07-14. Supported until 2032-05-31. Checksums and the nearest download mirror are on the product page.</summary>
+    <id>tag:os.404x.io,2026:atlas@0.6.1</id>
+    <title>Atlas OS 0.6.1 is available</title>
+    <link href="https://iso.404x.io/iso.html?id=atlas&amp;v=0.6.1"/>
+    <updated>2026-11-29T13:44:55.312Z</updated>
+    <category term="atlas"/>
+    <summary>Released 2026-11-22. Checksums and the nearest download mirror are on the product page.</summary>
   </entry>
 </feed>

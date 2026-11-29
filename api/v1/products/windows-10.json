@@ -1,0 +1,26 @@
+{
+  "generated": "2026-11-29T15:29:19.787Z",
+  "updated": "2026-11-11T05:58:38.505Z",
+  "id": "windows-10",
+  "name": "Windows 10",
+  "platform": "windows",
+  "note": "Microsoft generates download links per request; open the page to get one.",
+  "releases": [
+    {
+      "id": "2618",
+      "name": "Windows 10 22H2 v1 (19045.2965)",
+      "version": "22H2",
+      "build": "19045.2965",
+      "arch": "x64",
+      "page": "https://os.404x.io/windows.html#2618"
+    },
+    {
+      "id": "2378",
+      "name": "Windows 10 22H2 Home China (19045.2006)",
+      "version": "22H2",
+      "build": "19045.2006",
+      "arch": "x64",
+      "page": "https://os.404x.io/windows.html#2378"
+    }
+  ]
+}

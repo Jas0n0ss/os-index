@@ -7,13 +7,13 @@
  * in ?id=, using data/iso.json from the same deployment. Everything else is
  * served exactly as the static file.
  */
-const SITE = 'https://iso.404x.io';
 
 const escapeAttr = (value) => String(value).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
 
 export async function onRequestGet(context) {
     const response = await context.next();
     const url = new URL(context.request.url);
+    const SITE = url.origin; // whatever domain this deployment is served on
     const id = url.searchParams.get('id');
     if (!id || !(response.headers.get('content-type') ?? '').includes('text/html')) return response;
 
@@ -27,7 +27,9 @@ export async function onRequestGet(context) {
     if (!product) return response;
 
     const latest = product.versions?.[0];
-    const title = `${product.name} ISO download — iso.404x.io`;
+    const html = await response.clone().text();
+    const siteName = html.match(/<meta name="site-name" content="([^"]+)"/)?.[1] ?? url.host;
+    const title = `${product.name} ${(['playbook', 'tool'].includes(product.kind)) ? 'download' : 'ISO download'} — ${siteName}`;
     const description = `${product.name}${latest ? ` ${latest.label}` : ''} and the two releases before it: ${product.summary}`;
     const image = `${SITE}/img/og/${encodeURIComponent(product.id)}.png`;
     const canonical = `${SITE}/iso?id=${encodeURIComponent(product.id)}`;

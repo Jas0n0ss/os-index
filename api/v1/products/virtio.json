@@ -1,0 +1,77 @@
+{
+  "generated": "2026-11-29T15:29:19.787Z",
+  "updated": "2026-11-29T15:22:52.649Z",
+  "id": "virtio",
+  "name": "VirtIO drivers for Windows",
+  "platform": "virt",
+  "vendor": "Fedora / Red Hat",
+  "signIn": null,
+  "homepage": "https://github.com/virtio-win/virtio-win-pkg-scripts",
+  "page": "https://os.404x.io/iso.html?id=virtio",
+  "summary": "Storage, network and display drivers for Windows guests on KVM, QEMU and Proxmox. Mount the ISO during Windows setup to see the virtual disk.",
+  "releases": [
+    {
+      "id": "0.1.302",
+      "label": "0.1.302",
+      "lts": false,
+      "released": null,
+      "eol": null,
+      "supported": null,
+      "files": [],
+      "links": [
+        {
+          "label": "virtio-win ISO",
+          "url": "https://fedorapeople.org/groups/virt/virtio-win/direct-downloads/archive-virtio/virtio-win-0.1.302-1/virtio-win-0.1.302.iso",
+          "direct": true
+        },
+        {
+          "label": "Guest tools installer",
+          "url": "https://fedorapeople.org/groups/virt/virtio-win/direct-downloads/archive-virtio/virtio-win-0.1.302-1/virtio-win-guest-tools.exe",
+          "direct": true
+        }
+      ]
+    },
+    {
+      "id": "0.1.285",
+      "label": "0.1.285",
+      "lts": false,
+      "released": null,
+      "eol": null,
+      "supported": null,
+      "files": [],
+      "links": [
+        {
+          "label": "virtio-win ISO",
+          "url": "https://fedorapeople.org/groups/virt/virtio-win/direct-downloads/archive-virtio/virtio-win-0.1.285-1/virtio-win-0.1.285.iso",
+          "direct": true
+        },
+        {
+          "label": "Guest tools installer",
+          "url": "https://fedorapeople.org/groups/virt/virtio-win/direct-downloads/archive-virtio/virtio-win-0.1.285-1/virtio-win-guest-tools.exe",
+          "direct": true
+        }
+      ]
+    },
+    {
+      "id": "0.1.271",
+      "label": "0.1.271",
+      "lts": false,
+      "released": null,
+      "eol": null,
+      "supported": null,
+      "files": [],
+      "links": [
+        {
+          "label": "virtio-win ISO",
+          "url": "https://fedorapeople.org/groups/virt/virtio-win/direct-downloads/archive-virtio/virtio-win-0.1.271-1/virtio-win-0.1.271.iso",
+          "direct": true
+        },
+        {
+          "label": "Guest tools installer",
+          "url": "https://fedorapeople.org/groups/virt/virtio-win/direct-downloads/archive-virtio/virtio-win-0.1.271-1/virtio-win-guest-tools.exe",
+          "direct": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 /* ==========================================================================
-   iso.404x.io — Windows catalogue and download flow
+   Windows catalogue and download flow
    Vanilla ES2020, no build step. Data comes from data/products.json, which is
    regenerated nightly by tools/update-products.mjs (see .github/workflows).
    ========================================================================== */
@@ -408,7 +408,7 @@
         state.error = null;
         state.loading = product.source === 'connector';
 
-        document.title = `${splitName(product.name).title} — iso.404x.io`;
+        document.title = `${splitName(product.name).title} — ${window.isoSite?.name ?? location.host}`;
         el.hero.hidden = true;
         el.catalog.hidden = true;
         el.detail.hidden = false;
@@ -444,7 +444,7 @@
         el.hero.hidden = false;
         const select = document.getElementById('product-select');
         if (select) select.value = '';
-        document.title = 'Windows ISO downloads — iso.404x.io';
+        document.title = `Windows ISO downloads — ${window.isoSite?.name ?? location.host}`;
 
         if (focus) {
             window.scrollTo({ top: 0, behavior: 'smooth' });

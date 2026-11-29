@@ -1,0 +1,77 @@
+{
+  "generated": "2026-11-29T15:29:19.787Z",
+  "updated": "2026-11-29T15:22:52.649Z",
+  "id": "truenas",
+  "name": "TrueNAS Community Edition",
+  "platform": "linux",
+  "vendor": "iXsystems",
+  "signIn": null,
+  "homepage": "https://www.truenas.com/download/",
+  "page": "https://os.404x.io/iso.html?id=truenas",
+  "summary": "ZFS storage operating system for NAS builds, with apps and virtual machines.",
+  "releases": [
+    {
+      "id": "25.10.8",
+      "label": "25.10.8 (Goldeye)",
+      "lts": false,
+      "released": null,
+      "eol": null,
+      "supported": null,
+      "files": [
+        {
+          "name": "TrueNAS-SCALE-25.10.8.iso",
+          "edition": "Installer",
+          "arch": "amd64",
+          "size": 2340974592,
+          "sha256": "af5c8cea73d6258429aa0cad4b1a30732bd85db36b1ce9ce14a55be8f419d7bc",
+          "sha512": null,
+          "url": "https://download.truenas.com/TrueNAS-SCALE-Goldeye/25.10.8/TrueNAS-SCALE-25.10.8.iso",
+          "mirrors": []
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "25.04.2.6",
+      "label": "25.04.2.6 (Fangtooth)",
+      "lts": false,
+      "released": null,
+      "eol": null,
+      "supported": null,
+      "files": [
+        {
+          "name": "TrueNAS-SCALE-25.04.2.6.iso",
+          "edition": "Installer",
+          "arch": "amd64",
+          "size": 1989947392,
+          "sha256": "c766aed47ec6cd872a7c9159929280245c4f5a26a0358f5522e3245f04be54cc",
+          "sha512": null,
+          "url": "https://download.truenas.com/TrueNAS-SCALE-Fangtooth/25.04.2.6/TrueNAS-SCALE-25.04.2.6.iso",
+          "mirrors": []
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "24.10.2.4",
+      "label": "24.10.2.4 (ElectricEel)",
+      "lts": false,
+      "released": null,
+      "eol": null,
+      "supported": null,
+      "files": [
+        {
+          "name": "TrueNAS-SCALE-24.10.2.4.iso",
+          "edition": "Installer",
+          "arch": "amd64",
+          "size": 1874327552,
+          "sha256": "9aa926f3fe72e012bd01d6870e9c2e4475a43be0d38ad61b31a607ce29c38a31",
+          "sha512": null,
+          "url": "https://download.truenas.com/TrueNAS-SCALE-ElectricEel/24.10.2.4/TrueNAS-SCALE-24.10.2.4.iso",
+          "mirrors": []
+        }
+      ],
+      "links": []
+    }
+  ]
+}

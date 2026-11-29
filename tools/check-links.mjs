@@ -17,9 +17,10 @@
 import { readFile, writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
+import { site } from './site.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const USER_AGENT = 'iso.404x.io-link-checker (+https://github.com/Jas0n0ss/msdl)';
+const USER_AGENT = site.userAgent('link-checker');
 const reportIndex = process.argv.indexOf('--report');
 const REPORT = reportIndex > -1 ? process.argv[reportIndex + 1] : null;
 

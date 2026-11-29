@@ -1,5 +1,5 @@
 /* ==========================================================================
-   iso.404x.io — home hub: hero instrument, catalogue bento, web terminal.
+   os.404x.io — home hub: hero instrument, catalogue bento, web terminal.
    Tokens and shared chrome come from style.css.
    ========================================================================== */
 
@@ -274,7 +274,7 @@
     padding: 10px 12px;
     overflow-x: auto;
     border: 1px solid var(--hairline);
-    background: rgba(9, 9, 11, 0.7);
+    background: var(--surface-deep);
     color: var(--text-2);
     font: 12px / 1.5 var(--font-mono);
 }
@@ -337,7 +337,7 @@
 /* -------------------------------------------------------------- terminal */
 .term {
     border: 1px solid var(--hairline);
-    background: rgba(9, 9, 11, 0.88);
+    background: var(--surface-deep);
     box-shadow: 0 0 0 1px rgba(var(--accent-rgb), 0.04), 0 30px 80px -40px rgba(var(--accent-rgb), 0.35);
 }
 

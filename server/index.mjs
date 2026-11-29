@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * iso.404x.io download proxy (formerly MSDL).
+ * os.404x.io download proxy (formerly MSDL).
  *
  * Microsoft's download connector is protected by Sentinel: a session has to be
  * "warmed" by a real browser once, after which plain HTTP calls with that

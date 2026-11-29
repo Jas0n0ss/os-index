@@ -1,0 +1,333 @@
+{
+  "generated": "2026-11-29T15:29:19.787Z",
+  "site": "https://os.404x.io",
+  "products": [
+    {
+      "id": "ubuntu",
+      "name": "Ubuntu",
+      "platform": "linux",
+      "vendor": "Canonical",
+      "signIn": null,
+      "homepage": "https://ubuntu.com/download",
+      "page": "https://os.404x.io/iso.html?id=ubuntu",
+      "latest": "26.10",
+      "api": "https://os.404x.io/api/v1/products/ubuntu.json"
+    },
+    {
+      "id": "debian",
+      "name": "Debian",
+      "platform": "linux",
+      "vendor": "Debian Project",
+      "signIn": null,
+      "homepage": "https://www.debian.org/distrib/",
+      "page": "https://os.404x.io/iso.html?id=debian",
+      "latest": "13.8.0",
+      "api": "https://os.404x.io/api/v1/products/debian.json"
+    },
+    {
+      "id": "fedora",
+      "name": "Fedora",
+      "platform": "linux",
+      "vendor": "Fedora Project",
+      "signIn": null,
+      "homepage": "https://fedoraproject.org/",
+      "page": "https://os.404x.io/iso.html?id=fedora",
+      "latest": "45",
+      "api": "https://os.404x.io/api/v1/products/fedora.json"
+    },
+    {
+      "id": "opensuse",
+      "name": "openSUSE Leap",
+      "platform": "linux",
+      "vendor": "openSUSE Project",
+      "signIn": null,
+      "homepage": "https://get.opensuse.org/leap/",
+      "page": "https://os.404x.io/iso.html?id=opensuse",
+      "latest": "Leap 16.1",
+      "api": "https://os.404x.io/api/v1/products/opensuse.json"
+    },
+    {
+      "id": "arch",
+      "name": "Arch Linux",
+      "platform": "linux",
+      "vendor": "Arch Linux",
+      "signIn": null,
+      "homepage": "https://archlinux.org/download/",
+      "page": "https://os.404x.io/iso.html?id=arch",
+      "latest": "2026.11.01",
+      "api": "https://os.404x.io/api/v1/products/arch.json"
+    },
+    {
+      "id": "alpine",
+      "name": "Alpine Linux",
+      "platform": "linux",
+      "vendor": "Alpine Linux",
+      "signIn": null,
+      "homepage": "https://alpinelinux.org/downloads/",
+      "page": "https://os.404x.io/iso.html?id=alpine",
+      "latest": "3.24.4",
+      "api": "https://os.404x.io/api/v1/products/alpine.json"
+    },
+    {
+      "id": "rhel",
+      "name": "Red Hat Enterprise Linux",
+      "platform": "linux",
+      "vendor": "Red Hat",
+      "signIn": "Red Hat account",
+      "homepage": "https://developers.redhat.com/products/rhel/download",
+      "page": "https://os.404x.io/iso.html?id=rhel",
+      "latest": "10",
+      "api": "https://os.404x.io/api/v1/products/rhel.json"
+    },
+    {
+      "id": "centos-stream",
+      "name": "CentOS Stream",
+      "platform": "linux",
+      "vendor": "CentOS Project",
+      "signIn": null,
+      "homepage": "https://www.centos.org/centos-stream/",
+      "page": "https://os.404x.io/iso.html?id=centos-stream",
+      "latest": "10",
+      "api": "https://os.404x.io/api/v1/products/centos-stream.json"
+    },
+    {
+      "id": "rocky",
+      "name": "Rocky Linux",
+      "platform": "linux",
+      "vendor": "Rocky Enterprise Software Foundation",
+      "signIn": null,
+      "homepage": "https://rockylinux.org/download",
+      "page": "https://os.404x.io/iso.html?id=rocky",
+      "latest": "10.3",
+      "api": "https://os.404x.io/api/v1/products/rocky.json"
+    },
+    {
+      "id": "almalinux",
+      "name": "AlmaLinux",
+      "platform": "linux",
+      "vendor": "AlmaLinux OS Foundation",
+      "signIn": null,
+      "homepage": "https://almalinux.org/get-almalinux/",
+      "page": "https://os.404x.io/iso.html?id=almalinux",
+      "latest": "10.3",
+      "api": "https://os.404x.io/api/v1/products/almalinux.json"
+    },
+    {
+      "id": "linuxmint",
+      "name": "Linux Mint",
+      "platform": "linux",
+      "vendor": "Linux Mint",
+      "signIn": null,
+      "homepage": "https://linuxmint.com/download.php",
+      "page": "https://os.404x.io/iso.html?id=linuxmint",
+      "latest": "22.3",
+      "api": "https://os.404x.io/api/v1/products/linuxmint.json"
+    },
+    {
+      "id": "manjaro",
+      "name": "Manjaro",
+      "platform": "linux",
+      "vendor": "Manjaro",
+      "signIn": null,
+      "homepage": "https://manjaro.org/products/download/x86",
+      "page": "https://os.404x.io/iso.html?id=manjaro",
+      "latest": "26.1.0",
+      "api": "https://os.404x.io/api/v1/products/manjaro.json"
+    },
+    {
+      "id": "kali",
+      "name": "Kali Linux",
+      "platform": "linux",
+      "vendor": "OffSec",
+      "signIn": null,
+      "homepage": "https://www.kali.org/get-kali/",
+      "page": "https://os.404x.io/iso.html?id=kali",
+      "latest": "2026.3",
+      "api": "https://os.404x.io/api/v1/products/kali.json"
+    },
+    {
+      "id": "deepin",
+      "name": "Deepin",
+      "platform": "linux",
+      "vendor": "Deepin Technology",
+      "signIn": null,
+      "homepage": "https://www.deepin.org/download/",
+      "page": "https://os.404x.io/iso.html?id=deepin",
+      "latest": "25.3.0",
+      "api": "https://os.404x.io/api/v1/products/deepin.json"
+    },
+    {
+      "id": "uos",
+      "name": "UOS",
+      "platform": "linux",
+      "vendor": "UnionTech",
+      "signIn": "UOS account",
+      "homepage": "https://www.chinauos.com/",
+      "page": "https://os.404x.io/iso.html?id=uos",
+      "latest": "Desktop Professional",
+      "api": "https://os.404x.io/api/v1/products/uos.json"
+    },
+    {
+      "id": "openeuler",
+      "name": "openEuler",
+      "platform": "linux",
+      "vendor": "OpenAtom Foundation",
+      "signIn": null,
+      "homepage": "https://www.openeuler.org/en/download/",
+      "page": "https://os.404x.io/iso.html?id=openeuler",
+      "latest": "26.09",
+      "api": "https://os.404x.io/api/v1/products/openeuler.json"
+    },
+    {
+      "id": "truenas",
+      "name": "TrueNAS Community Edition",
+      "platform": "linux",
+      "vendor": "iXsystems",
+      "signIn": null,
+      "homepage": "https://www.truenas.com/download/",
+      "page": "https://os.404x.io/iso.html?id=truenas",
+      "latest": "25.10.8 (Goldeye)",
+      "api": "https://os.404x.io/api/v1/products/truenas.json"
+    },
+    {
+      "id": "fnos",
+      "name": "fnOS (飞牛 NAS)",
+      "platform": "linux",
+      "vendor": "fnnas.com",
+      "signIn": null,
+      "homepage": "https://www.fnnas.com/download",
+      "page": "https://os.404x.io/iso.html?id=fnos",
+      "latest": "1.2.1011",
+      "api": "https://os.404x.io/api/v1/products/fnos.json"
+    },
+    {
+      "id": "atlas",
+      "name": "Atlas OS",
+      "platform": "windows",
+      "vendor": "Atlas OS project",
+      "signIn": null,
+      "homepage": "https://atlasos.net/",
+      "page": "https://os.404x.io/iso.html?id=atlas",
+      "latest": "0.6.2",
+      "api": "https://os.404x.io/api/v1/products/atlas.json"
+    },
+    {
+      "id": "sql-server",
+      "name": "SQL Server",
+      "platform": "windows",
+      "vendor": "Microsoft",
+      "signIn": null,
+      "homepage": "https://www.microsoft.com/sql-server/sql-server-downloads",
+      "page": "https://os.404x.io/iso.html?id=sql-server",
+      "latest": "2025",
+      "api": "https://os.404x.io/api/v1/products/sql-server.json"
+    },
+    {
+      "id": "ventoy",
+      "name": "Ventoy",
+      "platform": "windows",
+      "vendor": "Ventoy project",
+      "signIn": null,
+      "homepage": "https://www.ventoy.net/",
+      "page": "https://os.404x.io/iso.html?id=ventoy",
+      "latest": "1.1.18",
+      "api": "https://os.404x.io/api/v1/products/ventoy.json"
+    },
+    {
+      "id": "esxi",
+      "name": "VMware ESXi",
+      "platform": "virt",
+      "vendor": "Broadcom",
+      "signIn": "Broadcom account",
+      "homepage": "https://www.vmware.com/products/cloud-infrastructure/vsphere",
+      "page": "https://os.404x.io/iso.html?id=esxi",
+      "latest": "9.1",
+      "api": "https://os.404x.io/api/v1/products/esxi.json"
+    },
+    {
+      "id": "proxmox",
+      "name": "Proxmox VE",
+      "platform": "virt",
+      "vendor": "Proxmox Server Solutions",
+      "signIn": null,
+      "homepage": "https://www.proxmox.com/en/downloads",
+      "page": "https://os.404x.io/iso.html?id=proxmox",
+      "latest": "9.3",
+      "api": "https://os.404x.io/api/v1/products/proxmox.json"
+    },
+    {
+      "id": "workstation",
+      "name": "VMware Workstation Pro",
+      "platform": "virt",
+      "vendor": "Broadcom",
+      "signIn": "Broadcom account",
+      "homepage": "https://www.vmware.com/products/desktop-hypervisor/workstation-and-fusion",
+      "page": "https://os.404x.io/iso.html?id=workstation",
+      "latest": "25H2",
+      "api": "https://os.404x.io/api/v1/products/workstation.json"
+    },
+    {
+      "id": "fusion",
+      "name": "VMware Fusion Pro",
+      "platform": "virt",
+      "vendor": "Broadcom",
+      "signIn": "Broadcom account",
+      "homepage": "https://www.vmware.com/products/desktop-hypervisor/workstation-and-fusion",
+      "page": "https://os.404x.io/iso.html?id=fusion",
+      "latest": "25H2",
+      "api": "https://os.404x.io/api/v1/products/fusion.json"
+    },
+    {
+      "id": "vcenter",
+      "name": "VMware vCenter Server",
+      "platform": "virt",
+      "vendor": "Broadcom",
+      "signIn": "Broadcom account",
+      "homepage": "https://www.vmware.com/products/cloud-infrastructure/vsphere",
+      "page": "https://os.404x.io/iso.html?id=vcenter",
+      "latest": "9.1",
+      "api": "https://os.404x.io/api/v1/products/vcenter.json"
+    },
+    {
+      "id": "virtio",
+      "name": "VirtIO drivers for Windows",
+      "platform": "virt",
+      "vendor": "Fedora / Red Hat",
+      "signIn": null,
+      "homepage": "https://github.com/virtio-win/virtio-win-pkg-scripts",
+      "page": "https://os.404x.io/iso.html?id=virtio",
+      "latest": "0.1.302",
+      "api": "https://os.404x.io/api/v1/products/virtio.json"
+    },
+    {
+      "id": "windows-11",
+      "name": "Windows 11",
+      "platform": "windows",
+      "vendor": "Microsoft",
+      "signIn": null,
+      "latest": "26H2",
+      "page": "https://os.404x.io/windows.html#3813",
+      "api": "https://os.404x.io/api/v1/products/windows-11.json"
+    },
+    {
+      "id": "windows-10",
+      "name": "Windows 10",
+      "platform": "windows",
+      "vendor": "Microsoft",
+      "signIn": null,
+      "latest": "22H2",
+      "page": "https://os.404x.io/windows.html#2618",
+      "api": "https://os.404x.io/api/v1/products/windows-10.json"
+    },
+    {
+      "id": "windows-server",
+      "name": "Windows Server",
+      "platform": "windows",
+      "vendor": "Microsoft",
+      "signIn": null,
+      "latest": "2025",
+      "page": "https://os.404x.io/windows.html#windows-server-2025",
+      "api": "https://os.404x.io/api/v1/products/windows-server.json"
+    }
+  ]
+}

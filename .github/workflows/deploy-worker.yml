@@ -6,6 +6,7 @@ on:
     paths:
       - 'worker/**'
       - '.github/workflows/deploy-worker.yml'
+      - 'site.config.json'
   workflow_dispatch:
 
 permissions:
@@ -18,7 +19,7 @@ concurrency:
 
 jobs:
   deploy:
-    name: Deploy the download API (api.iso.404x.io)
+    name: Deploy the download API (name and domain from site.config.json)
     runs-on: ubuntu-latest
     timeout-minutes: 15
     env:
@@ -51,7 +52,7 @@ jobs:
         run: |
           code=$(curl -s -o /dev/null -w '%{http_code}' \
             -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" \
-            "https://api.cloudflare.com/client/v4/accounts/${{ secrets.CLOUDFLARE_ACCOUNT_ID }}/workers/services/msdl-api")
+            "https://api.cloudflare.com/client/v4/accounts/${{ secrets.CLOUDFLARE_ACCOUNT_ID }}/workers/services/$(jq -r '.cloudflare.workerName' site.config.json)")
           echo "workers API: HTTP $code"
           if [ "$code" = "403" ] || [ "$code" = "401" ]; then
             echo "::error::The CLOUDFLARE_API_TOKEN has no Workers access. Add Account → Workers Scripts → Edit to the token."

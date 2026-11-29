@@ -1,0 +1,13 @@
+{
+  "$comment": "Everything that ties this project to one deployment. To move the site, edit this file and run `node tools/sync-header.mjs`; CI reads it too. See readme.md → Moving to another domain.",
+  "name": "os.404x.io",
+  "origin": "https://os.404x.io",
+  "api": "https://api.os.404x.io",
+  "repo": "https://github.com/Jas0n0ss/msdl",
+  "cloudflare": {
+    "zone": "404x.io",
+    "pagesProject": "msdl",
+    "workerName": "msdl-api"
+  },
+  "redirectFrom": ["msdl.404x.io", "iso.404x.io"]
+}

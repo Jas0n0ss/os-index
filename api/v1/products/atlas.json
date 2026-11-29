@@ -1,0 +1,107 @@
+{
+  "generated": "2026-11-29T15:29:19.787Z",
+  "updated": "2026-11-29T15:22:52.649Z",
+  "id": "atlas",
+  "name": "Atlas OS",
+  "platform": "windows",
+  "vendor": "Atlas OS project",
+  "signIn": null,
+  "homepage": "https://atlasos.net/",
+  "page": "https://os.404x.io/iso.html?id=atlas",
+  "summary": "An open-source Windows modification that strips telemetry and bloat for performance and privacy. Install Windows first, then apply the Atlas package with Atlas Manager.",
+  "releases": [
+    {
+      "id": "0.6.2",
+      "label": "0.6.2",
+      "lts": false,
+      "released": "2026-11-27",
+      "eol": null,
+      "supported": null,
+      "files": [
+        {
+          "name": "Atlas-v0.6.2.atlaspkg",
+          "edition": "Atlas package",
+          "arch": "x64",
+          "size": 44418357,
+          "sha256": "a843b01b5900652d85884edd04bf2b951a179d2c3b173bfeee4673580c3ad3c8",
+          "sha512": null,
+          "url": "https://github.com/Atlas-OS/Atlas/releases/download/0.6.2/Atlas-v0.6.2.atlaspkg",
+          "mirrors": []
+        },
+        {
+          "name": "AtlasManager.exe",
+          "edition": "Atlas Manager",
+          "arch": "x64",
+          "size": 28520448,
+          "sha256": "26c1152dafaa5e500fbfc27f0e4305c4ad94c46ab0d847dfb6cb72b9fef35d81",
+          "sha512": null,
+          "url": "https://github.com/Atlas-OS/Atlas/releases/download/0.6.2/AtlasManager.exe",
+          "mirrors": []
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "0.6.1",
+      "label": "0.6.1",
+      "lts": false,
+      "released": "2026-11-22",
+      "eol": null,
+      "supported": null,
+      "files": [
+        {
+          "name": "Atlas-v0.6.1.atlaspkg",
+          "edition": "Atlas package",
+          "arch": "x64",
+          "size": 44348410,
+          "sha256": "22a86abcc69eeec49576da2dfbd8752abb56d6a358b8c24024cbed05cacbc764",
+          "sha512": null,
+          "url": "https://github.com/Atlas-OS/Atlas/releases/download/0.6.1/Atlas-v0.6.1.atlaspkg",
+          "mirrors": []
+        },
+        {
+          "name": "AtlasManager.exe",
+          "edition": "Atlas Manager",
+          "arch": "x64",
+          "size": 24067584,
+          "sha256": "578ce1628fe311b4d953f10837586c7f98d7046a75b19d30959a0692af1cf94f",
+          "sha512": null,
+          "url": "https://github.com/Atlas-OS/Atlas/releases/download/0.6.1/AtlasManager.exe",
+          "mirrors": []
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "0.6.0",
+      "label": "0.6.0",
+      "lts": false,
+      "released": "2026-11-22",
+      "eol": null,
+      "supported": null,
+      "files": [
+        {
+          "name": "Atlas-v0.6.0.atlaspkg",
+          "edition": "Atlas package",
+          "arch": "x64",
+          "size": 44346621,
+          "sha256": "9beed1d76560d0aaea9ebfb1750212204f7d3f2dd6b4687125dcf43a9a1d137d",
+          "sha512": null,
+          "url": "https://github.com/Atlas-OS/Atlas/releases/download/0.6.0/Atlas-v0.6.0.atlaspkg",
+          "mirrors": []
+        },
+        {
+          "name": "AtlasManager.exe",
+          "edition": "Atlas Manager",
+          "arch": "x64",
+          "size": 24059904,
+          "sha256": "c3f5512c299940fa2f8c6a7f48ab95c9f374389613a70de6af8deadc37bb14bc",
+          "sha512": null,
+          "url": "https://github.com/Atlas-OS/Atlas/releases/download/0.6.0/AtlasManager.exe",
+          "mirrors": []
+        }
+      ],
+      "links": []
+    }
+  ]
+}

@@ -1,0 +1,641 @@
+{
+  "generated": "2026-11-29T15:29:19.787Z",
+  "updated": "2026-11-29T15:22:52.649Z",
+  "id": "ubuntu",
+  "name": "Ubuntu",
+  "platform": "linux",
+  "vendor": "Canonical",
+  "signIn": null,
+  "homepage": "https://ubuntu.com/download",
+  "page": "https://os.404x.io/iso.html?id=ubuntu",
+  "summary": "Desktop and server distribution from Canonical. LTS releases get five years of standard support.",
+  "releases": [
+    {
+      "id": "26.10",
+      "label": "26.10",
+      "lts": false,
+      "released": "2026-10-15",
+      "eol": "2027-07-15",
+      "supported": true,
+      "files": [
+        {
+          "name": "ubuntu-26.10-desktop-amd64.iso",
+          "edition": "Desktop",
+          "arch": "amd64",
+          "size": 6615449600,
+          "sha256": "19efc38dde60055b192526bfbba075ac1da23992f1b006ddd41cbd30db0d9b0c",
+          "sha512": null,
+          "url": "https://releases.ubuntu.com/26.10/ubuntu-26.10-desktop-amd64.iso",
+          "mirrors": [
+            {
+              "id": "tuna",
+              "label": "Tsinghua University TUNA",
+              "region": "cn",
+              "url": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu-releases/26.10/ubuntu-26.10-desktop-amd64.iso"
+            },
+            {
+              "id": "ustc",
+              "label": "USTC",
+              "region": "cn",
+              "url": "https://mirrors.ustc.edu.cn/ubuntu-releases/26.10/ubuntu-26.10-desktop-amd64.iso"
+            },
+            {
+              "id": "aliyun",
+              "label": "Alibaba Cloud",
+              "region": "cn",
+              "url": "https://mirrors.aliyun.com/ubuntu-releases/26.10/ubuntu-26.10-desktop-amd64.iso"
+            },
+            {
+              "id": "xtom-hk",
+              "label": "xTom Hong Kong",
+              "region": "asia",
+              "url": "https://mirror.xtom.com.hk/ubuntu-releases/26.10/ubuntu-26.10-desktop-amd64.iso"
+            },
+            {
+              "id": "xtom-jp",
+              "label": "xTom Japan",
+              "region": "asia",
+              "url": "https://mirrors.xtom.jp/ubuntu-releases/26.10/ubuntu-26.10-desktop-amd64.iso"
+            },
+            {
+              "id": "jaist",
+              "label": "JAIST",
+              "region": "asia",
+              "url": "https://ftp.jaist.ac.jp/pub/Linux/ubuntu-releases/26.10/ubuntu-26.10-desktop-amd64.iso"
+            },
+            {
+              "id": "freedif",
+              "label": "Freedif Singapore",
+              "region": "asia",
+              "url": "https://mirror.freedif.org/ubuntu-releases/26.10/ubuntu-26.10-desktop-amd64.iso"
+            },
+            {
+              "id": "xtom-au",
+              "label": "xTom Australia",
+              "region": "oceania",
+              "url": "https://mirrors.xtom.au/ubuntu-releases/26.10/ubuntu-26.10-desktop-amd64.iso"
+            },
+            {
+              "id": "xtom-de",
+              "label": "xTom Germany",
+              "region": "europe",
+              "url": "https://mirrors.xtom.de/ubuntu-releases/26.10/ubuntu-26.10-desktop-amd64.iso"
+            },
+            {
+              "id": "xtom-nl",
+              "label": "xTom Netherlands",
+              "region": "europe",
+              "url": "https://mirrors.xtom.nl/ubuntu-releases/26.10/ubuntu-26.10-desktop-amd64.iso"
+            },
+            {
+              "id": "init7",
+              "label": "Init7 Switzerland",
+              "region": "europe",
+              "url": "https://mirror.init7.net/ubuntu-releases/26.10/ubuntu-26.10-desktop-amd64.iso"
+            },
+            {
+              "id": "xtom-us",
+              "label": "xTom United States",
+              "region": "americas",
+              "url": "https://mirrors.xtom.com/ubuntu-releases/26.10/ubuntu-26.10-desktop-amd64.iso"
+            },
+            {
+              "id": "kernel",
+              "label": "kernel.org",
+              "region": "americas",
+              "url": "https://mirrors.edge.kernel.org/ubuntu-releases/26.10/ubuntu-26.10-desktop-amd64.iso"
+            }
+          ]
+        },
+        {
+          "name": "ubuntu-26.10-desktop-arm64.iso",
+          "edition": "Desktop",
+          "arch": "arm64",
+          "size": 4601491456,
+          "sha256": "9242a38c47eb53a5beb153c249d4843e4366f8955e9b972663e4ab7989311e9f",
+          "sha512": null,
+          "url": "https://cdimage.ubuntu.com/releases/26.10/release/ubuntu-26.10-desktop-arm64.iso",
+          "mirrors": []
+        },
+        {
+          "name": "ubuntu-26.10-live-server-amd64.iso",
+          "edition": "Server",
+          "arch": "amd64",
+          "size": 2897321984,
+          "sha256": "c8e9d797f718404bdb1e282f8466fe6f5f2e9f03c814bdf11b31326d45200929",
+          "sha512": null,
+          "url": "https://releases.ubuntu.com/26.10/ubuntu-26.10-live-server-amd64.iso",
+          "mirrors": [
+            {
+              "id": "tuna",
+              "label": "Tsinghua University TUNA",
+              "region": "cn",
+              "url": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu-releases/26.10/ubuntu-26.10-live-server-amd64.iso"
+            },
+            {
+              "id": "ustc",
+              "label": "USTC",
+              "region": "cn",
+              "url": "https://mirrors.ustc.edu.cn/ubuntu-releases/26.10/ubuntu-26.10-live-server-amd64.iso"
+            },
+            {
+              "id": "aliyun",
+              "label": "Alibaba Cloud",
+              "region": "cn",
+              "url": "https://mirrors.aliyun.com/ubuntu-releases/26.10/ubuntu-26.10-live-server-amd64.iso"
+            },
+            {
+              "id": "xtom-hk",
+              "label": "xTom Hong Kong",
+              "region": "asia",
+              "url": "https://mirror.xtom.com.hk/ubuntu-releases/26.10/ubuntu-26.10-live-server-amd64.iso"
+            },
+            {
+              "id": "xtom-jp",
+              "label": "xTom Japan",
+              "region": "asia",
+              "url": "https://mirrors.xtom.jp/ubuntu-releases/26.10/ubuntu-26.10-live-server-amd64.iso"
+            },
+            {
+              "id": "jaist",
+              "label": "JAIST",
+              "region": "asia",
+              "url": "https://ftp.jaist.ac.jp/pub/Linux/ubuntu-releases/26.10/ubuntu-26.10-live-server-amd64.iso"
+            },
+            {
+              "id": "freedif",
+              "label": "Freedif Singapore",
+              "region": "asia",
+              "url": "https://mirror.freedif.org/ubuntu-releases/26.10/ubuntu-26.10-live-server-amd64.iso"
+            },
+            {
+              "id": "xtom-au",
+              "label": "xTom Australia",
+              "region": "oceania",
+              "url": "https://mirrors.xtom.au/ubuntu-releases/26.10/ubuntu-26.10-live-server-amd64.iso"
+            },
+            {
+              "id": "xtom-de",
+              "label": "xTom Germany",
+              "region": "europe",
+              "url": "https://mirrors.xtom.de/ubuntu-releases/26.10/ubuntu-26.10-live-server-amd64.iso"
+            },
+            {
+              "id": "xtom-nl",
+              "label": "xTom Netherlands",
+              "region": "europe",
+              "url": "https://mirrors.xtom.nl/ubuntu-releases/26.10/ubuntu-26.10-live-server-amd64.iso"
+            },
+            {
+              "id": "init7",
+              "label": "Init7 Switzerland",
+              "region": "europe",
+              "url": "https://mirror.init7.net/ubuntu-releases/26.10/ubuntu-26.10-live-server-amd64.iso"
+            },
+            {
+              "id": "xtom-us",
+              "label": "xTom United States",
+              "region": "americas",
+              "url": "https://mirrors.xtom.com/ubuntu-releases/26.10/ubuntu-26.10-live-server-amd64.iso"
+            },
+            {
+              "id": "kernel",
+              "label": "kernel.org",
+              "region": "americas",
+              "url": "https://mirrors.edge.kernel.org/ubuntu-releases/26.10/ubuntu-26.10-live-server-amd64.iso"
+            }
+          ]
+        },
+        {
+          "name": "ubuntu-26.10-live-server-arm64.iso",
+          "edition": "Server",
+          "arch": "arm64",
+          "size": 3075813376,
+          "sha256": "45fec674fbce001b46447747a6d36964de3d2da2a5fbe2ece111b72dd769b4de",
+          "sha512": null,
+          "url": "https://cdimage.ubuntu.com/releases/26.10/release/ubuntu-26.10-live-server-arm64.iso",
+          "mirrors": []
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "26.04",
+      "label": "26.04.1",
+      "lts": true,
+      "released": "2026-04-23",
+      "eol": "2031-05-29",
+      "supported": true,
+      "files": [
+        {
+          "name": "ubuntu-26.04.1-desktop-amd64.iso",
+          "edition": "Desktop",
+          "arch": "amd64",
+          "size": 6482409472,
+          "sha256": "601e30fbf5d97759367c632e2c33630665039b7e2158fd068403da3ccf1bda1f",
+          "sha512": null,
+          "url": "https://releases.ubuntu.com/26.04/ubuntu-26.04.1-desktop-amd64.iso",
+          "mirrors": [
+            {
+              "id": "tuna",
+              "label": "Tsinghua University TUNA",
+              "region": "cn",
+              "url": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu-releases/26.04/ubuntu-26.04.1-desktop-amd64.iso"
+            },
+            {
+              "id": "ustc",
+              "label": "USTC",
+              "region": "cn",
+              "url": "https://mirrors.ustc.edu.cn/ubuntu-releases/26.04/ubuntu-26.04.1-desktop-amd64.iso"
+            },
+            {
+              "id": "aliyun",
+              "label": "Alibaba Cloud",
+              "region": "cn",
+              "url": "https://mirrors.aliyun.com/ubuntu-releases/26.04/ubuntu-26.04.1-desktop-amd64.iso"
+            },
+            {
+              "id": "xtom-hk",
+              "label": "xTom Hong Kong",
+              "region": "asia",
+              "url": "https://mirror.xtom.com.hk/ubuntu-releases/26.04/ubuntu-26.04.1-desktop-amd64.iso"
+            },
+            {
+              "id": "xtom-jp",
+              "label": "xTom Japan",
+              "region": "asia",
+              "url": "https://mirrors.xtom.jp/ubuntu-releases/26.04/ubuntu-26.04.1-desktop-amd64.iso"
+            },
+            {
+              "id": "jaist",
+              "label": "JAIST",
+              "region": "asia",
+              "url": "https://ftp.jaist.ac.jp/pub/Linux/ubuntu-releases/26.04/ubuntu-26.04.1-desktop-amd64.iso"
+            },
+            {
+              "id": "freedif",
+              "label": "Freedif Singapore",
+              "region": "asia",
+              "url": "https://mirror.freedif.org/ubuntu-releases/26.04/ubuntu-26.04.1-desktop-amd64.iso"
+            },
+            {
+              "id": "xtom-au",
+              "label": "xTom Australia",
+              "region": "oceania",
+              "url": "https://mirrors.xtom.au/ubuntu-releases/26.04/ubuntu-26.04.1-desktop-amd64.iso"
+            },
+            {
+              "id": "xtom-de",
+              "label": "xTom Germany",
+              "region": "europe",
+              "url": "https://mirrors.xtom.de/ubuntu-releases/26.04/ubuntu-26.04.1-desktop-amd64.iso"
+            },
+            {
+              "id": "xtom-nl",
+              "label": "xTom Netherlands",
+              "region": "europe",
+              "url": "https://mirrors.xtom.nl/ubuntu-releases/26.04/ubuntu-26.04.1-desktop-amd64.iso"
+            },
+            {
+              "id": "init7",
+              "label": "Init7 Switzerland",
+              "region": "europe",
+              "url": "https://mirror.init7.net/ubuntu-releases/26.04/ubuntu-26.04.1-desktop-amd64.iso"
+            },
+            {
+              "id": "xtom-us",
+              "label": "xTom United States",
+              "region": "americas",
+              "url": "https://mirrors.xtom.com/ubuntu-releases/26.04/ubuntu-26.04.1-desktop-amd64.iso"
+            },
+            {
+              "id": "kernel",
+              "label": "kernel.org",
+              "region": "americas",
+              "url": "https://mirrors.edge.kernel.org/ubuntu-releases/26.04/ubuntu-26.04.1-desktop-amd64.iso"
+            }
+          ]
+        },
+        {
+          "name": "ubuntu-26.04.1-desktop-arm64.iso",
+          "edition": "Desktop",
+          "arch": "arm64",
+          "size": 4154798080,
+          "sha256": "c54d196489d3c867975fb3bbb72ca52ec2e137456e305481f81096304e4d2517",
+          "sha512": null,
+          "url": "https://cdimage.ubuntu.com/releases/26.04/release/ubuntu-26.04.1-desktop-arm64.iso",
+          "mirrors": []
+        },
+        {
+          "name": "ubuntu-26.04.1-live-server-amd64.iso",
+          "edition": "Server",
+          "arch": "amd64",
+          "size": 2927861760,
+          "sha256": "cc8a95cde20f6ced61a322420de00f10cc3c90ced545daa46cb9c1a117f1d927",
+          "sha512": null,
+          "url": "https://releases.ubuntu.com/26.04/ubuntu-26.04.1-live-server-amd64.iso",
+          "mirrors": [
+            {
+              "id": "tuna",
+              "label": "Tsinghua University TUNA",
+              "region": "cn",
+              "url": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu-releases/26.04/ubuntu-26.04.1-live-server-amd64.iso"
+            },
+            {
+              "id": "ustc",
+              "label": "USTC",
+              "region": "cn",
+              "url": "https://mirrors.ustc.edu.cn/ubuntu-releases/26.04/ubuntu-26.04.1-live-server-amd64.iso"
+            },
+            {
+              "id": "aliyun",
+              "label": "Alibaba Cloud",
+              "region": "cn",
+              "url": "https://mirrors.aliyun.com/ubuntu-releases/26.04/ubuntu-26.04.1-live-server-amd64.iso"
+            },
+            {
+              "id": "xtom-hk",
+              "label": "xTom Hong Kong",
+              "region": "asia",
+              "url": "https://mirror.xtom.com.hk/ubuntu-releases/26.04/ubuntu-26.04.1-live-server-amd64.iso"
+            },
+            {
+              "id": "xtom-jp",
+              "label": "xTom Japan",
+              "region": "asia",
+              "url": "https://mirrors.xtom.jp/ubuntu-releases/26.04/ubuntu-26.04.1-live-server-amd64.iso"
+            },
+            {
+              "id": "jaist",
+              "label": "JAIST",
+              "region": "asia",
+              "url": "https://ftp.jaist.ac.jp/pub/Linux/ubuntu-releases/26.04/ubuntu-26.04.1-live-server-amd64.iso"
+            },
+            {
+              "id": "freedif",
+              "label": "Freedif Singapore",
+              "region": "asia",
+              "url": "https://mirror.freedif.org/ubuntu-releases/26.04/ubuntu-26.04.1-live-server-amd64.iso"
+            },
+            {
+              "id": "xtom-au",
+              "label": "xTom Australia",
+              "region": "oceania",
+              "url": "https://mirrors.xtom.au/ubuntu-releases/26.04/ubuntu-26.04.1-live-server-amd64.iso"
+            },
+            {
+              "id": "xtom-de",
+              "label": "xTom Germany",
+              "region": "europe",
+              "url": "https://mirrors.xtom.de/ubuntu-releases/26.04/ubuntu-26.04.1-live-server-amd64.iso"
+            },
+            {
+              "id": "xtom-nl",
+              "label": "xTom Netherlands",
+              "region": "europe",
+              "url": "https://mirrors.xtom.nl/ubuntu-releases/26.04/ubuntu-26.04.1-live-server-amd64.iso"
+            },
+            {
+              "id": "init7",
+              "label": "Init7 Switzerland",
+              "region": "europe",
+              "url": "https://mirror.init7.net/ubuntu-releases/26.04/ubuntu-26.04.1-live-server-amd64.iso"
+            },
+            {
+              "id": "xtom-us",
+              "label": "xTom United States",
+              "region": "americas",
+              "url": "https://mirrors.xtom.com/ubuntu-releases/26.04/ubuntu-26.04.1-live-server-amd64.iso"
+            },
+            {
+              "id": "kernel",
+              "label": "kernel.org",
+              "region": "americas",
+              "url": "https://mirrors.edge.kernel.org/ubuntu-releases/26.04/ubuntu-26.04.1-live-server-amd64.iso"
+            }
+          ]
+        },
+        {
+          "name": "ubuntu-26.04.1-live-server-arm64.iso",
+          "edition": "Server",
+          "arch": "arm64",
+          "size": 3076861952,
+          "sha256": "af78753c94b924c85c4964c670692a853f7c80299a4064e317edad95462e3168",
+          "sha512": null,
+          "url": "https://cdimage.ubuntu.com/releases/26.04/release/ubuntu-26.04.1-live-server-arm64.iso",
+          "mirrors": []
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "25.10",
+      "label": "25.10",
+      "lts": false,
+      "released": "2025-10-09",
+      "eol": "2026-07-01",
+      "supported": false,
+      "files": [
+        {
+          "name": "ubuntu-25.10-desktop-amd64.iso",
+          "edition": "Desktop",
+          "arch": "amd64",
+          "size": 5702520832,
+          "sha256": "32e30d72ae4798c633323a2684d94a11582bb03a6ab38d2b0d5ae5eabc5e577b",
+          "sha512": null,
+          "url": "https://releases.ubuntu.com/25.10/ubuntu-25.10-desktop-amd64.iso",
+          "mirrors": [
+            {
+              "id": "tuna",
+              "label": "Tsinghua University TUNA",
+              "region": "cn",
+              "url": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu-releases/25.10/ubuntu-25.10-desktop-amd64.iso"
+            },
+            {
+              "id": "ustc",
+              "label": "USTC",
+              "region": "cn",
+              "url": "https://mirrors.ustc.edu.cn/ubuntu-releases/25.10/ubuntu-25.10-desktop-amd64.iso"
+            },
+            {
+              "id": "aliyun",
+              "label": "Alibaba Cloud",
+              "region": "cn",
+              "url": "https://mirrors.aliyun.com/ubuntu-releases/25.10/ubuntu-25.10-desktop-amd64.iso"
+            },
+            {
+              "id": "xtom-hk",
+              "label": "xTom Hong Kong",
+              "region": "asia",
+              "url": "https://mirror.xtom.com.hk/ubuntu-releases/25.10/ubuntu-25.10-desktop-amd64.iso"
+            },
+            {
+              "id": "xtom-jp",
+              "label": "xTom Japan",
+              "region": "asia",
+              "url": "https://mirrors.xtom.jp/ubuntu-releases/25.10/ubuntu-25.10-desktop-amd64.iso"
+            },
+            {
+              "id": "jaist",
+              "label": "JAIST",
+              "region": "asia",
+              "url": "https://ftp.jaist.ac.jp/pub/Linux/ubuntu-releases/25.10/ubuntu-25.10-desktop-amd64.iso"
+            },
+            {
+              "id": "freedif",
+              "label": "Freedif Singapore",
+              "region": "asia",
+              "url": "https://mirror.freedif.org/ubuntu-releases/25.10/ubuntu-25.10-desktop-amd64.iso"
+            },
+            {
+              "id": "xtom-au",
+              "label": "xTom Australia",
+              "region": "oceania",
+              "url": "https://mirrors.xtom.au/ubuntu-releases/25.10/ubuntu-25.10-desktop-amd64.iso"
+            },
+            {
+              "id": "xtom-de",
+              "label": "xTom Germany",
+              "region": "europe",
+              "url": "https://mirrors.xtom.de/ubuntu-releases/25.10/ubuntu-25.10-desktop-amd64.iso"
+            },
+            {
+              "id": "xtom-nl",
+              "label": "xTom Netherlands",
+              "region": "europe",
+              "url": "https://mirrors.xtom.nl/ubuntu-releases/25.10/ubuntu-25.10-desktop-amd64.iso"
+            },
+            {
+              "id": "init7",
+              "label": "Init7 Switzerland",
+              "region": "europe",
+              "url": "https://mirror.init7.net/ubuntu-releases/25.10/ubuntu-25.10-desktop-amd64.iso"
+            },
+            {
+              "id": "xtom-us",
+              "label": "xTom United States",
+              "region": "americas",
+              "url": "https://mirrors.xtom.com/ubuntu-releases/25.10/ubuntu-25.10-desktop-amd64.iso"
+            },
+            {
+              "id": "kernel",
+              "label": "kernel.org",
+              "region": "americas",
+              "url": "https://mirrors.edge.kernel.org/ubuntu-releases/25.10/ubuntu-25.10-desktop-amd64.iso"
+            }
+          ]
+        },
+        {
+          "name": "ubuntu-25.10-desktop-arm64.iso",
+          "edition": "Desktop",
+          "arch": "arm64",
+          "size": 4981665792,
+          "sha256": "9d383dd57220dec520fdec3be05da258d27d435c02fe6e296c5d0a505741a787",
+          "sha512": null,
+          "url": "https://cdimage.ubuntu.com/releases/25.10/release/ubuntu-25.10-desktop-arm64.iso",
+          "mirrors": []
+        },
+        {
+          "name": "ubuntu-25.10-live-server-amd64.iso",
+          "edition": "Server",
+          "arch": "amd64",
+          "size": 2283360256,
+          "sha256": "dc54870e5261c0abad19f74b8146659d10e625971792bd42d7ecde820b60a1d0",
+          "sha512": null,
+          "url": "https://releases.ubuntu.com/25.10/ubuntu-25.10-live-server-amd64.iso",
+          "mirrors": [
+            {
+              "id": "tuna",
+              "label": "Tsinghua University TUNA",
+              "region": "cn",
+              "url": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu-releases/25.10/ubuntu-25.10-live-server-amd64.iso"
+            },
+            {
+              "id": "ustc",
+              "label": "USTC",
+              "region": "cn",
+              "url": "https://mirrors.ustc.edu.cn/ubuntu-releases/25.10/ubuntu-25.10-live-server-amd64.iso"
+            },
+            {
+              "id": "aliyun",
+              "label": "Alibaba Cloud",
+              "region": "cn",
+              "url": "https://mirrors.aliyun.com/ubuntu-releases/25.10/ubuntu-25.10-live-server-amd64.iso"
+            },
+            {
+              "id": "xtom-hk",
+              "label": "xTom Hong Kong",
+              "region": "asia",
+              "url": "https://mirror.xtom.com.hk/ubuntu-releases/25.10/ubuntu-25.10-live-server-amd64.iso"
+            },
+            {
+              "id": "xtom-jp",
+              "label": "xTom Japan",
+              "region": "asia",
+              "url": "https://mirrors.xtom.jp/ubuntu-releases/25.10/ubuntu-25.10-live-server-amd64.iso"
+            },
+            {
+              "id": "jaist",
+              "label": "JAIST",
+              "region": "asia",
+              "url": "https://ftp.jaist.ac.jp/pub/Linux/ubuntu-releases/25.10/ubuntu-25.10-live-server-amd64.iso"
+            },
+            {
+              "id": "freedif",
+              "label": "Freedif Singapore",
+              "region": "asia",
+              "url": "https://mirror.freedif.org/ubuntu-releases/25.10/ubuntu-25.10-live-server-amd64.iso"
+            },
+            {
+              "id": "xtom-au",
+              "label": "xTom Australia",
+              "region": "oceania",
+              "url": "https://mirrors.xtom.au/ubuntu-releases/25.10/ubuntu-25.10-live-server-amd64.iso"
+            },
+            {
+              "id": "xtom-de",
+              "label": "xTom Germany",
+              "region": "europe",
+              "url": "https://mirrors.xtom.de/ubuntu-releases/25.10/ubuntu-25.10-live-server-amd64.iso"
+            },
+            {
+              "id": "xtom-nl",
+              "label": "xTom Netherlands",
+              "region": "europe",
+              "url": "https://mirrors.xtom.nl/ubuntu-releases/25.10/ubuntu-25.10-live-server-amd64.iso"
+            },
+            {
+              "id": "init7",
+              "label": "Init7 Switzerland",
+              "region": "europe",
+              "url": "https://mirror.init7.net/ubuntu-releases/25.10/ubuntu-25.10-live-server-amd64.iso"
+            },
+            {
+              "id": "xtom-us",
+              "label": "xTom United States",
+              "region": "americas",
+              "url": "https://mirrors.xtom.com/ubuntu-releases/25.10/ubuntu-25.10-live-server-amd64.iso"
+            },
+            {
+              "id": "kernel",
+              "label": "kernel.org",
+              "region": "americas",
+              "url": "https://mirrors.edge.kernel.org/ubuntu-releases/25.10/ubuntu-25.10-live-server-amd64.iso"
+            }
+          ]
+        },
+        {
+          "name": "ubuntu-25.10-live-server-arm64.iso",
+          "edition": "Server",
+          "arch": "arm64",
+          "size": 2394763264,
+          "sha256": "ecf579664c0be9e4a68ae7b617399ce943c2dee49eb1fcc6702a5671a4f88320",
+          "sha512": null,
+          "url": "https://cdimage.ubuntu.com/releases/25.10/release/ubuntu-25.10-live-server-arm64.iso",
+          "mirrors": []
+        }
+      ],
+      "links": []
+    }
+  ]
+}

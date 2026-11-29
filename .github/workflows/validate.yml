@@ -79,6 +79,11 @@ jobs:
           node --check js/hub.js
           node --check js/logos.js
           node --check js/palette.js
+          node --check js/tools.js
+          node --check js/sha256-worker.js
+          node --check tools/update-kms.mjs
+          node --check tools/build-api.mjs
+          node --check tools/site.mjs
           node --check sw.js
           node --input-type=module --check < functions/iso.js
           node --check tools/build-feed.mjs

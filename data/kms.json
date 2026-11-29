@@ -1,0 +1,605 @@
+{
+  "updated": "2026-11-29T14:36:51.224Z",
+  "sources": [
+    "https://learn.microsoft.com/en-us/windows-server/get-started/kms-client-activation-keys",
+    "https://learn.microsoft.com/en-us/office/volume-license-activation/gvlks"
+  ],
+  "groups": [
+    {
+      "family": "windows",
+      "title": "Windows 11 and Windows 10 Semi-Annual Channel",
+      "rows": [
+        {
+          "edition": "Windows 11 Pro / Windows 10 Pro",
+          "key": "W269N-WFGWX-YVC9B-4J6C9-T83GX"
+        },
+        {
+          "edition": "Windows 11 Pro N / Windows 10 Pro N",
+          "key": "MH37W-N47XK-V7XM9-C7227-GCQG9"
+        },
+        {
+          "edition": "Windows 11 Pro for Workstations / Windows 10 Pro for Workstations",
+          "key": "NRG8B-VKK3Q-CXVCJ-9G2XF-6Q84J"
+        },
+        {
+          "edition": "Windows 11 Pro for Workstations N / Windows 10 Pro for Workstations N",
+          "key": "9FNHH-K3HBT-3W4TD-6383H-6XYWF"
+        },
+        {
+          "edition": "Windows 11 Pro Education / Windows 10 Pro Education",
+          "key": "6TP4R-GNPTD-KYYHQ-7B7DP-J447Y"
+        },
+        {
+          "edition": "Windows 11 Pro Education N / Windows 10 Pro Education N",
+          "key": "YVWGF-BXNMC-HTQYQ-CPQ99-66QFC"
+        },
+        {
+          "edition": "Windows 11 Education / Windows 10 Education",
+          "key": "NW6C2-QMPVW-D7KKK-3GKT6-VCFB2"
+        },
+        {
+          "edition": "Windows 11 Education N / Windows 10 Education N",
+          "key": "2WH4N-8QGBV-H22JP-CT43Q-MDWWJ"
+        },
+        {
+          "edition": "Windows 11 Enterprise / Windows 10 Enterprise",
+          "key": "NPPR9-FWDCX-D2C8J-H872K-2YT43"
+        },
+        {
+          "edition": "Windows 11 Enterprise N / Windows 10 Enterprise N",
+          "key": "DPH2V-TTNVB-4X9Q3-TJR4H-KHJW4"
+        },
+        {
+          "edition": "Windows 11 Enterprise G / Windows 10 Enterprise G",
+          "key": "YYVX9-NTFWV-6MDM3-9PT4T-4M68B"
+        },
+        {
+          "edition": "Windows 11 Enterprise G N / Windows 10 Enterprise G N",
+          "key": "44RPN-FTY23-9VTTB-MP9BX-T84FV"
+        }
+      ]
+    },
+    {
+      "family": "windows",
+      "title": "Windows Enterprise LTSC and LTSB",
+      "rows": [
+        {
+          "edition": "Windows 11 Enterprise LTSC 2024 / Windows 10 Enterprise LTSC 2021 / Windows 10 Enterprise LTSC 2019",
+          "key": "M7XTQ-FN8P6-TTKYV-9D4CC-J462D"
+        },
+        {
+          "edition": "Windows 11 Enterprise N LTSC 2024 / Windows 10 Enterprise N LTSC 2021 / Windows 10 Enterprise N LTSC 2019",
+          "key": "92NFX-8DJQP-P6BBQ-THF9C-7CG2H"
+        },
+        {
+          "edition": "Windows IoT Enterprise LTSC 2024 / Windows IoT Enterprise LTSC 2021",
+          "key": "KBN8V-HFGQ4-MGXVD-347P6-PDQGT"
+        },
+        {
+          "edition": "Windows 10 Enterprise LTSB 2016",
+          "key": "DCPHK-NFMTC-H88MJ-PFHPY-QJ4BJ"
+        },
+        {
+          "edition": "Windows 10 Enterprise N LTSB 2016",
+          "key": "QFFDN-GRT3P-VKWWX-X7T3R-8B639"
+        },
+        {
+          "edition": "Windows 10 Enterprise LTSB 2015",
+          "key": "WNMTR-4C88C-JK8YV-HQ7T2-76DF9"
+        },
+        {
+          "edition": "Windows 10 Enterprise N LTSB 2015",
+          "key": "2F77B-TNFGY-69QQF-B8YKP-D69TJ"
+        }
+      ]
+    },
+    {
+      "family": "windows",
+      "title": "Earlier versions of Windows Client",
+      "rows": [
+        {
+          "edition": "Windows 8.1 Pro",
+          "key": "GCRJD-8NW9H-F2CDX-CCM8D-9D6T9"
+        },
+        {
+          "edition": "Windows 8.1 Pro N",
+          "key": "HMCNV-VVBFX-7HMBH-CTY9B-B4FXY"
+        },
+        {
+          "edition": "Windows 8.1 Enterprise",
+          "key": "MHF9N-XY6XB-WVXMC-BTDCT-MKKG7"
+        },
+        {
+          "edition": "Windows 8.1 Enterprise N",
+          "key": "TT4HM-HN7YT-62K67-RGRQJ-JFFXW"
+        },
+        {
+          "edition": "Windows 8 Pro",
+          "key": "NG4HW-VH26C-733KW-K6F98-J8CK4"
+        },
+        {
+          "edition": "Windows 8 Pro N",
+          "key": "XCVCF-2NXM9-723PB-MHCB7-2RYQQ"
+        },
+        {
+          "edition": "Windows 8 Enterprise",
+          "key": "32JNW-9KQ84-P47T8-D8GGY-CWCK7"
+        },
+        {
+          "edition": "Windows 8 Enterprise N",
+          "key": "JMNMF-RHW7P-DMY6X-RF3DR-X2BQT"
+        },
+        {
+          "edition": "Windows 7 Professional",
+          "key": "FJ82H-XT6CR-J8D7P-XQJJ2-GPDD4"
+        },
+        {
+          "edition": "Windows 7 Professional N",
+          "key": "MRPKT-YTG23-K7D7T-X2JMM-QY7MG"
+        },
+        {
+          "edition": "Windows 7 Professional E",
+          "key": "W82YF-2Q76Y-63HXB-FGJG9-GF7QX"
+        },
+        {
+          "edition": "Windows 7 Enterprise",
+          "key": "33PXH-7Y6KF-2VJC9-XBBR8-HVTHH"
+        },
+        {
+          "edition": "Windows 7 Enterprise N",
+          "key": "YDRBP-3D83W-TY26F-D46B2-XCKRJ"
+        },
+        {
+          "edition": "Windows 7 Enterprise E",
+          "key": "C29WB-22CC8-VJ326-GHFJW-H9DH4"
+        },
+        {
+          "edition": "Windows Vista Business",
+          "key": "YFKBB-PQJJV-G996G-VWGXY-2V3X8"
+        },
+        {
+          "edition": "Windows Vista Business N",
+          "key": "HMBQG-8H2RH-C77VX-27R82-VMQBT"
+        },
+        {
+          "edition": "Windows Vista Enterprise",
+          "key": "VKK3X-68KWM-X2YGT-QR4M6-4BWMV"
+        },
+        {
+          "edition": "Windows Vista Enterprise N",
+          "key": "VTC42-BM838-43QHV-84HX6-XJXKV"
+        }
+      ]
+    },
+    {
+      "family": "windows",
+      "title": "Windows Server LTSC",
+      "rows": [
+        {
+          "edition": "Windows Server 2025 Standard",
+          "key": "TVRH6-WHNXV-R9WG3-9XRFY-MY832"
+        },
+        {
+          "edition": "Windows Server 2025 Datacenter",
+          "key": "D764K-2NDRG-47T6Q-P8T8W-YP6DF"
+        },
+        {
+          "edition": "Windows Server 2025 Datacenter: Azure Edition",
+          "key": "XGN3F-F394H-FD2MY-PP6FD-8MCRC"
+        },
+        {
+          "edition": "Windows Server 2022 Standard",
+          "key": "VDYBN-27WPP-V4HQT-9VMD4-VMK7H"
+        },
+        {
+          "edition": "Windows Server 2022 Datacenter",
+          "key": "WX4NM-KYWYW-QJJR4-XV3QB-6VM33"
+        },
+        {
+          "edition": "Windows Server 2022 Datacenter: Azure Edition",
+          "key": "NTBV8-9K7Q8-V27C6-M2BTV-KHMXV"
+        },
+        {
+          "edition": "Windows Server 2019 Standard",
+          "key": "N69G4-B89J2-4G8F4-WWYCC-J464C"
+        },
+        {
+          "edition": "Windows Server 2019 Datacenter",
+          "key": "WMDGN-G9PQG-XVVXX-R3X43-63DFG"
+        },
+        {
+          "edition": "Windows Server 2019 Essentials",
+          "key": "WVDHN-86M7X-466P6-VHXV7-YY726"
+        },
+        {
+          "edition": "Windows Server 2016 Standard",
+          "key": "WC2BQ-8NRM3-FDDYY-2BFGV-KHKQY"
+        },
+        {
+          "edition": "Windows Server 2016 Datacenter",
+          "key": "CB7KF-BWN84-R7R2Y-793K2-8XDDG"
+        },
+        {
+          "edition": "Windows Server 2016 Essentials",
+          "key": "JCKRF-N37P4-C2D82-9YXRT-4M63B"
+        }
+      ]
+    },
+    {
+      "family": "windows",
+      "title": "Windows Server, versions 20H2, 2004, 1909, 1903, and 1809",
+      "rows": [
+        {
+          "edition": "Windows Server Standard",
+          "key": "N2KJX-J94YW-TQVFB-DG9YT-724CC"
+        },
+        {
+          "edition": "Windows Server Datacenter",
+          "key": "6NMRW-2C8FM-D24W7-TQWMY-CWH2D"
+        }
+      ]
+    },
+    {
+      "family": "windows",
+      "title": "Earlier versions of Windows Server",
+      "rows": [
+        {
+          "edition": "Windows Server Standard",
+          "key": "PTXN8-JFHJM-4WC78-MPCBR-9W4KR"
+        },
+        {
+          "edition": "Windows Server Datacenter",
+          "key": "2HXDN-KRXHB-GPYC7-YCKFJ-7FVDG"
+        },
+        {
+          "edition": "Windows Server Standard",
+          "key": "DPCNP-XQFKJ-BJF7R-FRC8D-GF6G4"
+        },
+        {
+          "edition": "Windows Server Datacenter",
+          "key": "6Y6KB-N82V8-D8CQV-23MJW-BWTG6"
+        },
+        {
+          "edition": "Windows Server 2012 R2 Standard",
+          "key": "D2N9P-3P6X9-2R39C-7RTCD-MDVJX"
+        },
+        {
+          "edition": "Windows Server 2012 R2 Datacenter",
+          "key": "W3GGN-FT8W3-Y4M27-J84CP-Q3VJ9"
+        },
+        {
+          "edition": "Windows Server 2012 R2 Essentials",
+          "key": "KNC87-3J2TX-XB4WP-VCPJV-M4FWM"
+        },
+        {
+          "edition": "Windows Server 2012",
+          "key": "BN3D2-R7TKB-3YPBD-8DRP2-27GG4"
+        },
+        {
+          "edition": "Windows Server 2012 N",
+          "key": "8N2M2-HWPGY-7PGT9-HGDD8-GVGGY"
+        },
+        {
+          "edition": "Windows Server 2012 Single Language",
+          "key": "2WN2H-YGCQR-KFX6K-CD6TF-84YXQ"
+        },
+        {
+          "edition": "Windows Server 2012 Country Specific",
+          "key": "4K36P-JN4VD-GDC6V-KDT89-DYFKP"
+        },
+        {
+          "edition": "Windows Server 2012 Standard",
+          "key": "XC9B7-NBPP2-83J2H-RHMBY-92BT4"
+        },
+        {
+          "edition": "Windows Server 2012 MultiPoint Standard",
+          "key": "HM7DN-YVMH3-46JC3-XYTG7-CYQJJ"
+        },
+        {
+          "edition": "Windows Server 2012 MultiPoint Premium",
+          "key": "XNH6W-2V9GX-RGJ4K-Y8X6F-QGJ2G"
+        },
+        {
+          "edition": "Windows Server 2012 Datacenter",
+          "key": "48HP8-DN98B-MYWDG-T2DCC-8W83P"
+        },
+        {
+          "edition": "Windows Server 2012 Essentials",
+          "key": "HTDQM-NBMMG-KGYDT-2DTKT-J2MPV"
+        },
+        {
+          "edition": "Windows Server 2008 R2 Web",
+          "key": "6TPJF-RBVHG-WBW2R-86QPH-6RTM4"
+        },
+        {
+          "edition": "Windows Server 2008 R2 HPC edition",
+          "key": "TT8MH-CG224-D3D7Q-498W2-9QCTX"
+        },
+        {
+          "edition": "Windows Server 2008 R2 Standard",
+          "key": "YC6KT-GKW9T-YTKYR-T4X34-R7VHC"
+        },
+        {
+          "edition": "Windows Server 2008 R2 Enterprise",
+          "key": "489J6-VHDMP-X63PK-3K798-CPX3Y"
+        },
+        {
+          "edition": "Windows Server 2008 R2 Datacenter",
+          "key": "74YFP-3QFB3-KQT8W-PMXWJ-7M648"
+        },
+        {
+          "edition": "Windows Server 2008 R2 for Itanium-based Systems",
+          "key": "GT63C-RJFQ3-4GMB6-BRFB9-CB83V"
+        },
+        {
+          "edition": "Windows Web Server 2008",
+          "key": "WYR28-R7TFJ-3X2YQ-YCY4H-M249D"
+        },
+        {
+          "edition": "Windows Server 2008 Standard",
+          "key": "TM24T-X9RMF-VWXK6-X8JC9-BFGM2"
+        },
+        {
+          "edition": "Windows Server 2008 Standard without Hyper-V",
+          "key": "W7VD6-7JFBR-RX26B-YKQ3Y-6FFFJ"
+        },
+        {
+          "edition": "Windows Server 2008 Enterprise",
+          "key": "YQGMW-MPWTJ-34KDK-48M3W-X4Q6V"
+        },
+        {
+          "edition": "Windows Server 2008 Enterprise without Hyper-V",
+          "key": "39BXF-X8Q23-P2WWT-38T2F-G3FPG"
+        },
+        {
+          "edition": "Windows Server 2008 HPC",
+          "key": "RCTX3-KWVHP-BR6TB-RB6DM-6X7HP"
+        },
+        {
+          "edition": "Windows Server 2008 Datacenter",
+          "key": "7M67G-PC374-GR742-YH8V4-TCBY3"
+        },
+        {
+          "edition": "Windows Server 2008 Datacenter without Hyper-V",
+          "key": "22XQ2-VRXRG-P8D42-K34TD-G3QQC"
+        },
+        {
+          "edition": "Windows Server 2008 for Itanium-Based Systems",
+          "key": "4DWFP-JF3DJ-B7DTH-78FJB-PDRHK"
+        }
+      ]
+    },
+    {
+      "family": "office",
+      "title": "Office LTSC 2024",
+      "rows": [
+        {
+          "edition": "Office LTSC Professional Plus 2024",
+          "key": "XJ2XN-FW8RK-P4HMP-DKDBV-GCVGB"
+        },
+        {
+          "edition": "Office LTSC Standard 2024",
+          "key": "V28N4-JG22K-W66P8-VTMGK-H6HGR"
+        },
+        {
+          "edition": "Project Professional 2024",
+          "key": "FQQ23-N4YCY-73HQ3-FM9WC-76HF4"
+        },
+        {
+          "edition": "Project Standard 2024",
+          "key": "PD3TT-NTHQQ-VC7CY-MFXK3-G87F8"
+        },
+        {
+          "edition": "Visio LTSC Professional 2024",
+          "key": "B7TN8-FJ8V3-7QYCP-HQPMV-YY89G"
+        },
+        {
+          "edition": "Visio LTSC Standard 2024",
+          "key": "JMMVY-XFNQC-KK4HK-9H7R3-WQQTV"
+        },
+        {
+          "edition": "Access LTSC 2024",
+          "key": "82FTR-NCHR7-W3944-MGRHM-JMCWD"
+        },
+        {
+          "edition": "Excel LTSC 2024",
+          "key": "F4DYN-89BP2-WQTWJ-GR8YC-CKGJG"
+        },
+        {
+          "edition": "Outlook LTSC 2024",
+          "key": "D2F8D-N3Q3B-J28PV-X27HD-RJWB9"
+        },
+        {
+          "edition": "PowerPoint LTSC 2024",
+          "key": "CW94N-K6GJH-9CTXY-MG2VC-FYCWP"
+        },
+        {
+          "edition": "Skype for Business LTSC 2024",
+          "key": "4NKHF-9HBQF-Q3B6C-7YV34-F64P3"
+        },
+        {
+          "edition": "Word LTSC 2024",
+          "key": "MQ84N-7VYDM-FXV7C-6K7CC-VFW9J"
+        }
+      ]
+    },
+    {
+      "family": "office",
+      "title": "Office LTSC 2021",
+      "rows": [
+        {
+          "edition": "Office LTSC Professional Plus 2021",
+          "key": "FXYTK-NJJ8C-GB6DW-3DYQT-6F7TH"
+        },
+        {
+          "edition": "Office LTSC Standard 2021",
+          "key": "KDX7X-BNVR8-TXXGX-4Q7Y8-78VT3"
+        },
+        {
+          "edition": "Project Professional 2021",
+          "key": "FTNWT-C6WBT-8HMGF-K9PRX-QV9H8"
+        },
+        {
+          "edition": "Project Standard 2021",
+          "key": "J2JDC-NJCYY-9RGQ4-YXWMH-T3D4T"
+        },
+        {
+          "edition": "Visio LTSC Professional 2021",
+          "key": "KNH8D-FGHT4-T8RK3-CTDYJ-K2HT4"
+        },
+        {
+          "edition": "Visio LTSC Standard 2021",
+          "key": "MJVNY-BYWPY-CWV6J-2RKRT-4M8QG"
+        },
+        {
+          "edition": "Access LTSC 2021",
+          "key": "WM8YG-YNGDD-4JHDC-PG3F4-FC4T4"
+        },
+        {
+          "edition": "Excel LTSC 2021",
+          "key": "NWG3X-87C9K-TC7YY-BC2G7-G6RVC"
+        },
+        {
+          "edition": "Outlook LTSC 2021",
+          "key": "C9FM6-3N72F-HFJXB-TM3V9-T86R9"
+        },
+        {
+          "edition": "PowerPoint LTSC 2021",
+          "key": "TY7XF-NFRBR-KJ44C-G83KF-GX27K"
+        },
+        {
+          "edition": "Publisher LTSC 2021",
+          "key": "2MW9D-N4BXM-9VBPG-Q7W6M-KFBGQ"
+        },
+        {
+          "edition": "Skype for Business LTSC 2021",
+          "key": "HWCXN-K3WBT-WJBKY-R8BD9-XK29P"
+        },
+        {
+          "edition": "Word LTSC 2021",
+          "key": "TN8H9-M34D3-Y64V9-TR72V-X79KV"
+        }
+      ]
+    },
+    {
+      "family": "office",
+      "title": "Office 2019",
+      "rows": [
+        {
+          "edition": "Office Professional Plus 2019",
+          "key": "NMMKJ-6RK4F-KMJVX-8D9MJ-6MWKP"
+        },
+        {
+          "edition": "Office Standard 2019",
+          "key": "6NWWJ-YQWMR-QKGCB-6TMB3-9D9HK"
+        },
+        {
+          "edition": "Project Professional 2019",
+          "key": "B4NPR-3FKK7-T2MBV-FRQ4W-PKD2B"
+        },
+        {
+          "edition": "Project Standard 2019",
+          "key": "C4F7P-NCP8C-6CQPT-MQHV9-JXD2M"
+        },
+        {
+          "edition": "Visio Professional 2019",
+          "key": "9BGNQ-K37YR-RQHF2-38RQ3-7VCBB"
+        },
+        {
+          "edition": "Visio Standard 2019",
+          "key": "7TQNQ-K3YQQ-3PFH7-CCPPM-X4VQ2"
+        },
+        {
+          "edition": "Access 2019",
+          "key": "9N9PT-27V4Y-VJ2PD-YXFMF-YTFQT"
+        },
+        {
+          "edition": "Excel 2019",
+          "key": "TMJWT-YYNMB-3BKTF-644FC-RVXBD"
+        },
+        {
+          "edition": "Outlook 2019",
+          "key": "7HD7K-N4PVK-BHBCQ-YWQRW-XW4VK"
+        },
+        {
+          "edition": "PowerPoint 2019",
+          "key": "RRNCX-C64HY-W2MM7-MCH9G-TJHMQ"
+        },
+        {
+          "edition": "Publisher 2019",
+          "key": "G2KWX-3NW6P-PY93R-JXK2T-C9Y9V"
+        },
+        {
+          "edition": "Skype for Business 2019",
+          "key": "NCJ33-JHBBY-HTK98-MYCV8-HMKHJ"
+        },
+        {
+          "edition": "Word 2019",
+          "key": "PBX3G-NWMT6-Q7XBW-PYJGG-WXD33"
+        }
+      ]
+    },
+    {
+      "family": "office",
+      "title": "Office 2016",
+      "rows": [
+        {
+          "edition": "Office Professional Plus 2016",
+          "key": "XQNVK-8JYDB-WJ9W3-YJ8YR-WFG99"
+        },
+        {
+          "edition": "Office Standard 2016",
+          "key": "JNRGM-WHDWX-FJJG3-K47QV-DRTFM"
+        },
+        {
+          "edition": "Project Professional 2016",
+          "key": "YG9NW-3K39V-2T3HJ-93F3Q-G83KT"
+        },
+        {
+          "edition": "Project Standard 2016",
+          "key": "GNFHQ-F6YQM-KQDGJ-327XX-KQBVC"
+        },
+        {
+          "edition": "Visio Professional 2016",
+          "key": "PD3PC-RHNGV-FXJ29-8JK7D-RJRJK"
+        },
+        {
+          "edition": "Visio Standard 2016",
+          "key": "7WHWN-4T7MP-G96JF-G33KR-W8GF4"
+        },
+        {
+          "edition": "Access 2016",
+          "key": "GNH9Y-D2J4T-FJHGG-QRVH7-QPFDW"
+        },
+        {
+          "edition": "Excel 2016",
+          "key": "9C2PK-NWTVB-JMPW8-BFT28-7FTBF"
+        },
+        {
+          "edition": "OneNote 2016",
+          "key": "DR92N-9HTF2-97XKM-XW2WJ-XW3J6"
+        },
+        {
+          "edition": "Outlook 2016",
+          "key": "R69KK-NTPKF-7M3Q4-QYBHW-6MT9B"
+        },
+        {
+          "edition": "PowerPoint 2016",
+          "key": "J7MQP-HNJ4Y-WJ7YM-PFYGF-BY6C6"
+        },
+        {
+          "edition": "Publisher 2016",
+          "key": "F47MM-N3XJP-TQXJ9-BP99D-8K837"
+        },
+        {
+          "edition": "Skype for Business 2016",
+          "key": "869NQ-FJ69K-466HW-QYCP2-DDBV6"
+        },
+        {
+          "edition": "Word 2016",
+          "key": "WXY84-JN2Q9-RBCCQ-3Q3J3-3PFJ6"
+        }
+      ]
+    }
+  ]
+}

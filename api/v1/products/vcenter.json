@@ -1,0 +1,59 @@
+{
+  "generated": "2026-11-29T15:29:19.787Z",
+  "updated": "2026-11-29T15:22:52.649Z",
+  "id": "vcenter",
+  "name": "VMware vCenter Server",
+  "platform": "virt",
+  "vendor": "Broadcom",
+  "signIn": "Broadcom account",
+  "homepage": "https://www.vmware.com/products/cloud-infrastructure/vsphere",
+  "page": "https://os.404x.io/iso.html?id=vcenter",
+  "summary": "Central management appliance for ESXi hosts. Installer ISOs are entitlement-bound and come from the Broadcom support portal.",
+  "releases": [
+    {
+      "id": "9.1",
+      "label": "9.1",
+      "lts": false,
+      "released": "2026-05-12",
+      "eol": "2028-08-12",
+      "supported": true,
+      "files": [],
+      "links": [
+        {
+          "label": "Broadcom support portal",
+          "url": "https://support.broadcom.com/group/ecx/productdownloads?subfamily=VMware%20vSphere"
+        }
+      ]
+    },
+    {
+      "id": "9.0",
+      "label": "9.0",
+      "lts": false,
+      "released": "2025-06-17",
+      "eol": "2027-09-17",
+      "supported": true,
+      "files": [],
+      "links": [
+        {
+          "label": "Broadcom support portal",
+          "url": "https://support.broadcom.com/group/ecx/productdownloads?subfamily=VMware%20vSphere"
+        }
+      ]
+    },
+    {
+      "id": "8.0",
+      "label": "8.0",
+      "lts": false,
+      "released": "2022-10-11",
+      "eol": "2027-10-11",
+      "supported": true,
+      "files": [],
+      "links": [
+        {
+          "label": "Broadcom support portal",
+          "url": "https://support.broadcom.com/group/ecx/productdownloads?subfamily=VMware%20vSphere"
+        }
+      ]
+    }
+  ]
+}

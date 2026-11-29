@@ -1,5 +1,9 @@
 name: Set up custom domain
 
+# Points the site's domain (site.config.json → origin) at the Cloudflare Pages
+# project and adds 301 redirects from every old address in `redirectFrom`.
+# Run it by hand after changing site.config.json.
+
 on:
   workflow_dispatch:
 
@@ -8,19 +12,34 @@ permissions:
 
 jobs:
   domain:
-    name: Point iso.404x.io at the Pages project
+    name: Point the configured domain at the Pages project
     runs-on: ubuntu-latest
     timeout-minutes: 10
     env:
       CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
       CF_ACCOUNT: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-      ZONE_NAME: 404x.io
-      HOST: iso
-      OLD_HOST: msdl
-      # The Pages project keeps its original name; Cloudflare cannot rename projects.
-      PROJECT: msdl
 
     steps:
+      - name: Check out the repository
+        uses: actions/checkout@v4
+
+      - name: Read site.config.json
+        run: |
+          set -euo pipefail
+          site_host=$(jq -r '.origin' site.config.json | sed -E 's#^https?://##; s#/.*$##')
+          zone=$(jq -r '.cloudflare.zone' site.config.json)
+          case "$site_host" in
+            *".$zone"|"$zone") ;;
+            *) echo "::error::origin host $site_host is not inside the zone $zone (site.config.json)"; exit 1 ;;
+          esac
+          {
+            echo "SITE_HOST=$site_host"
+            echo "ZONE_NAME=$zone"
+            echo "PROJECT=$(jq -r '.cloudflare.pagesProject' site.config.json)"
+            echo "REDIRECT_FROM=$(jq -r '(.redirectFrom // []) | join(" ")' site.config.json)"
+          } >> "$GITHUB_ENV"
+          echo "site: $site_host · zone: $zone"
+
       - name: Create the DNS record when missing
         run: |
           set -euo pipefail
@@ -30,7 +49,7 @@ jobs:
           zone=$(curl -sS -H "$auth" "$api/zones?name=$ZONE_NAME" | jq -r '.result[0].id')
           echo "zone: $zone"
 
-          found=$(curl -sS -H "$auth" "$api/zones/$zone/dns_records?name=$HOST.$ZONE_NAME" | jq '.result | length')
+          found=$(curl -sS -H "$auth" "$api/zones/$zone/dns_records?name=$SITE_HOST" | jq '.result | length')
           echo "existing records: $found"
 
           if [ "$found" = "0" ]; then
@@ -38,7 +57,7 @@ jobs:
             echo "pages subdomain: $target"
             curl -sS -X POST -H "$auth" -H 'content-type: application/json' \
               "$api/zones/$zone/dns_records" \
-              -d "{\"type\":\"CNAME\",\"name\":\"$HOST\",\"content\":\"$target\",\"proxied\":true,\"ttl\":1}" \
+              -d "$(jq -n --arg name "$SITE_HOST" --arg target "$target" '{type: "CNAME", name: $name, content: $target, proxied: true, ttl: 1}')" \
               | jq '{success, errors}'
           else
             echo "record already exists"
@@ -51,17 +70,18 @@ jobs:
           auth="Authorization: Bearer ${CF_TOKEN}"
           curl -sS -X POST -H "$auth" -H 'content-type: application/json' \
             "$api/accounts/$CF_ACCOUNT/pages/projects/$PROJECT/domains" \
-            -d "{\"name\":\"$HOST.$ZONE_NAME\"}" | jq '{success, errors, status: .result.status}'
+            -d "$(jq -n --arg name "$SITE_HOST" '{name: $name}')" | jq '{success, errors, status: .result.status}'
 
       - name: Report the domain status
         run: |
           set -euo pipefail
           api="https://api.cloudflare.com/client/v4"
           auth="Authorization: Bearer ${CF_TOKEN}"
-          curl -sS -H "$auth" "$api/accounts/$CF_ACCOUNT/pages/projects/$PROJECT/domains/$HOST.$ZONE_NAME" \
+          curl -sS -H "$auth" "$api/accounts/$CF_ACCOUNT/pages/projects/$PROJECT/domains/$SITE_HOST" \
             | jq '{status: .result.status, verification: .result.verification_data.status}'
 
-      - name: Redirect the old msdl.404x.io address to iso.404x.io
+      - name: Redirect old addresses to the configured domain
+        if: env.REDIRECT_FROM != ''
         run: |
           set -euo pipefail
           api="https://api.cloudflare.com/client/v4"
@@ -69,7 +89,7 @@ jobs:
           zone=$(curl -sS -H "$auth" "$api/zones?name=$ZONE_NAME" | jq -r '.result[0].id')
           phase="$api/zones/$zone/rulesets/phases/http_request_dynamic_redirect/entrypoint"
 
-          # Keep every other redirect rule in the zone; replace only ours.
+          # Keep every other redirect rule in the zone; replace only the ones this workflow owns.
           existing=$(curl -sS -H "$auth" "$phase")
           if [ "$(echo "$existing" | jq -r '.success')" != "true" ] && [ "$(echo "$existing" | jq -r '.errors[0].code // empty')" != "10003" ]; then
             echo "$existing" | jq '.errors'
@@ -77,18 +97,24 @@ jobs:
             exit 1
           fi
 
-          rule=$(jq -n --arg old "$OLD_HOST.$ZONE_NAME" --arg new "$HOST.$ZONE_NAME" '{
-            ref: "msdl-to-iso",
-            description: "Moved: \($old) → \($new)",
-            expression: "(http.host eq \"\($old)\")",
-            action: "redirect",
-            action_parameters: { from_value: {
-              status_code: 301,
-              target_url: { expression: "concat(\"https://\($new)\", http.request.uri.path)" },
-              preserve_query_string: true
-            } }
-          }')
+          ours='[]'
+          for old in $REDIRECT_FROM; do
+            [ "$old" = "$SITE_HOST" ] && continue
+            ours=$(echo "$ours" | jq --arg old "$old" --arg new "$SITE_HOST" '. + [{
+              ref: ("site-redirect-" + ($old | gsub("[^a-z0-9]"; "-"))),
+              description: "Moved: \($old) → \($new)",
+              expression: "(http.host eq \"\($old)\")",
+              action: "redirect",
+              action_parameters: { from_value: {
+                status_code: 301,
+                target_url: { expression: "concat(\"https://\($new)\", http.request.uri.path)" },
+                preserve_query_string: true
+              } }
+            }]')
+          done
 
-          rules=$(echo "$existing" | jq --argjson rule "$rule" '[(.result.rules // [])[] | select(.ref != "msdl-to-iso") | {ref, description, expression, action, action_parameters, enabled}] + [$rule]')
+          rules=$(echo "$existing" | jq --argjson ours "$ours" '[(.result.rules // [])[]
+            | select((.ref // "") | (startswith("site-redirect-") or . == "msdl-to-iso") | not)
+            | {ref, description, expression, action, action_parameters, enabled}] + $ours')
           curl -sS -X PUT -H "$auth" -H 'content-type: application/json' "$phase" \
             -d "$(jq -n --argjson rules "$rules" '{rules: $rules}')" | jq '{success, errors}'

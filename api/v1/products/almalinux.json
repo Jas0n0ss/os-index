@@ -1,0 +1,1649 @@
+{
+  "generated": "2026-11-29T15:29:19.787Z",
+  "updated": "2026-11-29T15:22:52.649Z",
+  "id": "almalinux",
+  "name": "AlmaLinux",
+  "platform": "linux",
+  "vendor": "AlmaLinux OS Foundation",
+  "signIn": null,
+  "homepage": "https://almalinux.org/get-almalinux/",
+  "page": "https://os.404x.io/iso.html?id=almalinux",
+  "summary": "A community enterprise distribution, binary compatible with Red Hat Enterprise Linux.",
+  "releases": [
+    {
+      "id": "10",
+      "label": "10.3",
+      "lts": false,
+      "released": "2025-05-27",
+      "eol": "2035-05-31",
+      "supported": true,
+      "files": [
+        {
+          "name": "AlmaLinux-10.3-x86_64-dvd.iso",
+          "edition": "DVD",
+          "arch": "x86_64",
+          "size": 10824908800,
+          "sha256": "f74ae9c4a8e7e3e70147534856ea276f71649d16c70b7d3ec80d0905a7b93982",
+          "sha512": null,
+          "url": "https://repo.almalinux.org/almalinux/10/isos/x86_64/AlmaLinux-10.3-x86_64-dvd.iso",
+          "mirrors": [
+            {
+              "id": "aliyun",
+              "label": "Alibaba Cloud",
+              "region": "cn",
+              "url": "https://mirrors.aliyun.com/almalinux/10/isos/x86_64/AlmaLinux-10.3-x86_64-dvd.iso"
+            },
+            {
+              "id": "xtom-hk",
+              "label": "xTom Hong Kong",
+              "region": "asia",
+              "url": "https://mirror.xtom.com.hk/almalinux/10/isos/x86_64/AlmaLinux-10.3-x86_64-dvd.iso"
+            },
+            {
+              "id": "xtom-jp",
+              "label": "xTom Japan",
+              "region": "asia",
+              "url": "https://mirrors.xtom.jp/almalinux/10/isos/x86_64/AlmaLinux-10.3-x86_64-dvd.iso"
+            },
+            {
+              "id": "jaist",
+              "label": "JAIST",
+              "region": "asia",
+              "url": "https://ftp.jaist.ac.jp/pub/Linux/almalinux/10/isos/x86_64/AlmaLinux-10.3-x86_64-dvd.iso"
+            },
+            {
+              "id": "freedif",
+              "label": "Freedif Singapore",
+              "region": "asia",
+              "url": "https://mirror.freedif.org/almalinux/10/isos/x86_64/AlmaLinux-10.3-x86_64-dvd.iso"
+            },
+            {
+              "id": "xtom-au",
+              "label": "xTom Australia",
+              "region": "oceania",
+              "url": "https://mirrors.xtom.au/almalinux/10/isos/x86_64/AlmaLinux-10.3-x86_64-dvd.iso"
+            },
+            {
+              "id": "aarnet",
+              "label": "AARNet",
+              "region": "oceania",
+              "url": "https://mirror.aarnet.edu.au/pub/almalinux/10/isos/x86_64/AlmaLinux-10.3-x86_64-dvd.iso"
+            },
+            {
+              "id": "xtom-de",
+              "label": "xTom Germany",
+              "region": "europe",
+              "url": "https://mirrors.xtom.de/almalinux/10/isos/x86_64/AlmaLinux-10.3-x86_64-dvd.iso"
+            },
+            {
+              "id": "xtom-nl",
+              "label": "xTom Netherlands",
+              "region": "europe",
+              "url": "https://mirrors.xtom.nl/almalinux/10/isos/x86_64/AlmaLinux-10.3-x86_64-dvd.iso"
+            },
+            {
+              "id": "init7",
+              "label": "Init7 Switzerland",
+              "region": "europe",
+              "url": "https://mirror.init7.net/almalinux/10/isos/x86_64/AlmaLinux-10.3-x86_64-dvd.iso"
+            },
+            {
+              "id": "dotsrc",
+              "label": "dotsrc.org Denmark",
+              "region": "europe",
+              "url": "https://mirrors.dotsrc.org/almalinux/10/isos/x86_64/AlmaLinux-10.3-x86_64-dvd.iso"
+            },
+            {
+              "id": "xtom-us",
+              "label": "xTom United States",
+              "region": "americas",
+              "url": "https://mirrors.xtom.com/almalinux/10/isos/x86_64/AlmaLinux-10.3-x86_64-dvd.iso"
+            },
+            {
+              "id": "kernel",
+              "label": "kernel.org",
+              "region": "americas",
+              "url": "https://mirrors.edge.kernel.org/almalinux/10/isos/x86_64/AlmaLinux-10.3-x86_64-dvd.iso"
+            }
+          ]
+        },
+        {
+          "name": "AlmaLinux-10.3-aarch64-dvd.iso",
+          "edition": "DVD",
+          "arch": "aarch64",
+          "size": 10288496640,
+          "sha256": "15205de0cadbde2a564284a1f5c688dc3f27a12f691b0bb8403684afcafe51ab",
+          "sha512": null,
+          "url": "https://repo.almalinux.org/almalinux/10/isos/aarch64/AlmaLinux-10.3-aarch64-dvd.iso",
+          "mirrors": [
+            {
+              "id": "aliyun",
+              "label": "Alibaba Cloud",
+              "region": "cn",
+              "url": "https://mirrors.aliyun.com/almalinux/10/isos/aarch64/AlmaLinux-10.3-aarch64-dvd.iso"
+            },
+            {
+              "id": "xtom-hk",
+              "label": "xTom Hong Kong",
+              "region": "asia",
+              "url": "https://mirror.xtom.com.hk/almalinux/10/isos/aarch64/AlmaLinux-10.3-aarch64-dvd.iso"
+            },
+            {
+              "id": "xtom-jp",
+              "label": "xTom Japan",
+              "region": "asia",
+              "url": "https://mirrors.xtom.jp/almalinux/10/isos/aarch64/AlmaLinux-10.3-aarch64-dvd.iso"
+            },
+            {
+              "id": "jaist",
+              "label": "JAIST",
+              "region": "asia",
+              "url": "https://ftp.jaist.ac.jp/pub/Linux/almalinux/10/isos/aarch64/AlmaLinux-10.3-aarch64-dvd.iso"
+            },
+            {
+              "id": "freedif",
+              "label": "Freedif Singapore",
+              "region": "asia",
+              "url": "https://mirror.freedif.org/almalinux/10/isos/aarch64/AlmaLinux-10.3-aarch64-dvd.iso"
+            },
+            {
+              "id": "xtom-au",
+              "label": "xTom Australia",
+              "region": "oceania",
+              "url": "https://mirrors.xtom.au/almalinux/10/isos/aarch64/AlmaLinux-10.3-aarch64-dvd.iso"
+            },
+            {
+              "id": "aarnet",
+              "label": "AARNet",
+              "region": "oceania",
+              "url": "https://mirror.aarnet.edu.au/pub/almalinux/10/isos/aarch64/AlmaLinux-10.3-aarch64-dvd.iso"
+            },
+            {
+              "id": "xtom-de",
+              "label": "xTom Germany",
+              "region": "europe",
+              "url": "https://mirrors.xtom.de/almalinux/10/isos/aarch64/AlmaLinux-10.3-aarch64-dvd.iso"
+            },
+            {
+              "id": "xtom-nl",
+              "label": "xTom Netherlands",
+              "region": "europe",
+              "url": "https://mirrors.xtom.nl/almalinux/10/isos/aarch64/AlmaLinux-10.3-aarch64-dvd.iso"
+            },
+            {
+              "id": "init7",
+              "label": "Init7 Switzerland",
+              "region": "europe",
+              "url": "https://mirror.init7.net/almalinux/10/isos/aarch64/AlmaLinux-10.3-aarch64-dvd.iso"
+            },
+            {
+              "id": "dotsrc",
+              "label": "dotsrc.org Denmark",
+              "region": "europe",
+              "url": "https://mirrors.dotsrc.org/almalinux/10/isos/aarch64/AlmaLinux-10.3-aarch64-dvd.iso"
+            },
+            {
+              "id": "xtom-us",
+              "label": "xTom United States",
+              "region": "americas",
+              "url": "https://mirrors.xtom.com/almalinux/10/isos/aarch64/AlmaLinux-10.3-aarch64-dvd.iso"
+            },
+            {
+              "id": "kernel",
+              "label": "kernel.org",
+              "region": "americas",
+              "url": "https://mirrors.edge.kernel.org/almalinux/10/isos/aarch64/AlmaLinux-10.3-aarch64-dvd.iso"
+            }
+          ]
+        },
+        {
+          "name": "AlmaLinux-10.3-x86_64-minimal.iso",
+          "edition": "Minimal",
+          "arch": "x86_64",
+          "size": 1567490048,
+          "sha256": "3fa350594c8b3d8200b5bb4c7bda23a8e05607ea482a06f9cc862f6f477c4965",
+          "sha512": null,
+          "url": "https://repo.almalinux.org/almalinux/10/isos/x86_64/AlmaLinux-10.3-x86_64-minimal.iso",
+          "mirrors": [
+            {
+              "id": "aliyun",
+              "label": "Alibaba Cloud",
+              "region": "cn",
+              "url": "https://mirrors.aliyun.com/almalinux/10/isos/x86_64/AlmaLinux-10.3-x86_64-minimal.iso"
+            },
+            {
+              "id": "xtom-hk",
+              "label": "xTom Hong Kong",
+              "region": "asia",
+              "url": "https://mirror.xtom.com.hk/almalinux/10/isos/x86_64/AlmaLinux-10.3-x86_64-minimal.iso"
+            },
+            {
+              "id": "xtom-jp",
+              "label": "xTom Japan",
+              "region": "asia",
+              "url": "https://mirrors.xtom.jp/almalinux/10/isos/x86_64/AlmaLinux-10.3-x86_64-minimal.iso"
+            },
+            {
+              "id": "jaist",
+              "label": "JAIST",
+              "region": "asia",
+              "url": "https://ftp.jaist.ac.jp/pub/Linux/almalinux/10/isos/x86_64/AlmaLinux-10.3-x86_64-minimal.iso"
+            },
+            {
+              "id": "freedif",
+              "label": "Freedif Singapore",
+              "region": "asia",
+              "url": "https://mirror.freedif.org/almalinux/10/isos/x86_64/AlmaLinux-10.3-x86_64-minimal.iso"
+            },
+            {
+              "id": "xtom-au",
+              "label": "xTom Australia",
+              "region": "oceania",
+              "url": "https://mirrors.xtom.au/almalinux/10/isos/x86_64/AlmaLinux-10.3-x86_64-minimal.iso"
+            },
+            {
+              "id": "aarnet",
+              "label": "AARNet",
+              "region": "oceania",
+              "url": "https://mirror.aarnet.edu.au/pub/almalinux/10/isos/x86_64/AlmaLinux-10.3-x86_64-minimal.iso"
+            },
+            {
+              "id": "xtom-de",
+              "label": "xTom Germany",
+              "region": "europe",
+              "url": "https://mirrors.xtom.de/almalinux/10/isos/x86_64/AlmaLinux-10.3-x86_64-minimal.iso"
+            },
+            {
+              "id": "xtom-nl",
+              "label": "xTom Netherlands",
+              "region": "europe",
+              "url": "https://mirrors.xtom.nl/almalinux/10/isos/x86_64/AlmaLinux-10.3-x86_64-minimal.iso"
+            },
+            {
+              "id": "init7",
+              "label": "Init7 Switzerland",
+              "region": "europe",
+              "url": "https://mirror.init7.net/almalinux/10/isos/x86_64/AlmaLinux-10.3-x86_64-minimal.iso"
+            },
+            {
+              "id": "dotsrc",
+              "label": "dotsrc.org Denmark",
+              "region": "europe",
+              "url": "https://mirrors.dotsrc.org/almalinux/10/isos/x86_64/AlmaLinux-10.3-x86_64-minimal.iso"
+            },
+            {
+              "id": "xtom-us",
+              "label": "xTom United States",
+              "region": "americas",
+              "url": "https://mirrors.xtom.com/almalinux/10/isos/x86_64/AlmaLinux-10.3-x86_64-minimal.iso"
+            },
+            {
+              "id": "kernel",
+              "label": "kernel.org",
+              "region": "americas",
+              "url": "https://mirrors.edge.kernel.org/almalinux/10/isos/x86_64/AlmaLinux-10.3-x86_64-minimal.iso"
+            }
+          ]
+        },
+        {
+          "name": "AlmaLinux-10.3-aarch64-minimal.iso",
+          "edition": "Minimal",
+          "arch": "aarch64",
+          "size": 1618739200,
+          "sha256": "fa25507cac880a89906aceb1fd7c6449663f725437431d074a4716a97c0dd403",
+          "sha512": null,
+          "url": "https://repo.almalinux.org/almalinux/10/isos/aarch64/AlmaLinux-10.3-aarch64-minimal.iso",
+          "mirrors": [
+            {
+              "id": "aliyun",
+              "label": "Alibaba Cloud",
+              "region": "cn",
+              "url": "https://mirrors.aliyun.com/almalinux/10/isos/aarch64/AlmaLinux-10.3-aarch64-minimal.iso"
+            },
+            {
+              "id": "xtom-hk",
+              "label": "xTom Hong Kong",
+              "region": "asia",
+              "url": "https://mirror.xtom.com.hk/almalinux/10/isos/aarch64/AlmaLinux-10.3-aarch64-minimal.iso"
+            },
+            {
+              "id": "xtom-jp",
+              "label": "xTom Japan",
+              "region": "asia",
+              "url": "https://mirrors.xtom.jp/almalinux/10/isos/aarch64/AlmaLinux-10.3-aarch64-minimal.iso"
+            },
+            {
+              "id": "jaist",
+              "label": "JAIST",
+              "region": "asia",
+              "url": "https://ftp.jaist.ac.jp/pub/Linux/almalinux/10/isos/aarch64/AlmaLinux-10.3-aarch64-minimal.iso"
+            },
+            {
+              "id": "freedif",
+              "label": "Freedif Singapore",
+              "region": "asia",
+              "url": "https://mirror.freedif.org/almalinux/10/isos/aarch64/AlmaLinux-10.3-aarch64-minimal.iso"
+            },
+            {
+              "id": "xtom-au",
+              "label": "xTom Australia",
+              "region": "oceania",
+              "url": "https://mirrors.xtom.au/almalinux/10/isos/aarch64/AlmaLinux-10.3-aarch64-minimal.iso"
+            },
+            {
+              "id": "aarnet",
+              "label": "AARNet",
+              "region": "oceania",
+              "url": "https://mirror.aarnet.edu.au/pub/almalinux/10/isos/aarch64/AlmaLinux-10.3-aarch64-minimal.iso"
+            },
+            {
+              "id": "xtom-de",
+              "label": "xTom Germany",
+              "region": "europe",
+              "url": "https://mirrors.xtom.de/almalinux/10/isos/aarch64/AlmaLinux-10.3-aarch64-minimal.iso"
+            },
+            {
+              "id": "xtom-nl",
+              "label": "xTom Netherlands",
+              "region": "europe",
+              "url": "https://mirrors.xtom.nl/almalinux/10/isos/aarch64/AlmaLinux-10.3-aarch64-minimal.iso"
+            },
+            {
+              "id": "init7",
+              "label": "Init7 Switzerland",
+              "region": "europe",
+              "url": "https://mirror.init7.net/almalinux/10/isos/aarch64/AlmaLinux-10.3-aarch64-minimal.iso"
+            },
+            {
+              "id": "dotsrc",
+              "label": "dotsrc.org Denmark",
+              "region": "europe",
+              "url": "https://mirrors.dotsrc.org/almalinux/10/isos/aarch64/AlmaLinux-10.3-aarch64-minimal.iso"
+            },
+            {
+              "id": "xtom-us",
+              "label": "xTom United States",
+              "region": "americas",
+              "url": "https://mirrors.xtom.com/almalinux/10/isos/aarch64/AlmaLinux-10.3-aarch64-minimal.iso"
+            },
+            {
+              "id": "kernel",
+              "label": "kernel.org",
+              "region": "americas",
+              "url": "https://mirrors.edge.kernel.org/almalinux/10/isos/aarch64/AlmaLinux-10.3-aarch64-minimal.iso"
+            }
+          ]
+        },
+        {
+          "name": "AlmaLinux-10.3-x86_64-boot.iso",
+          "edition": "Boot",
+          "arch": "x86_64",
+          "size": 953014272,
+          "sha256": "d842df0dca98a3bf79c84cfcce49505ba7a7f56f03dcb02639b8377410154f4d",
+          "sha512": null,
+          "url": "https://repo.almalinux.org/almalinux/10/isos/x86_64/AlmaLinux-10.3-x86_64-boot.iso",
+          "mirrors": [
+            {
+              "id": "aliyun",
+              "label": "Alibaba Cloud",
+              "region": "cn",
+              "url": "https://mirrors.aliyun.com/almalinux/10/isos/x86_64/AlmaLinux-10.3-x86_64-boot.iso"
+            },
+            {
+              "id": "xtom-hk",
+              "label": "xTom Hong Kong",
+              "region": "asia",
+              "url": "https://mirror.xtom.com.hk/almalinux/10/isos/x86_64/AlmaLinux-10.3-x86_64-boot.iso"
+            },
+            {
+              "id": "xtom-jp",
+              "label": "xTom Japan",
+              "region": "asia",
+              "url": "https://mirrors.xtom.jp/almalinux/10/isos/x86_64/AlmaLinux-10.3-x86_64-boot.iso"
+            },
+            {
+              "id": "jaist",
+              "label": "JAIST",
+              "region": "asia",
+              "url": "https://ftp.jaist.ac.jp/pub/Linux/almalinux/10/isos/x86_64/AlmaLinux-10.3-x86_64-boot.iso"
+            },
+            {
+              "id": "freedif",
+              "label": "Freedif Singapore",
+              "region": "asia",
+              "url": "https://mirror.freedif.org/almalinux/10/isos/x86_64/AlmaLinux-10.3-x86_64-boot.iso"
+            },
+            {
+              "id": "xtom-au",
+              "label": "xTom Australia",
+              "region": "oceania",
+              "url": "https://mirrors.xtom.au/almalinux/10/isos/x86_64/AlmaLinux-10.3-x86_64-boot.iso"
+            },
+            {
+              "id": "aarnet",
+              "label": "AARNet",
+              "region": "oceania",
+              "url": "https://mirror.aarnet.edu.au/pub/almalinux/10/isos/x86_64/AlmaLinux-10.3-x86_64-boot.iso"
+            },
+            {
+              "id": "xtom-de",
+              "label": "xTom Germany",
+              "region": "europe",
+              "url": "https://mirrors.xtom.de/almalinux/10/isos/x86_64/AlmaLinux-10.3-x86_64-boot.iso"
+            },
+            {
+              "id": "xtom-nl",
+              "label": "xTom Netherlands",
+              "region": "europe",
+              "url": "https://mirrors.xtom.nl/almalinux/10/isos/x86_64/AlmaLinux-10.3-x86_64-boot.iso"
+            },
+            {
+              "id": "init7",
+              "label": "Init7 Switzerland",
+              "region": "europe",
+              "url": "https://mirror.init7.net/almalinux/10/isos/x86_64/AlmaLinux-10.3-x86_64-boot.iso"
+            },
+            {
+              "id": "dotsrc",
+              "label": "dotsrc.org Denmark",
+              "region": "europe",
+              "url": "https://mirrors.dotsrc.org/almalinux/10/isos/x86_64/AlmaLinux-10.3-x86_64-boot.iso"
+            },
+            {
+              "id": "xtom-us",
+              "label": "xTom United States",
+              "region": "americas",
+              "url": "https://mirrors.xtom.com/almalinux/10/isos/x86_64/AlmaLinux-10.3-x86_64-boot.iso"
+            },
+            {
+              "id": "kernel",
+              "label": "kernel.org",
+              "region": "americas",
+              "url": "https://mirrors.edge.kernel.org/almalinux/10/isos/x86_64/AlmaLinux-10.3-x86_64-boot.iso"
+            }
+          ]
+        },
+        {
+          "name": "AlmaLinux-10.3-aarch64-boot.iso",
+          "edition": "Boot",
+          "arch": "aarch64",
+          "size": 1069295616,
+          "sha256": "3bf0f44bd2c9c75eb02a1795c7253c29926d189e13bc53d0f78673ab4929b1fd",
+          "sha512": null,
+          "url": "https://repo.almalinux.org/almalinux/10/isos/aarch64/AlmaLinux-10.3-aarch64-boot.iso",
+          "mirrors": [
+            {
+              "id": "aliyun",
+              "label": "Alibaba Cloud",
+              "region": "cn",
+              "url": "https://mirrors.aliyun.com/almalinux/10/isos/aarch64/AlmaLinux-10.3-aarch64-boot.iso"
+            },
+            {
+              "id": "xtom-hk",
+              "label": "xTom Hong Kong",
+              "region": "asia",
+              "url": "https://mirror.xtom.com.hk/almalinux/10/isos/aarch64/AlmaLinux-10.3-aarch64-boot.iso"
+            },
+            {
+              "id": "xtom-jp",
+              "label": "xTom Japan",
+              "region": "asia",
+              "url": "https://mirrors.xtom.jp/almalinux/10/isos/aarch64/AlmaLinux-10.3-aarch64-boot.iso"
+            },
+            {
+              "id": "jaist",
+              "label": "JAIST",
+              "region": "asia",
+              "url": "https://ftp.jaist.ac.jp/pub/Linux/almalinux/10/isos/aarch64/AlmaLinux-10.3-aarch64-boot.iso"
+            },
+            {
+              "id": "freedif",
+              "label": "Freedif Singapore",
+              "region": "asia",
+              "url": "https://mirror.freedif.org/almalinux/10/isos/aarch64/AlmaLinux-10.3-aarch64-boot.iso"
+            },
+            {
+              "id": "xtom-au",
+              "label": "xTom Australia",
+              "region": "oceania",
+              "url": "https://mirrors.xtom.au/almalinux/10/isos/aarch64/AlmaLinux-10.3-aarch64-boot.iso"
+            },
+            {
+              "id": "aarnet",
+              "label": "AARNet",
+              "region": "oceania",
+              "url": "https://mirror.aarnet.edu.au/pub/almalinux/10/isos/aarch64/AlmaLinux-10.3-aarch64-boot.iso"
+            },
+            {
+              "id": "xtom-de",
+              "label": "xTom Germany",
+              "region": "europe",
+              "url": "https://mirrors.xtom.de/almalinux/10/isos/aarch64/AlmaLinux-10.3-aarch64-boot.iso"
+            },
+            {
+              "id": "xtom-nl",
+              "label": "xTom Netherlands",
+              "region": "europe",
+              "url": "https://mirrors.xtom.nl/almalinux/10/isos/aarch64/AlmaLinux-10.3-aarch64-boot.iso"
+            },
+            {
+              "id": "init7",
+              "label": "Init7 Switzerland",
+              "region": "europe",
+              "url": "https://mirror.init7.net/almalinux/10/isos/aarch64/AlmaLinux-10.3-aarch64-boot.iso"
+            },
+            {
+              "id": "dotsrc",
+              "label": "dotsrc.org Denmark",
+              "region": "europe",
+              "url": "https://mirrors.dotsrc.org/almalinux/10/isos/aarch64/AlmaLinux-10.3-aarch64-boot.iso"
+            },
+            {
+              "id": "xtom-us",
+              "label": "xTom United States",
+              "region": "americas",
+              "url": "https://mirrors.xtom.com/almalinux/10/isos/aarch64/AlmaLinux-10.3-aarch64-boot.iso"
+            },
+            {
+              "id": "kernel",
+              "label": "kernel.org",
+              "region": "americas",
+              "url": "https://mirrors.edge.kernel.org/almalinux/10/isos/aarch64/AlmaLinux-10.3-aarch64-boot.iso"
+            }
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "9",
+      "label": "9.9",
+      "lts": false,
+      "released": "2022-05-26",
+      "eol": "2032-05-31",
+      "supported": true,
+      "files": [
+        {
+          "name": "AlmaLinux-9.9-x86_64-dvd.iso",
+          "edition": "DVD",
+          "arch": "x86_64",
+          "size": 15895363584,
+          "sha256": "e591228288e323e1ca8939f07354d547419c384e3ec83ea5206c9cbe93a88478",
+          "sha512": null,
+          "url": "https://repo.almalinux.org/almalinux/9/isos/x86_64/AlmaLinux-9.9-x86_64-dvd.iso",
+          "mirrors": [
+            {
+              "id": "aliyun",
+              "label": "Alibaba Cloud",
+              "region": "cn",
+              "url": "https://mirrors.aliyun.com/almalinux/9/isos/x86_64/AlmaLinux-9.9-x86_64-dvd.iso"
+            },
+            {
+              "id": "xtom-hk",
+              "label": "xTom Hong Kong",
+              "region": "asia",
+              "url": "https://mirror.xtom.com.hk/almalinux/9/isos/x86_64/AlmaLinux-9.9-x86_64-dvd.iso"
+            },
+            {
+              "id": "xtom-jp",
+              "label": "xTom Japan",
+              "region": "asia",
+              "url": "https://mirrors.xtom.jp/almalinux/9/isos/x86_64/AlmaLinux-9.9-x86_64-dvd.iso"
+            },
+            {
+              "id": "jaist",
+              "label": "JAIST",
+              "region": "asia",
+              "url": "https://ftp.jaist.ac.jp/pub/Linux/almalinux/9/isos/x86_64/AlmaLinux-9.9-x86_64-dvd.iso"
+            },
+            {
+              "id": "freedif",
+              "label": "Freedif Singapore",
+              "region": "asia",
+              "url": "https://mirror.freedif.org/almalinux/9/isos/x86_64/AlmaLinux-9.9-x86_64-dvd.iso"
+            },
+            {
+              "id": "xtom-au",
+              "label": "xTom Australia",
+              "region": "oceania",
+              "url": "https://mirrors.xtom.au/almalinux/9/isos/x86_64/AlmaLinux-9.9-x86_64-dvd.iso"
+            },
+            {
+              "id": "aarnet",
+              "label": "AARNet",
+              "region": "oceania",
+              "url": "https://mirror.aarnet.edu.au/pub/almalinux/9/isos/x86_64/AlmaLinux-9.9-x86_64-dvd.iso"
+            },
+            {
+              "id": "xtom-de",
+              "label": "xTom Germany",
+              "region": "europe",
+              "url": "https://mirrors.xtom.de/almalinux/9/isos/x86_64/AlmaLinux-9.9-x86_64-dvd.iso"
+            },
+            {
+              "id": "xtom-nl",
+              "label": "xTom Netherlands",
+              "region": "europe",
+              "url": "https://mirrors.xtom.nl/almalinux/9/isos/x86_64/AlmaLinux-9.9-x86_64-dvd.iso"
+            },
+            {
+              "id": "init7",
+              "label": "Init7 Switzerland",
+              "region": "europe",
+              "url": "https://mirror.init7.net/almalinux/9/isos/x86_64/AlmaLinux-9.9-x86_64-dvd.iso"
+            },
+            {
+              "id": "dotsrc",
+              "label": "dotsrc.org Denmark",
+              "region": "europe",
+              "url": "https://mirrors.dotsrc.org/almalinux/9/isos/x86_64/AlmaLinux-9.9-x86_64-dvd.iso"
+            },
+            {
+              "id": "xtom-us",
+              "label": "xTom United States",
+              "region": "americas",
+              "url": "https://mirrors.xtom.com/almalinux/9/isos/x86_64/AlmaLinux-9.9-x86_64-dvd.iso"
+            },
+            {
+              "id": "kernel",
+              "label": "kernel.org",
+              "region": "americas",
+              "url": "https://mirrors.edge.kernel.org/almalinux/9/isos/x86_64/AlmaLinux-9.9-x86_64-dvd.iso"
+            }
+          ]
+        },
+        {
+          "name": "AlmaLinux-9.9-aarch64-dvd.iso",
+          "edition": "DVD",
+          "arch": "aarch64",
+          "size": 13665026048,
+          "sha256": "d945ec1b84676b2efc24cd695d24afee02db97235e08d9cb1bbb0eb592f3e761",
+          "sha512": null,
+          "url": "https://repo.almalinux.org/almalinux/9/isos/aarch64/AlmaLinux-9.9-aarch64-dvd.iso",
+          "mirrors": [
+            {
+              "id": "aliyun",
+              "label": "Alibaba Cloud",
+              "region": "cn",
+              "url": "https://mirrors.aliyun.com/almalinux/9/isos/aarch64/AlmaLinux-9.9-aarch64-dvd.iso"
+            },
+            {
+              "id": "xtom-hk",
+              "label": "xTom Hong Kong",
+              "region": "asia",
+              "url": "https://mirror.xtom.com.hk/almalinux/9/isos/aarch64/AlmaLinux-9.9-aarch64-dvd.iso"
+            },
+            {
+              "id": "xtom-jp",
+              "label": "xTom Japan",
+              "region": "asia",
+              "url": "https://mirrors.xtom.jp/almalinux/9/isos/aarch64/AlmaLinux-9.9-aarch64-dvd.iso"
+            },
+            {
+              "id": "jaist",
+              "label": "JAIST",
+              "region": "asia",
+              "url": "https://ftp.jaist.ac.jp/pub/Linux/almalinux/9/isos/aarch64/AlmaLinux-9.9-aarch64-dvd.iso"
+            },
+            {
+              "id": "freedif",
+              "label": "Freedif Singapore",
+              "region": "asia",
+              "url": "https://mirror.freedif.org/almalinux/9/isos/aarch64/AlmaLinux-9.9-aarch64-dvd.iso"
+            },
+            {
+              "id": "xtom-au",
+              "label": "xTom Australia",
+              "region": "oceania",
+              "url": "https://mirrors.xtom.au/almalinux/9/isos/aarch64/AlmaLinux-9.9-aarch64-dvd.iso"
+            },
+            {
+              "id": "aarnet",
+              "label": "AARNet",
+              "region": "oceania",
+              "url": "https://mirror.aarnet.edu.au/pub/almalinux/9/isos/aarch64/AlmaLinux-9.9-aarch64-dvd.iso"
+            },
+            {
+              "id": "xtom-de",
+              "label": "xTom Germany",
+              "region": "europe",
+              "url": "https://mirrors.xtom.de/almalinux/9/isos/aarch64/AlmaLinux-9.9-aarch64-dvd.iso"
+            },
+            {
+              "id": "xtom-nl",
+              "label": "xTom Netherlands",
+              "region": "europe",
+              "url": "https://mirrors.xtom.nl/almalinux/9/isos/aarch64/AlmaLinux-9.9-aarch64-dvd.iso"
+            },
+            {
+              "id": "init7",
+              "label": "Init7 Switzerland",
+              "region": "europe",
+              "url": "https://mirror.init7.net/almalinux/9/isos/aarch64/AlmaLinux-9.9-aarch64-dvd.iso"
+            },
+            {
+              "id": "dotsrc",
+              "label": "dotsrc.org Denmark",
+              "region": "europe",
+              "url": "https://mirrors.dotsrc.org/almalinux/9/isos/aarch64/AlmaLinux-9.9-aarch64-dvd.iso"
+            },
+            {
+              "id": "xtom-us",
+              "label": "xTom United States",
+              "region": "americas",
+              "url": "https://mirrors.xtom.com/almalinux/9/isos/aarch64/AlmaLinux-9.9-aarch64-dvd.iso"
+            },
+            {
+              "id": "kernel",
+              "label": "kernel.org",
+              "region": "americas",
+              "url": "https://mirrors.edge.kernel.org/almalinux/9/isos/aarch64/AlmaLinux-9.9-aarch64-dvd.iso"
+            }
+          ]
+        },
+        {
+          "name": "AlmaLinux-9.9-x86_64-minimal.iso",
+          "edition": "Minimal",
+          "arch": "x86_64",
+          "size": 2985295872,
+          "sha256": "0a0929bd4bbad481fe30066278aa66534a1d7a219a39c0495f0d51f82511bfd5",
+          "sha512": null,
+          "url": "https://repo.almalinux.org/almalinux/9/isos/x86_64/AlmaLinux-9.9-x86_64-minimal.iso",
+          "mirrors": [
+            {
+              "id": "aliyun",
+              "label": "Alibaba Cloud",
+              "region": "cn",
+              "url": "https://mirrors.aliyun.com/almalinux/9/isos/x86_64/AlmaLinux-9.9-x86_64-minimal.iso"
+            },
+            {
+              "id": "xtom-hk",
+              "label": "xTom Hong Kong",
+              "region": "asia",
+              "url": "https://mirror.xtom.com.hk/almalinux/9/isos/x86_64/AlmaLinux-9.9-x86_64-minimal.iso"
+            },
+            {
+              "id": "xtom-jp",
+              "label": "xTom Japan",
+              "region": "asia",
+              "url": "https://mirrors.xtom.jp/almalinux/9/isos/x86_64/AlmaLinux-9.9-x86_64-minimal.iso"
+            },
+            {
+              "id": "jaist",
+              "label": "JAIST",
+              "region": "asia",
+              "url": "https://ftp.jaist.ac.jp/pub/Linux/almalinux/9/isos/x86_64/AlmaLinux-9.9-x86_64-minimal.iso"
+            },
+            {
+              "id": "freedif",
+              "label": "Freedif Singapore",
+              "region": "asia",
+              "url": "https://mirror.freedif.org/almalinux/9/isos/x86_64/AlmaLinux-9.9-x86_64-minimal.iso"
+            },
+            {
+              "id": "xtom-au",
+              "label": "xTom Australia",
+              "region": "oceania",
+              "url": "https://mirrors.xtom.au/almalinux/9/isos/x86_64/AlmaLinux-9.9-x86_64-minimal.iso"
+            },
+            {
+              "id": "aarnet",
+              "label": "AARNet",
+              "region": "oceania",
+              "url": "https://mirror.aarnet.edu.au/pub/almalinux/9/isos/x86_64/AlmaLinux-9.9-x86_64-minimal.iso"
+            },
+            {
+              "id": "xtom-de",
+              "label": "xTom Germany",
+              "region": "europe",
+              "url": "https://mirrors.xtom.de/almalinux/9/isos/x86_64/AlmaLinux-9.9-x86_64-minimal.iso"
+            },
+            {
+              "id": "xtom-nl",
+              "label": "xTom Netherlands",
+              "region": "europe",
+              "url": "https://mirrors.xtom.nl/almalinux/9/isos/x86_64/AlmaLinux-9.9-x86_64-minimal.iso"
+            },
+            {
+              "id": "init7",
+              "label": "Init7 Switzerland",
+              "region": "europe",
+              "url": "https://mirror.init7.net/almalinux/9/isos/x86_64/AlmaLinux-9.9-x86_64-minimal.iso"
+            },
+            {
+              "id": "dotsrc",
+              "label": "dotsrc.org Denmark",
+              "region": "europe",
+              "url": "https://mirrors.dotsrc.org/almalinux/9/isos/x86_64/AlmaLinux-9.9-x86_64-minimal.iso"
+            },
+            {
+              "id": "xtom-us",
+              "label": "xTom United States",
+              "region": "americas",
+              "url": "https://mirrors.xtom.com/almalinux/9/isos/x86_64/AlmaLinux-9.9-x86_64-minimal.iso"
+            },
+            {
+              "id": "kernel",
+              "label": "kernel.org",
+              "region": "americas",
+              "url": "https://mirrors.edge.kernel.org/almalinux/9/isos/x86_64/AlmaLinux-9.9-x86_64-minimal.iso"
+            }
+          ]
+        },
+        {
+          "name": "AlmaLinux-9.9-aarch64-minimal.iso",
+          "edition": "Minimal",
+          "arch": "aarch64",
+          "size": 2752815104,
+          "sha256": "8e7b3399932922312a6378d95bf473aefa9ec2102e46f5b7f36d18efbf9d217e",
+          "sha512": null,
+          "url": "https://repo.almalinux.org/almalinux/9/isos/aarch64/AlmaLinux-9.9-aarch64-minimal.iso",
+          "mirrors": [
+            {
+              "id": "aliyun",
+              "label": "Alibaba Cloud",
+              "region": "cn",
+              "url": "https://mirrors.aliyun.com/almalinux/9/isos/aarch64/AlmaLinux-9.9-aarch64-minimal.iso"
+            },
+            {
+              "id": "xtom-hk",
+              "label": "xTom Hong Kong",
+              "region": "asia",
+              "url": "https://mirror.xtom.com.hk/almalinux/9/isos/aarch64/AlmaLinux-9.9-aarch64-minimal.iso"
+            },
+            {
+              "id": "xtom-jp",
+              "label": "xTom Japan",
+              "region": "asia",
+              "url": "https://mirrors.xtom.jp/almalinux/9/isos/aarch64/AlmaLinux-9.9-aarch64-minimal.iso"
+            },
+            {
+              "id": "jaist",
+              "label": "JAIST",
+              "region": "asia",
+              "url": "https://ftp.jaist.ac.jp/pub/Linux/almalinux/9/isos/aarch64/AlmaLinux-9.9-aarch64-minimal.iso"
+            },
+            {
+              "id": "freedif",
+              "label": "Freedif Singapore",
+              "region": "asia",
+              "url": "https://mirror.freedif.org/almalinux/9/isos/aarch64/AlmaLinux-9.9-aarch64-minimal.iso"
+            },
+            {
+              "id": "xtom-au",
+              "label": "xTom Australia",
+              "region": "oceania",
+              "url": "https://mirrors.xtom.au/almalinux/9/isos/aarch64/AlmaLinux-9.9-aarch64-minimal.iso"
+            },
+            {
+              "id": "aarnet",
+              "label": "AARNet",
+              "region": "oceania",
+              "url": "https://mirror.aarnet.edu.au/pub/almalinux/9/isos/aarch64/AlmaLinux-9.9-aarch64-minimal.iso"
+            },
+            {
+              "id": "xtom-de",
+              "label": "xTom Germany",
+              "region": "europe",
+              "url": "https://mirrors.xtom.de/almalinux/9/isos/aarch64/AlmaLinux-9.9-aarch64-minimal.iso"
+            },
+            {
+              "id": "xtom-nl",
+              "label": "xTom Netherlands",
+              "region": "europe",
+              "url": "https://mirrors.xtom.nl/almalinux/9/isos/aarch64/AlmaLinux-9.9-aarch64-minimal.iso"
+            },
+            {
+              "id": "init7",
+              "label": "Init7 Switzerland",
+              "region": "europe",
+              "url": "https://mirror.init7.net/almalinux/9/isos/aarch64/AlmaLinux-9.9-aarch64-minimal.iso"
+            },
+            {
+              "id": "dotsrc",
+              "label": "dotsrc.org Denmark",
+              "region": "europe",
+              "url": "https://mirrors.dotsrc.org/almalinux/9/isos/aarch64/AlmaLinux-9.9-aarch64-minimal.iso"
+            },
+            {
+              "id": "xtom-us",
+              "label": "xTom United States",
+              "region": "americas",
+              "url": "https://mirrors.xtom.com/almalinux/9/isos/aarch64/AlmaLinux-9.9-aarch64-minimal.iso"
+            },
+            {
+              "id": "kernel",
+              "label": "kernel.org",
+              "region": "americas",
+              "url": "https://mirrors.edge.kernel.org/almalinux/9/isos/aarch64/AlmaLinux-9.9-aarch64-minimal.iso"
+            }
+          ]
+        },
+        {
+          "name": "AlmaLinux-9.9-x86_64-boot.iso",
+          "edition": "Boot",
+          "arch": "x86_64",
+          "size": 1596456960,
+          "sha256": "b42da86274caabc56294ab9bc37d1bb8b2298fcf4304dca40c21d4cfb938f651",
+          "sha512": null,
+          "url": "https://repo.almalinux.org/almalinux/9/isos/x86_64/AlmaLinux-9.9-x86_64-boot.iso",
+          "mirrors": [
+            {
+              "id": "aliyun",
+              "label": "Alibaba Cloud",
+              "region": "cn",
+              "url": "https://mirrors.aliyun.com/almalinux/9/isos/x86_64/AlmaLinux-9.9-x86_64-boot.iso"
+            },
+            {
+              "id": "xtom-hk",
+              "label": "xTom Hong Kong",
+              "region": "asia",
+              "url": "https://mirror.xtom.com.hk/almalinux/9/isos/x86_64/AlmaLinux-9.9-x86_64-boot.iso"
+            },
+            {
+              "id": "xtom-jp",
+              "label": "xTom Japan",
+              "region": "asia",
+              "url": "https://mirrors.xtom.jp/almalinux/9/isos/x86_64/AlmaLinux-9.9-x86_64-boot.iso"
+            },
+            {
+              "id": "jaist",
+              "label": "JAIST",
+              "region": "asia",
+              "url": "https://ftp.jaist.ac.jp/pub/Linux/almalinux/9/isos/x86_64/AlmaLinux-9.9-x86_64-boot.iso"
+            },
+            {
+              "id": "freedif",
+              "label": "Freedif Singapore",
+              "region": "asia",
+              "url": "https://mirror.freedif.org/almalinux/9/isos/x86_64/AlmaLinux-9.9-x86_64-boot.iso"
+            },
+            {
+              "id": "xtom-au",
+              "label": "xTom Australia",
+              "region": "oceania",
+              "url": "https://mirrors.xtom.au/almalinux/9/isos/x86_64/AlmaLinux-9.9-x86_64-boot.iso"
+            },
+            {
+              "id": "aarnet",
+              "label": "AARNet",
+              "region": "oceania",
+              "url": "https://mirror.aarnet.edu.au/pub/almalinux/9/isos/x86_64/AlmaLinux-9.9-x86_64-boot.iso"
+            },
+            {
+              "id": "xtom-de",
+              "label": "xTom Germany",
+              "region": "europe",
+              "url": "https://mirrors.xtom.de/almalinux/9/isos/x86_64/AlmaLinux-9.9-x86_64-boot.iso"
+            },
+            {
+              "id": "xtom-nl",
+              "label": "xTom Netherlands",
+              "region": "europe",
+              "url": "https://mirrors.xtom.nl/almalinux/9/isos/x86_64/AlmaLinux-9.9-x86_64-boot.iso"
+            },
+            {
+              "id": "init7",
+              "label": "Init7 Switzerland",
+              "region": "europe",
+              "url": "https://mirror.init7.net/almalinux/9/isos/x86_64/AlmaLinux-9.9-x86_64-boot.iso"
+            },
+            {
+              "id": "dotsrc",
+              "label": "dotsrc.org Denmark",
+              "region": "europe",
+              "url": "https://mirrors.dotsrc.org/almalinux/9/isos/x86_64/AlmaLinux-9.9-x86_64-boot.iso"
+            },
+            {
+              "id": "xtom-us",
+              "label": "xTom United States",
+              "region": "americas",
+              "url": "https://mirrors.xtom.com/almalinux/9/isos/x86_64/AlmaLinux-9.9-x86_64-boot.iso"
+            },
+            {
+              "id": "kernel",
+              "label": "kernel.org",
+              "region": "americas",
+              "url": "https://mirrors.edge.kernel.org/almalinux/9/isos/x86_64/AlmaLinux-9.9-x86_64-boot.iso"
+            }
+          ]
+        },
+        {
+          "name": "AlmaLinux-9.9-aarch64-boot.iso",
+          "edition": "Boot",
+          "arch": "aarch64",
+          "size": 1532641280,
+          "sha256": "bdcabe99fa2fc5e863be228691fbc3e15946e82024fd87656cb112ba933498b1",
+          "sha512": null,
+          "url": "https://repo.almalinux.org/almalinux/9/isos/aarch64/AlmaLinux-9.9-aarch64-boot.iso",
+          "mirrors": [
+            {
+              "id": "aliyun",
+              "label": "Alibaba Cloud",
+              "region": "cn",
+              "url": "https://mirrors.aliyun.com/almalinux/9/isos/aarch64/AlmaLinux-9.9-aarch64-boot.iso"
+            },
+            {
+              "id": "xtom-hk",
+              "label": "xTom Hong Kong",
+              "region": "asia",
+              "url": "https://mirror.xtom.com.hk/almalinux/9/isos/aarch64/AlmaLinux-9.9-aarch64-boot.iso"
+            },
+            {
+              "id": "xtom-jp",
+              "label": "xTom Japan",
+              "region": "asia",
+              "url": "https://mirrors.xtom.jp/almalinux/9/isos/aarch64/AlmaLinux-9.9-aarch64-boot.iso"
+            },
+            {
+              "id": "jaist",
+              "label": "JAIST",
+              "region": "asia",
+              "url": "https://ftp.jaist.ac.jp/pub/Linux/almalinux/9/isos/aarch64/AlmaLinux-9.9-aarch64-boot.iso"
+            },
+            {
+              "id": "freedif",
+              "label": "Freedif Singapore",
+              "region": "asia",
+              "url": "https://mirror.freedif.org/almalinux/9/isos/aarch64/AlmaLinux-9.9-aarch64-boot.iso"
+            },
+            {
+              "id": "xtom-au",
+              "label": "xTom Australia",
+              "region": "oceania",
+              "url": "https://mirrors.xtom.au/almalinux/9/isos/aarch64/AlmaLinux-9.9-aarch64-boot.iso"
+            },
+            {
+              "id": "aarnet",
+              "label": "AARNet",
+              "region": "oceania",
+              "url": "https://mirror.aarnet.edu.au/pub/almalinux/9/isos/aarch64/AlmaLinux-9.9-aarch64-boot.iso"
+            },
+            {
+              "id": "xtom-de",
+              "label": "xTom Germany",
+              "region": "europe",
+              "url": "https://mirrors.xtom.de/almalinux/9/isos/aarch64/AlmaLinux-9.9-aarch64-boot.iso"
+            },
+            {
+              "id": "xtom-nl",
+              "label": "xTom Netherlands",
+              "region": "europe",
+              "url": "https://mirrors.xtom.nl/almalinux/9/isos/aarch64/AlmaLinux-9.9-aarch64-boot.iso"
+            },
+            {
+              "id": "init7",
+              "label": "Init7 Switzerland",
+              "region": "europe",
+              "url": "https://mirror.init7.net/almalinux/9/isos/aarch64/AlmaLinux-9.9-aarch64-boot.iso"
+            },
+            {
+              "id": "dotsrc",
+              "label": "dotsrc.org Denmark",
+              "region": "europe",
+              "url": "https://mirrors.dotsrc.org/almalinux/9/isos/aarch64/AlmaLinux-9.9-aarch64-boot.iso"
+            },
+            {
+              "id": "xtom-us",
+              "label": "xTom United States",
+              "region": "americas",
+              "url": "https://mirrors.xtom.com/almalinux/9/isos/aarch64/AlmaLinux-9.9-aarch64-boot.iso"
+            },
+            {
+              "id": "kernel",
+              "label": "kernel.org",
+              "region": "americas",
+              "url": "https://mirrors.edge.kernel.org/almalinux/9/isos/aarch64/AlmaLinux-9.9-aarch64-boot.iso"
+            }
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "8",
+      "label": "8.10",
+      "lts": false,
+      "released": "2021-03-30",
+      "eol": "2029-05-31",
+      "supported": true,
+      "files": [
+        {
+          "name": "AlmaLinux-8.10-x86_64-dvd.iso",
+          "edition": "DVD",
+          "arch": "x86_64",
+          "size": 13735297024,
+          "sha256": "463fa92155b886e31627f6713e1c2824343762245a914715ffd6f2efc300b7a1",
+          "sha512": null,
+          "url": "https://repo.almalinux.org/almalinux/8/isos/x86_64/AlmaLinux-8.10-x86_64-dvd.iso",
+          "mirrors": [
+            {
+              "id": "aliyun",
+              "label": "Alibaba Cloud",
+              "region": "cn",
+              "url": "https://mirrors.aliyun.com/almalinux/8/isos/x86_64/AlmaLinux-8.10-x86_64-dvd.iso"
+            },
+            {
+              "id": "xtom-hk",
+              "label": "xTom Hong Kong",
+              "region": "asia",
+              "url": "https://mirror.xtom.com.hk/almalinux/8/isos/x86_64/AlmaLinux-8.10-x86_64-dvd.iso"
+            },
+            {
+              "id": "xtom-jp",
+              "label": "xTom Japan",
+              "region": "asia",
+              "url": "https://mirrors.xtom.jp/almalinux/8/isos/x86_64/AlmaLinux-8.10-x86_64-dvd.iso"
+            },
+            {
+              "id": "jaist",
+              "label": "JAIST",
+              "region": "asia",
+              "url": "https://ftp.jaist.ac.jp/pub/Linux/almalinux/8/isos/x86_64/AlmaLinux-8.10-x86_64-dvd.iso"
+            },
+            {
+              "id": "freedif",
+              "label": "Freedif Singapore",
+              "region": "asia",
+              "url": "https://mirror.freedif.org/almalinux/8/isos/x86_64/AlmaLinux-8.10-x86_64-dvd.iso"
+            },
+            {
+              "id": "xtom-au",
+              "label": "xTom Australia",
+              "region": "oceania",
+              "url": "https://mirrors.xtom.au/almalinux/8/isos/x86_64/AlmaLinux-8.10-x86_64-dvd.iso"
+            },
+            {
+              "id": "aarnet",
+              "label": "AARNet",
+              "region": "oceania",
+              "url": "https://mirror.aarnet.edu.au/pub/almalinux/8/isos/x86_64/AlmaLinux-8.10-x86_64-dvd.iso"
+            },
+            {
+              "id": "xtom-de",
+              "label": "xTom Germany",
+              "region": "europe",
+              "url": "https://mirrors.xtom.de/almalinux/8/isos/x86_64/AlmaLinux-8.10-x86_64-dvd.iso"
+            },
+            {
+              "id": "xtom-nl",
+              "label": "xTom Netherlands",
+              "region": "europe",
+              "url": "https://mirrors.xtom.nl/almalinux/8/isos/x86_64/AlmaLinux-8.10-x86_64-dvd.iso"
+            },
+            {
+              "id": "init7",
+              "label": "Init7 Switzerland",
+              "region": "europe",
+              "url": "https://mirror.init7.net/almalinux/8/isos/x86_64/AlmaLinux-8.10-x86_64-dvd.iso"
+            },
+            {
+              "id": "dotsrc",
+              "label": "dotsrc.org Denmark",
+              "region": "europe",
+              "url": "https://mirrors.dotsrc.org/almalinux/8/isos/x86_64/AlmaLinux-8.10-x86_64-dvd.iso"
+            },
+            {
+              "id": "xtom-us",
+              "label": "xTom United States",
+              "region": "americas",
+              "url": "https://mirrors.xtom.com/almalinux/8/isos/x86_64/AlmaLinux-8.10-x86_64-dvd.iso"
+            },
+            {
+              "id": "kernel",
+              "label": "kernel.org",
+              "region": "americas",
+              "url": "https://mirrors.edge.kernel.org/almalinux/8/isos/x86_64/AlmaLinux-8.10-x86_64-dvd.iso"
+            }
+          ]
+        },
+        {
+          "name": "AlmaLinux-8.10-aarch64-dvd.iso",
+          "edition": "DVD",
+          "arch": "aarch64",
+          "size": 11038740480,
+          "sha256": "49feeaa7876ede4f544ae7ddcf5a8d63649bc087aa0f1c75eac38ee456b99736",
+          "sha512": null,
+          "url": "https://repo.almalinux.org/almalinux/8/isos/aarch64/AlmaLinux-8.10-aarch64-dvd.iso",
+          "mirrors": [
+            {
+              "id": "aliyun",
+              "label": "Alibaba Cloud",
+              "region": "cn",
+              "url": "https://mirrors.aliyun.com/almalinux/8/isos/aarch64/AlmaLinux-8.10-aarch64-dvd.iso"
+            },
+            {
+              "id": "xtom-hk",
+              "label": "xTom Hong Kong",
+              "region": "asia",
+              "url": "https://mirror.xtom.com.hk/almalinux/8/isos/aarch64/AlmaLinux-8.10-aarch64-dvd.iso"
+            },
+            {
+              "id": "xtom-jp",
+              "label": "xTom Japan",
+              "region": "asia",
+              "url": "https://mirrors.xtom.jp/almalinux/8/isos/aarch64/AlmaLinux-8.10-aarch64-dvd.iso"
+            },
+            {
+              "id": "jaist",
+              "label": "JAIST",
+              "region": "asia",
+              "url": "https://ftp.jaist.ac.jp/pub/Linux/almalinux/8/isos/aarch64/AlmaLinux-8.10-aarch64-dvd.iso"
+            },
+            {
+              "id": "freedif",
+              "label": "Freedif Singapore",
+              "region": "asia",
+              "url": "https://mirror.freedif.org/almalinux/8/isos/aarch64/AlmaLinux-8.10-aarch64-dvd.iso"
+            },
+            {
+              "id": "xtom-au",
+              "label": "xTom Australia",
+              "region": "oceania",
+              "url": "https://mirrors.xtom.au/almalinux/8/isos/aarch64/AlmaLinux-8.10-aarch64-dvd.iso"
+            },
+            {
+              "id": "aarnet",
+              "label": "AARNet",
+              "region": "oceania",
+              "url": "https://mirror.aarnet.edu.au/pub/almalinux/8/isos/aarch64/AlmaLinux-8.10-aarch64-dvd.iso"
+            },
+            {
+              "id": "xtom-de",
+              "label": "xTom Germany",
+              "region": "europe",
+              "url": "https://mirrors.xtom.de/almalinux/8/isos/aarch64/AlmaLinux-8.10-aarch64-dvd.iso"
+            },
+            {
+              "id": "xtom-nl",
+              "label": "xTom Netherlands",
+              "region": "europe",
+              "url": "https://mirrors.xtom.nl/almalinux/8/isos/aarch64/AlmaLinux-8.10-aarch64-dvd.iso"
+            },
+            {
+              "id": "init7",
+              "label": "Init7 Switzerland",
+              "region": "europe",
+              "url": "https://mirror.init7.net/almalinux/8/isos/aarch64/AlmaLinux-8.10-aarch64-dvd.iso"
+            },
+            {
+              "id": "dotsrc",
+              "label": "dotsrc.org Denmark",
+              "region": "europe",
+              "url": "https://mirrors.dotsrc.org/almalinux/8/isos/aarch64/AlmaLinux-8.10-aarch64-dvd.iso"
+            },
+            {
+              "id": "xtom-us",
+              "label": "xTom United States",
+              "region": "americas",
+              "url": "https://mirrors.xtom.com/almalinux/8/isos/aarch64/AlmaLinux-8.10-aarch64-dvd.iso"
+            },
+            {
+              "id": "kernel",
+              "label": "kernel.org",
+              "region": "americas",
+              "url": "https://mirrors.edge.kernel.org/almalinux/8/isos/aarch64/AlmaLinux-8.10-aarch64-dvd.iso"
+            }
+          ]
+        },
+        {
+          "name": "AlmaLinux-8.10-x86_64-minimal.iso",
+          "edition": "Minimal",
+          "arch": "x86_64",
+          "size": 2140143616,
+          "sha256": "e524329700abe47ce1f509bed7e2d3c68b336a54c712daa1b492b2429a64d419",
+          "sha512": null,
+          "url": "https://repo.almalinux.org/almalinux/8/isos/x86_64/AlmaLinux-8.10-x86_64-minimal.iso",
+          "mirrors": [
+            {
+              "id": "aliyun",
+              "label": "Alibaba Cloud",
+              "region": "cn",
+              "url": "https://mirrors.aliyun.com/almalinux/8/isos/x86_64/AlmaLinux-8.10-x86_64-minimal.iso"
+            },
+            {
+              "id": "xtom-hk",
+              "label": "xTom Hong Kong",
+              "region": "asia",
+              "url": "https://mirror.xtom.com.hk/almalinux/8/isos/x86_64/AlmaLinux-8.10-x86_64-minimal.iso"
+            },
+            {
+              "id": "xtom-jp",
+              "label": "xTom Japan",
+              "region": "asia",
+              "url": "https://mirrors.xtom.jp/almalinux/8/isos/x86_64/AlmaLinux-8.10-x86_64-minimal.iso"
+            },
+            {
+              "id": "jaist",
+              "label": "JAIST",
+              "region": "asia",
+              "url": "https://ftp.jaist.ac.jp/pub/Linux/almalinux/8/isos/x86_64/AlmaLinux-8.10-x86_64-minimal.iso"
+            },
+            {
+              "id": "freedif",
+              "label": "Freedif Singapore",
+              "region": "asia",
+              "url": "https://mirror.freedif.org/almalinux/8/isos/x86_64/AlmaLinux-8.10-x86_64-minimal.iso"
+            },
+            {
+              "id": "xtom-au",
+              "label": "xTom Australia",
+              "region": "oceania",
+              "url": "https://mirrors.xtom.au/almalinux/8/isos/x86_64/AlmaLinux-8.10-x86_64-minimal.iso"
+            },
+            {
+              "id": "aarnet",
+              "label": "AARNet",
+              "region": "oceania",
+              "url": "https://mirror.aarnet.edu.au/pub/almalinux/8/isos/x86_64/AlmaLinux-8.10-x86_64-minimal.iso"
+            },
+            {
+              "id": "xtom-de",
+              "label": "xTom Germany",
+              "region": "europe",
+              "url": "https://mirrors.xtom.de/almalinux/8/isos/x86_64/AlmaLinux-8.10-x86_64-minimal.iso"
+            },
+            {
+              "id": "xtom-nl",
+              "label": "xTom Netherlands",
+              "region": "europe",
+              "url": "https://mirrors.xtom.nl/almalinux/8/isos/x86_64/AlmaLinux-8.10-x86_64-minimal.iso"
+            },
+            {
+              "id": "init7",
+              "label": "Init7 Switzerland",
+              "region": "europe",
+              "url": "https://mirror.init7.net/almalinux/8/isos/x86_64/AlmaLinux-8.10-x86_64-minimal.iso"
+            },
+            {
+              "id": "dotsrc",
+              "label": "dotsrc.org Denmark",
+              "region": "europe",
+              "url": "https://mirrors.dotsrc.org/almalinux/8/isos/x86_64/AlmaLinux-8.10-x86_64-minimal.iso"
+            },
+            {
+              "id": "xtom-us",
+              "label": "xTom United States",
+              "region": "americas",
+              "url": "https://mirrors.xtom.com/almalinux/8/isos/x86_64/AlmaLinux-8.10-x86_64-minimal.iso"
+            },
+            {
+              "id": "kernel",
+              "label": "kernel.org",
+              "region": "americas",
+              "url": "https://mirrors.edge.kernel.org/almalinux/8/isos/x86_64/AlmaLinux-8.10-x86_64-minimal.iso"
+            }
+          ]
+        },
+        {
+          "name": "AlmaLinux-8.10-aarch64-minimal.iso",
+          "edition": "Minimal",
+          "arch": "aarch64",
+          "size": 1913411584,
+          "sha256": "e2fcef261a236fb19e69fceffce7a31b1afafbe8afe9f24553677684571cea81",
+          "sha512": null,
+          "url": "https://repo.almalinux.org/almalinux/8/isos/aarch64/AlmaLinux-8.10-aarch64-minimal.iso",
+          "mirrors": [
+            {
+              "id": "aliyun",
+              "label": "Alibaba Cloud",
+              "region": "cn",
+              "url": "https://mirrors.aliyun.com/almalinux/8/isos/aarch64/AlmaLinux-8.10-aarch64-minimal.iso"
+            },
+            {
+              "id": "xtom-hk",
+              "label": "xTom Hong Kong",
+              "region": "asia",
+              "url": "https://mirror.xtom.com.hk/almalinux/8/isos/aarch64/AlmaLinux-8.10-aarch64-minimal.iso"
+            },
+            {
+              "id": "xtom-jp",
+              "label": "xTom Japan",
+              "region": "asia",
+              "url": "https://mirrors.xtom.jp/almalinux/8/isos/aarch64/AlmaLinux-8.10-aarch64-minimal.iso"
+            },
+            {
+              "id": "jaist",
+              "label": "JAIST",
+              "region": "asia",
+              "url": "https://ftp.jaist.ac.jp/pub/Linux/almalinux/8/isos/aarch64/AlmaLinux-8.10-aarch64-minimal.iso"
+            },
+            {
+              "id": "freedif",
+              "label": "Freedif Singapore",
+              "region": "asia",
+              "url": "https://mirror.freedif.org/almalinux/8/isos/aarch64/AlmaLinux-8.10-aarch64-minimal.iso"
+            },
+            {
+              "id": "xtom-au",
+              "label": "xTom Australia",
+              "region": "oceania",
+              "url": "https://mirrors.xtom.au/almalinux/8/isos/aarch64/AlmaLinux-8.10-aarch64-minimal.iso"
+            },
+            {
+              "id": "aarnet",
+              "label": "AARNet",
+              "region": "oceania",
+              "url": "https://mirror.aarnet.edu.au/pub/almalinux/8/isos/aarch64/AlmaLinux-8.10-aarch64-minimal.iso"
+            },
+            {
+              "id": "xtom-de",
+              "label": "xTom Germany",
+              "region": "europe",
+              "url": "https://mirrors.xtom.de/almalinux/8/isos/aarch64/AlmaLinux-8.10-aarch64-minimal.iso"
+            },
+            {
+              "id": "xtom-nl",
+              "label": "xTom Netherlands",
+              "region": "europe",
+              "url": "https://mirrors.xtom.nl/almalinux/8/isos/aarch64/AlmaLinux-8.10-aarch64-minimal.iso"
+            },
+            {
+              "id": "init7",
+              "label": "Init7 Switzerland",
+              "region": "europe",
+              "url": "https://mirror.init7.net/almalinux/8/isos/aarch64/AlmaLinux-8.10-aarch64-minimal.iso"
+            },
+            {
+              "id": "dotsrc",
+              "label": "dotsrc.org Denmark",
+              "region": "europe",
+              "url": "https://mirrors.dotsrc.org/almalinux/8/isos/aarch64/AlmaLinux-8.10-aarch64-minimal.iso"
+            },
+            {
+              "id": "xtom-us",
+              "label": "xTom United States",
+              "region": "americas",
+              "url": "https://mirrors.xtom.com/almalinux/8/isos/aarch64/AlmaLinux-8.10-aarch64-minimal.iso"
+            },
+            {
+              "id": "kernel",
+              "label": "kernel.org",
+              "region": "americas",
+              "url": "https://mirrors.edge.kernel.org/almalinux/8/isos/aarch64/AlmaLinux-8.10-aarch64-minimal.iso"
+            }
+          ]
+        },
+        {
+          "name": "AlmaLinux-8.10-x86_64-boot.iso",
+          "edition": "Boot",
+          "arch": "x86_64",
+          "size": 1024458752,
+          "sha256": "cc3e61faf2dd6c9c80d3beeb47eaaba235ac13fe1b617209c3c1e546528ccb99",
+          "sha512": null,
+          "url": "https://repo.almalinux.org/almalinux/8/isos/x86_64/AlmaLinux-8.10-x86_64-boot.iso",
+          "mirrors": [
+            {
+              "id": "aliyun",
+              "label": "Alibaba Cloud",
+              "region": "cn",
+              "url": "https://mirrors.aliyun.com/almalinux/8/isos/x86_64/AlmaLinux-8.10-x86_64-boot.iso"
+            },
+            {
+              "id": "xtom-hk",
+              "label": "xTom Hong Kong",
+              "region": "asia",
+              "url": "https://mirror.xtom.com.hk/almalinux/8/isos/x86_64/AlmaLinux-8.10-x86_64-boot.iso"
+            },
+            {
+              "id": "xtom-jp",
+              "label": "xTom Japan",
+              "region": "asia",
+              "url": "https://mirrors.xtom.jp/almalinux/8/isos/x86_64/AlmaLinux-8.10-x86_64-boot.iso"
+            },
+            {
+              "id": "jaist",
+              "label": "JAIST",
+              "region": "asia",
+              "url": "https://ftp.jaist.ac.jp/pub/Linux/almalinux/8/isos/x86_64/AlmaLinux-8.10-x86_64-boot.iso"
+            },
+            {
+              "id": "freedif",
+              "label": "Freedif Singapore",
+              "region": "asia",
+              "url": "https://mirror.freedif.org/almalinux/8/isos/x86_64/AlmaLinux-8.10-x86_64-boot.iso"
+            },
+            {
+              "id": "xtom-au",
+              "label": "xTom Australia",
+              "region": "oceania",
+              "url": "https://mirrors.xtom.au/almalinux/8/isos/x86_64/AlmaLinux-8.10-x86_64-boot.iso"
+            },
+            {
+              "id": "aarnet",
+              "label": "AARNet",
+              "region": "oceania",
+              "url": "https://mirror.aarnet.edu.au/pub/almalinux/8/isos/x86_64/AlmaLinux-8.10-x86_64-boot.iso"
+            },
+            {
+              "id": "xtom-de",
+              "label": "xTom Germany",
+              "region": "europe",
+              "url": "https://mirrors.xtom.de/almalinux/8/isos/x86_64/AlmaLinux-8.10-x86_64-boot.iso"
+            },
+            {
+              "id": "xtom-nl",
+              "label": "xTom Netherlands",
+              "region": "europe",
+              "url": "https://mirrors.xtom.nl/almalinux/8/isos/x86_64/AlmaLinux-8.10-x86_64-boot.iso"
+            },
+            {
+              "id": "init7",
+              "label": "Init7 Switzerland",
+              "region": "europe",
+              "url": "https://mirror.init7.net/almalinux/8/isos/x86_64/AlmaLinux-8.10-x86_64-boot.iso"
+            },
+            {
+              "id": "dotsrc",
+              "label": "dotsrc.org Denmark",
+              "region": "europe",
+              "url": "https://mirrors.dotsrc.org/almalinux/8/isos/x86_64/AlmaLinux-8.10-x86_64-boot.iso"
+            },
+            {
+              "id": "xtom-us",
+              "label": "xTom United States",
+              "region": "americas",
+              "url": "https://mirrors.xtom.com/almalinux/8/isos/x86_64/AlmaLinux-8.10-x86_64-boot.iso"
+            },
+            {
+              "id": "kernel",
+              "label": "kernel.org",
+              "region": "americas",
+              "url": "https://mirrors.edge.kernel.org/almalinux/8/isos/x86_64/AlmaLinux-8.10-x86_64-boot.iso"
+            }
+          ]
+        },
+        {
+          "name": "AlmaLinux-8.10-aarch64-boot.iso",
+          "edition": "Boot",
+          "arch": "aarch64",
+          "size": 982992896,
+          "sha256": "309ef3de5404f5246f02f5cfdf3ff094404167f7de7fbc6517f3de3b77b5e87d",
+          "sha512": null,
+          "url": "https://repo.almalinux.org/almalinux/8/isos/aarch64/AlmaLinux-8.10-aarch64-boot.iso",
+          "mirrors": [
+            {
+              "id": "aliyun",
+              "label": "Alibaba Cloud",
+              "region": "cn",
+              "url": "https://mirrors.aliyun.com/almalinux/8/isos/aarch64/AlmaLinux-8.10-aarch64-boot.iso"
+            },
+            {
+              "id": "xtom-hk",
+              "label": "xTom Hong Kong",
+              "region": "asia",
+              "url": "https://mirror.xtom.com.hk/almalinux/8/isos/aarch64/AlmaLinux-8.10-aarch64-boot.iso"
+            },
+            {
+              "id": "xtom-jp",
+              "label": "xTom Japan",
+              "region": "asia",
+              "url": "https://mirrors.xtom.jp/almalinux/8/isos/aarch64/AlmaLinux-8.10-aarch64-boot.iso"
+            },
+            {
+              "id": "jaist",
+              "label": "JAIST",
+              "region": "asia",
+              "url": "https://ftp.jaist.ac.jp/pub/Linux/almalinux/8/isos/aarch64/AlmaLinux-8.10-aarch64-boot.iso"
+            },
+            {
+              "id": "freedif",
+              "label": "Freedif Singapore",
+              "region": "asia",
+              "url": "https://mirror.freedif.org/almalinux/8/isos/aarch64/AlmaLinux-8.10-aarch64-boot.iso"
+            },
+            {
+              "id": "xtom-au",
+              "label": "xTom Australia",
+              "region": "oceania",
+              "url": "https://mirrors.xtom.au/almalinux/8/isos/aarch64/AlmaLinux-8.10-aarch64-boot.iso"
+            },
+            {
+              "id": "aarnet",
+              "label": "AARNet",
+              "region": "oceania",
+              "url": "https://mirror.aarnet.edu.au/pub/almalinux/8/isos/aarch64/AlmaLinux-8.10-aarch64-boot.iso"
+            },
+            {
+              "id": "xtom-de",
+              "label": "xTom Germany",
+              "region": "europe",
+              "url": "https://mirrors.xtom.de/almalinux/8/isos/aarch64/AlmaLinux-8.10-aarch64-boot.iso"
+            },
+            {
+              "id": "xtom-nl",
+              "label": "xTom Netherlands",
+              "region": "europe",
+              "url": "https://mirrors.xtom.nl/almalinux/8/isos/aarch64/AlmaLinux-8.10-aarch64-boot.iso"
+            },
+            {
+              "id": "init7",
+              "label": "Init7 Switzerland",
+              "region": "europe",
+              "url": "https://mirror.init7.net/almalinux/8/isos/aarch64/AlmaLinux-8.10-aarch64-boot.iso"
+            },
+            {
+              "id": "dotsrc",
+              "label": "dotsrc.org Denmark",
+              "region": "europe",
+              "url": "https://mirrors.dotsrc.org/almalinux/8/isos/aarch64/AlmaLinux-8.10-aarch64-boot.iso"
+            },
+            {
+              "id": "xtom-us",
+              "label": "xTom United States",
+              "region": "americas",
+              "url": "https://mirrors.xtom.com/almalinux/8/isos/aarch64/AlmaLinux-8.10-aarch64-boot.iso"
+            },
+            {
+              "id": "kernel",
+              "label": "kernel.org",
+              "region": "americas",
+              "url": "https://mirrors.edge.kernel.org/almalinux/8/isos/aarch64/AlmaLinux-8.10-aarch64-boot.iso"
+            }
+          ]
+        }
+      ],
+      "links": []
+    }
+  ]
+}

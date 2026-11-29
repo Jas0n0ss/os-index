@@ -1,0 +1,242 @@
+{
+  "generated": "2026-11-29T15:29:19.787Z",
+  "updated": "2026-11-29T15:22:52.649Z",
+  "id": "proxmox",
+  "name": "Proxmox VE",
+  "platform": "virt",
+  "vendor": "Proxmox Server Solutions",
+  "signIn": null,
+  "homepage": "https://www.proxmox.com/en/downloads",
+  "page": "https://os.404x.io/iso.html?id=proxmox",
+  "summary": "Open-source virtualization platform (KVM and containers) built on Debian; a common ESXi alternative.",
+  "releases": [
+    {
+      "id": "9.3-1",
+      "label": "9.3",
+      "lts": false,
+      "released": "2025-08-05",
+      "eol": null,
+      "supported": true,
+      "files": [
+        {
+          "name": "proxmox-ve_9.3-1.iso",
+          "edition": "Installer",
+          "arch": "amd64",
+          "size": 1808074752,
+          "sha256": "cc4fc97b9ac3a5712ad5b665195753571923a18e11f5c2ebb113fdc29a50bd36",
+          "sha512": null,
+          "url": "https://enterprise.proxmox.com/iso/proxmox-ve_9.3-1.iso",
+          "mirrors": [
+            {
+              "id": "tuna",
+              "label": "Tsinghua University TUNA",
+              "region": "cn",
+              "url": "https://mirrors.tuna.tsinghua.edu.cn/proxmox/iso/proxmox-ve_9.3-1.iso"
+            },
+            {
+              "id": "ustc",
+              "label": "USTC",
+              "region": "cn",
+              "url": "https://mirrors.ustc.edu.cn/proxmox/iso/proxmox-ve_9.3-1.iso"
+            },
+            {
+              "id": "aliyun",
+              "label": "Alibaba Cloud",
+              "region": "cn",
+              "url": "https://mirrors.aliyun.com/proxmox/iso/proxmox-ve_9.3-1.iso"
+            },
+            {
+              "id": "xtom-hk",
+              "label": "xTom Hong Kong",
+              "region": "asia",
+              "url": "https://mirror.xtom.com.hk/proxmox/iso/proxmox-ve_9.3-1.iso"
+            },
+            {
+              "id": "xtom-jp",
+              "label": "xTom Japan",
+              "region": "asia",
+              "url": "https://mirrors.xtom.jp/proxmox/iso/proxmox-ve_9.3-1.iso"
+            },
+            {
+              "id": "xtom-au",
+              "label": "xTom Australia",
+              "region": "oceania",
+              "url": "https://mirrors.xtom.au/proxmox/iso/proxmox-ve_9.3-1.iso"
+            },
+            {
+              "id": "xtom-de",
+              "label": "xTom Germany",
+              "region": "europe",
+              "url": "https://mirrors.xtom.de/proxmox/iso/proxmox-ve_9.3-1.iso"
+            },
+            {
+              "id": "xtom-nl",
+              "label": "xTom Netherlands",
+              "region": "europe",
+              "url": "https://mirrors.xtom.nl/proxmox/iso/proxmox-ve_9.3-1.iso"
+            },
+            {
+              "id": "xtom-us",
+              "label": "xTom United States",
+              "region": "americas",
+              "url": "https://mirrors.xtom.com/proxmox/iso/proxmox-ve_9.3-1.iso"
+            }
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "9.2-1",
+      "label": "9.2",
+      "lts": false,
+      "released": "2025-08-05",
+      "eol": null,
+      "supported": true,
+      "files": [
+        {
+          "name": "proxmox-ve_9.2-1.iso",
+          "edition": "Installer",
+          "arch": "amd64",
+          "size": 1706178560,
+          "sha256": "4e88fe416df9b527624a175f24c9aa07c714d3332afb1ee3dbf3879573ef2c6c",
+          "sha512": null,
+          "url": "https://enterprise.proxmox.com/iso/proxmox-ve_9.2-1.iso",
+          "mirrors": [
+            {
+              "id": "tuna",
+              "label": "Tsinghua University TUNA",
+              "region": "cn",
+              "url": "https://mirrors.tuna.tsinghua.edu.cn/proxmox/iso/proxmox-ve_9.2-1.iso"
+            },
+            {
+              "id": "ustc",
+              "label": "USTC",
+              "region": "cn",
+              "url": "https://mirrors.ustc.edu.cn/proxmox/iso/proxmox-ve_9.2-1.iso"
+            },
+            {
+              "id": "aliyun",
+              "label": "Alibaba Cloud",
+              "region": "cn",
+              "url": "https://mirrors.aliyun.com/proxmox/iso/proxmox-ve_9.2-1.iso"
+            },
+            {
+              "id": "xtom-hk",
+              "label": "xTom Hong Kong",
+              "region": "asia",
+              "url": "https://mirror.xtom.com.hk/proxmox/iso/proxmox-ve_9.2-1.iso"
+            },
+            {
+              "id": "xtom-jp",
+              "label": "xTom Japan",
+              "region": "asia",
+              "url": "https://mirrors.xtom.jp/proxmox/iso/proxmox-ve_9.2-1.iso"
+            },
+            {
+              "id": "xtom-au",
+              "label": "xTom Australia",
+              "region": "oceania",
+              "url": "https://mirrors.xtom.au/proxmox/iso/proxmox-ve_9.2-1.iso"
+            },
+            {
+              "id": "xtom-de",
+              "label": "xTom Germany",
+              "region": "europe",
+              "url": "https://mirrors.xtom.de/proxmox/iso/proxmox-ve_9.2-1.iso"
+            },
+            {
+              "id": "xtom-nl",
+              "label": "xTom Netherlands",
+              "region": "europe",
+              "url": "https://mirrors.xtom.nl/proxmox/iso/proxmox-ve_9.2-1.iso"
+            },
+            {
+              "id": "xtom-us",
+              "label": "xTom United States",
+              "region": "americas",
+              "url": "https://mirrors.xtom.com/proxmox/iso/proxmox-ve_9.2-1.iso"
+            }
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "9.1-1",
+      "label": "9.1",
+      "lts": false,
+      "released": "2025-08-05",
+      "eol": null,
+      "supported": true,
+      "files": [
+        {
+          "name": "proxmox-ve_9.1-1.iso",
+          "edition": "Installer",
+          "arch": "amd64",
+          "size": 1831886848,
+          "sha256": "6d8f5afc78c0c66812d7272cde7c8b98be7eb54401ceb045400db05eb5ae6d22",
+          "sha512": null,
+          "url": "https://enterprise.proxmox.com/iso/proxmox-ve_9.1-1.iso",
+          "mirrors": [
+            {
+              "id": "tuna",
+              "label": "Tsinghua University TUNA",
+              "region": "cn",
+              "url": "https://mirrors.tuna.tsinghua.edu.cn/proxmox/iso/proxmox-ve_9.1-1.iso"
+            },
+            {
+              "id": "ustc",
+              "label": "USTC",
+              "region": "cn",
+              "url": "https://mirrors.ustc.edu.cn/proxmox/iso/proxmox-ve_9.1-1.iso"
+            },
+            {
+              "id": "aliyun",
+              "label": "Alibaba Cloud",
+              "region": "cn",
+              "url": "https://mirrors.aliyun.com/proxmox/iso/proxmox-ve_9.1-1.iso"
+            },
+            {
+              "id": "xtom-hk",
+              "label": "xTom Hong Kong",
+              "region": "asia",
+              "url": "https://mirror.xtom.com.hk/proxmox/iso/proxmox-ve_9.1-1.iso"
+            },
+            {
+              "id": "xtom-jp",
+              "label": "xTom Japan",
+              "region": "asia",
+              "url": "https://mirrors.xtom.jp/proxmox/iso/proxmox-ve_9.1-1.iso"
+            },
+            {
+              "id": "xtom-au",
+              "label": "xTom Australia",
+              "region": "oceania",
+              "url": "https://mirrors.xtom.au/proxmox/iso/proxmox-ve_9.1-1.iso"
+            },
+            {
+              "id": "xtom-de",
+              "label": "xTom Germany",
+              "region": "europe",
+              "url": "https://mirrors.xtom.de/proxmox/iso/proxmox-ve_9.1-1.iso"
+            },
+            {
+              "id": "xtom-nl",
+              "label": "xTom Netherlands",
+              "region": "europe",
+              "url": "https://mirrors.xtom.nl/proxmox/iso/proxmox-ve_9.1-1.iso"
+            },
+            {
+              "id": "xtom-us",
+              "label": "xTom United States",
+              "region": "americas",
+              "url": "https://mirrors.xtom.com/proxmox/iso/proxmox-ve_9.1-1.iso"
+            }
+          ]
+        }
+      ],
+      "links": []
+    }
+  ]
+}

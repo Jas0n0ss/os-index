@@ -1,18 +1,72 @@
 {
-  "updated": "2026-11-29T11:22:27.075Z",
+  "updated": "2026-11-29T15:22:52.649Z",
   "keep": 3,
   "platforms": [
     {
-      "id": "windows",
-      "label": "Microsoft"
-    },
-    {
       "id": "linux",
-      "label": "Linux"
+      "label": "Linux",
+      "groups": [
+        {
+          "id": "general",
+          "label": "General purpose"
+        },
+        {
+          "id": "enterprise",
+          "label": "Enterprise (RHEL family)"
+        },
+        {
+          "id": "desktop",
+          "label": "Desktop & security"
+        },
+        {
+          "id": "china",
+          "label": "China"
+        },
+        {
+          "id": "nas",
+          "label": "NAS & storage"
+        }
+      ]
     },
     {
-      "id": "vmware",
-      "label": "VMware"
+      "id": "windows",
+      "label": "Microsoft",
+      "groups": [
+        {
+          "id": "windows",
+          "label": "Windows"
+        },
+        {
+          "id": "apps",
+          "label": "Server apps"
+        },
+        {
+          "id": "tools",
+          "label": "Tools"
+        }
+      ]
+    },
+    {
+      "id": "virt",
+      "label": "Virtualisation",
+      "groups": [
+        {
+          "id": "hypervisor",
+          "label": "Bare-metal hypervisors"
+        },
+        {
+          "id": "desktop",
+          "label": "Desktop hypervisors"
+        },
+        {
+          "id": "management",
+          "label": "Management"
+        },
+        {
+          "id": "drivers",
+          "label": "Guest drivers"
+        }
+      ]
     }
   ],
   "mirrors": [
@@ -24,8 +78,8 @@
       "base": "https://mirrors.tuna.tsinghua.edu.cn/",
       "health": {
         "ok": true,
-        "ms": 1972,
-        "checked": "2026-11-29T11:22:24.792Z"
+        "ms": 633,
+        "checked": "2026-11-29T15:22:51.115Z"
       }
     },
     {
@@ -36,8 +90,8 @@
       "base": "https://mirrors.ustc.edu.cn/",
       "health": {
         "ok": true,
-        "ms": 1569,
-        "checked": "2026-11-29T11:22:24.792Z"
+        "ms": 1216,
+        "checked": "2026-11-29T15:22:51.115Z"
       }
     },
     {
@@ -48,8 +102,8 @@
       "base": "https://mirrors.aliyun.com/",
       "health": {
         "ok": true,
-        "ms": 2280,
-        "checked": "2026-11-29T11:22:24.792Z"
+        "ms": 1298,
+        "checked": "2026-11-29T15:22:51.115Z"
       }
     },
     {
@@ -60,8 +114,8 @@
       "base": "https://mirror.xtom.com.hk/",
       "health": {
         "ok": true,
-        "ms": 523,
-        "checked": "2026-11-29T11:22:24.792Z"
+        "ms": 447,
+        "checked": "2026-11-29T15:22:51.115Z"
       }
     },
     {
@@ -72,8 +126,8 @@
       "base": "https://mirrors.xtom.jp/",
       "health": {
         "ok": true,
-        "ms": 863,
-        "checked": "2026-11-29T11:22:24.792Z"
+        "ms": 619,
+        "checked": "2026-11-29T15:22:51.115Z"
       }
     },
     {
@@ -84,8 +138,8 @@
       "base": "https://ftp.jaist.ac.jp/pub/Linux/",
       "health": {
         "ok": true,
-        "ms": 693,
-        "checked": "2026-11-29T11:22:24.792Z"
+        "ms": 689,
+        "checked": "2026-11-29T15:22:51.115Z"
       }
     },
     {
@@ -96,8 +150,8 @@
       "base": "https://mirror.freedif.org/",
       "health": {
         "ok": true,
-        "ms": 279,
-        "checked": "2026-11-29T11:22:24.792Z"
+        "ms": 277,
+        "checked": "2026-11-29T15:22:51.115Z"
       }
     },
     {
@@ -108,8 +162,8 @@
       "base": "https://mirrors.xtom.au/",
       "health": {
         "ok": true,
-        "ms": 858,
-        "checked": "2026-11-29T11:22:24.792Z"
+        "ms": 631,
+        "checked": "2026-11-29T15:22:51.115Z"
       }
     },
     {
@@ -120,8 +174,8 @@
       "base": "https://mirror.aarnet.edu.au/pub/",
       "health": {
         "ok": true,
-        "ms": 845,
-        "checked": "2026-11-29T11:22:24.792Z"
+        "ms": 849,
+        "checked": "2026-11-29T15:22:51.115Z"
       }
     },
     {
@@ -132,8 +186,8 @@
       "base": "https://mirrors.xtom.de/",
       "health": {
         "ok": true,
-        "ms": 394,
-        "checked": "2026-11-29T11:22:24.792Z"
+        "ms": 370,
+        "checked": "2026-11-29T15:22:51.115Z"
       }
     },
     {
@@ -144,8 +198,8 @@
       "base": "https://mirrors.xtom.nl/",
       "health": {
         "ok": true,
-        "ms": 371,
-        "checked": "2026-11-29T11:22:24.792Z"
+        "ms": 349,
+        "checked": "2026-11-29T15:22:51.115Z"
       }
     },
     {
@@ -156,8 +210,8 @@
       "base": "https://mirror.init7.net/",
       "health": {
         "ok": true,
-        "ms": 429,
-        "checked": "2026-11-29T11:22:24.792Z"
+        "ms": 346,
+        "checked": "2026-11-29T15:22:51.115Z"
       }
     },
     {
@@ -168,8 +222,8 @@
       "base": "https://mirrors.dotsrc.org/",
       "health": {
         "ok": true,
-        "ms": 1088,
-        "checked": "2026-11-29T11:22:24.792Z"
+        "ms": 501,
+        "checked": "2026-11-29T15:22:51.115Z"
       }
     },
     {
@@ -180,8 +234,8 @@
       "base": "https://mirrors.xtom.com/",
       "health": {
         "ok": true,
-        "ms": 829,
-        "checked": "2026-11-29T11:22:24.792Z"
+        "ms": 838,
+        "checked": "2026-11-29T15:22:51.115Z"
       }
     },
     {
@@ -192,8 +246,8 @@
       "base": "https://mirrors.edge.kernel.org/",
       "health": {
         "ok": true,
-        "ms": 407,
-        "checked": "2026-11-29T11:22:24.792Z"
+        "ms": 410,
+        "checked": "2026-11-29T15:22:51.115Z"
       }
     }
   ],
@@ -201,6 +255,7 @@
     {
       "id": "ubuntu",
       "platform": "linux",
+      "group": "general",
       "name": "Ubuntu",
       "vendor": "Canonical",
       "summary": "Desktop and server distribution from Canonical. LTS releases get five years of standard support.",
@@ -311,6 +366,7 @@
           ],
           "released": "2026-10-15",
           "eol": "2027-07-15",
+          "latest": "26.10",
           "supported": true
         },
         {
@@ -372,6 +428,7 @@
           ],
           "released": "2026-04-23",
           "eol": "2031-05-29",
+          "latest": "26.04.1",
           "supported": true
         },
         {
@@ -432,13 +489,1042 @@
           ],
           "released": "2025-10-09",
           "eol": "2026-07-01",
+          "latest": "25.10",
           "supported": false
+        }
+      ]
+    },
+    {
+      "id": "debian",
+      "platform": "linux",
+      "group": "general",
+      "name": "Debian",
+      "vendor": "Debian Project",
+      "summary": "The universal operating system: the stable base that Ubuntu, Kali and deepin build on.",
+      "monogram": "D",
+      "color": "#a80030",
+      "homepage": "https://www.debian.org/distrib/",
+      "sources": {
+        "official": {
+          "main": "https://cdimage.debian.org/debian-cd/",
+          "archive": "https://cdimage.debian.org/cdimage/archive/"
+        },
+        "tuna": {
+          "main": "https://mirrors.tuna.tsinghua.edu.cn/debian-cd/"
+        },
+        "ustc": {
+          "main": "https://mirrors.ustc.edu.cn/debian-cd/"
+        },
+        "aliyun": {
+          "main": "https://mirrors.aliyun.com/debian-cd/"
+        },
+        "xtom-hk": {
+          "main": "https://mirror.xtom.com.hk/debian-cd/"
+        },
+        "xtom-jp": {
+          "main": "https://mirrors.xtom.jp/debian-cd/"
+        },
+        "jaist": {
+          "main": "https://ftp.jaist.ac.jp/pub/Linux/debian-cd/"
+        },
+        "freedif": {
+          "main": "https://mirror.freedif.org/debian-cd/"
+        },
+        "xtom-au": {
+          "main": "https://mirrors.xtom.au/debian-cd/"
+        },
+        "aarnet": {
+          "main": "https://mirror.aarnet.edu.au/pub/debian-cd/"
+        },
+        "xtom-de": {
+          "main": "https://mirrors.xtom.de/debian-cd/"
+        },
+        "xtom-nl": {
+          "main": "https://mirrors.xtom.nl/debian-cd/"
+        },
+        "init7": {
+          "main": "https://mirror.init7.net/debian-cd/"
+        },
+        "dotsrc": {
+          "main": "https://mirrors.dotsrc.org/debian-cd/"
+        },
+        "xtom-us": {
+          "main": "https://mirrors.xtom.com/debian-cd/"
+        },
+        "kernel": {
+          "main": "https://mirrors.edge.kernel.org/debian-cd/"
+        }
+      },
+      "versions": [
+        {
+          "id": "13.8.0",
+          "label": "13.8.0",
+          "mirrors": [
+            "tuna",
+            "ustc",
+            "aliyun",
+            "xtom-hk",
+            "xtom-jp",
+            "jaist",
+            "freedif",
+            "xtom-au",
+            "aarnet",
+            "xtom-de",
+            "xtom-nl",
+            "init7",
+            "dotsrc",
+            "xtom-us",
+            "kernel"
+          ],
+          "files": [
+            {
+              "edition": "DVD",
+              "arch": "amd64",
+              "name": "debian-13.8.0-amd64-DVD-1.iso",
+              "tree": "main",
+              "path": "13.8.0/amd64/iso-dvd/debian-13.8.0-amd64-DVD-1.iso",
+              "size": 3964551168,
+              "sha256": "971a58f2dc7468bbefda667074d18703f7437e92ac375e5f2047d2fbed1c41a0"
+            },
+            {
+              "edition": "DVD",
+              "arch": "arm64",
+              "name": "debian-13.8.0-arm64-DVD-1.iso",
+              "tree": "main",
+              "path": "13.8.0/arm64/iso-dvd/debian-13.8.0-arm64-DVD-1.iso",
+              "size": 3993284608,
+              "sha256": "3a58d90491353ab3f9a84b7b37a6bd8a0dab7ae096f910f5cd9a3cc9f9a6ece0"
+            },
+            {
+              "edition": "Network install",
+              "arch": "amd64",
+              "name": "debian-13.8.0-amd64-netinst.iso",
+              "tree": "main",
+              "path": "13.8.0/amd64/iso-cd/debian-13.8.0-amd64-netinst.iso",
+              "size": 794820608,
+              "sha256": "3770c7a54890f7574a68a8b402e553806a81d6bccfb379554caad3a9a857931e"
+            },
+            {
+              "edition": "Network install",
+              "arch": "arm64",
+              "name": "debian-13.8.0-arm64-netinst.iso",
+              "tree": "main",
+              "path": "13.8.0/arm64/iso-cd/debian-13.8.0-arm64-netinst.iso",
+              "size": 737456128,
+              "sha256": "f4e05f67b5c74e3ff7b24c2a8f889960f9eb31fe0c1ac8513d27d5656958b6b3"
+            }
+          ],
+          "released": "2025-08-09",
+          "eol": "2030-06-30",
+          "latest": "13.8",
+          "supported": true
+        },
+        {
+          "id": "12.15.0",
+          "label": "12.15.0",
+          "mirrors": [],
+          "files": [
+            {
+              "edition": "DVD",
+              "arch": "amd64",
+              "name": "debian-12.15.0-amd64-DVD-1.iso",
+              "tree": "archive",
+              "path": "12.15.0/amd64/iso-dvd/debian-12.15.0-amd64-DVD-1.iso",
+              "size": 3989078016,
+              "sha256": "484e1250d3dd29c8d7f83f30a08efb22f922830b8fe9f1e299e89a21c895955f"
+            },
+            {
+              "edition": "DVD",
+              "arch": "arm64",
+              "name": "debian-12.15.0-arm64-DVD-1.iso",
+              "tree": "archive",
+              "path": "12.15.0/arm64/iso-dvd/debian-12.15.0-arm64-DVD-1.iso",
+              "size": 3993284608,
+              "sha256": "98356f6bf95e1fbfb3236646f7c5b911c1bc4ea852a8cd24c082d20a3c4c2a6e"
+            },
+            {
+              "edition": "Network install",
+              "arch": "amd64",
+              "name": "debian-12.15.0-amd64-netinst.iso",
+              "tree": "archive",
+              "path": "12.15.0/amd64/iso-cd/debian-12.15.0-amd64-netinst.iso",
+              "size": 709885952,
+              "sha256": "cd4462c06aa8892e692c0c4b9c17802f38c8ab8690e85cbfb5ccaa5956e9af17"
+            },
+            {
+              "edition": "Network install",
+              "arch": "arm64",
+              "name": "debian-12.15.0-arm64-netinst.iso",
+              "tree": "archive",
+              "path": "12.15.0/arm64/iso-cd/debian-12.15.0-arm64-netinst.iso",
+              "size": 555003904,
+              "sha256": "2ff1c33f31bbfae04251267d9fd1cb098c055f7cf39d9943b0cf8d5e73a17eba"
+            }
+          ],
+          "released": "2023-06-10",
+          "eol": "2028-06-30",
+          "latest": "12.15",
+          "supported": true
+        },
+        {
+          "id": "11.11.0",
+          "label": "11.11.0",
+          "mirrors": [],
+          "files": [
+            {
+              "edition": "DVD",
+              "arch": "amd64",
+              "name": "debian-11.11.0-amd64-DVD-1.iso",
+              "tree": "archive",
+              "path": "11.11.0/amd64/iso-dvd/debian-11.11.0-amd64-DVD-1.iso",
+              "size": 3992977408,
+              "sha256": "4cd8d17e3cd6ccb065decc52bff1fc8e4dbc3756e98e34e9acb004dc14ee3d69"
+            },
+            {
+              "edition": "DVD",
+              "arch": "arm64",
+              "name": "debian-11.11.0-arm64-DVD-1.iso",
+              "tree": "archive",
+              "path": "11.11.0/arm64/iso-dvd/debian-11.11.0-arm64-DVD-1.iso",
+              "size": 3933843456,
+              "sha256": "f929b6d9bc0d9d34657a3baa1d06712f2e0f0ee764ff860fe4ce6394156f8b76"
+            },
+            {
+              "edition": "Network install",
+              "arch": "amd64",
+              "name": "debian-11.11.0-amd64-netinst.iso",
+              "tree": "archive",
+              "path": "11.11.0/amd64/iso-cd/debian-11.11.0-amd64-netinst.iso",
+              "size": 408944640,
+              "sha256": "cd5b2a6fc22050affa1d141adb3857af07e94ff886dca1ce17214e2761a3b316"
+            },
+            {
+              "edition": "Network install",
+              "arch": "arm64",
+              "name": "debian-11.11.0-arm64-netinst.iso",
+              "tree": "archive",
+              "path": "11.11.0/arm64/iso-cd/debian-11.11.0-arm64-netinst.iso",
+              "size": 345288704,
+              "sha256": "c81b6081d5dc5cfac49310b104eb9843252fd3c97cedbcd69ec0388798e7ef7e"
+            }
+          ],
+          "released": "2021-08-14",
+          "eol": "2026-08-31",
+          "latest": "11.11",
+          "supported": false
+        }
+      ]
+    },
+    {
+      "id": "fedora",
+      "platform": "linux",
+      "group": "general",
+      "name": "Fedora",
+      "vendor": "Fedora Project",
+      "summary": "Fast-moving community distribution sponsored by Red Hat, with a new release every six months.",
+      "monogram": "F",
+      "color": "#51a2da",
+      "homepage": "https://fedoraproject.org/",
+      "sources": {
+        "official": {
+          "main": "https://dl.fedoraproject.org/pub/fedora/linux/releases/"
+        },
+        "tuna": {
+          "main": "https://mirrors.tuna.tsinghua.edu.cn/fedora/releases/"
+        },
+        "ustc": {
+          "main": "https://mirrors.ustc.edu.cn/fedora/releases/"
+        },
+        "aliyun": {
+          "main": "https://mirrors.aliyun.com/fedora/releases/"
+        },
+        "xtom-hk": {
+          "main": "https://mirror.xtom.com.hk/fedora/releases/"
+        },
+        "xtom-jp": {
+          "main": "https://mirrors.xtom.jp/fedora/releases/"
+        },
+        "xtom-au": {
+          "main": "https://mirrors.xtom.au/fedora/releases/"
+        },
+        "xtom-de": {
+          "main": "https://mirrors.xtom.de/fedora/releases/"
+        },
+        "xtom-nl": {
+          "main": "https://mirrors.xtom.nl/fedora/releases/"
+        },
+        "xtom-us": {
+          "main": "https://mirrors.xtom.com/fedora/releases/"
+        },
+        "kernel": {
+          "main": "https://mirrors.edge.kernel.org/fedora/releases/"
+        }
+      },
+      "versions": [
+        {
+          "id": "45",
+          "label": "45",
+          "mirrors": [
+            "tuna",
+            "ustc",
+            "aliyun",
+            "xtom-hk",
+            "xtom-jp",
+            "xtom-au",
+            "xtom-de",
+            "xtom-nl",
+            "xtom-us",
+            "kernel"
+          ],
+          "files": [
+            {
+              "edition": "Workstation",
+              "arch": "x86_64",
+              "name": "Fedora-Workstation-Live-45-1.4.x86_64.iso",
+              "tree": "main",
+              "path": "45/Workstation/x86_64/iso/Fedora-Workstation-Live-45-1.4.x86_64.iso",
+              "size": 2925092864,
+              "sha256": "68338c6bfe4f0d64151f2e47efe9f44a8855ad05b460e56b844fb3fa2c9a3beb"
+            },
+            {
+              "edition": "Workstation",
+              "arch": "aarch64",
+              "name": "Fedora-Workstation-Live-45-1.4.aarch64.iso",
+              "tree": "main",
+              "path": "45/Workstation/aarch64/iso/Fedora-Workstation-Live-45-1.4.aarch64.iso",
+              "size": 2987100160,
+              "sha256": "ad73a977709d417f5b7dda4147fc071396b9d8d2bdcca2df615aa3aab7673710"
+            },
+            {
+              "edition": "Server DVD",
+              "arch": "x86_64",
+              "name": "Fedora-Server-dvd-x86_64-45-1.4.iso",
+              "tree": "main",
+              "path": "45/Server/x86_64/iso/Fedora-Server-dvd-x86_64-45-1.4.iso",
+              "size": 4100390912,
+              "sha256": "fcc0f623708ddbd7656df152510ba018bad618bfc99879e73809255fb11a48ff"
+            }
+          ],
+          "released": "2026-11-03",
+          "eol": "2027-12-08",
+          "latest": "45",
+          "supported": true
+        },
+        {
+          "id": "44",
+          "label": "44",
+          "mirrors": [
+            "tuna",
+            "ustc",
+            "aliyun",
+            "xtom-hk",
+            "xtom-jp",
+            "xtom-au",
+            "xtom-de",
+            "xtom-nl",
+            "xtom-us",
+            "kernel"
+          ],
+          "files": [
+            {
+              "edition": "Workstation",
+              "arch": "x86_64",
+              "name": "Fedora-Workstation-Live-44-1.7.x86_64.iso",
+              "tree": "main",
+              "path": "44/Workstation/x86_64/iso/Fedora-Workstation-Live-44-1.7.x86_64.iso",
+              "size": 2851612672,
+              "sha256": "1620295f6a00c27c3208f0c00b8ece4eab1ec69b9002152d97488bf26a426ddf"
+            },
+            {
+              "edition": "Workstation",
+              "arch": "aarch64",
+              "name": "Fedora-Workstation-Live-44-1.7.aarch64.iso",
+              "tree": "main",
+              "path": "44/Workstation/aarch64/iso/Fedora-Workstation-Live-44-1.7.aarch64.iso",
+              "size": 2689781760,
+              "sha256": "162ba3c552a2d241c7c63ec26777af0255ee1b5a135adc0be986ceed999933ef"
+            },
+            {
+              "edition": "Server DVD",
+              "arch": "x86_64",
+              "name": "Fedora-Server-dvd-x86_64-44-1.7.iso",
+              "tree": "main",
+              "path": "44/Server/x86_64/iso/Fedora-Server-dvd-x86_64-44-1.7.iso",
+              "size": 3913023488,
+              "sha256": "85837793bfa36db6bc709b4cecd2ec116951b87d9c53c3d95eb2fac8dcf7cf1f"
+            }
+          ],
+          "released": "2026-04-28",
+          "eol": "2027-06-02",
+          "latest": "44",
+          "supported": true
+        },
+        {
+          "id": "43",
+          "label": "43",
+          "mirrors": [
+            "tuna",
+            "ustc",
+            "aliyun",
+            "xtom-hk",
+            "xtom-jp",
+            "xtom-au",
+            "xtom-de",
+            "xtom-nl",
+            "xtom-us",
+            "kernel"
+          ],
+          "files": [
+            {
+              "edition": "Workstation",
+              "arch": "x86_64",
+              "name": "Fedora-Workstation-Live-43-1.6.x86_64.iso",
+              "tree": "main",
+              "path": "43/Workstation/x86_64/iso/Fedora-Workstation-Live-43-1.6.x86_64.iso",
+              "size": 2742190080,
+              "sha256": "2a4a16c009244eb5ab2198700eb04103793b62407e8596f30a3e0cc8ac294d77"
+            },
+            {
+              "edition": "Workstation",
+              "arch": "aarch64",
+              "name": "Fedora-Workstation-Live-43-1.6.aarch64.iso",
+              "tree": "main",
+              "path": "43/Workstation/aarch64/iso/Fedora-Workstation-Live-43-1.6.aarch64.iso",
+              "size": 2566119424,
+              "sha256": "73e91eb64022b59ed0b19fb706dc2053034dc0abbaec03f59fc7754a29777cfb"
+            },
+            {
+              "edition": "Server DVD",
+              "arch": "x86_64",
+              "name": "Fedora-Server-dvd-x86_64-43-1.6.iso",
+              "tree": "main",
+              "path": "43/Server/x86_64/iso/Fedora-Server-dvd-x86_64-43-1.6.iso",
+              "size": 3484483584,
+              "sha256": "aca06983bef83da9b43144c1a2ff4c8483e4745167c17f53725c16a16742e643"
+            }
+          ],
+          "released": "2025-10-28",
+          "eol": "2026-12-01",
+          "latest": "43",
+          "supported": true
+        }
+      ]
+    },
+    {
+      "id": "opensuse",
+      "platform": "linux",
+      "group": "general",
+      "name": "openSUSE Leap",
+      "shortName": "openSUSE",
+      "vendor": "openSUSE Project",
+      "summary": "Stable openSUSE releases built from SUSE Linux Enterprise sources.",
+      "monogram": "o",
+      "color": "#73ba25",
+      "homepage": "https://get.opensuse.org/leap/",
+      "sources": {
+        "official": {
+          "main": "https://download.opensuse.org/distribution/leap/"
+        },
+        "tuna": {
+          "main": "https://mirrors.tuna.tsinghua.edu.cn/opensuse/distribution/leap/"
+        },
+        "ustc": {
+          "main": "https://mirrors.ustc.edu.cn/opensuse/distribution/leap/"
+        },
+        "aliyun": {
+          "main": "https://mirrors.aliyun.com/opensuse/distribution/leap/"
+        },
+        "freedif": {
+          "main": "https://mirror.freedif.org/opensuse/distribution/leap/"
+        },
+        "aarnet": {
+          "main": "https://mirror.aarnet.edu.au/pub/opensuse/distribution/leap/"
+        },
+        "dotsrc": {
+          "main": "https://mirrors.dotsrc.org/opensuse/distribution/leap/"
+        }
+      },
+      "versions": [
+        {
+          "id": "16.1",
+          "label": "Leap 16.1",
+          "mirrors": [
+            "tuna",
+            "ustc",
+            "aliyun",
+            "freedif",
+            "aarnet",
+            "dotsrc"
+          ],
+          "files": [
+            {
+              "edition": "Installer",
+              "arch": "x86_64",
+              "name": "Leap-16.1-offline-installer-x86_64-Build60.2.install.iso",
+              "tree": "main",
+              "path": "16.1/offline/Leap-16.1-offline-installer-x86_64-Build60.2.install.iso",
+              "size": 4516216832,
+              "sha512": "c95738ba232a36eb31dfdf3e5f663beb672232410894ab04b1bfe0c7a803a622868a90fe631fc6c89418eca9ad181979b8817a52fdec3c203a9a5b7b997ba051"
+            },
+            {
+              "edition": "Installer",
+              "arch": "aarch64",
+              "name": "Leap-16.1-offline-installer-aarch64-Build60.2.install.iso",
+              "tree": "main",
+              "path": "16.1/offline/Leap-16.1-offline-installer-aarch64-Build60.2.install.iso",
+              "size": 4607442944,
+              "sha512": "3f8f2cc57de61d250b71a9e808e934b62dff5d77987eab55f756277d4120b6ae24bbdae9deff38472f50318b2e3bcae828d71525e7c7448e562acca113a55f0f"
+            }
+          ]
+        },
+        {
+          "id": "16.0",
+          "label": "Leap 16.0",
+          "mirrors": [
+            "tuna",
+            "ustc",
+            "aliyun",
+            "freedif",
+            "aarnet",
+            "dotsrc"
+          ],
+          "files": [
+            {
+              "edition": "Installer",
+              "arch": "x86_64",
+              "name": "Leap-16.0-offline-installer-x86_64-Build178.27.install.iso",
+              "tree": "main",
+              "path": "16.0/offline/Leap-16.0-offline-installer-x86_64-Build178.27.install.iso",
+              "size": 4538236928,
+              "sha512": "94411793a1878b3558211c8bbe4f3823c3c5212cc2dd9f9e4532a18be7eddd3be14db5a3bb47a2f36dd957e190ea706cd45af16bce218dfc00f71e64a8469971"
+            },
+            {
+              "edition": "Installer",
+              "arch": "aarch64",
+              "name": "Leap-16.0-offline-installer-aarch64-Build178.27.install.iso",
+              "tree": "main",
+              "path": "16.0/offline/Leap-16.0-offline-installer-aarch64-Build178.27.install.iso",
+              "size": 4642045952,
+              "sha512": "a6328f07434875bd62ab57400829429ad0a908a0b2085a2323faf657bd7fecc6e1b7852531e562302a57e861c90b92935085d8352ebfa7d33a2cda5b96e577d4"
+            }
+          ],
+          "released": "2025-10-01",
+          "eol": "2027-10-31",
+          "supported": true
+        },
+        {
+          "id": "15.6",
+          "label": "Leap 15.6",
+          "mirrors": [
+            "tuna",
+            "aliyun",
+            "freedif",
+            "aarnet",
+            "dotsrc"
+          ],
+          "files": [
+            {
+              "edition": "DVD",
+              "arch": "x86_64",
+              "name": "openSUSE-Leap-15.6-DVD-x86_64-Media.iso",
+              "tree": "main",
+              "path": "15.6/iso/openSUSE-Leap-15.6-DVD-x86_64-Media.iso",
+              "size": 4631560192,
+              "sha256": "a74d4072e639c75ca127df3d869c1e57bcc44a093a969550f348a3ead561fe4f"
+            }
+          ],
+          "released": "2024-06-12",
+          "eol": "2026-04-30",
+          "supported": false
+        }
+      ]
+    },
+    {
+      "id": "arch",
+      "platform": "linux",
+      "group": "general",
+      "name": "Arch Linux",
+      "vendor": "Arch Linux",
+      "summary": "Rolling-release distribution with a monthly installer image; you build the system up yourself.",
+      "monogram": "A",
+      "color": "#1793d1",
+      "homepage": "https://archlinux.org/download/",
+      "sources": {
+        "official": {
+          "main": "https://geo.mirror.pkgbuild.com/iso/"
+        },
+        "tuna": {
+          "main": "https://mirrors.tuna.tsinghua.edu.cn/archlinux/iso/"
+        },
+        "ustc": {
+          "main": "https://mirrors.ustc.edu.cn/archlinux/iso/"
+        },
+        "aliyun": {
+          "main": "https://mirrors.aliyun.com/archlinux/iso/"
+        },
+        "xtom-hk": {
+          "main": "https://mirror.xtom.com.hk/archlinux/iso/"
+        },
+        "xtom-jp": {
+          "main": "https://mirrors.xtom.jp/archlinux/iso/"
+        },
+        "freedif": {
+          "main": "https://mirror.freedif.org/archlinux/iso/"
+        },
+        "aarnet": {
+          "main": "https://mirror.aarnet.edu.au/pub/archlinux/iso/"
+        },
+        "xtom-de": {
+          "main": "https://mirrors.xtom.de/archlinux/iso/"
+        },
+        "xtom-nl": {
+          "main": "https://mirrors.xtom.nl/archlinux/iso/"
+        },
+        "init7": {
+          "main": "https://mirror.init7.net/archlinux/iso/"
+        },
+        "dotsrc": {
+          "main": "https://mirrors.dotsrc.org/archlinux/iso/"
+        },
+        "xtom-us": {
+          "main": "https://mirrors.xtom.com/archlinux/iso/"
+        },
+        "kernel": {
+          "main": "https://mirrors.edge.kernel.org/archlinux/iso/"
+        }
+      },
+      "versions": [
+        {
+          "id": "2026.11.01",
+          "label": "2026.11.01",
+          "released": "2026-11-01",
+          "mirrors": [
+            "tuna",
+            "ustc",
+            "aliyun",
+            "xtom-hk",
+            "xtom-jp",
+            "freedif",
+            "aarnet",
+            "xtom-de",
+            "xtom-nl",
+            "init7",
+            "dotsrc",
+            "xtom-us",
+            "kernel"
+          ],
+          "files": [
+            {
+              "edition": "Installer",
+              "arch": "x86_64",
+              "name": "archlinux-2026.11.01-x86_64.iso",
+              "tree": "main",
+              "path": "2026.11.01/archlinux-2026.11.01-x86_64.iso",
+              "size": 1317568512,
+              "sha256": "01bcdcf01af2f7d58f2794899c834770d25c9bfc945bd092b32bb66672a4a216"
+            }
+          ]
+        },
+        {
+          "id": "2026.10.01",
+          "label": "2026.10.01",
+          "released": "2026-10-01",
+          "mirrors": [
+            "tuna",
+            "ustc",
+            "aliyun",
+            "xtom-hk",
+            "xtom-jp",
+            "freedif",
+            "aarnet",
+            "xtom-de",
+            "xtom-nl",
+            "init7",
+            "dotsrc",
+            "xtom-us",
+            "kernel"
+          ],
+          "files": [
+            {
+              "edition": "Installer",
+              "arch": "x86_64",
+              "name": "archlinux-2026.10.01-x86_64.iso",
+              "tree": "main",
+              "path": "2026.10.01/archlinux-2026.10.01-x86_64.iso",
+              "size": 1640497152,
+              "sha256": "684ded26c63240ff4a41e8c25ee84ea6da233f557364821f13d12c2b0a9059a5"
+            }
+          ]
+        },
+        {
+          "id": "2026.09.01",
+          "label": "2026.09.01",
+          "released": "2026-09-01",
+          "mirrors": [
+            "tuna",
+            "ustc",
+            "aliyun",
+            "xtom-hk",
+            "xtom-jp",
+            "freedif",
+            "aarnet",
+            "xtom-de",
+            "xtom-nl",
+            "init7",
+            "dotsrc",
+            "xtom-us",
+            "kernel"
+          ],
+          "files": [
+            {
+              "edition": "Installer",
+              "arch": "x86_64",
+              "name": "archlinux-2026.09.01-x86_64.iso",
+              "tree": "main",
+              "path": "2026.09.01/archlinux-2026.09.01-x86_64.iso",
+              "size": 1608286208,
+              "sha256": "be8458032f8105e60ee2a3067f950b6e3c007ee51b38dac50e8b48e765561c91"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "alpine",
+      "platform": "linux",
+      "group": "general",
+      "name": "Alpine Linux",
+      "shortName": "Alpine",
+      "vendor": "Alpine Linux",
+      "summary": "Small, security-minded distribution built on musl and BusyBox; common for containers, routers and lightweight VMs.",
+      "monogram": "A",
+      "color": "#0d597f",
+      "homepage": "https://alpinelinux.org/downloads/",
+      "sources": {
+        "official": {
+          "main": "https://dl-cdn.alpinelinux.org/alpine/"
+        },
+        "tuna": {
+          "main": "https://mirrors.tuna.tsinghua.edu.cn/alpine/"
+        },
+        "ustc": {
+          "main": "https://mirrors.ustc.edu.cn/alpine/"
+        },
+        "aliyun": {
+          "main": "https://mirrors.aliyun.com/alpine/"
+        },
+        "xtom-hk": {
+          "main": "https://mirror.xtom.com.hk/alpine/"
+        },
+        "xtom-jp": {
+          "main": "https://mirrors.xtom.jp/alpine/"
+        },
+        "freedif": {
+          "main": "https://mirror.freedif.org/alpine/"
+        },
+        "xtom-au": {
+          "main": "https://mirrors.xtom.au/alpine/"
+        },
+        "aarnet": {
+          "main": "https://mirror.aarnet.edu.au/pub/alpine/"
+        },
+        "xtom-de": {
+          "main": "https://mirrors.xtom.de/alpine/"
+        },
+        "xtom-nl": {
+          "main": "https://mirrors.xtom.nl/alpine/"
+        },
+        "dotsrc": {
+          "main": "https://mirrors.dotsrc.org/alpine/"
+        },
+        "kernel": {
+          "main": "https://mirrors.edge.kernel.org/alpine/"
+        }
+      },
+      "versions": [
+        {
+          "id": "3.24",
+          "label": "3.24.4",
+          "released": "2026-06-09",
+          "mirrors": [
+            "tuna",
+            "ustc",
+            "aliyun",
+            "xtom-hk",
+            "xtom-jp",
+            "freedif",
+            "xtom-au",
+            "aarnet",
+            "xtom-de",
+            "xtom-nl",
+            "dotsrc",
+            "kernel"
+          ],
+          "files": [
+            {
+              "edition": "Standard",
+              "arch": "x86_64",
+              "name": "alpine-standard-3.24.4-x86_64.iso",
+              "tree": "main",
+              "path": "v3.24/releases/x86_64/alpine-standard-3.24.4-x86_64.iso",
+              "size": 370147328,
+              "sha256": "92e3e4e4c6b8e265a889278de2a633c0f1456ca52820952666ecb395c3d23582"
+            },
+            {
+              "edition": "Standard",
+              "arch": "aarch64",
+              "name": "alpine-standard-3.24.4-aarch64.iso",
+              "tree": "main",
+              "path": "v3.24/releases/aarch64/alpine-standard-3.24.4-aarch64.iso",
+              "size": 394668032,
+              "sha256": "c0e2e9a8cb2f4848c5dc56ba26f58fbe4fdabdd35780b25a6c36f217ef67359f"
+            },
+            {
+              "edition": "Extended",
+              "arch": "x86_64",
+              "name": "alpine-extended-3.24.4-x86_64.iso",
+              "tree": "main",
+              "path": "v3.24/releases/x86_64/alpine-extended-3.24.4-x86_64.iso",
+              "size": 1458192384,
+              "sha256": "e14670256c008398f06e985ffa5f2844f4ecc1944b4a004f9dfc1b87265586ce"
+            },
+            {
+              "edition": "Virtual",
+              "arch": "x86_64",
+              "name": "alpine-virt-3.24.4-x86_64.iso",
+              "tree": "main",
+              "path": "v3.24/releases/x86_64/alpine-virt-3.24.4-x86_64.iso",
+              "size": 70254592,
+              "sha256": "157d353f8e54252cad2d9812a0d56bb7fa2231fc154a110e1d180d7480ef8b4f"
+            },
+            {
+              "edition": "Virtual",
+              "arch": "aarch64",
+              "name": "alpine-virt-3.24.4-aarch64.iso",
+              "tree": "main",
+              "path": "v3.24/releases/aarch64/alpine-virt-3.24.4-aarch64.iso",
+              "size": 93464576,
+              "sha256": "cf88d8ba67389d20d9ed307366b52e487c15d7d3ee3233b62b95f709daa1d430"
+            }
+          ],
+          "eol": "2028-06-01",
+          "latest": "3.24.4",
+          "supported": true
+        },
+        {
+          "id": "3.23",
+          "label": "3.23.8",
+          "released": "2025-12-04",
+          "mirrors": [
+            "tuna",
+            "ustc",
+            "aliyun",
+            "xtom-hk",
+            "xtom-jp",
+            "freedif",
+            "xtom-au",
+            "aarnet",
+            "xtom-de",
+            "xtom-nl",
+            "dotsrc",
+            "kernel"
+          ],
+          "files": [
+            {
+              "edition": "Standard",
+              "arch": "x86_64",
+              "name": "alpine-standard-3.23.8-x86_64.iso",
+              "tree": "main",
+              "path": "v3.23/releases/x86_64/alpine-standard-3.23.8-x86_64.iso",
+              "size": 364904448,
+              "sha256": "5d5b4fc2244b25170e915c05141b259fec5350499928eab21c4dd34b24e0dbe4"
+            },
+            {
+              "edition": "Standard",
+              "arch": "aarch64",
+              "name": "alpine-standard-3.23.8-aarch64.iso",
+              "tree": "main",
+              "path": "v3.23/releases/aarch64/alpine-standard-3.23.8-aarch64.iso",
+              "size": 391981056,
+              "sha256": "0d2e2e06b5abfa94484d67bbd898246a307cbc253835afe3fac9abd73af021ac"
+            },
+            {
+              "edition": "Extended",
+              "arch": "x86_64",
+              "name": "alpine-extended-3.23.8-x86_64.iso",
+              "tree": "main",
+              "path": "v3.23/releases/x86_64/alpine-extended-3.23.8-x86_64.iso",
+              "size": 1419100160,
+              "sha256": "38efbedcc3e8ba47f4b2dbe9642e35c2a65e39ff181948eeea5021a7e98ca81f"
+            },
+            {
+              "edition": "Virtual",
+              "arch": "x86_64",
+              "name": "alpine-virt-3.23.8-x86_64.iso",
+              "tree": "main",
+              "path": "v3.23/releases/x86_64/alpine-virt-3.23.8-x86_64.iso",
+              "size": 71303168,
+              "sha256": "5e0879304cfbc433bcafd007f5ef88f6c717020bf739a7636b5d5598fd1b4671"
+            },
+            {
+              "edition": "Virtual",
+              "arch": "aarch64",
+              "name": "alpine-virt-3.23.8-aarch64.iso",
+              "tree": "main",
+              "path": "v3.23/releases/aarch64/alpine-virt-3.23.8-aarch64.iso",
+              "size": 94756864,
+              "sha256": "a7a629b626a7bb9e72590b5ff37261aea99cf3fa5ddd395ca4681f15465a6f94"
+            }
+          ],
+          "eol": "2027-11-01",
+          "latest": "3.23.8",
+          "supported": true
+        },
+        {
+          "id": "3.22",
+          "label": "3.22.8",
+          "released": "2025-05-30",
+          "mirrors": [
+            "tuna",
+            "ustc",
+            "aliyun",
+            "xtom-hk",
+            "xtom-jp",
+            "freedif",
+            "xtom-au",
+            "aarnet",
+            "xtom-de",
+            "xtom-nl",
+            "dotsrc",
+            "kernel"
+          ],
+          "files": [
+            {
+              "edition": "Standard",
+              "arch": "x86_64",
+              "name": "alpine-standard-3.22.8-x86_64.iso",
+              "tree": "main",
+              "path": "v3.22/releases/x86_64/alpine-standard-3.22.8-x86_64.iso",
+              "size": 284164096,
+              "sha256": "1b42dcd5607b28e48577b31856d831929172d286c53d61893e3b4b7f1b17e7a3"
+            },
+            {
+              "edition": "Standard",
+              "arch": "aarch64",
+              "name": "alpine-standard-3.22.8-aarch64.iso",
+              "tree": "main",
+              "path": "v3.22/releases/aarch64/alpine-standard-3.22.8-aarch64.iso",
+              "size": 290187264,
+              "sha256": "f61e76fcbe477597d9eae61f7ad539c1120fdd197c46f7eca00b8a9cccc9d54f"
+            },
+            {
+              "edition": "Extended",
+              "arch": "x86_64",
+              "name": "alpine-extended-3.22.8-x86_64.iso",
+              "tree": "main",
+              "path": "v3.22/releases/x86_64/alpine-extended-3.22.8-x86_64.iso",
+              "size": 1174896640,
+              "sha256": "56c9ae4a98da56509868981db7088be136173052a31047e976bb875c1dc2be81"
+            },
+            {
+              "edition": "Virtual",
+              "arch": "x86_64",
+              "name": "alpine-virt-3.22.8-x86_64.iso",
+              "tree": "main",
+              "path": "v3.22/releases/x86_64/alpine-virt-3.22.8-x86_64.iso",
+              "size": 68157440,
+              "sha256": "93ccf2243ee4fc19c78063774f92ff3d328390bae76bda5bfeaf42db46ce5059"
+            },
+            {
+              "edition": "Virtual",
+              "arch": "aarch64",
+              "name": "alpine-virt-3.22.8-aarch64.iso",
+              "tree": "main",
+              "path": "v3.22/releases/aarch64/alpine-virt-3.22.8-aarch64.iso",
+              "size": 80646144,
+              "sha256": "dd3cec79d32a726d40bace8fc97c2d04f58d7da9dd9084e62a817ed6228181b7"
+            }
+          ],
+          "eol": "2027-05-01",
+          "latest": "3.22.8",
+          "supported": true
+        }
+      ]
+    },
+    {
+      "id": "rhel",
+      "platform": "linux",
+      "group": "enterprise",
+      "name": "Red Hat Enterprise Linux",
+      "shortName": "Red Hat Enterprise",
+      "vendor": "Red Hat",
+      "summary": "Red Hat's commercial distribution. The free Developer Subscription covers personal use; every download needs a Red Hat account.",
+      "monogram": "R",
+      "color": "#ee0000",
+      "homepage": "https://developers.redhat.com/products/rhel/download",
+      "gated": "Red Hat account",
+      "directLink": "redhat-api",
+      "versions": [
+        {
+          "id": "10",
+          "label": "10",
+          "links": [
+            {
+              "label": "Red Hat Customer Portal",
+              "url": "https://access.redhat.com/downloads/content/rhel"
+            },
+            {
+              "label": "Developer Subscription",
+              "url": "https://developers.redhat.com/products/rhel/download"
+            }
+          ],
+          "released": "2025-05-20",
+          "eol": "2035-05-31",
+          "latest": "10.3",
+          "supported": true
+        },
+        {
+          "id": "9",
+          "label": "9",
+          "links": [
+            {
+              "label": "Red Hat Customer Portal",
+              "url": "https://access.redhat.com/downloads/content/rhel"
+            },
+            {
+              "label": "Developer Subscription",
+              "url": "https://developers.redhat.com/products/rhel/download"
+            }
+          ],
+          "released": "2022-05-18",
+          "eol": "2032-05-31",
+          "latest": "9.9",
+          "supported": true
+        },
+        {
+          "id": "8",
+          "label": "8",
+          "links": [
+            {
+              "label": "Red Hat Customer Portal",
+              "url": "https://access.redhat.com/downloads/content/rhel"
+            },
+            {
+              "label": "Developer Subscription",
+              "url": "https://developers.redhat.com/products/rhel/download"
+            }
+          ],
+          "released": "2019-05-07",
+          "eol": "2029-05-31",
+          "latest": "8.10",
+          "supported": true
         }
       ]
     },
     {
       "id": "centos-stream",
       "platform": "linux",
+      "group": "enterprise",
       "name": "CentOS Stream",
       "vendor": "CentOS Project",
       "summary": "The continuously delivered upstream of Red Hat Enterprise Linux. Images are rebuilt from the latest compose.",
@@ -602,6 +1688,7 @@
     {
       "id": "rocky",
       "platform": "linux",
+      "group": "enterprise",
       "name": "Rocky Linux",
       "vendor": "Rocky Enterprise Software Foundation",
       "summary": "A community enterprise distribution, bug-for-bug compatible with Red Hat Enterprise Linux.",
@@ -642,6 +1729,9 @@
         "xtom-nl": {
           "main": "https://mirrors.xtom.nl/rocky/"
         },
+        "dotsrc": {
+          "main": "https://mirrors.dotsrc.org/rocky/"
+        },
         "xtom-us": {
           "main": "https://mirrors.xtom.com/rocky/"
         }
@@ -661,6 +1751,7 @@
             "aarnet",
             "xtom-de",
             "xtom-nl",
+            "dotsrc",
             "xtom-us"
           ],
           "files": [
@@ -721,6 +1812,7 @@
           ],
           "released": "2025-06-11",
           "eol": "2035-05-31",
+          "latest": "10.3",
           "supported": true
         },
         {
@@ -797,6 +1889,7 @@
           ],
           "released": "2022-07-14",
           "eol": "2032-05-31",
+          "latest": "9.9",
           "supported": true
         },
         {
@@ -873,78 +1966,671 @@
           ],
           "released": "2021-05-01",
           "eol": "2029-05-31",
+          "latest": "8.10",
           "supported": true
         }
       ]
     },
     {
-      "id": "rhel",
+      "id": "almalinux",
       "platform": "linux",
-      "name": "Red Hat Enterprise Linux",
-      "shortName": "Red Hat Enterprise",
-      "vendor": "Red Hat",
-      "summary": "Red Hat's commercial distribution. The free Developer Subscription covers personal use; every download needs a Red Hat account.",
-      "monogram": "R",
-      "color": "#ee0000",
-      "homepage": "https://developers.redhat.com/products/rhel/download",
-      "gated": "Red Hat account",
+      "group": "enterprise",
+      "name": "AlmaLinux",
+      "vendor": "AlmaLinux OS Foundation",
+      "summary": "A community enterprise distribution, binary compatible with Red Hat Enterprise Linux.",
+      "monogram": "A",
+      "color": "#0f4266",
+      "homepage": "https://almalinux.org/get-almalinux/",
+      "isoPrefix": "AlmaLinux",
+      "sources": {
+        "official": {
+          "main": "https://repo.almalinux.org/almalinux/"
+        },
+        "aliyun": {
+          "main": "https://mirrors.aliyun.com/almalinux/"
+        },
+        "xtom-hk": {
+          "main": "https://mirror.xtom.com.hk/almalinux/"
+        },
+        "xtom-jp": {
+          "main": "https://mirrors.xtom.jp/almalinux/"
+        },
+        "jaist": {
+          "main": "https://ftp.jaist.ac.jp/pub/Linux/almalinux/"
+        },
+        "freedif": {
+          "main": "https://mirror.freedif.org/almalinux/"
+        },
+        "xtom-au": {
+          "main": "https://mirrors.xtom.au/almalinux/"
+        },
+        "aarnet": {
+          "main": "https://mirror.aarnet.edu.au/pub/almalinux/"
+        },
+        "xtom-de": {
+          "main": "https://mirrors.xtom.de/almalinux/"
+        },
+        "xtom-nl": {
+          "main": "https://mirrors.xtom.nl/almalinux/"
+        },
+        "init7": {
+          "main": "https://mirror.init7.net/almalinux/"
+        },
+        "dotsrc": {
+          "main": "https://mirrors.dotsrc.org/almalinux/"
+        },
+        "xtom-us": {
+          "main": "https://mirrors.xtom.com/almalinux/"
+        },
+        "kernel": {
+          "main": "https://mirrors.edge.kernel.org/almalinux/"
+        }
+      },
       "versions": [
         {
           "id": "10",
-          "label": "10",
-          "links": [
+          "label": "10.3",
+          "mirrors": [
+            "aliyun",
+            "xtom-hk",
+            "xtom-jp",
+            "jaist",
+            "freedif",
+            "xtom-au",
+            "aarnet",
+            "xtom-de",
+            "xtom-nl",
+            "init7",
+            "dotsrc",
+            "xtom-us",
+            "kernel"
+          ],
+          "files": [
             {
-              "label": "Red Hat Customer Portal",
-              "url": "https://access.redhat.com/downloads/content/rhel"
+              "edition": "DVD",
+              "arch": "x86_64",
+              "name": "AlmaLinux-10.3-x86_64-dvd.iso",
+              "tree": "main",
+              "path": "10/isos/x86_64/AlmaLinux-10.3-x86_64-dvd.iso",
+              "size": 10824908800,
+              "sha256": "f74ae9c4a8e7e3e70147534856ea276f71649d16c70b7d3ec80d0905a7b93982"
             },
             {
-              "label": "Developer Subscription",
-              "url": "https://developers.redhat.com/products/rhel/download"
+              "edition": "DVD",
+              "arch": "aarch64",
+              "name": "AlmaLinux-10.3-aarch64-dvd.iso",
+              "tree": "main",
+              "path": "10/isos/aarch64/AlmaLinux-10.3-aarch64-dvd.iso",
+              "size": 10288496640,
+              "sha256": "15205de0cadbde2a564284a1f5c688dc3f27a12f691b0bb8403684afcafe51ab"
+            },
+            {
+              "edition": "Minimal",
+              "arch": "x86_64",
+              "name": "AlmaLinux-10.3-x86_64-minimal.iso",
+              "tree": "main",
+              "path": "10/isos/x86_64/AlmaLinux-10.3-x86_64-minimal.iso",
+              "size": 1567490048,
+              "sha256": "3fa350594c8b3d8200b5bb4c7bda23a8e05607ea482a06f9cc862f6f477c4965"
+            },
+            {
+              "edition": "Minimal",
+              "arch": "aarch64",
+              "name": "AlmaLinux-10.3-aarch64-minimal.iso",
+              "tree": "main",
+              "path": "10/isos/aarch64/AlmaLinux-10.3-aarch64-minimal.iso",
+              "size": 1618739200,
+              "sha256": "fa25507cac880a89906aceb1fd7c6449663f725437431d074a4716a97c0dd403"
+            },
+            {
+              "edition": "Boot",
+              "arch": "x86_64",
+              "name": "AlmaLinux-10.3-x86_64-boot.iso",
+              "tree": "main",
+              "path": "10/isos/x86_64/AlmaLinux-10.3-x86_64-boot.iso",
+              "size": 953014272,
+              "sha256": "d842df0dca98a3bf79c84cfcce49505ba7a7f56f03dcb02639b8377410154f4d"
+            },
+            {
+              "edition": "Boot",
+              "arch": "aarch64",
+              "name": "AlmaLinux-10.3-aarch64-boot.iso",
+              "tree": "main",
+              "path": "10/isos/aarch64/AlmaLinux-10.3-aarch64-boot.iso",
+              "size": 1069295616,
+              "sha256": "3bf0f44bd2c9c75eb02a1795c7253c29926d189e13bc53d0f78673ab4929b1fd"
             }
           ],
-          "released": "2025-05-20",
+          "released": "2025-05-27",
           "eol": "2035-05-31",
+          "latest": "10.3",
           "supported": true
         },
         {
           "id": "9",
-          "label": "9",
-          "links": [
+          "label": "9.9",
+          "mirrors": [
+            "aliyun",
+            "xtom-hk",
+            "xtom-jp",
+            "jaist",
+            "freedif",
+            "xtom-au",
+            "aarnet",
+            "xtom-de",
+            "xtom-nl",
+            "init7",
+            "dotsrc",
+            "xtom-us",
+            "kernel"
+          ],
+          "files": [
             {
-              "label": "Red Hat Customer Portal",
-              "url": "https://access.redhat.com/downloads/content/rhel"
+              "edition": "DVD",
+              "arch": "x86_64",
+              "name": "AlmaLinux-9.9-x86_64-dvd.iso",
+              "tree": "main",
+              "path": "9/isos/x86_64/AlmaLinux-9.9-x86_64-dvd.iso",
+              "size": 15895363584,
+              "sha256": "e591228288e323e1ca8939f07354d547419c384e3ec83ea5206c9cbe93a88478"
             },
             {
-              "label": "Developer Subscription",
-              "url": "https://developers.redhat.com/products/rhel/download"
+              "edition": "DVD",
+              "arch": "aarch64",
+              "name": "AlmaLinux-9.9-aarch64-dvd.iso",
+              "tree": "main",
+              "path": "9/isos/aarch64/AlmaLinux-9.9-aarch64-dvd.iso",
+              "size": 13665026048,
+              "sha256": "d945ec1b84676b2efc24cd695d24afee02db97235e08d9cb1bbb0eb592f3e761"
+            },
+            {
+              "edition": "Minimal",
+              "arch": "x86_64",
+              "name": "AlmaLinux-9.9-x86_64-minimal.iso",
+              "tree": "main",
+              "path": "9/isos/x86_64/AlmaLinux-9.9-x86_64-minimal.iso",
+              "size": 2985295872,
+              "sha256": "0a0929bd4bbad481fe30066278aa66534a1d7a219a39c0495f0d51f82511bfd5"
+            },
+            {
+              "edition": "Minimal",
+              "arch": "aarch64",
+              "name": "AlmaLinux-9.9-aarch64-minimal.iso",
+              "tree": "main",
+              "path": "9/isos/aarch64/AlmaLinux-9.9-aarch64-minimal.iso",
+              "size": 2752815104,
+              "sha256": "8e7b3399932922312a6378d95bf473aefa9ec2102e46f5b7f36d18efbf9d217e"
+            },
+            {
+              "edition": "Boot",
+              "arch": "x86_64",
+              "name": "AlmaLinux-9.9-x86_64-boot.iso",
+              "tree": "main",
+              "path": "9/isos/x86_64/AlmaLinux-9.9-x86_64-boot.iso",
+              "size": 1596456960,
+              "sha256": "b42da86274caabc56294ab9bc37d1bb8b2298fcf4304dca40c21d4cfb938f651"
+            },
+            {
+              "edition": "Boot",
+              "arch": "aarch64",
+              "name": "AlmaLinux-9.9-aarch64-boot.iso",
+              "tree": "main",
+              "path": "9/isos/aarch64/AlmaLinux-9.9-aarch64-boot.iso",
+              "size": 1532641280,
+              "sha256": "bdcabe99fa2fc5e863be228691fbc3e15946e82024fd87656cb112ba933498b1"
             }
           ],
-          "released": "2022-05-18",
+          "released": "2022-05-26",
           "eol": "2032-05-31",
+          "latest": "9.9",
           "supported": true
         },
         {
           "id": "8",
-          "label": "8",
-          "links": [
+          "label": "8.10",
+          "mirrors": [
+            "aliyun",
+            "xtom-hk",
+            "xtom-jp",
+            "jaist",
+            "freedif",
+            "xtom-au",
+            "aarnet",
+            "xtom-de",
+            "xtom-nl",
+            "init7",
+            "dotsrc",
+            "xtom-us",
+            "kernel"
+          ],
+          "files": [
             {
-              "label": "Red Hat Customer Portal",
-              "url": "https://access.redhat.com/downloads/content/rhel"
+              "edition": "DVD",
+              "arch": "x86_64",
+              "name": "AlmaLinux-8.10-x86_64-dvd.iso",
+              "tree": "main",
+              "path": "8/isos/x86_64/AlmaLinux-8.10-x86_64-dvd.iso",
+              "size": 13735297024,
+              "sha256": "463fa92155b886e31627f6713e1c2824343762245a914715ffd6f2efc300b7a1"
             },
             {
-              "label": "Developer Subscription",
-              "url": "https://developers.redhat.com/products/rhel/download"
+              "edition": "DVD",
+              "arch": "aarch64",
+              "name": "AlmaLinux-8.10-aarch64-dvd.iso",
+              "tree": "main",
+              "path": "8/isos/aarch64/AlmaLinux-8.10-aarch64-dvd.iso",
+              "size": 11038740480,
+              "sha256": "49feeaa7876ede4f544ae7ddcf5a8d63649bc087aa0f1c75eac38ee456b99736"
+            },
+            {
+              "edition": "Minimal",
+              "arch": "x86_64",
+              "name": "AlmaLinux-8.10-x86_64-minimal.iso",
+              "tree": "main",
+              "path": "8/isos/x86_64/AlmaLinux-8.10-x86_64-minimal.iso",
+              "size": 2140143616,
+              "sha256": "e524329700abe47ce1f509bed7e2d3c68b336a54c712daa1b492b2429a64d419"
+            },
+            {
+              "edition": "Minimal",
+              "arch": "aarch64",
+              "name": "AlmaLinux-8.10-aarch64-minimal.iso",
+              "tree": "main",
+              "path": "8/isos/aarch64/AlmaLinux-8.10-aarch64-minimal.iso",
+              "size": 1913411584,
+              "sha256": "e2fcef261a236fb19e69fceffce7a31b1afafbe8afe9f24553677684571cea81"
+            },
+            {
+              "edition": "Boot",
+              "arch": "x86_64",
+              "name": "AlmaLinux-8.10-x86_64-boot.iso",
+              "tree": "main",
+              "path": "8/isos/x86_64/AlmaLinux-8.10-x86_64-boot.iso",
+              "size": 1024458752,
+              "sha256": "cc3e61faf2dd6c9c80d3beeb47eaaba235ac13fe1b617209c3c1e546528ccb99"
+            },
+            {
+              "edition": "Boot",
+              "arch": "aarch64",
+              "name": "AlmaLinux-8.10-aarch64-boot.iso",
+              "tree": "main",
+              "path": "8/isos/aarch64/AlmaLinux-8.10-aarch64-boot.iso",
+              "size": 982992896,
+              "sha256": "309ef3de5404f5246f02f5cfdf3ff094404167f7de7fbc6517f3de3b77b5e87d"
             }
           ],
-          "released": "2019-05-07",
+          "released": "2021-03-30",
           "eol": "2029-05-31",
+          "latest": "8.10",
           "supported": true
+        }
+      ]
+    },
+    {
+      "id": "linuxmint",
+      "platform": "linux",
+      "group": "desktop",
+      "name": "Linux Mint",
+      "vendor": "Linux Mint",
+      "summary": "Friendly Ubuntu-based desktop with Cinnamon, MATE or Xfce; a common first Linux for people coming from Windows.",
+      "monogram": "M",
+      "color": "#87cf3e",
+      "homepage": "https://linuxmint.com/download.php",
+      "sources": {
+        "official": {
+          "main": "https://pub.linuxmint.io/stable/"
+        },
+        "tuna": {
+          "main": "https://mirrors.tuna.tsinghua.edu.cn/linuxmint-cd/stable/"
+        },
+        "ustc": {
+          "main": "https://mirrors.ustc.edu.cn/linuxmint-cd/stable/"
+        },
+        "aliyun": {
+          "main": "https://mirrors.aliyun.com/linuxmint-cd/stable/"
+        },
+        "dotsrc": {
+          "main": "https://mirrors.dotsrc.org/linuxmint-cd/stable/"
+        },
+        "kernel": {
+          "main": "https://mirrors.edge.kernel.org/linuxmint/stable/"
+        }
+      },
+      "versions": [
+        {
+          "id": "22.3",
+          "label": "22.3",
+          "mirrors": [
+            "tuna",
+            "ustc",
+            "aliyun",
+            "dotsrc",
+            "kernel"
+          ],
+          "files": [
+            {
+              "edition": "Cinnamon",
+              "arch": "x64",
+              "name": "linuxmint-22.3-cinnamon-64bit.iso",
+              "tree": "main",
+              "path": "22.3/linuxmint-22.3-cinnamon-64bit.iso",
+              "size": 3091660800,
+              "sha256": "a081ab202cfda17f6924128dbd2de8b63518ac0531bcfe3f1a1b88097c459bd4"
+            },
+            {
+              "edition": "MATE",
+              "arch": "x64",
+              "name": "linuxmint-22.3-mate-64bit.iso",
+              "tree": "main",
+              "path": "22.3/linuxmint-22.3-mate-64bit.iso",
+              "size": 3134275584,
+              "sha256": "7609294da613b75eea89bb918292125e9f06418a368136fb190466e15bf8c373"
+            },
+            {
+              "edition": "Xfce",
+              "arch": "x64",
+              "name": "linuxmint-22.3-xfce-64bit.iso",
+              "tree": "main",
+              "path": "22.3/linuxmint-22.3-xfce-64bit.iso",
+              "size": 3033710592,
+              "sha256": "45a835b5dddaf40e84d776549e0b19b3fbd49673b6cc6434ebddbfcd217df776"
+            }
+          ],
+          "released": "2026-01-11",
+          "eol": "2029-04-30",
+          "supported": true
+        },
+        {
+          "id": "22.2",
+          "label": "22.2",
+          "mirrors": [
+            "tuna",
+            "ustc",
+            "aliyun",
+            "dotsrc",
+            "kernel"
+          ],
+          "files": [
+            {
+              "edition": "Cinnamon",
+              "arch": "x64",
+              "name": "linuxmint-22.2-cinnamon-64bit.iso",
+              "tree": "main",
+              "path": "22.2/linuxmint-22.2-cinnamon-64bit.iso",
+              "size": 3055239168,
+              "sha256": "759c9b5a2ad26eb9844b24f7da1696c705ff5fe07924a749f385f435176c2306"
+            },
+            {
+              "edition": "MATE",
+              "arch": "x64",
+              "name": "linuxmint-22.2-mate-64bit.iso",
+              "tree": "main",
+              "path": "22.2/linuxmint-22.2-mate-64bit.iso",
+              "size": 3117514752,
+              "sha256": "21f5a5f7be652c60b20ba7996328098b14e979b1ef8bf7f6c9d4a2a579504a65"
+            },
+            {
+              "edition": "Xfce",
+              "arch": "x64",
+              "name": "linuxmint-22.2-xfce-64bit.iso",
+              "tree": "main",
+              "path": "22.2/linuxmint-22.2-xfce-64bit.iso",
+              "size": 3019898880,
+              "sha256": "dea13e523dca28e3aa48d90167a6368c63e1b3251492115417fdbf648551558f"
+            }
+          ],
+          "released": "2025-09-04",
+          "eol": "2029-04-30",
+          "supported": true
+        },
+        {
+          "id": "22.1",
+          "label": "22.1",
+          "mirrors": [
+            "tuna",
+            "ustc",
+            "aliyun",
+            "dotsrc",
+            "kernel"
+          ],
+          "files": [
+            {
+              "edition": "Cinnamon",
+              "arch": "x64",
+              "name": "linuxmint-22.1-cinnamon-64bit.iso",
+              "tree": "main",
+              "path": "22.1/linuxmint-22.1-cinnamon-64bit.iso",
+              "size": 2980511744,
+              "sha256": "ccf482436df954c0ad6d41123a49fde79352ca71f7a684a97d5e0a0c39d7f39f"
+            },
+            {
+              "edition": "MATE",
+              "arch": "x64",
+              "name": "linuxmint-22.1-mate-64bit.iso",
+              "tree": "main",
+              "path": "22.1/linuxmint-22.1-mate-64bit.iso",
+              "size": 2983428096,
+              "sha256": "d286306d0f40bd7268f08c523ece5fba87c0369a27a72465a19447e3606c5fa0"
+            },
+            {
+              "edition": "Xfce",
+              "arch": "x64",
+              "name": "linuxmint-22.1-xfce-64bit.iso",
+              "tree": "main",
+              "path": "22.1/linuxmint-22.1-xfce-64bit.iso",
+              "size": 2885681152,
+              "sha256": "6451496af35e6855ffe1454f061993ea9cb884d2b4bc8bf17e7d5925ae2ae86d"
+            }
+          ],
+          "released": "2025-01-16",
+          "eol": "2029-04-30",
+          "supported": true
+        }
+      ]
+    },
+    {
+      "id": "manjaro",
+      "platform": "linux",
+      "group": "desktop",
+      "name": "Manjaro",
+      "vendor": "Manjaro",
+      "summary": "Arch-based rolling desktop with a graphical installer and tested package updates. Only the current image is kept online.",
+      "monogram": "M",
+      "color": "#35bf5c",
+      "homepage": "https://manjaro.org/products/download/x86",
+      "listing": "https://manjaro.org/products/download/x86",
+      "sources": {
+        "official": {
+          "main": "https://download.manjaro.org/"
+        }
+      },
+      "versions": [
+        {
+          "id": "26.1.0",
+          "label": "26.1.0",
+          "mirrors": [],
+          "files": [
+            {
+              "edition": "KDE Plasma",
+              "arch": "x64",
+              "name": "manjaro-kde-26.1.0-260812-linux71.iso",
+              "tree": "main",
+              "path": "kde/26.1.0/manjaro-kde-26.1.0-260812-linux71.iso",
+              "size": 5534201856,
+              "sha256": "711b64362abe0b45348dc33bd4a2c654641e069b50ae9ae37c01771da880aa99"
+            },
+            {
+              "edition": "GNOME",
+              "arch": "x64",
+              "name": "manjaro-gnome-26.1.0-260812-linux71.iso",
+              "tree": "main",
+              "path": "gnome/26.1.0/manjaro-gnome-26.1.0-260812-linux71.iso",
+              "size": 5299992576,
+              "sha256": "b4c94d45c0da1992dfa9c7f3fbfd1bd5ebbdebaaa61f994660e0304357eb029f"
+            },
+            {
+              "edition": "Xfce",
+              "arch": "x64",
+              "name": "manjaro-xfce-26.1.0-260812-linux71.iso",
+              "tree": "main",
+              "path": "xfce/26.1.0/manjaro-xfce-26.1.0-260812-linux71.iso",
+              "size": 5142491136,
+              "sha256": "eb8e3d3f455475c06b508f0115e2247e8764562e36176203a2315552c84afc98"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kali",
+      "platform": "linux",
+      "group": "desktop",
+      "name": "Kali Linux",
+      "vendor": "OffSec",
+      "summary": "Debian-based distribution for penetration testing and security research, released quarterly.",
+      "monogram": "K",
+      "color": "#367bf0",
+      "homepage": "https://www.kali.org/get-kali/",
+      "sources": {
+        "official": {
+          "main": "https://cdimage.kali.org/",
+          "old": "https://old.kali.org/kali-images/"
+        },
+        "tuna": {
+          "main": "https://mirrors.tuna.tsinghua.edu.cn/kali-images/"
+        },
+        "ustc": {
+          "main": "https://mirrors.ustc.edu.cn/kali-images/"
+        },
+        "aliyun": {
+          "main": "https://mirrors.aliyun.com/kali-images/"
+        },
+        "xtom-hk": {
+          "main": "https://mirror.xtom.com.hk/kali-images/"
+        },
+        "xtom-jp": {
+          "main": "https://mirrors.xtom.jp/kali-images/"
+        },
+        "jaist": {
+          "main": "https://ftp.jaist.ac.jp/pub/Linux/kali-images/"
+        },
+        "freedif": {
+          "main": "https://mirror.freedif.org/kali-images/"
+        },
+        "xtom-au": {
+          "main": "https://mirrors.xtom.au/kali-images/"
+        },
+        "init7": {
+          "main": "https://mirror.init7.net/kali-images/"
+        },
+        "dotsrc": {
+          "main": "https://mirrors.dotsrc.org/kali-images/"
+        }
+      },
+      "versions": [
+        {
+          "id": "2026.3",
+          "label": "2026.3",
+          "mirrors": [
+            "tuna",
+            "ustc",
+            "aliyun",
+            "xtom-hk",
+            "xtom-jp",
+            "jaist",
+            "freedif",
+            "xtom-au",
+            "init7",
+            "dotsrc"
+          ],
+          "files": [
+            {
+              "edition": "Installer",
+              "arch": "amd64",
+              "name": "kali-linux-2026.3-installer-amd64.iso",
+              "tree": "main",
+              "path": "kali-2026.3/kali-linux-2026.3-installer-amd64.iso",
+              "size": 5047031808,
+              "sha256": "db9cbed33edb45727d16911813c2434fcd1419585007884153be22a03b30ec2f"
+            },
+            {
+              "edition": "Installer",
+              "arch": "arm64",
+              "name": "kali-linux-2026.3-installer-arm64.iso",
+              "tree": "main",
+              "path": "kali-2026.3/kali-linux-2026.3-installer-arm64.iso",
+              "size": 4051513344,
+              "sha256": "c4a7f9bf3a0ff07c8263fe9e9b0edba0cc3d9b408f1d8f06c066df0afce23072"
+            }
+          ]
+        },
+        {
+          "id": "2026.2",
+          "label": "2026.2",
+          "mirrors": [
+            "tuna",
+            "ustc",
+            "aliyun",
+            "xtom-hk",
+            "xtom-jp",
+            "jaist",
+            "freedif",
+            "xtom-au",
+            "init7",
+            "dotsrc"
+          ],
+          "files": [
+            {
+              "edition": "Installer",
+              "arch": "amd64",
+              "name": "kali-linux-2026.2-installer-amd64.iso",
+              "tree": "main",
+              "path": "kali-2026.2/kali-linux-2026.2-installer-amd64.iso",
+              "size": 4802531328,
+              "sha256": "6dbefacc95e3b556c19c48e8bae39b8b505e2d3a1aba0bfb7ab62b036c3d2ba3"
+            },
+            {
+              "edition": "Installer",
+              "arch": "arm64",
+              "name": "kali-linux-2026.2-installer-arm64.iso",
+              "tree": "main",
+              "path": "kali-2026.2/kali-linux-2026.2-installer-arm64.iso",
+              "size": 3972624384,
+              "sha256": "b9a08050ee522fbee7cac703b1bc48178f79eb974c962d4ed9dc1ccfdfa77fb6"
+            }
+          ]
+        },
+        {
+          "id": "2026.1",
+          "label": "2026.1",
+          "mirrors": [],
+          "files": [
+            {
+              "edition": "Installer",
+              "arch": "amd64",
+              "name": "kali-linux-2026.1-installer-amd64.iso",
+              "tree": "old",
+              "path": "kali-2026.1/kali-linux-2026.1-installer-amd64.iso",
+              "size": null,
+              "sha256": "271477ad6ea2676c7346576971b9acc2d32fabd9c2bbaf0e6302397626149306"
+            },
+            {
+              "edition": "Installer",
+              "arch": "arm64",
+              "name": "kali-linux-2026.1-installer-arm64.iso",
+              "tree": "old",
+              "path": "kali-2026.1/kali-linux-2026.1-installer-arm64.iso",
+              "size": null,
+              "sha256": "c92c79d7267c93245962cf696c9da8105bf40855744513fbaaec41db17d307e1"
+            }
+          ]
         }
       ]
     },
     {
       "id": "deepin",
       "platform": "linux",
+      "group": "china",
       "name": "Deepin",
       "vendor": "Deepin Technology",
       "summary": "Community desktop distribution from China, built around its own DDE desktop environment.",
@@ -1077,6 +2763,7 @@
     {
       "id": "uos",
       "platform": "linux",
+      "group": "china",
       "name": "UOS",
       "vendor": "UnionTech",
       "summary": "UnionTech's commercial distribution. Images are handed out from the UOS site after you sign in and accept its licence.",
@@ -1121,6 +2808,7 @@
     {
       "id": "openeuler",
       "platform": "linux",
+      "group": "china",
       "name": "openEuler",
       "vendor": "OpenAtom Foundation",
       "summary": "Server and cloud distribution governed by the OpenAtom Foundation. LTS releases are serviced through SP updates.",
@@ -1292,145 +2980,200 @@
       ]
     },
     {
-      "id": "kali",
+      "id": "truenas",
       "platform": "linux",
-      "name": "Kali Linux",
-      "vendor": "OffSec",
-      "summary": "Debian-based distribution for penetration testing and security research, released quarterly.",
-      "monogram": "K",
-      "color": "#367bf0",
-      "homepage": "https://www.kali.org/get-kali/",
+      "group": "nas",
+      "name": "TrueNAS Community Edition",
+      "shortName": "TrueNAS",
+      "vendor": "iXsystems",
+      "summary": "ZFS storage operating system for NAS builds, with apps and virtual machines.",
+      "monogram": "T",
+      "color": "#0095d5",
+      "homepage": "https://www.truenas.com/download/",
       "sources": {
         "official": {
-          "main": "https://cdimage.kali.org/",
-          "old": "https://old.kali.org/kali-images/"
-        },
-        "tuna": {
-          "main": "https://mirrors.tuna.tsinghua.edu.cn/kali-images/"
-        },
-        "ustc": {
-          "main": "https://mirrors.ustc.edu.cn/kali-images/"
-        },
-        "aliyun": {
-          "main": "https://mirrors.aliyun.com/kali-images/"
-        },
-        "xtom-hk": {
-          "main": "https://mirror.xtom.com.hk/kali-images/"
-        },
-        "xtom-jp": {
-          "main": "https://mirrors.xtom.jp/kali-images/"
-        },
-        "jaist": {
-          "main": "https://ftp.jaist.ac.jp/pub/Linux/kali-images/"
-        },
-        "freedif": {
-          "main": "https://mirror.freedif.org/kali-images/"
-        },
-        "xtom-au": {
-          "main": "https://mirrors.xtom.au/kali-images/"
-        },
-        "init7": {
-          "main": "https://mirror.init7.net/kali-images/"
-        },
-        "dotsrc": {
-          "main": "https://mirrors.dotsrc.org/kali-images/"
+          "main": "https://download.truenas.com/"
         }
       },
       "versions": [
         {
-          "id": "2026.3",
-          "label": "2026.3",
-          "mirrors": [
-            "tuna",
-            "ustc",
-            "aliyun",
-            "xtom-hk",
-            "xtom-jp",
-            "jaist",
-            "freedif",
-            "xtom-au",
-            "init7",
-            "dotsrc"
-          ],
-          "files": [
-            {
-              "edition": "Installer",
-              "arch": "amd64",
-              "name": "kali-linux-2026.3-installer-amd64.iso",
-              "tree": "main",
-              "path": "kali-2026.3/kali-linux-2026.3-installer-amd64.iso",
-              "size": 5047031808,
-              "sha256": "db9cbed33edb45727d16911813c2434fcd1419585007884153be22a03b30ec2f"
-            },
-            {
-              "edition": "Installer",
-              "arch": "arm64",
-              "name": "kali-linux-2026.3-installer-arm64.iso",
-              "tree": "main",
-              "path": "kali-2026.3/kali-linux-2026.3-installer-arm64.iso",
-              "size": 4051513344,
-              "sha256": "c4a7f9bf3a0ff07c8263fe9e9b0edba0cc3d9b408f1d8f06c066df0afce23072"
-            }
-          ]
-        },
-        {
-          "id": "2026.2",
-          "label": "2026.2",
-          "mirrors": [
-            "tuna",
-            "ustc",
-            "aliyun",
-            "xtom-hk",
-            "xtom-jp",
-            "jaist",
-            "freedif",
-            "xtom-au",
-            "init7",
-            "dotsrc"
-          ],
-          "files": [
-            {
-              "edition": "Installer",
-              "arch": "amd64",
-              "name": "kali-linux-2026.2-installer-amd64.iso",
-              "tree": "main",
-              "path": "kali-2026.2/kali-linux-2026.2-installer-amd64.iso",
-              "size": 4802531328,
-              "sha256": "6dbefacc95e3b556c19c48e8bae39b8b505e2d3a1aba0bfb7ab62b036c3d2ba3"
-            },
-            {
-              "edition": "Installer",
-              "arch": "arm64",
-              "name": "kali-linux-2026.2-installer-arm64.iso",
-              "tree": "main",
-              "path": "kali-2026.2/kali-linux-2026.2-installer-arm64.iso",
-              "size": 3972624384,
-              "sha256": "b9a08050ee522fbee7cac703b1bc48178f79eb974c962d4ed9dc1ccfdfa77fb6"
-            }
-          ]
-        },
-        {
-          "id": "2026.1",
-          "label": "2026.1",
+          "id": "25.10.8",
+          "label": "25.10.8 (Goldeye)",
           "mirrors": [],
           "files": [
             {
               "edition": "Installer",
               "arch": "amd64",
-              "name": "kali-linux-2026.1-installer-amd64.iso",
-              "tree": "old",
-              "path": "kali-2026.1/kali-linux-2026.1-installer-amd64.iso",
-              "size": 4728471552,
-              "sha256": "271477ad6ea2676c7346576971b9acc2d32fabd9c2bbaf0e6302397626149306"
-            },
+              "name": "TrueNAS-SCALE-25.10.8.iso",
+              "tree": "main",
+              "path": "TrueNAS-SCALE-Goldeye/25.10.8/TrueNAS-SCALE-25.10.8.iso",
+              "size": 2340974592,
+              "sha256": "af5c8cea73d6258429aa0cad4b1a30732bd85db36b1ce9ce14a55be8f419d7bc"
+            }
+          ]
+        },
+        {
+          "id": "25.04.2.6",
+          "label": "25.04.2.6 (Fangtooth)",
+          "mirrors": [],
+          "files": [
             {
               "edition": "Installer",
-              "arch": "arm64",
-              "name": "kali-linux-2026.1-installer-arm64.iso",
-              "tree": "old",
-              "path": "kali-2026.1/kali-linux-2026.1-installer-arm64.iso",
-              "size": 3967463424,
-              "sha256": "c92c79d7267c93245962cf696c9da8105bf40855744513fbaaec41db17d307e1"
+              "arch": "amd64",
+              "name": "TrueNAS-SCALE-25.04.2.6.iso",
+              "tree": "main",
+              "path": "TrueNAS-SCALE-Fangtooth/25.04.2.6/TrueNAS-SCALE-25.04.2.6.iso",
+              "size": 1989947392,
+              "sha256": "c766aed47ec6cd872a7c9159929280245c4f5a26a0358f5522e3245f04be54cc"
+            }
+          ]
+        },
+        {
+          "id": "24.10.2.4",
+          "label": "24.10.2.4 (ElectricEel)",
+          "mirrors": [],
+          "files": [
+            {
+              "edition": "Installer",
+              "arch": "amd64",
+              "name": "TrueNAS-SCALE-24.10.2.4.iso",
+              "tree": "main",
+              "path": "TrueNAS-SCALE-ElectricEel/24.10.2.4/TrueNAS-SCALE-24.10.2.4.iso",
+              "size": 1874327552,
+              "sha256": "9aa926f3fe72e012bd01d6870e9c2e4475a43be0d38ad61b31a607ce29c38a31"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fnos",
+      "platform": "linux",
+      "group": "nas",
+      "name": "fnOS (飞牛 NAS)",
+      "shortName": "fnOS",
+      "vendor": "fnnas.com",
+      "summary": "Free Debian-based NAS operating system from China with photo, media and file apps. The ISO is only served from the vendor’s own download page.",
+      "monogram": "F",
+      "color": "#1f6bff",
+      "homepage": "https://www.fnnas.com/download",
+      "linksOnly": true,
+      "versions": [
+        {
+          "id": "1.2.1011",
+          "label": "1.2.1011",
+          "links": [
+            {
+              "label": "Download from fnnas.com",
+              "url": "https://www.fnnas.com/download"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "atlas",
+      "platform": "windows",
+      "group": "windows",
+      "kind": "playbook",
+      "name": "Atlas OS",
+      "vendor": "Atlas OS project",
+      "summary": "An open-source Windows modification that strips telemetry and bloat for performance and privacy. Install Windows first, then apply the Atlas package with Atlas Manager.",
+      "monogram": "A",
+      "color": "#1e40af",
+      "homepage": "https://atlasos.net/",
+      "repo": "Atlas-OS/Atlas",
+      "assets": [
+        {
+          "match": "\\.(atlaspkg|apbx)$",
+          "edition": "package"
+        },
+        {
+          "match": "\\.exe$",
+          "edition": "manager"
+        }
+      ],
+      "sources": {
+        "official": {
+          "main": "https://github.com/Atlas-OS/Atlas/releases/download/"
+        }
+      },
+      "versions": [
+        {
+          "id": "0.6.2",
+          "label": "0.6.2",
+          "released": "2026-11-27",
+          "mirrors": [],
+          "files": [
+            {
+              "edition": "Atlas package",
+              "arch": "x64",
+              "name": "Atlas-v0.6.2.atlaspkg",
+              "tree": "main",
+              "path": "0.6.2/Atlas-v0.6.2.atlaspkg",
+              "size": 44418357,
+              "sha256": "a843b01b5900652d85884edd04bf2b951a179d2c3b173bfeee4673580c3ad3c8"
+            },
+            {
+              "edition": "Atlas Manager",
+              "arch": "x64",
+              "name": "AtlasManager.exe",
+              "tree": "main",
+              "path": "0.6.2/AtlasManager.exe",
+              "size": 28520448,
+              "sha256": "26c1152dafaa5e500fbfc27f0e4305c4ad94c46ab0d847dfb6cb72b9fef35d81"
+            }
+          ]
+        },
+        {
+          "id": "0.6.1",
+          "label": "0.6.1",
+          "released": "2026-11-22",
+          "mirrors": [],
+          "files": [
+            {
+              "edition": "Atlas package",
+              "arch": "x64",
+              "name": "Atlas-v0.6.1.atlaspkg",
+              "tree": "main",
+              "path": "0.6.1/Atlas-v0.6.1.atlaspkg",
+              "size": 44348410,
+              "sha256": "22a86abcc69eeec49576da2dfbd8752abb56d6a358b8c24024cbed05cacbc764"
+            },
+            {
+              "edition": "Atlas Manager",
+              "arch": "x64",
+              "name": "AtlasManager.exe",
+              "tree": "main",
+              "path": "0.6.1/AtlasManager.exe",
+              "size": 24067584,
+              "sha256": "578ce1628fe311b4d953f10837586c7f98d7046a75b19d30959a0692af1cf94f"
+            }
+          ]
+        },
+        {
+          "id": "0.6.0",
+          "label": "0.6.0",
+          "released": "2026-11-22",
+          "mirrors": [],
+          "files": [
+            {
+              "edition": "Atlas package",
+              "arch": "x64",
+              "name": "Atlas-v0.6.0.atlaspkg",
+              "tree": "main",
+              "path": "0.6.0/Atlas-v0.6.0.atlaspkg",
+              "size": 44346621,
+              "sha256": "9beed1d76560d0aaea9ebfb1750212204f7d3f2dd6b4687125dcf43a9a1d137d"
+            },
+            {
+              "edition": "Atlas Manager",
+              "arch": "x64",
+              "name": "AtlasManager.exe",
+              "tree": "main",
+              "path": "0.6.0/AtlasManager.exe",
+              "size": 24059904,
+              "sha256": "c3f5512c299940fa2f8c6a7f48ab95c9f374389613a70de6af8deadc37bb14bc"
             }
           ]
         }
@@ -1439,6 +3182,7 @@
     {
       "id": "sql-server",
       "platform": "windows",
+      "group": "apps",
       "name": "SQL Server",
       "vendor": "Microsoft",
       "summary": "Microsoft's database server. The Evaluation Center hands out a 180-day evaluation installer; the Developer edition is free for non-production use.",
@@ -1461,12 +3205,18 @@
           ],
           "released": "2025-11-18",
           "eol": "2036-01-06",
+          "latest": "17.0.5065.9 CU11",
           "supported": true
         },
         {
           "id": "2022",
           "label": "2022",
           "links": [
+            {
+              "label": "Developer edition — direct installer",
+              "url": "https://go.microsoft.com/fwlink/?linkid=2215158",
+              "direct": true
+            },
             {
               "label": "Evaluation Center",
               "url": "https://www.microsoft.com/en-us/evalcenter/download-sql-server-2022"
@@ -1478,6 +3228,7 @@
           ],
           "released": "2022-11-16",
           "eol": "2033-01-11",
+          "latest": "16.0.4325.4 CU28",
           "supported": true
         },
         {
@@ -1485,19 +3236,353 @@
           "label": "2019",
           "links": [
             {
+              "label": "Developer edition — direct installer",
+              "url": "https://go.microsoft.com/fwlink/?linkid=866662",
+              "direct": true
+            },
+            {
               "label": "Evaluation Center",
               "url": "https://www.microsoft.com/en-us/evalcenter/download-sql-server-2019"
             }
           ],
           "released": "2019-11-04",
           "eol": "2030-01-08",
+          "latest": "15.0.4510.2 CU32+GDR",
+          "supported": true
+        }
+      ]
+    },
+    {
+      "id": "ventoy",
+      "platform": "windows",
+      "group": "tools",
+      "kind": "tool",
+      "name": "Ventoy",
+      "vendor": "Ventoy project",
+      "summary": "Install it once on a USB stick, then copy any number of ISOs onto it and pick one at boot.",
+      "monogram": "V",
+      "color": "#1c7ed6",
+      "homepage": "https://www.ventoy.net/",
+      "repo": "ventoy/Ventoy",
+      "assets": [
+        {
+          "match": "windows\\.zip$",
+          "edition": "windows"
+        },
+        {
+          "match": "linux\\.tar\\.gz$",
+          "edition": "linux"
+        },
+        {
+          "match": "livecd\\.iso$",
+          "edition": "livecd"
+        }
+      ],
+      "sources": {
+        "official": {
+          "main": "https://github.com/ventoy/Ventoy/releases/download/"
+        }
+      },
+      "versions": [
+        {
+          "id": "v1.1.18",
+          "label": "1.1.18",
+          "released": "2026-10-09",
+          "mirrors": [],
+          "files": [
+            {
+              "edition": "Windows package",
+              "arch": "x64",
+              "name": "ventoy-1.1.18-windows.zip",
+              "tree": "main",
+              "path": "v1.1.18/ventoy-1.1.18-windows.zip",
+              "size": 16680699,
+              "sha256": "082c478e8c432e1ac653899fcf50e3a4077a2851bc6112b5ddd30545962164a9"
+            },
+            {
+              "edition": "Linux package",
+              "arch": "x64",
+              "name": "ventoy-1.1.18-linux.tar.gz",
+              "tree": "main",
+              "path": "v1.1.18/ventoy-1.1.18-linux.tar.gz",
+              "size": 20320548,
+              "sha256": "d86ff9de63d94c8b8f1f6b14d23c55af4b88e8207bf2893890892a6a97b1ad54"
+            },
+            {
+              "edition": "LiveCD",
+              "arch": "x64",
+              "name": "ventoy-1.1.18-livecd.iso",
+              "tree": "main",
+              "path": "v1.1.18/ventoy-1.1.18-livecd.iso",
+              "size": 195989504,
+              "sha256": "ee3917bd5a9973c0b2f8f3ef85048bf68ae089ec88f5561ad78b6ad308b51ab5"
+            }
+          ]
+        },
+        {
+          "id": "v1.1.17",
+          "label": "1.1.17",
+          "released": "2026-07-24",
+          "mirrors": [],
+          "files": [
+            {
+              "edition": "Windows package",
+              "arch": "x64",
+              "name": "ventoy-1.1.17-windows.zip",
+              "tree": "main",
+              "path": "v1.1.17/ventoy-1.1.17-windows.zip",
+              "size": 16650853,
+              "sha256": "d250e97a7595fdac4f97debc630d7a8da942319274a76cb32384596b659dbaeb"
+            },
+            {
+              "edition": "Linux package",
+              "arch": "x64",
+              "name": "ventoy-1.1.17-linux.tar.gz",
+              "tree": "main",
+              "path": "v1.1.17/ventoy-1.1.17-linux.tar.gz",
+              "size": 20291141,
+              "sha256": "7fb4ed08cef6a6b4d39dd19260d8c80291a78dfdf9af7d461571e23cbbc43805"
+            },
+            {
+              "edition": "LiveCD",
+              "arch": "x64",
+              "name": "ventoy-1.1.17-livecd.iso",
+              "tree": "main",
+              "path": "v1.1.17/ventoy-1.1.17-livecd.iso",
+              "size": 195956736,
+              "sha256": "a8c66e94e04ee8c7ec4a8474ea576f4fbf26641e344ad223d711752628d0a814"
+            }
+          ]
+        },
+        {
+          "id": "v1.1.16",
+          "label": "1.1.16",
+          "released": "2026-06-25",
+          "mirrors": [],
+          "files": [
+            {
+              "edition": "Windows package",
+              "arch": "x64",
+              "name": "ventoy-1.1.16-windows.zip",
+              "tree": "main",
+              "path": "v1.1.16/ventoy-1.1.16-windows.zip",
+              "size": 16652563,
+              "sha256": "7db5b3a1e23af39d0a648843c263eb5cf51493ccbf2a38c6a4315db80a4f9b58"
+            },
+            {
+              "edition": "Linux package",
+              "arch": "x64",
+              "name": "ventoy-1.1.16-linux.tar.gz",
+              "tree": "main",
+              "path": "v1.1.16/ventoy-1.1.16-linux.tar.gz",
+              "size": 20292474,
+              "sha256": "a9ffd7bd5e26df486cafff924b8dbcb6caae20cbe2b179a009fe59ae740c7572"
+            },
+            {
+              "edition": "LiveCD",
+              "arch": "x64",
+              "name": "ventoy-1.1.16-livecd.iso",
+              "tree": "main",
+              "path": "v1.1.16/ventoy-1.1.16-livecd.iso",
+              "size": 195960832,
+              "sha256": "6bf8e53de52289b8281705610a6a2c47c731e285ce28cfd18efa1b00b45ca535"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esxi",
+      "platform": "virt",
+      "group": "hypervisor",
+      "name": "VMware ESXi",
+      "shortName": "ESXi",
+      "vendor": "Broadcom",
+      "summary": "Bare-metal hypervisor at the heart of vSphere. Installer ISOs are entitlement-bound and come from the Broadcom support portal.",
+      "monogram": "E",
+      "color": "#607078",
+      "homepage": "https://www.vmware.com/products/cloud-infrastructure/vsphere",
+      "gated": "Broadcom account",
+      "versions": [
+        {
+          "id": "9.1",
+          "label": "9.1",
+          "links": [
+            {
+              "label": "Broadcom support portal",
+              "url": "https://support.broadcom.com/group/ecx/productdownloads?subfamily=VMware%20vSphere"
+            }
+          ],
+          "released": "2026-05-12",
+          "eol": "2028-08-12",
+          "latest": "9.1.2.0",
+          "supported": true
+        },
+        {
+          "id": "9.0",
+          "label": "9.0",
+          "links": [
+            {
+              "label": "Broadcom support portal",
+              "url": "https://support.broadcom.com/group/ecx/productdownloads?subfamily=VMware%20vSphere"
+            }
+          ],
+          "released": "2025-06-17",
+          "eol": "2027-09-17",
+          "latest": "9.0.2.0200",
+          "supported": true
+        },
+        {
+          "id": "8.0",
+          "label": "8.0",
+          "links": [
+            {
+              "label": "Broadcom support portal",
+              "url": "https://support.broadcom.com/group/ecx/productdownloads?subfamily=VMware%20vSphere"
+            }
+          ],
+          "released": "2022-10-11",
+          "eol": "2027-10-11",
+          "latest": "8.0 Update 3m",
+          "supported": true
+        }
+      ]
+    },
+    {
+      "id": "proxmox",
+      "platform": "virt",
+      "group": "hypervisor",
+      "name": "Proxmox VE",
+      "vendor": "Proxmox Server Solutions",
+      "summary": "Open-source virtualization platform (KVM and containers) built on Debian; a common ESXi alternative.",
+      "monogram": "P",
+      "color": "#e57000",
+      "homepage": "https://www.proxmox.com/en/downloads",
+      "sources": {
+        "official": {
+          "main": "https://enterprise.proxmox.com/iso/"
+        },
+        "tuna": {
+          "main": "https://mirrors.tuna.tsinghua.edu.cn/proxmox/iso/"
+        },
+        "ustc": {
+          "main": "https://mirrors.ustc.edu.cn/proxmox/iso/"
+        },
+        "aliyun": {
+          "main": "https://mirrors.aliyun.com/proxmox/iso/"
+        },
+        "xtom-hk": {
+          "main": "https://mirror.xtom.com.hk/proxmox/iso/"
+        },
+        "xtom-jp": {
+          "main": "https://mirrors.xtom.jp/proxmox/iso/"
+        },
+        "xtom-au": {
+          "main": "https://mirrors.xtom.au/proxmox/iso/"
+        },
+        "xtom-de": {
+          "main": "https://mirrors.xtom.de/proxmox/iso/"
+        },
+        "xtom-nl": {
+          "main": "https://mirrors.xtom.nl/proxmox/iso/"
+        },
+        "xtom-us": {
+          "main": "https://mirrors.xtom.com/proxmox/iso/"
+        }
+      },
+      "versions": [
+        {
+          "id": "9.3-1",
+          "label": "9.3",
+          "mirrors": [
+            "tuna",
+            "ustc",
+            "aliyun",
+            "xtom-hk",
+            "xtom-jp",
+            "xtom-au",
+            "xtom-de",
+            "xtom-nl",
+            "xtom-us"
+          ],
+          "files": [
+            {
+              "edition": "Installer",
+              "arch": "amd64",
+              "name": "proxmox-ve_9.3-1.iso",
+              "tree": "main",
+              "path": "proxmox-ve_9.3-1.iso",
+              "size": 1808074752,
+              "sha256": "cc4fc97b9ac3a5712ad5b665195753571923a18e11f5c2ebb113fdc29a50bd36"
+            }
+          ],
+          "released": "2025-08-05",
+          "latest": "9.3",
+          "supported": true
+        },
+        {
+          "id": "9.2-1",
+          "label": "9.2",
+          "mirrors": [
+            "tuna",
+            "ustc",
+            "aliyun",
+            "xtom-hk",
+            "xtom-jp",
+            "xtom-au",
+            "xtom-de",
+            "xtom-nl",
+            "xtom-us"
+          ],
+          "files": [
+            {
+              "edition": "Installer",
+              "arch": "amd64",
+              "name": "proxmox-ve_9.2-1.iso",
+              "tree": "main",
+              "path": "proxmox-ve_9.2-1.iso",
+              "size": 1706178560,
+              "sha256": "4e88fe416df9b527624a175f24c9aa07c714d3332afb1ee3dbf3879573ef2c6c"
+            }
+          ],
+          "released": "2025-08-05",
+          "latest": "9.3",
+          "supported": true
+        },
+        {
+          "id": "9.1-1",
+          "label": "9.1",
+          "mirrors": [
+            "tuna",
+            "ustc",
+            "aliyun",
+            "xtom-hk",
+            "xtom-jp",
+            "xtom-au",
+            "xtom-de",
+            "xtom-nl",
+            "xtom-us"
+          ],
+          "files": [
+            {
+              "edition": "Installer",
+              "arch": "amd64",
+              "name": "proxmox-ve_9.1-1.iso",
+              "tree": "main",
+              "path": "proxmox-ve_9.1-1.iso",
+              "size": 1831886848,
+              "sha256": "6d8f5afc78c0c66812d7272cde7c8b98be7eb54401ceb045400db05eb5ae6d22"
+            }
+          ],
+          "released": "2025-08-05",
+          "latest": "9.3",
           "supported": true
         }
       ]
     },
     {
       "id": "workstation",
-      "platform": "vmware",
+      "platform": "virt",
       "group": "desktop",
       "name": "VMware Workstation Pro",
       "shortName": "Workstation Pro",
@@ -1543,7 +3628,7 @@
     },
     {
       "id": "fusion",
-      "platform": "vmware",
+      "platform": "virt",
       "group": "desktop",
       "name": "VMware Fusion Pro",
       "shortName": "Fusion Pro",
@@ -1588,63 +3673,9 @@
       ]
     },
     {
-      "id": "esxi",
-      "platform": "vmware",
-      "group": "server",
-      "name": "VMware ESXi",
-      "shortName": "ESXi",
-      "vendor": "Broadcom",
-      "summary": "Bare-metal hypervisor at the heart of vSphere. Installer ISOs are entitlement-bound and come from the Broadcom support portal.",
-      "monogram": "E",
-      "color": "#607078",
-      "homepage": "https://www.vmware.com/products/cloud-infrastructure/vsphere",
-      "gated": "Broadcom account",
-      "versions": [
-        {
-          "id": "9.1",
-          "label": "9.1",
-          "links": [
-            {
-              "label": "Broadcom support portal",
-              "url": "https://support.broadcom.com/group/ecx/productdownloads?subfamily=VMware%20vSphere"
-            }
-          ],
-          "released": "2026-05-12",
-          "eol": "2028-08-12",
-          "supported": true
-        },
-        {
-          "id": "9.0",
-          "label": "9.0",
-          "links": [
-            {
-              "label": "Broadcom support portal",
-              "url": "https://support.broadcom.com/group/ecx/productdownloads?subfamily=VMware%20vSphere"
-            }
-          ],
-          "released": "2025-06-17",
-          "eol": "2027-09-17",
-          "supported": true
-        },
-        {
-          "id": "8.0",
-          "label": "8.0",
-          "links": [
-            {
-              "label": "Broadcom support portal",
-              "url": "https://support.broadcom.com/group/ecx/productdownloads?subfamily=VMware%20vSphere"
-            }
-          ],
-          "released": "2022-10-11",
-          "eol": "2027-10-11",
-          "supported": true
-        }
-      ]
-    },
-    {
       "id": "vcenter",
-      "platform": "vmware",
-      "group": "server",
+      "platform": "virt",
+      "group": "management",
       "name": "VMware vCenter Server",
       "shortName": "vCenter Server",
       "vendor": "Broadcom",
@@ -1665,6 +3696,7 @@
           ],
           "released": "2026-05-12",
           "eol": "2028-08-12",
+          "latest": "9.1.2.0",
           "supported": true
         },
         {
@@ -1678,6 +3710,7 @@
           ],
           "released": "2025-06-17",
           "eol": "2027-09-17",
+          "latest": "9.0.2.0300",
           "supported": true
         },
         {
@@ -1691,7 +3724,71 @@
           ],
           "released": "2022-10-11",
           "eol": "2027-10-11",
+          "latest": "8.0 U3m",
           "supported": true
+        }
+      ]
+    },
+    {
+      "id": "virtio",
+      "platform": "virt",
+      "group": "drivers",
+      "name": "VirtIO drivers for Windows",
+      "shortName": "VirtIO drivers",
+      "vendor": "Fedora / Red Hat",
+      "summary": "Storage, network and display drivers for Windows guests on KVM, QEMU and Proxmox. Mount the ISO during Windows setup to see the virtual disk.",
+      "monogram": "V",
+      "color": "#294172",
+      "homepage": "https://github.com/virtio-win/virtio-win-pkg-scripts",
+      "linksOnly": true,
+      "versions": [
+        {
+          "id": "0.1.302",
+          "label": "0.1.302",
+          "links": [
+            {
+              "label": "virtio-win ISO",
+              "url": "https://fedorapeople.org/groups/virt/virtio-win/direct-downloads/archive-virtio/virtio-win-0.1.302-1/virtio-win-0.1.302.iso",
+              "direct": true
+            },
+            {
+              "label": "Guest tools installer",
+              "url": "https://fedorapeople.org/groups/virt/virtio-win/direct-downloads/archive-virtio/virtio-win-0.1.302-1/virtio-win-guest-tools.exe",
+              "direct": true
+            }
+          ]
+        },
+        {
+          "id": "0.1.285",
+          "label": "0.1.285",
+          "links": [
+            {
+              "label": "virtio-win ISO",
+              "url": "https://fedorapeople.org/groups/virt/virtio-win/direct-downloads/archive-virtio/virtio-win-0.1.285-1/virtio-win-0.1.285.iso",
+              "direct": true
+            },
+            {
+              "label": "Guest tools installer",
+              "url": "https://fedorapeople.org/groups/virt/virtio-win/direct-downloads/archive-virtio/virtio-win-0.1.285-1/virtio-win-guest-tools.exe",
+              "direct": true
+            }
+          ]
+        },
+        {
+          "id": "0.1.271",
+          "label": "0.1.271",
+          "links": [
+            {
+              "label": "virtio-win ISO",
+              "url": "https://fedorapeople.org/groups/virt/virtio-win/direct-downloads/archive-virtio/virtio-win-0.1.271-1/virtio-win-0.1.271.iso",
+              "direct": true
+            },
+            {
+              "label": "Guest tools installer",
+              "url": "https://fedorapeople.org/groups/virt/virtio-win/direct-downloads/archive-virtio/virtio-win-0.1.271-1/virtio-win-guest-tools.exe",
+              "direct": true
+            }
+          ]
         }
       ]
     }

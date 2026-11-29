@@ -1,0 +1,77 @@
+{
+  "generated": "2026-11-29T15:29:19.787Z",
+  "updated": "2026-11-29T15:22:52.649Z",
+  "id": "sql-server",
+  "name": "SQL Server",
+  "platform": "windows",
+  "vendor": "Microsoft",
+  "signIn": null,
+  "homepage": "https://www.microsoft.com/sql-server/sql-server-downloads",
+  "page": "https://os.404x.io/iso.html?id=sql-server",
+  "summary": "Microsoft's database server. The Evaluation Center hands out a 180-day evaluation installer; the Developer edition is free for non-production use.",
+  "releases": [
+    {
+      "id": "2025",
+      "label": "2025",
+      "lts": false,
+      "released": "2025-11-18",
+      "eol": "2036-01-06",
+      "supported": true,
+      "files": [],
+      "links": [
+        {
+          "label": "Evaluation Center",
+          "url": "https://www.microsoft.com/en-us/evalcenter/evaluate-sql-server-2025"
+        },
+        {
+          "label": "Developer edition",
+          "url": "https://www.microsoft.com/sql-server/sql-server-downloads"
+        }
+      ]
+    },
+    {
+      "id": "2022",
+      "label": "2022",
+      "lts": false,
+      "released": "2022-11-16",
+      "eol": "2033-01-11",
+      "supported": true,
+      "files": [],
+      "links": [
+        {
+          "label": "Developer edition — direct installer",
+          "url": "https://go.microsoft.com/fwlink/?linkid=2215158",
+          "direct": true
+        },
+        {
+          "label": "Evaluation Center",
+          "url": "https://www.microsoft.com/en-us/evalcenter/download-sql-server-2022"
+        },
+        {
+          "label": "Developer edition",
+          "url": "https://www.microsoft.com/sql-server/sql-server-downloads"
+        }
+      ]
+    },
+    {
+      "id": "2019",
+      "label": "2019",
+      "lts": false,
+      "released": "2019-11-04",
+      "eol": "2030-01-08",
+      "supported": true,
+      "files": [],
+      "links": [
+        {
+          "label": "Developer edition — direct installer",
+          "url": "https://go.microsoft.com/fwlink/?linkid=866662",
+          "direct": true
+        },
+        {
+          "label": "Evaluation Center",
+          "url": "https://www.microsoft.com/en-us/evalcenter/download-sql-server-2019"
+        }
+      ]
+    }
+  ]
+}

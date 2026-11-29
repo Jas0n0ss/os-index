@@ -54,6 +54,8 @@ jobs:
 
       - name: Regenerate the Linux and VMware catalogue
         if: ${{ !inputs.dry_run }}
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
         run: node tools/update-iso.mjs
 
       - name: Validate the generated catalogues
@@ -61,9 +63,16 @@ jobs:
           node tools/validate-products.mjs
           node tools/validate-iso.mjs
 
-      - name: Update the release log and Atom feed
+      - name: Refresh the KMS client keys
         if: ${{ !inputs.dry_run }}
-        run: node tools/build-feed.mjs
+        run: node tools/update-kms.mjs
+
+      - name: Update the release log, Atom feed, JSON API and CSP
+        if: ${{ !inputs.dry_run }}
+        run: |
+          node tools/build-feed.mjs
+          node tools/build-api.mjs
+          node tools/sync-header.mjs
 
       - name: Render share cards for new products
         if: ${{ !inputs.dry_run }}
@@ -90,14 +99,14 @@ jobs:
       - name: Commit and push when something changed
         if: ${{ !inputs.dry_run }}
         run: |
-          if git diff --quiet -- data/products.json data/chocolatey.json data/iso.json data/releases.json feed.xml && [ -z "$(git status --porcelain -- img/og)" ]; then
+          if git diff --quiet -- data/products.json data/chocolatey.json data/iso.json data/releases.json data/kms.json feed.xml _headers && [ -z "$(git status --porcelain -- img/og api)" ]; then
             echo "Catalog is already current — nothing to commit."
             exit 0
           fi
 
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/products.json data/chocolatey.json data/iso.json data/releases.json feed.xml img/og
+          git add data/products.json data/chocolatey.json data/iso.json data/releases.json data/kms.json feed.xml _headers img/og api
           git commit -m "chore(data): refresh product and package catalogues"
 
           for attempt in 1 2 3; do

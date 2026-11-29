@@ -1,0 +1,37 @@
+Product logos
+=============
+
+Each file was downloaded from the vendor's own website (or its official
+documentation site) and is used only to identify the product. Trademarks belong
+to their owners. SVGs were stripped of any scripts or event attributes; the Rocky
+Linux and openEuler marks are the official wordmark SVGs with the viewBox cropped
+to the symbol.
+
+| File | Source |
+| --- | --- |
+| ubuntu.png | https://assets.ubuntu.com/v1/f38b9c7e-COF%20apple-touch-icon.png (ubuntu.com) |
+| centos.svg | https://www.centos.org/assets/icons/favicon.svg |
+| rocky.svg | https://rockylinux.org/images/logo.svg (cropped to the symbol) |
+| rhel.svg | https://www.redhat.com/rhdc/managed-files/Logo-Red_Hat-Hat_icon-Standard-RGB.svg |
+| deepin.png | https://www.deepin.org/favicon.ico |
+| uos.png | https://www.chinauos.com/assets/image/website_logo.ico |
+| openeuler.svg | https://www.openeuler.org/assets/logo.XeUCiAZu.svg (cropped to the symbol) |
+| kali.png | https://www.kali.org/images/favicon.png |
+| windows.svg | https://learn.microsoft.com/en-us/media/logos/logo_windows.svg |
+| sql-server.svg | https://learn.microsoft.com/en-us/media/logos/logo_sql.svg |
+| office.svg | https://learn.microsoft.com/en-us/media/logos/logo_office.svg |
+| chocolatey.svg | https://img.chocolatey.org/logos/chocolatey-icon.svg |
+| vmware.png | https://www.vmware.com/vm-favicon-96x96.png |
+| atlas.svg | https://atlasos.net/favicon.svg |
+| almalinux.png | https://almalinux.org/fav/favicon.ico |
+| debian.svg | https://www.debian.org/logos/openlogo-nd.svg |
+| fedora.png | https://fedoraproject.org/favicon.ico |
+| opensuse.png | https://www.opensuse.org/assets/img/favicon-for-light-192.png |
+| arch.png | https://archlinux.org/static/archlinux_common_style/apple-touch-icon-144x144.png |
+| proxmox.svg | https://www.proxmox.com/favicon.svg |
+| truenas.png | https://www.truenas.com/wp-content/uploads/2020/08/cropped-TN-favicon-250x250.png |
+| ventoy.png | https://www.ventoy.net/favicon.ico |
+| linuxmint.png | https://linuxmint.com/web/img/favicon.ico |
+| manjaro.svg | https://manjaro.org/logo.svg |
+| alpine.svg | https://alpinelinux.org/favicon.svg |
+| fnos.png | https://www.fnnas.com/favicon.ico |

@@ -1,4 +1,4 @@
-# Cloudflare Pages project configuration for iso.404x.io.
+# Cloudflare Pages project configuration for os.404x.io.
 # The Pages project keeps its original name, "msdl": Cloudflare cannot rename a
 # project, and the site's address comes from its custom domain, not this name.
 # Deploy with: npx wrangler pages deploy . --project-name msdl

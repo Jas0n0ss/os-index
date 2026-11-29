@@ -71,6 +71,7 @@ await checkReferences('activation.html');
 await checkReferences('office.html');
 await checkReferences('404.html');
 await checkReferences('iso.html');
+await checkReferences('tools.html');
 await checkCssUrls('css/style.css');
 await checkCssUrls('css/hub.css');
 

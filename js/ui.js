@@ -1,33 +1,55 @@
-/* Shared chrome for every page: the accent switch (MATRIX_GREEN / AMBER_CRT),
-   the status-bar readout (latency, region) and the telemetry footer (FPS,
-   viewport, build, uptime). Exposes window.isoUi for page scripts. */
+/* Shared chrome for every page: the accent (MATRIX_GREEN / AMBER_CRT) and
+   light/dark switches, visitor location for mirror choice, and the telemetry
+   footer (FPS, viewport, build, uptime). Exposes window.isoUi for page scripts. */
 (() => {
     'use strict';
 
+    // Site identity comes from the page (written by tools/sync-header.mjs from site.config.json).
+    const meta = (name) => document.querySelector(`meta[name="${name}"]`)?.getAttribute('content');
+    window.isoSite = { name: meta('site-name') ?? window.location.host, origin: meta('site-origin') ?? window.location.origin };
+
     const ACCENT_KEY = 'iso-accent';
+    const THEME_KEY = 'iso-theme';
     const root = document.documentElement;
     const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     const $$ = (selector) => [...document.querySelectorAll(selector)];
+    const remember = (key, value) => {
+        try {
+            localStorage.setItem(key, value);
+        } catch {
+            /* storage blocked */
+        }
+    };
 
-    /* ------------------------------------------------------------- accent */
+    /* ---------------------------------------------------- accent and theme */
 
     function setAccent(name, persist = true) {
         const accent = name === 'amber' ? 'amber' : 'green';
         root.dataset.accent = accent;
-        $$('[data-accent-set]').forEach((button) => button.setAttribute('aria-pressed', String(button.dataset.accentSet === accent)));
-        if (persist) {
-            try {
-                localStorage.setItem(ACCENT_KEY, accent);
-            } catch {
-                /* storage blocked */
-            }
-        }
+        $$('[data-accent-toggle]').forEach((button) => {
+            const label = accent === 'amber' ? 'AMBER_CRT' : 'MATRIX_GREEN';
+            button.setAttribute('aria-label', `Accent colour: ${label}`);
+            button.title = `${label} → ${accent === 'amber' ? 'MATRIX_GREEN' : 'AMBER_CRT'}`;
+        });
+        if (persist) remember(ACCENT_KEY, accent);
         document.dispatchEvent(new CustomEvent('iso:accent', { detail: { accent } }));
     }
 
+    function setTheme(name, persist = true) {
+        const theme = name === 'light' ? 'light' : 'dark';
+        root.dataset.theme = theme;
+        $$('[data-theme-toggle]').forEach((button) => {
+            button.setAttribute('aria-label', theme === 'light' ? 'Switch to dark mode' : 'Switch to light mode');
+        });
+        document.querySelector('meta[name="theme-color"]')?.setAttribute('content', theme === 'light' ? '#f7f7f5' : '#09090b');
+        if (persist) remember(THEME_KEY, theme);
+        // Canvas drawings read the palette when they paint; let them repaint.
+        document.dispatchEvent(new CustomEvent('iso:accent', { detail: { accent: root.dataset.accent, theme } }));
+    }
+
     document.addEventListener('click', (event) => {
-        const button = event.target.closest('[data-accent-set]');
-        if (button) setAccent(button.dataset.accentSet);
+        if (event.target.closest('[data-accent-toggle]')) setAccent(root.dataset.accent === 'amber' ? 'green' : 'amber');
+        if (event.target.closest('[data-theme-toggle]')) setTheme(root.dataset.theme === 'light' ? 'dark' : 'light');
     });
 
     /* ------------------------------------------------------------ location */
@@ -67,9 +89,7 @@
         } catch {
             /* not behind Cloudflare (local preview) or blocked */
         }
-        $$('[data-sys-latency]').forEach((el) => { el.textContent = latency === null ? 'LOCAL' : `${latency}ms`; });
-        $$('[data-sys-region]').forEach((el) => { el.textContent = result.region ? `${REGION_LABEL[result.region]}${result.country ? `/${result.country}` : ''}` : 'UNKNOWN'; });
-        return result;
+        return { ...result, latency };
     })();
 
     /* ----------------------------------------------------------- telemetry */
@@ -116,18 +136,31 @@
 
     /* ----------------------------------------------------------------- boot */
 
-    let stored = 'green';
+    let storedAccent = 'green';
+    let storedTheme = null;
     try {
-        stored = localStorage.getItem(ACCENT_KEY) ?? 'green';
+        storedAccent = localStorage.getItem(ACCENT_KEY) ?? 'green';
+        storedTheme = localStorage.getItem(THEME_KEY);
     } catch {
         /* storage blocked */
     }
-    setAccent(stored, false);
+    setAccent(storedAccent, false);
+    // Without a saved choice, follow the system setting (and keep following it).
+    const prefersLight = window.matchMedia('(prefers-color-scheme: light)');
+    setTheme(storedTheme ?? (prefersLight.matches ? 'light' : 'dark'), false);
+    prefersLight.addEventListener('change', (event) => {
+        try {
+            if (localStorage.getItem(THEME_KEY)) return;
+        } catch {
+            /* storage blocked */
+        }
+        setTheme(event.matches ? 'light' : 'dark', false);
+    });
 
     // The chrome is static HTML, so it is already parsed when this deferred script runs.
     telemetry();
 
-    window.isoUi = { setAccent, location, regionFor, REGION_LABEL };
+    window.isoUi = { setAccent, setTheme, location, regionFor, REGION_LABEL };
 
     /* ------------------------------------------------------ offline cache */
     // Served over HTTPS (or localhost), the site installs as an app and keeps working offline.

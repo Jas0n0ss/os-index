@@ -1,0 +1,276 @@
+{
+  "generated": "2026-11-29T15:29:19.787Z",
+  "updated": "2026-11-29T15:22:52.649Z",
+  "id": "opensuse",
+  "name": "openSUSE Leap",
+  "platform": "linux",
+  "vendor": "openSUSE Project",
+  "signIn": null,
+  "homepage": "https://get.opensuse.org/leap/",
+  "page": "https://os.404x.io/iso.html?id=opensuse",
+  "summary": "Stable openSUSE releases built from SUSE Linux Enterprise sources.",
+  "releases": [
+    {
+      "id": "16.1",
+      "label": "Leap 16.1",
+      "lts": false,
+      "released": null,
+      "eol": null,
+      "supported": null,
+      "files": [
+        {
+          "name": "Leap-16.1-offline-installer-x86_64-Build60.2.install.iso",
+          "edition": "Installer",
+          "arch": "x86_64",
+          "size": 4516216832,
+          "sha256": null,
+          "sha512": "c95738ba232a36eb31dfdf3e5f663beb672232410894ab04b1bfe0c7a803a622868a90fe631fc6c89418eca9ad181979b8817a52fdec3c203a9a5b7b997ba051",
+          "url": "https://download.opensuse.org/distribution/leap/16.1/offline/Leap-16.1-offline-installer-x86_64-Build60.2.install.iso",
+          "mirrors": [
+            {
+              "id": "tuna",
+              "label": "Tsinghua University TUNA",
+              "region": "cn",
+              "url": "https://mirrors.tuna.tsinghua.edu.cn/opensuse/distribution/leap/16.1/offline/Leap-16.1-offline-installer-x86_64-Build60.2.install.iso"
+            },
+            {
+              "id": "ustc",
+              "label": "USTC",
+              "region": "cn",
+              "url": "https://mirrors.ustc.edu.cn/opensuse/distribution/leap/16.1/offline/Leap-16.1-offline-installer-x86_64-Build60.2.install.iso"
+            },
+            {
+              "id": "aliyun",
+              "label": "Alibaba Cloud",
+              "region": "cn",
+              "url": "https://mirrors.aliyun.com/opensuse/distribution/leap/16.1/offline/Leap-16.1-offline-installer-x86_64-Build60.2.install.iso"
+            },
+            {
+              "id": "freedif",
+              "label": "Freedif Singapore",
+              "region": "asia",
+              "url": "https://mirror.freedif.org/opensuse/distribution/leap/16.1/offline/Leap-16.1-offline-installer-x86_64-Build60.2.install.iso"
+            },
+            {
+              "id": "aarnet",
+              "label": "AARNet",
+              "region": "oceania",
+              "url": "https://mirror.aarnet.edu.au/pub/opensuse/distribution/leap/16.1/offline/Leap-16.1-offline-installer-x86_64-Build60.2.install.iso"
+            },
+            {
+              "id": "dotsrc",
+              "label": "dotsrc.org Denmark",
+              "region": "europe",
+              "url": "https://mirrors.dotsrc.org/opensuse/distribution/leap/16.1/offline/Leap-16.1-offline-installer-x86_64-Build60.2.install.iso"
+            }
+          ]
+        },
+        {
+          "name": "Leap-16.1-offline-installer-aarch64-Build60.2.install.iso",
+          "edition": "Installer",
+          "arch": "aarch64",
+          "size": 4607442944,
+          "sha256": null,
+          "sha512": "3f8f2cc57de61d250b71a9e808e934b62dff5d77987eab55f756277d4120b6ae24bbdae9deff38472f50318b2e3bcae828d71525e7c7448e562acca113a55f0f",
+          "url": "https://download.opensuse.org/distribution/leap/16.1/offline/Leap-16.1-offline-installer-aarch64-Build60.2.install.iso",
+          "mirrors": [
+            {
+              "id": "tuna",
+              "label": "Tsinghua University TUNA",
+              "region": "cn",
+              "url": "https://mirrors.tuna.tsinghua.edu.cn/opensuse/distribution/leap/16.1/offline/Leap-16.1-offline-installer-aarch64-Build60.2.install.iso"
+            },
+            {
+              "id": "ustc",
+              "label": "USTC",
+              "region": "cn",
+              "url": "https://mirrors.ustc.edu.cn/opensuse/distribution/leap/16.1/offline/Leap-16.1-offline-installer-aarch64-Build60.2.install.iso"
+            },
+            {
+              "id": "aliyun",
+              "label": "Alibaba Cloud",
+              "region": "cn",
+              "url": "https://mirrors.aliyun.com/opensuse/distribution/leap/16.1/offline/Leap-16.1-offline-installer-aarch64-Build60.2.install.iso"
+            },
+            {
+              "id": "freedif",
+              "label": "Freedif Singapore",
+              "region": "asia",
+              "url": "https://mirror.freedif.org/opensuse/distribution/leap/16.1/offline/Leap-16.1-offline-installer-aarch64-Build60.2.install.iso"
+            },
+            {
+              "id": "aarnet",
+              "label": "AARNet",
+              "region": "oceania",
+              "url": "https://mirror.aarnet.edu.au/pub/opensuse/distribution/leap/16.1/offline/Leap-16.1-offline-installer-aarch64-Build60.2.install.iso"
+            },
+            {
+              "id": "dotsrc",
+              "label": "dotsrc.org Denmark",
+              "region": "europe",
+              "url": "https://mirrors.dotsrc.org/opensuse/distribution/leap/16.1/offline/Leap-16.1-offline-installer-aarch64-Build60.2.install.iso"
+            }
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "16.0",
+      "label": "Leap 16.0",
+      "lts": false,
+      "released": "2025-10-01",
+      "eol": "2027-10-31",
+      "supported": true,
+      "files": [
+        {
+          "name": "Leap-16.0-offline-installer-x86_64-Build178.27.install.iso",
+          "edition": "Installer",
+          "arch": "x86_64",
+          "size": 4538236928,
+          "sha256": null,
+          "sha512": "94411793a1878b3558211c8bbe4f3823c3c5212cc2dd9f9e4532a18be7eddd3be14db5a3bb47a2f36dd957e190ea706cd45af16bce218dfc00f71e64a8469971",
+          "url": "https://download.opensuse.org/distribution/leap/16.0/offline/Leap-16.0-offline-installer-x86_64-Build178.27.install.iso",
+          "mirrors": [
+            {
+              "id": "tuna",
+              "label": "Tsinghua University TUNA",
+              "region": "cn",
+              "url": "https://mirrors.tuna.tsinghua.edu.cn/opensuse/distribution/leap/16.0/offline/Leap-16.0-offline-installer-x86_64-Build178.27.install.iso"
+            },
+            {
+              "id": "ustc",
+              "label": "USTC",
+              "region": "cn",
+              "url": "https://mirrors.ustc.edu.cn/opensuse/distribution/leap/16.0/offline/Leap-16.0-offline-installer-x86_64-Build178.27.install.iso"
+            },
+            {
+              "id": "aliyun",
+              "label": "Alibaba Cloud",
+              "region": "cn",
+              "url": "https://mirrors.aliyun.com/opensuse/distribution/leap/16.0/offline/Leap-16.0-offline-installer-x86_64-Build178.27.install.iso"
+            },
+            {
+              "id": "freedif",
+              "label": "Freedif Singapore",
+              "region": "asia",
+              "url": "https://mirror.freedif.org/opensuse/distribution/leap/16.0/offline/Leap-16.0-offline-installer-x86_64-Build178.27.install.iso"
+            },
+            {
+              "id": "aarnet",
+              "label": "AARNet",
+              "region": "oceania",
+              "url": "https://mirror.aarnet.edu.au/pub/opensuse/distribution/leap/16.0/offline/Leap-16.0-offline-installer-x86_64-Build178.27.install.iso"
+            },
+            {
+              "id": "dotsrc",
+              "label": "dotsrc.org Denmark",
+              "region": "europe",
+              "url": "https://mirrors.dotsrc.org/opensuse/distribution/leap/16.0/offline/Leap-16.0-offline-installer-x86_64-Build178.27.install.iso"
+            }
+          ]
+        },
+        {
+          "name": "Leap-16.0-offline-installer-aarch64-Build178.27.install.iso",
+          "edition": "Installer",
+          "arch": "aarch64",
+          "size": 4642045952,
+          "sha256": null,
+          "sha512": "a6328f07434875bd62ab57400829429ad0a908a0b2085a2323faf657bd7fecc6e1b7852531e562302a57e861c90b92935085d8352ebfa7d33a2cda5b96e577d4",
+          "url": "https://download.opensuse.org/distribution/leap/16.0/offline/Leap-16.0-offline-installer-aarch64-Build178.27.install.iso",
+          "mirrors": [
+            {
+              "id": "tuna",
+              "label": "Tsinghua University TUNA",
+              "region": "cn",
+              "url": "https://mirrors.tuna.tsinghua.edu.cn/opensuse/distribution/leap/16.0/offline/Leap-16.0-offline-installer-aarch64-Build178.27.install.iso"
+            },
+            {
+              "id": "ustc",
+              "label": "USTC",
+              "region": "cn",
+              "url": "https://mirrors.ustc.edu.cn/opensuse/distribution/leap/16.0/offline/Leap-16.0-offline-installer-aarch64-Build178.27.install.iso"
+            },
+            {
+              "id": "aliyun",
+              "label": "Alibaba Cloud",
+              "region": "cn",
+              "url": "https://mirrors.aliyun.com/opensuse/distribution/leap/16.0/offline/Leap-16.0-offline-installer-aarch64-Build178.27.install.iso"
+            },
+            {
+              "id": "freedif",
+              "label": "Freedif Singapore",
+              "region": "asia",
+              "url": "https://mirror.freedif.org/opensuse/distribution/leap/16.0/offline/Leap-16.0-offline-installer-aarch64-Build178.27.install.iso"
+            },
+            {
+              "id": "aarnet",
+              "label": "AARNet",
+              "region": "oceania",
+              "url": "https://mirror.aarnet.edu.au/pub/opensuse/distribution/leap/16.0/offline/Leap-16.0-offline-installer-aarch64-Build178.27.install.iso"
+            },
+            {
+              "id": "dotsrc",
+              "label": "dotsrc.org Denmark",
+              "region": "europe",
+              "url": "https://mirrors.dotsrc.org/opensuse/distribution/leap/16.0/offline/Leap-16.0-offline-installer-aarch64-Build178.27.install.iso"
+            }
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "15.6",
+      "label": "Leap 15.6",
+      "lts": false,
+      "released": "2024-06-12",
+      "eol": "2026-04-30",
+      "supported": false,
+      "files": [
+        {
+          "name": "openSUSE-Leap-15.6-DVD-x86_64-Media.iso",
+          "edition": "DVD",
+          "arch": "x86_64",
+          "size": 4631560192,
+          "sha256": "a74d4072e639c75ca127df3d869c1e57bcc44a093a969550f348a3ead561fe4f",
+          "sha512": null,
+          "url": "https://download.opensuse.org/distribution/leap/15.6/iso/openSUSE-Leap-15.6-DVD-x86_64-Media.iso",
+          "mirrors": [
+            {
+              "id": "tuna",
+              "label": "Tsinghua University TUNA",
+              "region": "cn",
+              "url": "https://mirrors.tuna.tsinghua.edu.cn/opensuse/distribution/leap/15.6/iso/openSUSE-Leap-15.6-DVD-x86_64-Media.iso"
+            },
+            {
+              "id": "aliyun",
+              "label": "Alibaba Cloud",
+              "region": "cn",
+              "url": "https://mirrors.aliyun.com/opensuse/distribution/leap/15.6/iso/openSUSE-Leap-15.6-DVD-x86_64-Media.iso"
+            },
+            {
+              "id": "freedif",
+              "label": "Freedif Singapore",
+              "region": "asia",
+              "url": "https://mirror.freedif.org/opensuse/distribution/leap/15.6/iso/openSUSE-Leap-15.6-DVD-x86_64-Media.iso"
+            },
+            {
+              "id": "aarnet",
+              "label": "AARNet",
+              "region": "oceania",
+              "url": "https://mirror.aarnet.edu.au/pub/opensuse/distribution/leap/15.6/iso/openSUSE-Leap-15.6-DVD-x86_64-Media.iso"
+            },
+            {
+              "id": "dotsrc",
+              "label": "dotsrc.org Denmark",
+              "region": "europe",
+              "url": "https://mirrors.dotsrc.org/opensuse/distribution/leap/15.6/iso/openSUSE-Leap-15.6-DVD-x86_64-Media.iso"
+            }
+          ]
+        }
+      ],
+      "links": []
+    }
+  ]
+}

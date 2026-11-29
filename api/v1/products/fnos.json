@@ -1,0 +1,29 @@
+{
+  "generated": "2026-11-29T15:29:19.787Z",
+  "updated": "2026-11-29T15:22:52.649Z",
+  "id": "fnos",
+  "name": "fnOS (飞牛 NAS)",
+  "platform": "linux",
+  "vendor": "fnnas.com",
+  "signIn": null,
+  "homepage": "https://www.fnnas.com/download",
+  "page": "https://os.404x.io/iso.html?id=fnos",
+  "summary": "Free Debian-based NAS operating system from China with photo, media and file apps. The ISO is only served from the vendor’s own download page.",
+  "releases": [
+    {
+      "id": "1.2.1011",
+      "label": "1.2.1011",
+      "lts": false,
+      "released": null,
+      "eol": null,
+      "supported": null,
+      "files": [],
+      "links": [
+        {
+          "label": "Download from fnnas.com",
+          "url": "https://www.fnnas.com/download"
+        }
+      ]
+    }
+  ]
+}

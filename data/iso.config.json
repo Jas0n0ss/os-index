@@ -3,16 +3,70 @@
   "keep": 3,
   "platforms": [
     {
-      "id": "windows",
-      "label": "Microsoft"
-    },
-    {
       "id": "linux",
-      "label": "Linux"
+      "label": "Linux",
+      "groups": [
+        {
+          "id": "general",
+          "label": "General purpose"
+        },
+        {
+          "id": "enterprise",
+          "label": "Enterprise (RHEL family)"
+        },
+        {
+          "id": "desktop",
+          "label": "Desktop & security"
+        },
+        {
+          "id": "china",
+          "label": "China"
+        },
+        {
+          "id": "nas",
+          "label": "NAS & storage"
+        }
+      ]
     },
     {
-      "id": "vmware",
-      "label": "VMware"
+      "id": "windows",
+      "label": "Microsoft",
+      "groups": [
+        {
+          "id": "windows",
+          "label": "Windows"
+        },
+        {
+          "id": "apps",
+          "label": "Server apps"
+        },
+        {
+          "id": "tools",
+          "label": "Tools"
+        }
+      ]
+    },
+    {
+      "id": "virt",
+      "label": "Virtualisation",
+      "groups": [
+        {
+          "id": "hypervisor",
+          "label": "Bare-metal hypervisors"
+        },
+        {
+          "id": "desktop",
+          "label": "Desktop hypervisors"
+        },
+        {
+          "id": "management",
+          "label": "Management"
+        },
+        {
+          "id": "drivers",
+          "label": "Guest drivers"
+        }
+      ]
     }
   ],
   "mirrors": [
@@ -122,13 +176,17 @@
       "label": "kernel.org",
       "country": "US",
       "region": "americas",
-      "base": "https://mirrors.edge.kernel.org/"
+      "base": "https://mirrors.edge.kernel.org/",
+      "paths": {
+        "linuxmint": "linuxmint/stable/"
+      }
     }
   ],
   "products": [
     {
       "id": "ubuntu",
       "platform": "linux",
+      "group": "general",
       "name": "Ubuntu",
       "vendor": "Canonical",
       "summary": "Desktop and server distribution from Canonical. LTS releases get five years of standard support.",
@@ -148,48 +206,115 @@
       }
     },
     {
-      "id": "centos-stream",
+      "id": "debian",
       "platform": "linux",
-      "name": "CentOS Stream",
-      "vendor": "CentOS Project",
-      "summary": "The continuously delivered upstream of Red Hat Enterprise Linux. Images are rebuilt from the latest compose.",
-      "monogram": "C",
-      "color": "#a14f8c",
-      "homepage": "https://www.centos.org/centos-stream/",
-      "scraper": "centosStream",
+      "group": "general",
+      "name": "Debian",
+      "vendor": "Debian Project",
+      "summary": "The universal operating system: the stable base that Ubuntu, Kali and deepin build on.",
+      "monogram": "D",
+      "color": "#a80030",
+      "homepage": "https://www.debian.org/distrib/",
+      "scraper": "debian",
       "official": {
-        "main": "https://mirror.stream.centos.org/"
+        "main": "https://cdimage.debian.org/debian-cd/",
+        "archive": "https://cdimage.debian.org/cdimage/archive/"
       },
       "mirrorPaths": {
-        "main": "centos-stream/"
+        "main": "debian-cd/"
       },
       "eol": {
-        "slug": "centos-stream"
+        "slug": "debian",
+        "major": true
       }
     },
     {
-      "id": "rocky",
+      "id": "fedora",
       "platform": "linux",
-      "name": "Rocky Linux",
-      "vendor": "Rocky Enterprise Software Foundation",
-      "summary": "A community enterprise distribution, bug-for-bug compatible with Red Hat Enterprise Linux.",
-      "monogram": "R",
-      "color": "#10b981",
-      "homepage": "https://rockylinux.org/download",
-      "scraper": "rocky",
+      "group": "general",
+      "name": "Fedora",
+      "vendor": "Fedora Project",
+      "summary": "Fast-moving community distribution sponsored by Red Hat, with a new release every six months.",
+      "monogram": "F",
+      "color": "#51a2da",
+      "homepage": "https://fedoraproject.org/",
+      "scraper": "fedora",
       "official": {
-        "main": "https://download.rockylinux.org/pub/rocky/"
+        "main": "https://dl.fedoraproject.org/pub/fedora/linux/releases/"
       },
       "mirrorPaths": {
-        "main": "rocky/"
+        "main": "fedora/releases/"
       },
       "eol": {
-        "slug": "rocky-linux"
+        "slug": "fedora"
+      }
+    },
+    {
+      "id": "opensuse",
+      "platform": "linux",
+      "group": "general",
+      "name": "openSUSE Leap",
+      "shortName": "openSUSE",
+      "vendor": "openSUSE Project",
+      "summary": "Stable openSUSE releases built from SUSE Linux Enterprise sources.",
+      "monogram": "o",
+      "color": "#73ba25",
+      "homepage": "https://get.opensuse.org/leap/",
+      "scraper": "opensuse",
+      "official": {
+        "main": "https://download.opensuse.org/distribution/leap/"
+      },
+      "mirrorPaths": {
+        "main": "opensuse/distribution/leap/"
+      },
+      "eol": {
+        "slug": "opensuse"
+      }
+    },
+    {
+      "id": "arch",
+      "platform": "linux",
+      "group": "general",
+      "name": "Arch Linux",
+      "vendor": "Arch Linux",
+      "summary": "Rolling-release distribution with a monthly installer image; you build the system up yourself.",
+      "monogram": "A",
+      "color": "#1793d1",
+      "homepage": "https://archlinux.org/download/",
+      "scraper": "arch",
+      "official": {
+        "main": "https://geo.mirror.pkgbuild.com/iso/"
+      },
+      "mirrorPaths": {
+        "main": "archlinux/iso/"
+      }
+    },
+    {
+      "id": "alpine",
+      "platform": "linux",
+      "group": "general",
+      "name": "Alpine Linux",
+      "shortName": "Alpine",
+      "vendor": "Alpine Linux",
+      "summary": "Small, security-minded distribution built on musl and BusyBox; common for containers, routers and lightweight VMs.",
+      "monogram": "A",
+      "color": "#0d597f",
+      "homepage": "https://alpinelinux.org/downloads/",
+      "scraper": "alpine",
+      "official": {
+        "main": "https://dl-cdn.alpinelinux.org/alpine/"
+      },
+      "mirrorPaths": {
+        "main": "alpine/"
+      },
+      "eol": {
+        "slug": "alpine-linux"
       }
     },
     {
       "id": "rhel",
       "platform": "linux",
+      "group": "enterprise",
       "name": "Red Hat Enterprise Linux",
       "shortName": "Red Hat Enterprise",
       "vendor": "Red Hat",
@@ -244,11 +369,133 @@
       ],
       "eol": {
         "slug": "rhel"
+      },
+      "directLink": "redhat-api"
+    },
+    {
+      "id": "centos-stream",
+      "platform": "linux",
+      "group": "enterprise",
+      "name": "CentOS Stream",
+      "vendor": "CentOS Project",
+      "summary": "The continuously delivered upstream of Red Hat Enterprise Linux. Images are rebuilt from the latest compose.",
+      "monogram": "C",
+      "color": "#a14f8c",
+      "homepage": "https://www.centos.org/centos-stream/",
+      "scraper": "centosStream",
+      "official": {
+        "main": "https://mirror.stream.centos.org/"
+      },
+      "mirrorPaths": {
+        "main": "centos-stream/"
+      },
+      "eol": {
+        "slug": "centos-stream"
+      }
+    },
+    {
+      "id": "rocky",
+      "platform": "linux",
+      "group": "enterprise",
+      "name": "Rocky Linux",
+      "vendor": "Rocky Enterprise Software Foundation",
+      "summary": "A community enterprise distribution, bug-for-bug compatible with Red Hat Enterprise Linux.",
+      "monogram": "R",
+      "color": "#10b981",
+      "homepage": "https://rockylinux.org/download",
+      "scraper": "rocky",
+      "official": {
+        "main": "https://download.rockylinux.org/pub/rocky/"
+      },
+      "mirrorPaths": {
+        "main": "rocky/"
+      },
+      "eol": {
+        "slug": "rocky-linux"
+      }
+    },
+    {
+      "id": "almalinux",
+      "platform": "linux",
+      "group": "enterprise",
+      "name": "AlmaLinux",
+      "vendor": "AlmaLinux OS Foundation",
+      "summary": "A community enterprise distribution, binary compatible with Red Hat Enterprise Linux.",
+      "monogram": "A",
+      "color": "#0f4266",
+      "homepage": "https://almalinux.org/get-almalinux/",
+      "scraper": "rocky",
+      "isoPrefix": "AlmaLinux",
+      "official": {
+        "main": "https://repo.almalinux.org/almalinux/"
+      },
+      "mirrorPaths": {
+        "main": "almalinux/"
+      },
+      "eol": {
+        "slug": "almalinux"
+      }
+    },
+    {
+      "id": "linuxmint",
+      "platform": "linux",
+      "group": "desktop",
+      "name": "Linux Mint",
+      "vendor": "Linux Mint",
+      "summary": "Friendly Ubuntu-based desktop with Cinnamon, MATE or Xfce; a common first Linux for people coming from Windows.",
+      "monogram": "M",
+      "color": "#87cf3e",
+      "homepage": "https://linuxmint.com/download.php",
+      "scraper": "linuxmint",
+      "official": {
+        "main": "https://pub.linuxmint.io/stable/"
+      },
+      "mirrorPaths": {
+        "main": "linuxmint-cd/stable/"
+      },
+      "eol": {
+        "slug": "linuxmint"
+      }
+    },
+    {
+      "id": "manjaro",
+      "platform": "linux",
+      "group": "desktop",
+      "name": "Manjaro",
+      "vendor": "Manjaro",
+      "summary": "Arch-based rolling desktop with a graphical installer and tested package updates. Only the current image is kept online.",
+      "monogram": "M",
+      "color": "#35bf5c",
+      "homepage": "https://manjaro.org/products/download/x86",
+      "listing": "https://manjaro.org/products/download/x86",
+      "scraper": "manjaro",
+      "official": {
+        "main": "https://download.manjaro.org/"
+      }
+    },
+    {
+      "id": "kali",
+      "platform": "linux",
+      "group": "desktop",
+      "name": "Kali Linux",
+      "vendor": "OffSec",
+      "summary": "Debian-based distribution for penetration testing and security research, released quarterly.",
+      "monogram": "K",
+      "color": "#367bf0",
+      "homepage": "https://www.kali.org/get-kali/",
+      "scraper": "kali",
+      "official": {
+        "main": "https://cdimage.kali.org/",
+        "old": "https://old.kali.org/kali-images/"
+      },
+      "mirrorPaths": {
+        "main": "kali-images/"
       }
     },
     {
       "id": "deepin",
       "platform": "linux",
+      "group": "china",
       "name": "Deepin",
       "vendor": "Deepin Technology",
       "summary": "Community desktop distribution from China, built around its own DDE desktop environment.",
@@ -267,6 +514,7 @@
     {
       "id": "uos",
       "platform": "linux",
+      "group": "china",
       "name": "UOS",
       "vendor": "UnionTech",
       "summary": "UnionTech's commercial distribution. Images are handed out from the UOS site after you sign in and accept its licence.",
@@ -311,6 +559,7 @@
     {
       "id": "openeuler",
       "platform": "linux",
+      "group": "china",
       "name": "openEuler",
       "vendor": "OpenAtom Foundation",
       "summary": "Server and cloud distribution governed by the OpenAtom Foundation. LTS releases are serviced through SP updates.",
@@ -327,26 +576,66 @@
       }
     },
     {
-      "id": "kali",
+      "id": "truenas",
       "platform": "linux",
-      "name": "Kali Linux",
-      "vendor": "OffSec",
-      "summary": "Debian-based distribution for penetration testing and security research, released quarterly.",
-      "monogram": "K",
-      "color": "#367bf0",
-      "homepage": "https://www.kali.org/get-kali/",
-      "scraper": "kali",
+      "group": "nas",
+      "name": "TrueNAS Community Edition",
+      "shortName": "TrueNAS",
+      "vendor": "iXsystems",
+      "summary": "ZFS storage operating system for NAS builds, with apps and virtual machines.",
+      "monogram": "T",
+      "color": "#0095d5",
+      "homepage": "https://www.truenas.com/download/",
+      "scraper": "truenas",
       "official": {
-        "main": "https://cdimage.kali.org/",
-        "old": "https://old.kali.org/kali-images/"
-      },
-      "mirrorPaths": {
-        "main": "kali-images/"
+        "main": "https://download.truenas.com/"
       }
+    },
+    {
+      "id": "fnos",
+      "platform": "linux",
+      "group": "nas",
+      "name": "fnOS (飞牛 NAS)",
+      "shortName": "fnOS",
+      "vendor": "fnnas.com",
+      "summary": "Free Debian-based NAS operating system from China with photo, media and file apps. The ISO is only served from the vendor’s own download page.",
+      "monogram": "F",
+      "color": "#1f6bff",
+      "homepage": "https://www.fnnas.com/download",
+      "scraper": "fnos",
+      "linksOnly": true
+    },
+    {
+      "id": "atlas",
+      "platform": "windows",
+      "group": "windows",
+      "kind": "playbook",
+      "name": "Atlas OS",
+      "vendor": "Atlas OS project",
+      "summary": "An open-source Windows modification that strips telemetry and bloat for performance and privacy. Install Windows first, then apply the Atlas package with Atlas Manager.",
+      "monogram": "A",
+      "color": "#1e40af",
+      "homepage": "https://atlasos.net/",
+      "scraper": "github",
+      "repo": "Atlas-OS/Atlas",
+      "official": {
+        "main": "https://github.com/Atlas-OS/Atlas/releases/download/"
+      },
+      "assets": [
+        {
+          "match": "\\.(atlaspkg|apbx)$",
+          "edition": "package"
+        },
+        {
+          "match": "\\.exe$",
+          "edition": "manager"
+        }
+      ]
     },
     {
       "id": "sql-server",
       "platform": "windows",
+      "group": "apps",
       "name": "SQL Server",
       "vendor": "Microsoft",
       "summary": "Microsoft's database server. The Evaluation Center hands out a 180-day evaluation installer; the Developer edition is free for non-production use.",
@@ -373,6 +662,11 @@
           "label": "2022",
           "links": [
             {
+              "label": "Developer edition — direct installer",
+              "url": "https://go.microsoft.com/fwlink/?linkid=2215158",
+              "direct": true
+            },
+            {
               "label": "Evaluation Center",
               "url": "https://www.microsoft.com/en-us/evalcenter/download-sql-server-2022"
             },
@@ -386,6 +680,11 @@
           "id": "2019",
           "label": "2019",
           "links": [
+            {
+              "label": "Developer edition — direct installer",
+              "url": "https://go.microsoft.com/fwlink/?linkid=866662",
+              "direct": true
+            },
             {
               "label": "Evaluation Center",
               "url": "https://www.microsoft.com/en-us/evalcenter/download-sql-server-2019"
@@ -403,101 +702,40 @@
       }
     },
     {
-      "id": "workstation",
-      "platform": "vmware",
-      "group": "desktop",
-      "name": "VMware Workstation Pro",
-      "shortName": "Workstation Pro",
-      "vendor": "Broadcom",
-      "hosts": "Windows and Linux hosts",
-      "summary": "Desktop hypervisor for Windows and Linux hosts, free for personal and commercial use since 2024. Downloads come from the Broadcom support portal.",
-      "monogram": "W",
-      "color": "#607078",
-      "homepage": "https://www.vmware.com/products/desktop-hypervisor/workstation-and-fusion",
-      "gated": "Broadcom account",
-      "versions": [
+      "id": "ventoy",
+      "platform": "windows",
+      "group": "tools",
+      "kind": "tool",
+      "name": "Ventoy",
+      "vendor": "Ventoy project",
+      "summary": "Install it once on a USB stick, then copy any number of ISOs onto it and pick one at boot.",
+      "monogram": "V",
+      "color": "#1c7ed6",
+      "homepage": "https://www.ventoy.net/",
+      "scraper": "github",
+      "repo": "ventoy/Ventoy",
+      "assets": [
         {
-          "id": "25h2",
-          "label": "25H2",
-          "links": [
-            {
-              "label": "Broadcom support portal",
-              "url": "https://support.broadcom.com/group/ecx/productdownloads?subfamily=VMware%20Workstation%20Pro"
-            }
-          ]
+          "match": "windows\\.zip$",
+          "edition": "windows"
         },
         {
-          "id": "17.6",
-          "label": "17.6",
-          "links": [
-            {
-              "label": "Broadcom support portal",
-              "url": "https://support.broadcom.com/group/ecx/productdownloads?subfamily=VMware%20Workstation%20Pro"
-            }
-          ]
+          "match": "linux\\.tar\\.gz$",
+          "edition": "linux"
         },
         {
-          "id": "17.5",
-          "label": "17.5",
-          "links": [
-            {
-              "label": "Broadcom support portal",
-              "url": "https://support.broadcom.com/group/ecx/productdownloads?subfamily=VMware%20Workstation%20Pro"
-            }
-          ]
+          "match": "livecd\\.iso$",
+          "edition": "livecd"
         }
-      ]
-    },
-    {
-      "id": "fusion",
-      "platform": "vmware",
-      "group": "desktop",
-      "name": "VMware Fusion Pro",
-      "shortName": "Fusion Pro",
-      "vendor": "Broadcom",
-      "hosts": "macOS, Apple silicon and Intel",
-      "summary": "Desktop hypervisor for macOS on Apple silicon and Intel, free for personal and commercial use since 2024. Downloads come from the Broadcom support portal.",
-      "monogram": "F",
-      "color": "#607078",
-      "homepage": "https://www.vmware.com/products/desktop-hypervisor/workstation-and-fusion",
-      "gated": "Broadcom account",
-      "versions": [
-        {
-          "id": "25h2",
-          "label": "25H2",
-          "links": [
-            {
-              "label": "Broadcom support portal",
-              "url": "https://support.broadcom.com/group/ecx/productdownloads?subfamily=VMware%20Fusion"
-            }
-          ]
-        },
-        {
-          "id": "13.6",
-          "label": "13.6",
-          "links": [
-            {
-              "label": "Broadcom support portal",
-              "url": "https://support.broadcom.com/group/ecx/productdownloads?subfamily=VMware%20Fusion"
-            }
-          ]
-        },
-        {
-          "id": "13.5",
-          "label": "13.5",
-          "links": [
-            {
-              "label": "Broadcom support portal",
-              "url": "https://support.broadcom.com/group/ecx/productdownloads?subfamily=VMware%20Fusion"
-            }
-          ]
-        }
-      ]
+      ],
+      "official": {
+        "main": "https://github.com/ventoy/Ventoy/releases/download/"
+      }
     },
     {
       "id": "esxi",
-      "platform": "vmware",
-      "group": "server",
+      "platform": "virt",
+      "group": "hypervisor",
       "name": "VMware ESXi",
       "shortName": "ESXi",
       "vendor": "Broadcom",
@@ -544,9 +782,123 @@
       }
     },
     {
+      "id": "proxmox",
+      "platform": "virt",
+      "group": "hypervisor",
+      "name": "Proxmox VE",
+      "vendor": "Proxmox Server Solutions",
+      "summary": "Open-source virtualization platform (KVM and containers) built on Debian; a common ESXi alternative.",
+      "monogram": "P",
+      "color": "#e57000",
+      "homepage": "https://www.proxmox.com/en/downloads",
+      "scraper": "proxmox",
+      "official": {
+        "main": "https://enterprise.proxmox.com/iso/"
+      },
+      "mirrorPaths": {
+        "main": "proxmox/iso/"
+      },
+      "eol": {
+        "slug": "proxmox-ve",
+        "major": true
+      }
+    },
+    {
+      "id": "workstation",
+      "platform": "virt",
+      "group": "desktop",
+      "name": "VMware Workstation Pro",
+      "shortName": "Workstation Pro",
+      "vendor": "Broadcom",
+      "hosts": "Windows and Linux hosts",
+      "summary": "Desktop hypervisor for Windows and Linux hosts, free for personal and commercial use since 2024. Downloads come from the Broadcom support portal.",
+      "monogram": "W",
+      "color": "#607078",
+      "homepage": "https://www.vmware.com/products/desktop-hypervisor/workstation-and-fusion",
+      "gated": "Broadcom account",
+      "versions": [
+        {
+          "id": "25h2",
+          "label": "25H2",
+          "links": [
+            {
+              "label": "Broadcom support portal",
+              "url": "https://support.broadcom.com/group/ecx/productdownloads?subfamily=VMware%20Workstation%20Pro"
+            }
+          ]
+        },
+        {
+          "id": "17.6",
+          "label": "17.6",
+          "links": [
+            {
+              "label": "Broadcom support portal",
+              "url": "https://support.broadcom.com/group/ecx/productdownloads?subfamily=VMware%20Workstation%20Pro"
+            }
+          ]
+        },
+        {
+          "id": "17.5",
+          "label": "17.5",
+          "links": [
+            {
+              "label": "Broadcom support portal",
+              "url": "https://support.broadcom.com/group/ecx/productdownloads?subfamily=VMware%20Workstation%20Pro"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fusion",
+      "platform": "virt",
+      "group": "desktop",
+      "name": "VMware Fusion Pro",
+      "shortName": "Fusion Pro",
+      "vendor": "Broadcom",
+      "hosts": "macOS, Apple silicon and Intel",
+      "summary": "Desktop hypervisor for macOS on Apple silicon and Intel, free for personal and commercial use since 2024. Downloads come from the Broadcom support portal.",
+      "monogram": "F",
+      "color": "#607078",
+      "homepage": "https://www.vmware.com/products/desktop-hypervisor/workstation-and-fusion",
+      "gated": "Broadcom account",
+      "versions": [
+        {
+          "id": "25h2",
+          "label": "25H2",
+          "links": [
+            {
+              "label": "Broadcom support portal",
+              "url": "https://support.broadcom.com/group/ecx/productdownloads?subfamily=VMware%20Fusion"
+            }
+          ]
+        },
+        {
+          "id": "13.6",
+          "label": "13.6",
+          "links": [
+            {
+              "label": "Broadcom support portal",
+              "url": "https://support.broadcom.com/group/ecx/productdownloads?subfamily=VMware%20Fusion"
+            }
+          ]
+        },
+        {
+          "id": "13.5",
+          "label": "13.5",
+          "links": [
+            {
+              "label": "Broadcom support portal",
+              "url": "https://support.broadcom.com/group/ecx/productdownloads?subfamily=VMware%20Fusion"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "vcenter",
-      "platform": "vmware",
-      "group": "server",
+      "platform": "virt",
+      "group": "management",
       "name": "VMware vCenter Server",
       "shortName": "vCenter Server",
       "vendor": "Broadcom",
@@ -590,6 +942,23 @@
       "eol": {
         "slug": "vmware-vcenter",
         "versions": true
+      }
+    },
+    {
+      "id": "virtio",
+      "platform": "virt",
+      "group": "drivers",
+      "name": "VirtIO drivers for Windows",
+      "shortName": "VirtIO drivers",
+      "vendor": "Fedora / Red Hat",
+      "summary": "Storage, network and display drivers for Windows guests on KVM, QEMU and Proxmox. Mount the ISO during Windows setup to see the virtual disk.",
+      "monogram": "V",
+      "color": "#294172",
+      "homepage": "https://github.com/virtio-win/virtio-win-pkg-scripts",
+      "scraper": "virtio",
+      "linksOnly": true,
+      "official": {
+        "main": "https://fedorapeople.org/groups/virt/virtio-win/direct-downloads/archive-virtio/"
       }
     }
   ]

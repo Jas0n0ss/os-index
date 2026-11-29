@@ -1,0 +1,1469 @@
+{
+  "generated": "2026-11-29T15:29:19.787Z",
+  "updated": "2026-11-29T15:22:52.649Z",
+  "id": "rocky",
+  "name": "Rocky Linux",
+  "platform": "linux",
+  "vendor": "Rocky Enterprise Software Foundation",
+  "signIn": null,
+  "homepage": "https://rockylinux.org/download",
+  "page": "https://os.404x.io/iso.html?id=rocky",
+  "summary": "A community enterprise distribution, bug-for-bug compatible with Red Hat Enterprise Linux.",
+  "releases": [
+    {
+      "id": "10",
+      "label": "10.3",
+      "lts": false,
+      "released": "2025-06-11",
+      "eol": "2035-05-31",
+      "supported": true,
+      "files": [
+        {
+          "name": "Rocky-10.3-x86_64-dvd1.iso",
+          "edition": "DVD",
+          "arch": "x86_64",
+          "size": 10823598080,
+          "sha256": "de2e4426cd5177ff9f4760bfa2b5b4dea44f771dfef5daeffde1680d6223e1d0",
+          "sha512": null,
+          "url": "https://download.rockylinux.org/pub/rocky/10/isos/x86_64/Rocky-10.3-x86_64-dvd1.iso",
+          "mirrors": [
+            {
+              "id": "ustc",
+              "label": "USTC",
+              "region": "cn",
+              "url": "https://mirrors.ustc.edu.cn/rocky/10/isos/x86_64/Rocky-10.3-x86_64-dvd1.iso"
+            },
+            {
+              "id": "aliyun",
+              "label": "Alibaba Cloud",
+              "region": "cn",
+              "url": "https://mirrors.aliyun.com/rockylinux/10/isos/x86_64/Rocky-10.3-x86_64-dvd1.iso"
+            },
+            {
+              "id": "xtom-hk",
+              "label": "xTom Hong Kong",
+              "region": "asia",
+              "url": "https://mirror.xtom.com.hk/rocky/10/isos/x86_64/Rocky-10.3-x86_64-dvd1.iso"
+            },
+            {
+              "id": "xtom-jp",
+              "label": "xTom Japan",
+              "region": "asia",
+              "url": "https://mirrors.xtom.jp/rocky/10/isos/x86_64/Rocky-10.3-x86_64-dvd1.iso"
+            },
+            {
+              "id": "jaist",
+              "label": "JAIST",
+              "region": "asia",
+              "url": "https://ftp.jaist.ac.jp/pub/Linux/rocky/10/isos/x86_64/Rocky-10.3-x86_64-dvd1.iso"
+            },
+            {
+              "id": "freedif",
+              "label": "Freedif Singapore",
+              "region": "asia",
+              "url": "https://mirror.freedif.org/rocky/10/isos/x86_64/Rocky-10.3-x86_64-dvd1.iso"
+            },
+            {
+              "id": "xtom-au",
+              "label": "xTom Australia",
+              "region": "oceania",
+              "url": "https://mirrors.xtom.au/rocky/10/isos/x86_64/Rocky-10.3-x86_64-dvd1.iso"
+            },
+            {
+              "id": "aarnet",
+              "label": "AARNet",
+              "region": "oceania",
+              "url": "https://mirror.aarnet.edu.au/pub/rocky/10/isos/x86_64/Rocky-10.3-x86_64-dvd1.iso"
+            },
+            {
+              "id": "xtom-de",
+              "label": "xTom Germany",
+              "region": "europe",
+              "url": "https://mirrors.xtom.de/rocky/10/isos/x86_64/Rocky-10.3-x86_64-dvd1.iso"
+            },
+            {
+              "id": "xtom-nl",
+              "label": "xTom Netherlands",
+              "region": "europe",
+              "url": "https://mirrors.xtom.nl/rocky/10/isos/x86_64/Rocky-10.3-x86_64-dvd1.iso"
+            },
+            {
+              "id": "dotsrc",
+              "label": "dotsrc.org Denmark",
+              "region": "europe",
+              "url": "https://mirrors.dotsrc.org/rocky/10/isos/x86_64/Rocky-10.3-x86_64-dvd1.iso"
+            },
+            {
+              "id": "xtom-us",
+              "label": "xTom United States",
+              "region": "americas",
+              "url": "https://mirrors.xtom.com/rocky/10/isos/x86_64/Rocky-10.3-x86_64-dvd1.iso"
+            }
+          ]
+        },
+        {
+          "name": "Rocky-10.3-aarch64-dvd1.iso",
+          "edition": "DVD",
+          "arch": "aarch64",
+          "size": 10236133376,
+          "sha256": "a12a68503346e9bf0a513704231821fd539e13d4b1a7afc46f984a2badd81375",
+          "sha512": null,
+          "url": "https://download.rockylinux.org/pub/rocky/10/isos/aarch64/Rocky-10.3-aarch64-dvd1.iso",
+          "mirrors": [
+            {
+              "id": "ustc",
+              "label": "USTC",
+              "region": "cn",
+              "url": "https://mirrors.ustc.edu.cn/rocky/10/isos/aarch64/Rocky-10.3-aarch64-dvd1.iso"
+            },
+            {
+              "id": "aliyun",
+              "label": "Alibaba Cloud",
+              "region": "cn",
+              "url": "https://mirrors.aliyun.com/rockylinux/10/isos/aarch64/Rocky-10.3-aarch64-dvd1.iso"
+            },
+            {
+              "id": "xtom-hk",
+              "label": "xTom Hong Kong",
+              "region": "asia",
+              "url": "https://mirror.xtom.com.hk/rocky/10/isos/aarch64/Rocky-10.3-aarch64-dvd1.iso"
+            },
+            {
+              "id": "xtom-jp",
+              "label": "xTom Japan",
+              "region": "asia",
+              "url": "https://mirrors.xtom.jp/rocky/10/isos/aarch64/Rocky-10.3-aarch64-dvd1.iso"
+            },
+            {
+              "id": "jaist",
+              "label": "JAIST",
+              "region": "asia",
+              "url": "https://ftp.jaist.ac.jp/pub/Linux/rocky/10/isos/aarch64/Rocky-10.3-aarch64-dvd1.iso"
+            },
+            {
+              "id": "freedif",
+              "label": "Freedif Singapore",
+              "region": "asia",
+              "url": "https://mirror.freedif.org/rocky/10/isos/aarch64/Rocky-10.3-aarch64-dvd1.iso"
+            },
+            {
+              "id": "xtom-au",
+              "label": "xTom Australia",
+              "region": "oceania",
+              "url": "https://mirrors.xtom.au/rocky/10/isos/aarch64/Rocky-10.3-aarch64-dvd1.iso"
+            },
+            {
+              "id": "aarnet",
+              "label": "AARNet",
+              "region": "oceania",
+              "url": "https://mirror.aarnet.edu.au/pub/rocky/10/isos/aarch64/Rocky-10.3-aarch64-dvd1.iso"
+            },
+            {
+              "id": "xtom-de",
+              "label": "xTom Germany",
+              "region": "europe",
+              "url": "https://mirrors.xtom.de/rocky/10/isos/aarch64/Rocky-10.3-aarch64-dvd1.iso"
+            },
+            {
+              "id": "xtom-nl",
+              "label": "xTom Netherlands",
+              "region": "europe",
+              "url": "https://mirrors.xtom.nl/rocky/10/isos/aarch64/Rocky-10.3-aarch64-dvd1.iso"
+            },
+            {
+              "id": "dotsrc",
+              "label": "dotsrc.org Denmark",
+              "region": "europe",
+              "url": "https://mirrors.dotsrc.org/rocky/10/isos/aarch64/Rocky-10.3-aarch64-dvd1.iso"
+            },
+            {
+              "id": "xtom-us",
+              "label": "xTom United States",
+              "region": "americas",
+              "url": "https://mirrors.xtom.com/rocky/10/isos/aarch64/Rocky-10.3-aarch64-dvd1.iso"
+            }
+          ]
+        },
+        {
+          "name": "Rocky-10.3-x86_64-minimal.iso",
+          "edition": "Minimal",
+          "arch": "x86_64",
+          "size": 1592983552,
+          "sha256": "878a3f92281d3eb91ca9d1a195794d47b5bce4e02a85f351c606709e98481cc4",
+          "sha512": null,
+          "url": "https://download.rockylinux.org/pub/rocky/10/isos/x86_64/Rocky-10.3-x86_64-minimal.iso",
+          "mirrors": [
+            {
+              "id": "ustc",
+              "label": "USTC",
+              "region": "cn",
+              "url": "https://mirrors.ustc.edu.cn/rocky/10/isos/x86_64/Rocky-10.3-x86_64-minimal.iso"
+            },
+            {
+              "id": "aliyun",
+              "label": "Alibaba Cloud",
+              "region": "cn",
+              "url": "https://mirrors.aliyun.com/rockylinux/10/isos/x86_64/Rocky-10.3-x86_64-minimal.iso"
+            },
+            {
+              "id": "xtom-hk",
+              "label": "xTom Hong Kong",
+              "region": "asia",
+              "url": "https://mirror.xtom.com.hk/rocky/10/isos/x86_64/Rocky-10.3-x86_64-minimal.iso"
+            },
+            {
+              "id": "xtom-jp",
+              "label": "xTom Japan",
+              "region": "asia",
+              "url": "https://mirrors.xtom.jp/rocky/10/isos/x86_64/Rocky-10.3-x86_64-minimal.iso"
+            },
+            {
+              "id": "jaist",
+              "label": "JAIST",
+              "region": "asia",
+              "url": "https://ftp.jaist.ac.jp/pub/Linux/rocky/10/isos/x86_64/Rocky-10.3-x86_64-minimal.iso"
+            },
+            {
+              "id": "freedif",
+              "label": "Freedif Singapore",
+              "region": "asia",
+              "url": "https://mirror.freedif.org/rocky/10/isos/x86_64/Rocky-10.3-x86_64-minimal.iso"
+            },
+            {
+              "id": "xtom-au",
+              "label": "xTom Australia",
+              "region": "oceania",
+              "url": "https://mirrors.xtom.au/rocky/10/isos/x86_64/Rocky-10.3-x86_64-minimal.iso"
+            },
+            {
+              "id": "aarnet",
+              "label": "AARNet",
+              "region": "oceania",
+              "url": "https://mirror.aarnet.edu.au/pub/rocky/10/isos/x86_64/Rocky-10.3-x86_64-minimal.iso"
+            },
+            {
+              "id": "xtom-de",
+              "label": "xTom Germany",
+              "region": "europe",
+              "url": "https://mirrors.xtom.de/rocky/10/isos/x86_64/Rocky-10.3-x86_64-minimal.iso"
+            },
+            {
+              "id": "xtom-nl",
+              "label": "xTom Netherlands",
+              "region": "europe",
+              "url": "https://mirrors.xtom.nl/rocky/10/isos/x86_64/Rocky-10.3-x86_64-minimal.iso"
+            },
+            {
+              "id": "dotsrc",
+              "label": "dotsrc.org Denmark",
+              "region": "europe",
+              "url": "https://mirrors.dotsrc.org/rocky/10/isos/x86_64/Rocky-10.3-x86_64-minimal.iso"
+            },
+            {
+              "id": "xtom-us",
+              "label": "xTom United States",
+              "region": "americas",
+              "url": "https://mirrors.xtom.com/rocky/10/isos/x86_64/Rocky-10.3-x86_64-minimal.iso"
+            }
+          ]
+        },
+        {
+          "name": "Rocky-10.3-aarch64-minimal.iso",
+          "edition": "Minimal",
+          "arch": "aarch64",
+          "size": 1646985216,
+          "sha256": "8d6c133ce49897e2ca5d29bfa223abd392a19e252887bc92c5f18791e73b2668",
+          "sha512": null,
+          "url": "https://download.rockylinux.org/pub/rocky/10/isos/aarch64/Rocky-10.3-aarch64-minimal.iso",
+          "mirrors": [
+            {
+              "id": "ustc",
+              "label": "USTC",
+              "region": "cn",
+              "url": "https://mirrors.ustc.edu.cn/rocky/10/isos/aarch64/Rocky-10.3-aarch64-minimal.iso"
+            },
+            {
+              "id": "aliyun",
+              "label": "Alibaba Cloud",
+              "region": "cn",
+              "url": "https://mirrors.aliyun.com/rockylinux/10/isos/aarch64/Rocky-10.3-aarch64-minimal.iso"
+            },
+            {
+              "id": "xtom-hk",
+              "label": "xTom Hong Kong",
+              "region": "asia",
+              "url": "https://mirror.xtom.com.hk/rocky/10/isos/aarch64/Rocky-10.3-aarch64-minimal.iso"
+            },
+            {
+              "id": "xtom-jp",
+              "label": "xTom Japan",
+              "region": "asia",
+              "url": "https://mirrors.xtom.jp/rocky/10/isos/aarch64/Rocky-10.3-aarch64-minimal.iso"
+            },
+            {
+              "id": "jaist",
+              "label": "JAIST",
+              "region": "asia",
+              "url": "https://ftp.jaist.ac.jp/pub/Linux/rocky/10/isos/aarch64/Rocky-10.3-aarch64-minimal.iso"
+            },
+            {
+              "id": "freedif",
+              "label": "Freedif Singapore",
+              "region": "asia",
+              "url": "https://mirror.freedif.org/rocky/10/isos/aarch64/Rocky-10.3-aarch64-minimal.iso"
+            },
+            {
+              "id": "xtom-au",
+              "label": "xTom Australia",
+              "region": "oceania",
+              "url": "https://mirrors.xtom.au/rocky/10/isos/aarch64/Rocky-10.3-aarch64-minimal.iso"
+            },
+            {
+              "id": "aarnet",
+              "label": "AARNet",
+              "region": "oceania",
+              "url": "https://mirror.aarnet.edu.au/pub/rocky/10/isos/aarch64/Rocky-10.3-aarch64-minimal.iso"
+            },
+            {
+              "id": "xtom-de",
+              "label": "xTom Germany",
+              "region": "europe",
+              "url": "https://mirrors.xtom.de/rocky/10/isos/aarch64/Rocky-10.3-aarch64-minimal.iso"
+            },
+            {
+              "id": "xtom-nl",
+              "label": "xTom Netherlands",
+              "region": "europe",
+              "url": "https://mirrors.xtom.nl/rocky/10/isos/aarch64/Rocky-10.3-aarch64-minimal.iso"
+            },
+            {
+              "id": "dotsrc",
+              "label": "dotsrc.org Denmark",
+              "region": "europe",
+              "url": "https://mirrors.dotsrc.org/rocky/10/isos/aarch64/Rocky-10.3-aarch64-minimal.iso"
+            },
+            {
+              "id": "xtom-us",
+              "label": "xTom United States",
+              "region": "americas",
+              "url": "https://mirrors.xtom.com/rocky/10/isos/aarch64/Rocky-10.3-aarch64-minimal.iso"
+            }
+          ]
+        },
+        {
+          "name": "Rocky-10.3-x86_64-boot.iso",
+          "edition": "Boot",
+          "arch": "x86_64",
+          "size": 955719680,
+          "sha256": "3018fdb8c0a648dbf3e13798b9afadae4f739b79d817b05d20277cfcb2dd7ada",
+          "sha512": null,
+          "url": "https://download.rockylinux.org/pub/rocky/10/isos/x86_64/Rocky-10.3-x86_64-boot.iso",
+          "mirrors": [
+            {
+              "id": "ustc",
+              "label": "USTC",
+              "region": "cn",
+              "url": "https://mirrors.ustc.edu.cn/rocky/10/isos/x86_64/Rocky-10.3-x86_64-boot.iso"
+            },
+            {
+              "id": "aliyun",
+              "label": "Alibaba Cloud",
+              "region": "cn",
+              "url": "https://mirrors.aliyun.com/rockylinux/10/isos/x86_64/Rocky-10.3-x86_64-boot.iso"
+            },
+            {
+              "id": "xtom-hk",
+              "label": "xTom Hong Kong",
+              "region": "asia",
+              "url": "https://mirror.xtom.com.hk/rocky/10/isos/x86_64/Rocky-10.3-x86_64-boot.iso"
+            },
+            {
+              "id": "xtom-jp",
+              "label": "xTom Japan",
+              "region": "asia",
+              "url": "https://mirrors.xtom.jp/rocky/10/isos/x86_64/Rocky-10.3-x86_64-boot.iso"
+            },
+            {
+              "id": "jaist",
+              "label": "JAIST",
+              "region": "asia",
+              "url": "https://ftp.jaist.ac.jp/pub/Linux/rocky/10/isos/x86_64/Rocky-10.3-x86_64-boot.iso"
+            },
+            {
+              "id": "freedif",
+              "label": "Freedif Singapore",
+              "region": "asia",
+              "url": "https://mirror.freedif.org/rocky/10/isos/x86_64/Rocky-10.3-x86_64-boot.iso"
+            },
+            {
+              "id": "xtom-au",
+              "label": "xTom Australia",
+              "region": "oceania",
+              "url": "https://mirrors.xtom.au/rocky/10/isos/x86_64/Rocky-10.3-x86_64-boot.iso"
+            },
+            {
+              "id": "aarnet",
+              "label": "AARNet",
+              "region": "oceania",
+              "url": "https://mirror.aarnet.edu.au/pub/rocky/10/isos/x86_64/Rocky-10.3-x86_64-boot.iso"
+            },
+            {
+              "id": "xtom-de",
+              "label": "xTom Germany",
+              "region": "europe",
+              "url": "https://mirrors.xtom.de/rocky/10/isos/x86_64/Rocky-10.3-x86_64-boot.iso"
+            },
+            {
+              "id": "xtom-nl",
+              "label": "xTom Netherlands",
+              "region": "europe",
+              "url": "https://mirrors.xtom.nl/rocky/10/isos/x86_64/Rocky-10.3-x86_64-boot.iso"
+            },
+            {
+              "id": "dotsrc",
+              "label": "dotsrc.org Denmark",
+              "region": "europe",
+              "url": "https://mirrors.dotsrc.org/rocky/10/isos/x86_64/Rocky-10.3-x86_64-boot.iso"
+            },
+            {
+              "id": "xtom-us",
+              "label": "xTom United States",
+              "region": "americas",
+              "url": "https://mirrors.xtom.com/rocky/10/isos/x86_64/Rocky-10.3-x86_64-boot.iso"
+            }
+          ]
+        },
+        {
+          "name": "Rocky-10.3-aarch64-boot.iso",
+          "edition": "Boot",
+          "arch": "aarch64",
+          "size": 1062293504,
+          "sha256": "3713f3f4a782c94ecd239c6f756cb18d8a9a287dbf4c5f44e6ad13c8e1b3af6e",
+          "sha512": null,
+          "url": "https://download.rockylinux.org/pub/rocky/10/isos/aarch64/Rocky-10.3-aarch64-boot.iso",
+          "mirrors": [
+            {
+              "id": "ustc",
+              "label": "USTC",
+              "region": "cn",
+              "url": "https://mirrors.ustc.edu.cn/rocky/10/isos/aarch64/Rocky-10.3-aarch64-boot.iso"
+            },
+            {
+              "id": "aliyun",
+              "label": "Alibaba Cloud",
+              "region": "cn",
+              "url": "https://mirrors.aliyun.com/rockylinux/10/isos/aarch64/Rocky-10.3-aarch64-boot.iso"
+            },
+            {
+              "id": "xtom-hk",
+              "label": "xTom Hong Kong",
+              "region": "asia",
+              "url": "https://mirror.xtom.com.hk/rocky/10/isos/aarch64/Rocky-10.3-aarch64-boot.iso"
+            },
+            {
+              "id": "xtom-jp",
+              "label": "xTom Japan",
+              "region": "asia",
+              "url": "https://mirrors.xtom.jp/rocky/10/isos/aarch64/Rocky-10.3-aarch64-boot.iso"
+            },
+            {
+              "id": "jaist",
+              "label": "JAIST",
+              "region": "asia",
+              "url": "https://ftp.jaist.ac.jp/pub/Linux/rocky/10/isos/aarch64/Rocky-10.3-aarch64-boot.iso"
+            },
+            {
+              "id": "freedif",
+              "label": "Freedif Singapore",
+              "region": "asia",
+              "url": "https://mirror.freedif.org/rocky/10/isos/aarch64/Rocky-10.3-aarch64-boot.iso"
+            },
+            {
+              "id": "xtom-au",
+              "label": "xTom Australia",
+              "region": "oceania",
+              "url": "https://mirrors.xtom.au/rocky/10/isos/aarch64/Rocky-10.3-aarch64-boot.iso"
+            },
+            {
+              "id": "aarnet",
+              "label": "AARNet",
+              "region": "oceania",
+              "url": "https://mirror.aarnet.edu.au/pub/rocky/10/isos/aarch64/Rocky-10.3-aarch64-boot.iso"
+            },
+            {
+              "id": "xtom-de",
+              "label": "xTom Germany",
+              "region": "europe",
+              "url": "https://mirrors.xtom.de/rocky/10/isos/aarch64/Rocky-10.3-aarch64-boot.iso"
+            },
+            {
+              "id": "xtom-nl",
+              "label": "xTom Netherlands",
+              "region": "europe",
+              "url": "https://mirrors.xtom.nl/rocky/10/isos/aarch64/Rocky-10.3-aarch64-boot.iso"
+            },
+            {
+              "id": "dotsrc",
+              "label": "dotsrc.org Denmark",
+              "region": "europe",
+              "url": "https://mirrors.dotsrc.org/rocky/10/isos/aarch64/Rocky-10.3-aarch64-boot.iso"
+            },
+            {
+              "id": "xtom-us",
+              "label": "xTom United States",
+              "region": "americas",
+              "url": "https://mirrors.xtom.com/rocky/10/isos/aarch64/Rocky-10.3-aarch64-boot.iso"
+            }
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "9",
+      "label": "9.9",
+      "lts": false,
+      "released": "2022-07-14",
+      "eol": "2032-05-31",
+      "supported": true,
+      "files": [
+        {
+          "name": "Rocky-9.9-x86_64-dvd.iso",
+          "edition": "DVD",
+          "arch": "x86_64",
+          "size": 15918825472,
+          "sha256": "ace30c575470160d8f6bad42e751bde492d117034da63d4ec55c9b9f04da9263",
+          "sha512": null,
+          "url": "https://download.rockylinux.org/pub/rocky/9/isos/x86_64/Rocky-9.9-x86_64-dvd.iso",
+          "mirrors": [
+            {
+              "id": "ustc",
+              "label": "USTC",
+              "region": "cn",
+              "url": "https://mirrors.ustc.edu.cn/rocky/9/isos/x86_64/Rocky-9.9-x86_64-dvd.iso"
+            },
+            {
+              "id": "aliyun",
+              "label": "Alibaba Cloud",
+              "region": "cn",
+              "url": "https://mirrors.aliyun.com/rockylinux/9/isos/x86_64/Rocky-9.9-x86_64-dvd.iso"
+            },
+            {
+              "id": "xtom-hk",
+              "label": "xTom Hong Kong",
+              "region": "asia",
+              "url": "https://mirror.xtom.com.hk/rocky/9/isos/x86_64/Rocky-9.9-x86_64-dvd.iso"
+            },
+            {
+              "id": "xtom-jp",
+              "label": "xTom Japan",
+              "region": "asia",
+              "url": "https://mirrors.xtom.jp/rocky/9/isos/x86_64/Rocky-9.9-x86_64-dvd.iso"
+            },
+            {
+              "id": "jaist",
+              "label": "JAIST",
+              "region": "asia",
+              "url": "https://ftp.jaist.ac.jp/pub/Linux/rocky/9/isos/x86_64/Rocky-9.9-x86_64-dvd.iso"
+            },
+            {
+              "id": "freedif",
+              "label": "Freedif Singapore",
+              "region": "asia",
+              "url": "https://mirror.freedif.org/rocky/9/isos/x86_64/Rocky-9.9-x86_64-dvd.iso"
+            },
+            {
+              "id": "xtom-au",
+              "label": "xTom Australia",
+              "region": "oceania",
+              "url": "https://mirrors.xtom.au/rocky/9/isos/x86_64/Rocky-9.9-x86_64-dvd.iso"
+            },
+            {
+              "id": "aarnet",
+              "label": "AARNet",
+              "region": "oceania",
+              "url": "https://mirror.aarnet.edu.au/pub/rocky/9/isos/x86_64/Rocky-9.9-x86_64-dvd.iso"
+            },
+            {
+              "id": "xtom-de",
+              "label": "xTom Germany",
+              "region": "europe",
+              "url": "https://mirrors.xtom.de/rocky/9/isos/x86_64/Rocky-9.9-x86_64-dvd.iso"
+            },
+            {
+              "id": "xtom-nl",
+              "label": "xTom Netherlands",
+              "region": "europe",
+              "url": "https://mirrors.xtom.nl/rocky/9/isos/x86_64/Rocky-9.9-x86_64-dvd.iso"
+            },
+            {
+              "id": "xtom-us",
+              "label": "xTom United States",
+              "region": "americas",
+              "url": "https://mirrors.xtom.com/rocky/9/isos/x86_64/Rocky-9.9-x86_64-dvd.iso"
+            }
+          ]
+        },
+        {
+          "name": "Rocky-9.9-aarch64-dvd.iso",
+          "edition": "DVD",
+          "arch": "aarch64",
+          "size": 13675921408,
+          "sha256": "f22b7c8e0d02d9d8bfcdcb98d84c7ba0811d7eee2ffa315755f01883821a5213",
+          "sha512": null,
+          "url": "https://download.rockylinux.org/pub/rocky/9/isos/aarch64/Rocky-9.9-aarch64-dvd.iso",
+          "mirrors": [
+            {
+              "id": "ustc",
+              "label": "USTC",
+              "region": "cn",
+              "url": "https://mirrors.ustc.edu.cn/rocky/9/isos/aarch64/Rocky-9.9-aarch64-dvd.iso"
+            },
+            {
+              "id": "aliyun",
+              "label": "Alibaba Cloud",
+              "region": "cn",
+              "url": "https://mirrors.aliyun.com/rockylinux/9/isos/aarch64/Rocky-9.9-aarch64-dvd.iso"
+            },
+            {
+              "id": "xtom-hk",
+              "label": "xTom Hong Kong",
+              "region": "asia",
+              "url": "https://mirror.xtom.com.hk/rocky/9/isos/aarch64/Rocky-9.9-aarch64-dvd.iso"
+            },
+            {
+              "id": "xtom-jp",
+              "label": "xTom Japan",
+              "region": "asia",
+              "url": "https://mirrors.xtom.jp/rocky/9/isos/aarch64/Rocky-9.9-aarch64-dvd.iso"
+            },
+            {
+              "id": "jaist",
+              "label": "JAIST",
+              "region": "asia",
+              "url": "https://ftp.jaist.ac.jp/pub/Linux/rocky/9/isos/aarch64/Rocky-9.9-aarch64-dvd.iso"
+            },
+            {
+              "id": "freedif",
+              "label": "Freedif Singapore",
+              "region": "asia",
+              "url": "https://mirror.freedif.org/rocky/9/isos/aarch64/Rocky-9.9-aarch64-dvd.iso"
+            },
+            {
+              "id": "xtom-au",
+              "label": "xTom Australia",
+              "region": "oceania",
+              "url": "https://mirrors.xtom.au/rocky/9/isos/aarch64/Rocky-9.9-aarch64-dvd.iso"
+            },
+            {
+              "id": "aarnet",
+              "label": "AARNet",
+              "region": "oceania",
+              "url": "https://mirror.aarnet.edu.au/pub/rocky/9/isos/aarch64/Rocky-9.9-aarch64-dvd.iso"
+            },
+            {
+              "id": "xtom-de",
+              "label": "xTom Germany",
+              "region": "europe",
+              "url": "https://mirrors.xtom.de/rocky/9/isos/aarch64/Rocky-9.9-aarch64-dvd.iso"
+            },
+            {
+              "id": "xtom-nl",
+              "label": "xTom Netherlands",
+              "region": "europe",
+              "url": "https://mirrors.xtom.nl/rocky/9/isos/aarch64/Rocky-9.9-aarch64-dvd.iso"
+            },
+            {
+              "id": "xtom-us",
+              "label": "xTom United States",
+              "region": "americas",
+              "url": "https://mirrors.xtom.com/rocky/9/isos/aarch64/Rocky-9.9-aarch64-dvd.iso"
+            }
+          ]
+        },
+        {
+          "name": "Rocky-9.9-x86_64-minimal.iso",
+          "edition": "Minimal",
+          "arch": "x86_64",
+          "size": 2950234112,
+          "sha256": "56772c6c07464ea8e55b64cb5ec2448d16e1b4673b8041678dacfd540131401c",
+          "sha512": null,
+          "url": "https://download.rockylinux.org/pub/rocky/9/isos/x86_64/Rocky-9.9-x86_64-minimal.iso",
+          "mirrors": [
+            {
+              "id": "ustc",
+              "label": "USTC",
+              "region": "cn",
+              "url": "https://mirrors.ustc.edu.cn/rocky/9/isos/x86_64/Rocky-9.9-x86_64-minimal.iso"
+            },
+            {
+              "id": "aliyun",
+              "label": "Alibaba Cloud",
+              "region": "cn",
+              "url": "https://mirrors.aliyun.com/rockylinux/9/isos/x86_64/Rocky-9.9-x86_64-minimal.iso"
+            },
+            {
+              "id": "xtom-hk",
+              "label": "xTom Hong Kong",
+              "region": "asia",
+              "url": "https://mirror.xtom.com.hk/rocky/9/isos/x86_64/Rocky-9.9-x86_64-minimal.iso"
+            },
+            {
+              "id": "xtom-jp",
+              "label": "xTom Japan",
+              "region": "asia",
+              "url": "https://mirrors.xtom.jp/rocky/9/isos/x86_64/Rocky-9.9-x86_64-minimal.iso"
+            },
+            {
+              "id": "jaist",
+              "label": "JAIST",
+              "region": "asia",
+              "url": "https://ftp.jaist.ac.jp/pub/Linux/rocky/9/isos/x86_64/Rocky-9.9-x86_64-minimal.iso"
+            },
+            {
+              "id": "freedif",
+              "label": "Freedif Singapore",
+              "region": "asia",
+              "url": "https://mirror.freedif.org/rocky/9/isos/x86_64/Rocky-9.9-x86_64-minimal.iso"
+            },
+            {
+              "id": "xtom-au",
+              "label": "xTom Australia",
+              "region": "oceania",
+              "url": "https://mirrors.xtom.au/rocky/9/isos/x86_64/Rocky-9.9-x86_64-minimal.iso"
+            },
+            {
+              "id": "aarnet",
+              "label": "AARNet",
+              "region": "oceania",
+              "url": "https://mirror.aarnet.edu.au/pub/rocky/9/isos/x86_64/Rocky-9.9-x86_64-minimal.iso"
+            },
+            {
+              "id": "xtom-de",
+              "label": "xTom Germany",
+              "region": "europe",
+              "url": "https://mirrors.xtom.de/rocky/9/isos/x86_64/Rocky-9.9-x86_64-minimal.iso"
+            },
+            {
+              "id": "xtom-nl",
+              "label": "xTom Netherlands",
+              "region": "europe",
+              "url": "https://mirrors.xtom.nl/rocky/9/isos/x86_64/Rocky-9.9-x86_64-minimal.iso"
+            },
+            {
+              "id": "xtom-us",
+              "label": "xTom United States",
+              "region": "americas",
+              "url": "https://mirrors.xtom.com/rocky/9/isos/x86_64/Rocky-9.9-x86_64-minimal.iso"
+            }
+          ]
+        },
+        {
+          "name": "Rocky-9.9-aarch64-minimal.iso",
+          "edition": "Minimal",
+          "arch": "aarch64",
+          "size": 2723479552,
+          "sha256": "8e0376c4cf4e17b5f16024adbcae18d0bc56c58b5e6062be8053af302b7ea7e2",
+          "sha512": null,
+          "url": "https://download.rockylinux.org/pub/rocky/9/isos/aarch64/Rocky-9.9-aarch64-minimal.iso",
+          "mirrors": [
+            {
+              "id": "ustc",
+              "label": "USTC",
+              "region": "cn",
+              "url": "https://mirrors.ustc.edu.cn/rocky/9/isos/aarch64/Rocky-9.9-aarch64-minimal.iso"
+            },
+            {
+              "id": "aliyun",
+              "label": "Alibaba Cloud",
+              "region": "cn",
+              "url": "https://mirrors.aliyun.com/rockylinux/9/isos/aarch64/Rocky-9.9-aarch64-minimal.iso"
+            },
+            {
+              "id": "xtom-hk",
+              "label": "xTom Hong Kong",
+              "region": "asia",
+              "url": "https://mirror.xtom.com.hk/rocky/9/isos/aarch64/Rocky-9.9-aarch64-minimal.iso"
+            },
+            {
+              "id": "xtom-jp",
+              "label": "xTom Japan",
+              "region": "asia",
+              "url": "https://mirrors.xtom.jp/rocky/9/isos/aarch64/Rocky-9.9-aarch64-minimal.iso"
+            },
+            {
+              "id": "jaist",
+              "label": "JAIST",
+              "region": "asia",
+              "url": "https://ftp.jaist.ac.jp/pub/Linux/rocky/9/isos/aarch64/Rocky-9.9-aarch64-minimal.iso"
+            },
+            {
+              "id": "freedif",
+              "label": "Freedif Singapore",
+              "region": "asia",
+              "url": "https://mirror.freedif.org/rocky/9/isos/aarch64/Rocky-9.9-aarch64-minimal.iso"
+            },
+            {
+              "id": "xtom-au",
+              "label": "xTom Australia",
+              "region": "oceania",
+              "url": "https://mirrors.xtom.au/rocky/9/isos/aarch64/Rocky-9.9-aarch64-minimal.iso"
+            },
+            {
+              "id": "aarnet",
+              "label": "AARNet",
+              "region": "oceania",
+              "url": "https://mirror.aarnet.edu.au/pub/rocky/9/isos/aarch64/Rocky-9.9-aarch64-minimal.iso"
+            },
+            {
+              "id": "xtom-de",
+              "label": "xTom Germany",
+              "region": "europe",
+              "url": "https://mirrors.xtom.de/rocky/9/isos/aarch64/Rocky-9.9-aarch64-minimal.iso"
+            },
+            {
+              "id": "xtom-nl",
+              "label": "xTom Netherlands",
+              "region": "europe",
+              "url": "https://mirrors.xtom.nl/rocky/9/isos/aarch64/Rocky-9.9-aarch64-minimal.iso"
+            },
+            {
+              "id": "xtom-us",
+              "label": "xTom United States",
+              "region": "americas",
+              "url": "https://mirrors.xtom.com/rocky/9/isos/aarch64/Rocky-9.9-aarch64-minimal.iso"
+            }
+          ]
+        },
+        {
+          "name": "Rocky-9.9-x86_64-boot.iso",
+          "edition": "Boot",
+          "arch": "x86_64",
+          "size": 1563197440,
+          "sha256": "2fda244142dcf746dcbfb476acd66f3ca757081edfa560f907c125142c47617c",
+          "sha512": null,
+          "url": "https://download.rockylinux.org/pub/rocky/9/isos/x86_64/Rocky-9.9-x86_64-boot.iso",
+          "mirrors": [
+            {
+              "id": "ustc",
+              "label": "USTC",
+              "region": "cn",
+              "url": "https://mirrors.ustc.edu.cn/rocky/9/isos/x86_64/Rocky-9.9-x86_64-boot.iso"
+            },
+            {
+              "id": "aliyun",
+              "label": "Alibaba Cloud",
+              "region": "cn",
+              "url": "https://mirrors.aliyun.com/rockylinux/9/isos/x86_64/Rocky-9.9-x86_64-boot.iso"
+            },
+            {
+              "id": "xtom-hk",
+              "label": "xTom Hong Kong",
+              "region": "asia",
+              "url": "https://mirror.xtom.com.hk/rocky/9/isos/x86_64/Rocky-9.9-x86_64-boot.iso"
+            },
+            {
+              "id": "xtom-jp",
+              "label": "xTom Japan",
+              "region": "asia",
+              "url": "https://mirrors.xtom.jp/rocky/9/isos/x86_64/Rocky-9.9-x86_64-boot.iso"
+            },
+            {
+              "id": "jaist",
+              "label": "JAIST",
+              "region": "asia",
+              "url": "https://ftp.jaist.ac.jp/pub/Linux/rocky/9/isos/x86_64/Rocky-9.9-x86_64-boot.iso"
+            },
+            {
+              "id": "freedif",
+              "label": "Freedif Singapore",
+              "region": "asia",
+              "url": "https://mirror.freedif.org/rocky/9/isos/x86_64/Rocky-9.9-x86_64-boot.iso"
+            },
+            {
+              "id": "xtom-au",
+              "label": "xTom Australia",
+              "region": "oceania",
+              "url": "https://mirrors.xtom.au/rocky/9/isos/x86_64/Rocky-9.9-x86_64-boot.iso"
+            },
+            {
+              "id": "aarnet",
+              "label": "AARNet",
+              "region": "oceania",
+              "url": "https://mirror.aarnet.edu.au/pub/rocky/9/isos/x86_64/Rocky-9.9-x86_64-boot.iso"
+            },
+            {
+              "id": "xtom-de",
+              "label": "xTom Germany",
+              "region": "europe",
+              "url": "https://mirrors.xtom.de/rocky/9/isos/x86_64/Rocky-9.9-x86_64-boot.iso"
+            },
+            {
+              "id": "xtom-nl",
+              "label": "xTom Netherlands",
+              "region": "europe",
+              "url": "https://mirrors.xtom.nl/rocky/9/isos/x86_64/Rocky-9.9-x86_64-boot.iso"
+            },
+            {
+              "id": "xtom-us",
+              "label": "xTom United States",
+              "region": "americas",
+              "url": "https://mirrors.xtom.com/rocky/9/isos/x86_64/Rocky-9.9-x86_64-boot.iso"
+            }
+          ]
+        },
+        {
+          "name": "Rocky-9.9-aarch64-boot.iso",
+          "edition": "Boot",
+          "arch": "aarch64",
+          "size": 1502394368,
+          "sha256": "4f0bd148a7b9dad1c25f431125b6606afbf3b3f021ff379a5a6d3a9b7082cbd0",
+          "sha512": null,
+          "url": "https://download.rockylinux.org/pub/rocky/9/isos/aarch64/Rocky-9.9-aarch64-boot.iso",
+          "mirrors": [
+            {
+              "id": "ustc",
+              "label": "USTC",
+              "region": "cn",
+              "url": "https://mirrors.ustc.edu.cn/rocky/9/isos/aarch64/Rocky-9.9-aarch64-boot.iso"
+            },
+            {
+              "id": "aliyun",
+              "label": "Alibaba Cloud",
+              "region": "cn",
+              "url": "https://mirrors.aliyun.com/rockylinux/9/isos/aarch64/Rocky-9.9-aarch64-boot.iso"
+            },
+            {
+              "id": "xtom-hk",
+              "label": "xTom Hong Kong",
+              "region": "asia",
+              "url": "https://mirror.xtom.com.hk/rocky/9/isos/aarch64/Rocky-9.9-aarch64-boot.iso"
+            },
+            {
+              "id": "xtom-jp",
+              "label": "xTom Japan",
+              "region": "asia",
+              "url": "https://mirrors.xtom.jp/rocky/9/isos/aarch64/Rocky-9.9-aarch64-boot.iso"
+            },
+            {
+              "id": "jaist",
+              "label": "JAIST",
+              "region": "asia",
+              "url": "https://ftp.jaist.ac.jp/pub/Linux/rocky/9/isos/aarch64/Rocky-9.9-aarch64-boot.iso"
+            },
+            {
+              "id": "freedif",
+              "label": "Freedif Singapore",
+              "region": "asia",
+              "url": "https://mirror.freedif.org/rocky/9/isos/aarch64/Rocky-9.9-aarch64-boot.iso"
+            },
+            {
+              "id": "xtom-au",
+              "label": "xTom Australia",
+              "region": "oceania",
+              "url": "https://mirrors.xtom.au/rocky/9/isos/aarch64/Rocky-9.9-aarch64-boot.iso"
+            },
+            {
+              "id": "aarnet",
+              "label": "AARNet",
+              "region": "oceania",
+              "url": "https://mirror.aarnet.edu.au/pub/rocky/9/isos/aarch64/Rocky-9.9-aarch64-boot.iso"
+            },
+            {
+              "id": "xtom-de",
+              "label": "xTom Germany",
+              "region": "europe",
+              "url": "https://mirrors.xtom.de/rocky/9/isos/aarch64/Rocky-9.9-aarch64-boot.iso"
+            },
+            {
+              "id": "xtom-nl",
+              "label": "xTom Netherlands",
+              "region": "europe",
+              "url": "https://mirrors.xtom.nl/rocky/9/isos/aarch64/Rocky-9.9-aarch64-boot.iso"
+            },
+            {
+              "id": "xtom-us",
+              "label": "xTom United States",
+              "region": "americas",
+              "url": "https://mirrors.xtom.com/rocky/9/isos/aarch64/Rocky-9.9-aarch64-boot.iso"
+            }
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "8",
+      "label": "8.10",
+      "lts": false,
+      "released": "2021-05-01",
+      "eol": "2029-05-31",
+      "supported": true,
+      "files": [
+        {
+          "name": "Rocky-8.10-x86_64-dvd1.iso",
+          "edition": "DVD",
+          "arch": "x86_64",
+          "size": 16487612416,
+          "sha256": "260e253a09146c85b253d0cccf1e3fb05dc514b5cd5791f87132055a3094cb24",
+          "sha512": null,
+          "url": "https://download.rockylinux.org/pub/rocky/8/isos/x86_64/Rocky-8.10-x86_64-dvd1.iso",
+          "mirrors": [
+            {
+              "id": "ustc",
+              "label": "USTC",
+              "region": "cn",
+              "url": "https://mirrors.ustc.edu.cn/rocky/8/isos/x86_64/Rocky-8.10-x86_64-dvd1.iso"
+            },
+            {
+              "id": "aliyun",
+              "label": "Alibaba Cloud",
+              "region": "cn",
+              "url": "https://mirrors.aliyun.com/rockylinux/8/isos/x86_64/Rocky-8.10-x86_64-dvd1.iso"
+            },
+            {
+              "id": "xtom-hk",
+              "label": "xTom Hong Kong",
+              "region": "asia",
+              "url": "https://mirror.xtom.com.hk/rocky/8/isos/x86_64/Rocky-8.10-x86_64-dvd1.iso"
+            },
+            {
+              "id": "xtom-jp",
+              "label": "xTom Japan",
+              "region": "asia",
+              "url": "https://mirrors.xtom.jp/rocky/8/isos/x86_64/Rocky-8.10-x86_64-dvd1.iso"
+            },
+            {
+              "id": "jaist",
+              "label": "JAIST",
+              "region": "asia",
+              "url": "https://ftp.jaist.ac.jp/pub/Linux/rocky/8/isos/x86_64/Rocky-8.10-x86_64-dvd1.iso"
+            },
+            {
+              "id": "freedif",
+              "label": "Freedif Singapore",
+              "region": "asia",
+              "url": "https://mirror.freedif.org/rocky/8/isos/x86_64/Rocky-8.10-x86_64-dvd1.iso"
+            },
+            {
+              "id": "xtom-au",
+              "label": "xTom Australia",
+              "region": "oceania",
+              "url": "https://mirrors.xtom.au/rocky/8/isos/x86_64/Rocky-8.10-x86_64-dvd1.iso"
+            },
+            {
+              "id": "aarnet",
+              "label": "AARNet",
+              "region": "oceania",
+              "url": "https://mirror.aarnet.edu.au/pub/rocky/8/isos/x86_64/Rocky-8.10-x86_64-dvd1.iso"
+            },
+            {
+              "id": "xtom-de",
+              "label": "xTom Germany",
+              "region": "europe",
+              "url": "https://mirrors.xtom.de/rocky/8/isos/x86_64/Rocky-8.10-x86_64-dvd1.iso"
+            },
+            {
+              "id": "xtom-nl",
+              "label": "xTom Netherlands",
+              "region": "europe",
+              "url": "https://mirrors.xtom.nl/rocky/8/isos/x86_64/Rocky-8.10-x86_64-dvd1.iso"
+            },
+            {
+              "id": "xtom-us",
+              "label": "xTom United States",
+              "region": "americas",
+              "url": "https://mirrors.xtom.com/rocky/8/isos/x86_64/Rocky-8.10-x86_64-dvd1.iso"
+            }
+          ]
+        },
+        {
+          "name": "Rocky-8.10-aarch64-dvd1.iso",
+          "edition": "DVD",
+          "arch": "aarch64",
+          "size": 13147439104,
+          "sha256": "4e3c2339f61510a293b631495571e72d1df852b1f2b765100defad193433467f",
+          "sha512": null,
+          "url": "https://download.rockylinux.org/pub/rocky/8/isos/aarch64/Rocky-8.10-aarch64-dvd1.iso",
+          "mirrors": [
+            {
+              "id": "ustc",
+              "label": "USTC",
+              "region": "cn",
+              "url": "https://mirrors.ustc.edu.cn/rocky/8/isos/aarch64/Rocky-8.10-aarch64-dvd1.iso"
+            },
+            {
+              "id": "aliyun",
+              "label": "Alibaba Cloud",
+              "region": "cn",
+              "url": "https://mirrors.aliyun.com/rockylinux/8/isos/aarch64/Rocky-8.10-aarch64-dvd1.iso"
+            },
+            {
+              "id": "xtom-hk",
+              "label": "xTom Hong Kong",
+              "region": "asia",
+              "url": "https://mirror.xtom.com.hk/rocky/8/isos/aarch64/Rocky-8.10-aarch64-dvd1.iso"
+            },
+            {
+              "id": "xtom-jp",
+              "label": "xTom Japan",
+              "region": "asia",
+              "url": "https://mirrors.xtom.jp/rocky/8/isos/aarch64/Rocky-8.10-aarch64-dvd1.iso"
+            },
+            {
+              "id": "jaist",
+              "label": "JAIST",
+              "region": "asia",
+              "url": "https://ftp.jaist.ac.jp/pub/Linux/rocky/8/isos/aarch64/Rocky-8.10-aarch64-dvd1.iso"
+            },
+            {
+              "id": "freedif",
+              "label": "Freedif Singapore",
+              "region": "asia",
+              "url": "https://mirror.freedif.org/rocky/8/isos/aarch64/Rocky-8.10-aarch64-dvd1.iso"
+            },
+            {
+              "id": "xtom-au",
+              "label": "xTom Australia",
+              "region": "oceania",
+              "url": "https://mirrors.xtom.au/rocky/8/isos/aarch64/Rocky-8.10-aarch64-dvd1.iso"
+            },
+            {
+              "id": "aarnet",
+              "label": "AARNet",
+              "region": "oceania",
+              "url": "https://mirror.aarnet.edu.au/pub/rocky/8/isos/aarch64/Rocky-8.10-aarch64-dvd1.iso"
+            },
+            {
+              "id": "xtom-de",
+              "label": "xTom Germany",
+              "region": "europe",
+              "url": "https://mirrors.xtom.de/rocky/8/isos/aarch64/Rocky-8.10-aarch64-dvd1.iso"
+            },
+            {
+              "id": "xtom-nl",
+              "label": "xTom Netherlands",
+              "region": "europe",
+              "url": "https://mirrors.xtom.nl/rocky/8/isos/aarch64/Rocky-8.10-aarch64-dvd1.iso"
+            },
+            {
+              "id": "xtom-us",
+              "label": "xTom United States",
+              "region": "americas",
+              "url": "https://mirrors.xtom.com/rocky/8/isos/aarch64/Rocky-8.10-aarch64-dvd1.iso"
+            }
+          ]
+        },
+        {
+          "name": "Rocky-8.10-x86_64-minimal.iso",
+          "edition": "Minimal",
+          "arch": "x86_64",
+          "size": 3368943616,
+          "sha256": "231d21db029e900b305d8e23ff7a61d06bb4e873cb170bd4a85f4e6dd896748f",
+          "sha512": null,
+          "url": "https://download.rockylinux.org/pub/rocky/8/isos/x86_64/Rocky-8.10-x86_64-minimal.iso",
+          "mirrors": [
+            {
+              "id": "ustc",
+              "label": "USTC",
+              "region": "cn",
+              "url": "https://mirrors.ustc.edu.cn/rocky/8/isos/x86_64/Rocky-8.10-x86_64-minimal.iso"
+            },
+            {
+              "id": "aliyun",
+              "label": "Alibaba Cloud",
+              "region": "cn",
+              "url": "https://mirrors.aliyun.com/rockylinux/8/isos/x86_64/Rocky-8.10-x86_64-minimal.iso"
+            },
+            {
+              "id": "xtom-hk",
+              "label": "xTom Hong Kong",
+              "region": "asia",
+              "url": "https://mirror.xtom.com.hk/rocky/8/isos/x86_64/Rocky-8.10-x86_64-minimal.iso"
+            },
+            {
+              "id": "xtom-jp",
+              "label": "xTom Japan",
+              "region": "asia",
+              "url": "https://mirrors.xtom.jp/rocky/8/isos/x86_64/Rocky-8.10-x86_64-minimal.iso"
+            },
+            {
+              "id": "jaist",
+              "label": "JAIST",
+              "region": "asia",
+              "url": "https://ftp.jaist.ac.jp/pub/Linux/rocky/8/isos/x86_64/Rocky-8.10-x86_64-minimal.iso"
+            },
+            {
+              "id": "freedif",
+              "label": "Freedif Singapore",
+              "region": "asia",
+              "url": "https://mirror.freedif.org/rocky/8/isos/x86_64/Rocky-8.10-x86_64-minimal.iso"
+            },
+            {
+              "id": "xtom-au",
+              "label": "xTom Australia",
+              "region": "oceania",
+              "url": "https://mirrors.xtom.au/rocky/8/isos/x86_64/Rocky-8.10-x86_64-minimal.iso"
+            },
+            {
+              "id": "aarnet",
+              "label": "AARNet",
+              "region": "oceania",
+              "url": "https://mirror.aarnet.edu.au/pub/rocky/8/isos/x86_64/Rocky-8.10-x86_64-minimal.iso"
+            },
+            {
+              "id": "xtom-de",
+              "label": "xTom Germany",
+              "region": "europe",
+              "url": "https://mirrors.xtom.de/rocky/8/isos/x86_64/Rocky-8.10-x86_64-minimal.iso"
+            },
+            {
+              "id": "xtom-nl",
+              "label": "xTom Netherlands",
+              "region": "europe",
+              "url": "https://mirrors.xtom.nl/rocky/8/isos/x86_64/Rocky-8.10-x86_64-minimal.iso"
+            },
+            {
+              "id": "xtom-us",
+              "label": "xTom United States",
+              "region": "americas",
+              "url": "https://mirrors.xtom.com/rocky/8/isos/x86_64/Rocky-8.10-x86_64-minimal.iso"
+            }
+          ]
+        },
+        {
+          "name": "Rocky-8.10-aarch64-minimal.iso",
+          "edition": "Minimal",
+          "arch": "aarch64",
+          "size": 3017539584,
+          "sha256": "911a048c8b7b70eb671c3e6e161b02b47d182cd0b68c1ab97d16dc95a0d466d9",
+          "sha512": null,
+          "url": "https://download.rockylinux.org/pub/rocky/8/isos/aarch64/Rocky-8.10-aarch64-minimal.iso",
+          "mirrors": [
+            {
+              "id": "ustc",
+              "label": "USTC",
+              "region": "cn",
+              "url": "https://mirrors.ustc.edu.cn/rocky/8/isos/aarch64/Rocky-8.10-aarch64-minimal.iso"
+            },
+            {
+              "id": "aliyun",
+              "label": "Alibaba Cloud",
+              "region": "cn",
+              "url": "https://mirrors.aliyun.com/rockylinux/8/isos/aarch64/Rocky-8.10-aarch64-minimal.iso"
+            },
+            {
+              "id": "xtom-hk",
+              "label": "xTom Hong Kong",
+              "region": "asia",
+              "url": "https://mirror.xtom.com.hk/rocky/8/isos/aarch64/Rocky-8.10-aarch64-minimal.iso"
+            },
+            {
+              "id": "xtom-jp",
+              "label": "xTom Japan",
+              "region": "asia",
+              "url": "https://mirrors.xtom.jp/rocky/8/isos/aarch64/Rocky-8.10-aarch64-minimal.iso"
+            },
+            {
+              "id": "jaist",
+              "label": "JAIST",
+              "region": "asia",
+              "url": "https://ftp.jaist.ac.jp/pub/Linux/rocky/8/isos/aarch64/Rocky-8.10-aarch64-minimal.iso"
+            },
+            {
+              "id": "freedif",
+              "label": "Freedif Singapore",
+              "region": "asia",
+              "url": "https://mirror.freedif.org/rocky/8/isos/aarch64/Rocky-8.10-aarch64-minimal.iso"
+            },
+            {
+              "id": "xtom-au",
+              "label": "xTom Australia",
+              "region": "oceania",
+              "url": "https://mirrors.xtom.au/rocky/8/isos/aarch64/Rocky-8.10-aarch64-minimal.iso"
+            },
+            {
+              "id": "aarnet",
+              "label": "AARNet",
+              "region": "oceania",
+              "url": "https://mirror.aarnet.edu.au/pub/rocky/8/isos/aarch64/Rocky-8.10-aarch64-minimal.iso"
+            },
+            {
+              "id": "xtom-de",
+              "label": "xTom Germany",
+              "region": "europe",
+              "url": "https://mirrors.xtom.de/rocky/8/isos/aarch64/Rocky-8.10-aarch64-minimal.iso"
+            },
+            {
+              "id": "xtom-nl",
+              "label": "xTom Netherlands",
+              "region": "europe",
+              "url": "https://mirrors.xtom.nl/rocky/8/isos/aarch64/Rocky-8.10-aarch64-minimal.iso"
+            },
+            {
+              "id": "xtom-us",
+              "label": "xTom United States",
+              "region": "americas",
+              "url": "https://mirrors.xtom.com/rocky/8/isos/aarch64/Rocky-8.10-aarch64-minimal.iso"
+            }
+          ]
+        },
+        {
+          "name": "Rocky-8.10-x86_64-boot.iso",
+          "edition": "Boot",
+          "arch": "x86_64",
+          "size": 1442840576,
+          "sha256": "5987b4b0bdbb3189e91248353d45e0bf37f05747b0ba746664a2d1e8e7936ed7",
+          "sha512": null,
+          "url": "https://download.rockylinux.org/pub/rocky/8/isos/x86_64/Rocky-8.10-x86_64-boot.iso",
+          "mirrors": [
+            {
+              "id": "ustc",
+              "label": "USTC",
+              "region": "cn",
+              "url": "https://mirrors.ustc.edu.cn/rocky/8/isos/x86_64/Rocky-8.10-x86_64-boot.iso"
+            },
+            {
+              "id": "aliyun",
+              "label": "Alibaba Cloud",
+              "region": "cn",
+              "url": "https://mirrors.aliyun.com/rockylinux/8/isos/x86_64/Rocky-8.10-x86_64-boot.iso"
+            },
+            {
+              "id": "xtom-hk",
+              "label": "xTom Hong Kong",
+              "region": "asia",
+              "url": "https://mirror.xtom.com.hk/rocky/8/isos/x86_64/Rocky-8.10-x86_64-boot.iso"
+            },
+            {
+              "id": "xtom-jp",
+              "label": "xTom Japan",
+              "region": "asia",
+              "url": "https://mirrors.xtom.jp/rocky/8/isos/x86_64/Rocky-8.10-x86_64-boot.iso"
+            },
+            {
+              "id": "jaist",
+              "label": "JAIST",
+              "region": "asia",
+              "url": "https://ftp.jaist.ac.jp/pub/Linux/rocky/8/isos/x86_64/Rocky-8.10-x86_64-boot.iso"
+            },
+            {
+              "id": "freedif",
+              "label": "Freedif Singapore",
+              "region": "asia",
+              "url": "https://mirror.freedif.org/rocky/8/isos/x86_64/Rocky-8.10-x86_64-boot.iso"
+            },
+            {
+              "id": "xtom-au",
+              "label": "xTom Australia",
+              "region": "oceania",
+              "url": "https://mirrors.xtom.au/rocky/8/isos/x86_64/Rocky-8.10-x86_64-boot.iso"
+            },
+            {
+              "id": "aarnet",
+              "label": "AARNet",
+              "region": "oceania",
+              "url": "https://mirror.aarnet.edu.au/pub/rocky/8/isos/x86_64/Rocky-8.10-x86_64-boot.iso"
+            },
+            {
+              "id": "xtom-de",
+              "label": "xTom Germany",
+              "region": "europe",
+              "url": "https://mirrors.xtom.de/rocky/8/isos/x86_64/Rocky-8.10-x86_64-boot.iso"
+            },
+            {
+              "id": "xtom-nl",
+              "label": "xTom Netherlands",
+              "region": "europe",
+              "url": "https://mirrors.xtom.nl/rocky/8/isos/x86_64/Rocky-8.10-x86_64-boot.iso"
+            },
+            {
+              "id": "xtom-us",
+              "label": "xTom United States",
+              "region": "americas",
+              "url": "https://mirrors.xtom.com/rocky/8/isos/x86_64/Rocky-8.10-x86_64-boot.iso"
+            }
+          ]
+        },
+        {
+          "name": "Rocky-8.10-aarch64-boot.iso",
+          "edition": "Boot",
+          "arch": "aarch64",
+          "size": 1359646720,
+          "sha256": "ea439ff35f987d263ddbdebb55424b092eed516a73e44be1992a550237c6a36c",
+          "sha512": null,
+          "url": "https://download.rockylinux.org/pub/rocky/8/isos/aarch64/Rocky-8.10-aarch64-boot.iso",
+          "mirrors": [
+            {
+              "id": "ustc",
+              "label": "USTC",
+              "region": "cn",
+              "url": "https://mirrors.ustc.edu.cn/rocky/8/isos/aarch64/Rocky-8.10-aarch64-boot.iso"
+            },
+            {
+              "id": "aliyun",
+              "label": "Alibaba Cloud",
+              "region": "cn",
+              "url": "https://mirrors.aliyun.com/rockylinux/8/isos/aarch64/Rocky-8.10-aarch64-boot.iso"
+            },
+            {
+              "id": "xtom-hk",
+              "label": "xTom Hong Kong",
+              "region": "asia",
+              "url": "https://mirror.xtom.com.hk/rocky/8/isos/aarch64/Rocky-8.10-aarch64-boot.iso"
+            },
+            {
+              "id": "xtom-jp",
+              "label": "xTom Japan",
+              "region": "asia",
+              "url": "https://mirrors.xtom.jp/rocky/8/isos/aarch64/Rocky-8.10-aarch64-boot.iso"
+            },
+            {
+              "id": "jaist",
+              "label": "JAIST",
+              "region": "asia",
+              "url": "https://ftp.jaist.ac.jp/pub/Linux/rocky/8/isos/aarch64/Rocky-8.10-aarch64-boot.iso"
+            },
+            {
+              "id": "freedif",
+              "label": "Freedif Singapore",
+              "region": "asia",
+              "url": "https://mirror.freedif.org/rocky/8/isos/aarch64/Rocky-8.10-aarch64-boot.iso"
+            },
+            {
+              "id": "xtom-au",
+              "label": "xTom Australia",
+              "region": "oceania",
+              "url": "https://mirrors.xtom.au/rocky/8/isos/aarch64/Rocky-8.10-aarch64-boot.iso"
+            },
+            {
+              "id": "aarnet",
+              "label": "AARNet",
+              "region": "oceania",
+              "url": "https://mirror.aarnet.edu.au/pub/rocky/8/isos/aarch64/Rocky-8.10-aarch64-boot.iso"
+            },
+            {
+              "id": "xtom-de",
+              "label": "xTom Germany",
+              "region": "europe",
+              "url": "https://mirrors.xtom.de/rocky/8/isos/aarch64/Rocky-8.10-aarch64-boot.iso"
+            },
+            {
+              "id": "xtom-nl",
+              "label": "xTom Netherlands",
+              "region": "europe",
+              "url": "https://mirrors.xtom.nl/rocky/8/isos/aarch64/Rocky-8.10-aarch64-boot.iso"
+            },
+            {
+              "id": "xtom-us",
+              "label": "xTom United States",
+              "region": "americas",
+              "url": "https://mirrors.xtom.com/rocky/8/isos/aarch64/Rocky-8.10-aarch64-boot.iso"
+            }
+          ]
+        }
+      ],
+      "links": []
+    }
+  ]
+}

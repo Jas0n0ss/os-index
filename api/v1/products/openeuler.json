@@ -1,0 +1,443 @@
+{
+  "generated": "2026-11-29T15:29:19.787Z",
+  "updated": "2026-11-29T15:22:52.649Z",
+  "id": "openeuler",
+  "name": "openEuler",
+  "platform": "linux",
+  "vendor": "OpenAtom Foundation",
+  "signIn": null,
+  "homepage": "https://www.openeuler.org/en/download/",
+  "page": "https://os.404x.io/iso.html?id=openeuler",
+  "summary": "Server and cloud distribution governed by the OpenAtom Foundation. LTS releases are serviced through SP updates.",
+  "releases": [
+    {
+      "id": "26.09",
+      "label": "26.09",
+      "lts": false,
+      "released": null,
+      "eol": null,
+      "supported": null,
+      "files": [
+        {
+          "name": "openEuler-26.09-x86_64-dvd.iso",
+          "edition": "DVD",
+          "arch": "x86_64",
+          "size": 5039456256,
+          "sha256": "7555a4a7e98a8350daec0589e6c19a3e3e03fc1fd12811911d222762a4aeee97",
+          "sha512": null,
+          "url": "https://repo.openeuler.org/openEuler-26.09/ISO/x86_64/openEuler-26.09-x86_64-dvd.iso",
+          "mirrors": [
+            {
+              "id": "tuna",
+              "label": "Tsinghua University TUNA",
+              "region": "cn",
+              "url": "https://mirrors.tuna.tsinghua.edu.cn/openeuler/openEuler-26.09/ISO/x86_64/openEuler-26.09-x86_64-dvd.iso"
+            },
+            {
+              "id": "ustc",
+              "label": "USTC",
+              "region": "cn",
+              "url": "https://mirrors.ustc.edu.cn/openeuler/openEuler-26.09/ISO/x86_64/openEuler-26.09-x86_64-dvd.iso"
+            },
+            {
+              "id": "aliyun",
+              "label": "Alibaba Cloud",
+              "region": "cn",
+              "url": "https://mirrors.aliyun.com/openeuler/openEuler-26.09/ISO/x86_64/openEuler-26.09-x86_64-dvd.iso"
+            }
+          ]
+        },
+        {
+          "name": "openEuler-26.09-aarch64-dvd.iso",
+          "edition": "DVD",
+          "arch": "aarch64",
+          "size": 4834349056,
+          "sha256": "be9f4460da424082f58ffc4652e0b9ce4dd7b60bf7f76b72942b801dc8a40a92",
+          "sha512": null,
+          "url": "https://repo.openeuler.org/openEuler-26.09/ISO/aarch64/openEuler-26.09-aarch64-dvd.iso",
+          "mirrors": [
+            {
+              "id": "tuna",
+              "label": "Tsinghua University TUNA",
+              "region": "cn",
+              "url": "https://mirrors.tuna.tsinghua.edu.cn/openeuler/openEuler-26.09/ISO/aarch64/openEuler-26.09-aarch64-dvd.iso"
+            },
+            {
+              "id": "ustc",
+              "label": "USTC",
+              "region": "cn",
+              "url": "https://mirrors.ustc.edu.cn/openeuler/openEuler-26.09/ISO/aarch64/openEuler-26.09-aarch64-dvd.iso"
+            },
+            {
+              "id": "aliyun",
+              "label": "Alibaba Cloud",
+              "region": "cn",
+              "url": "https://mirrors.aliyun.com/openeuler/openEuler-26.09/ISO/aarch64/openEuler-26.09-aarch64-dvd.iso"
+            }
+          ]
+        },
+        {
+          "name": "openEuler-26.09-netinst-x86_64-dvd.iso",
+          "edition": "Network install",
+          "arch": "x86_64",
+          "size": 1565523968,
+          "sha256": "55924dfbf478a625ab175ffbcbb76cd764ff748067dc0982945782a3a3339273",
+          "sha512": null,
+          "url": "https://repo.openeuler.org/openEuler-26.09/ISO/x86_64/openEuler-26.09-netinst-x86_64-dvd.iso",
+          "mirrors": [
+            {
+              "id": "tuna",
+              "label": "Tsinghua University TUNA",
+              "region": "cn",
+              "url": "https://mirrors.tuna.tsinghua.edu.cn/openeuler/openEuler-26.09/ISO/x86_64/openEuler-26.09-netinst-x86_64-dvd.iso"
+            },
+            {
+              "id": "ustc",
+              "label": "USTC",
+              "region": "cn",
+              "url": "https://mirrors.ustc.edu.cn/openeuler/openEuler-26.09/ISO/x86_64/openEuler-26.09-netinst-x86_64-dvd.iso"
+            },
+            {
+              "id": "aliyun",
+              "label": "Alibaba Cloud",
+              "region": "cn",
+              "url": "https://mirrors.aliyun.com/openeuler/openEuler-26.09/ISO/x86_64/openEuler-26.09-netinst-x86_64-dvd.iso"
+            }
+          ]
+        },
+        {
+          "name": "openEuler-26.09-netinst-aarch64-dvd.iso",
+          "edition": "Network install",
+          "arch": "aarch64",
+          "size": 1500903424,
+          "sha256": "dc4b885297bfa8432e578a790c2cf44517ec673f33238e4b7f205e86cbee84ec",
+          "sha512": null,
+          "url": "https://repo.openeuler.org/openEuler-26.09/ISO/aarch64/openEuler-26.09-netinst-aarch64-dvd.iso",
+          "mirrors": [
+            {
+              "id": "tuna",
+              "label": "Tsinghua University TUNA",
+              "region": "cn",
+              "url": "https://mirrors.tuna.tsinghua.edu.cn/openeuler/openEuler-26.09/ISO/aarch64/openEuler-26.09-netinst-aarch64-dvd.iso"
+            },
+            {
+              "id": "ustc",
+              "label": "USTC",
+              "region": "cn",
+              "url": "https://mirrors.ustc.edu.cn/openeuler/openEuler-26.09/ISO/aarch64/openEuler-26.09-netinst-aarch64-dvd.iso"
+            },
+            {
+              "id": "aliyun",
+              "label": "Alibaba Cloud",
+              "region": "cn",
+              "url": "https://mirrors.aliyun.com/openeuler/openEuler-26.09/ISO/aarch64/openEuler-26.09-netinst-aarch64-dvd.iso"
+            }
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "25.09",
+      "label": "25.09",
+      "lts": false,
+      "released": null,
+      "eol": null,
+      "supported": null,
+      "files": [
+        {
+          "name": "openEuler-25.09-x86_64-dvd.iso",
+          "edition": "DVD",
+          "arch": "x86_64",
+          "size": 4834983936,
+          "sha256": "184363bd13960e69443eaaafc32e5aee832fbf5dd828febb1f9c471094fa07b6",
+          "sha512": null,
+          "url": "https://repo.openeuler.org/openEuler-25.09/ISO/x86_64/openEuler-25.09-x86_64-dvd.iso",
+          "mirrors": [
+            {
+              "id": "tuna",
+              "label": "Tsinghua University TUNA",
+              "region": "cn",
+              "url": "https://mirrors.tuna.tsinghua.edu.cn/openeuler/openEuler-25.09/ISO/x86_64/openEuler-25.09-x86_64-dvd.iso"
+            },
+            {
+              "id": "ustc",
+              "label": "USTC",
+              "region": "cn",
+              "url": "https://mirrors.ustc.edu.cn/openeuler/openEuler-25.09/ISO/x86_64/openEuler-25.09-x86_64-dvd.iso"
+            },
+            {
+              "id": "aliyun",
+              "label": "Alibaba Cloud",
+              "region": "cn",
+              "url": "https://mirrors.aliyun.com/openeuler/openEuler-25.09/ISO/x86_64/openEuler-25.09-x86_64-dvd.iso"
+            },
+            {
+              "id": "xtom-de",
+              "label": "xTom Germany",
+              "region": "europe",
+              "url": "https://mirrors.xtom.de/openeuler/openEuler-25.09/ISO/x86_64/openEuler-25.09-x86_64-dvd.iso"
+            }
+          ]
+        },
+        {
+          "name": "openEuler-25.09-aarch64-dvd.iso",
+          "edition": "DVD",
+          "arch": "aarch64",
+          "size": 4501254144,
+          "sha256": "e514704124c775e78cc706d627ad421833c74d1dacd5052d76ba94472a32924a",
+          "sha512": null,
+          "url": "https://repo.openeuler.org/openEuler-25.09/ISO/aarch64/openEuler-25.09-aarch64-dvd.iso",
+          "mirrors": [
+            {
+              "id": "tuna",
+              "label": "Tsinghua University TUNA",
+              "region": "cn",
+              "url": "https://mirrors.tuna.tsinghua.edu.cn/openeuler/openEuler-25.09/ISO/aarch64/openEuler-25.09-aarch64-dvd.iso"
+            },
+            {
+              "id": "ustc",
+              "label": "USTC",
+              "region": "cn",
+              "url": "https://mirrors.ustc.edu.cn/openeuler/openEuler-25.09/ISO/aarch64/openEuler-25.09-aarch64-dvd.iso"
+            },
+            {
+              "id": "aliyun",
+              "label": "Alibaba Cloud",
+              "region": "cn",
+              "url": "https://mirrors.aliyun.com/openeuler/openEuler-25.09/ISO/aarch64/openEuler-25.09-aarch64-dvd.iso"
+            },
+            {
+              "id": "xtom-de",
+              "label": "xTom Germany",
+              "region": "europe",
+              "url": "https://mirrors.xtom.de/openeuler/openEuler-25.09/ISO/aarch64/openEuler-25.09-aarch64-dvd.iso"
+            }
+          ]
+        },
+        {
+          "name": "openEuler-25.09-netinst-x86_64-dvd.iso",
+          "edition": "Network install",
+          "arch": "x86_64",
+          "size": 1377828864,
+          "sha256": "6bc13d05cf36f856306ce7bf88ff256b07ed2d76540c9b0ff91e5d7991a74d73",
+          "sha512": null,
+          "url": "https://repo.openeuler.org/openEuler-25.09/ISO/x86_64/openEuler-25.09-netinst-x86_64-dvd.iso",
+          "mirrors": [
+            {
+              "id": "tuna",
+              "label": "Tsinghua University TUNA",
+              "region": "cn",
+              "url": "https://mirrors.tuna.tsinghua.edu.cn/openeuler/openEuler-25.09/ISO/x86_64/openEuler-25.09-netinst-x86_64-dvd.iso"
+            },
+            {
+              "id": "ustc",
+              "label": "USTC",
+              "region": "cn",
+              "url": "https://mirrors.ustc.edu.cn/openeuler/openEuler-25.09/ISO/x86_64/openEuler-25.09-netinst-x86_64-dvd.iso"
+            },
+            {
+              "id": "aliyun",
+              "label": "Alibaba Cloud",
+              "region": "cn",
+              "url": "https://mirrors.aliyun.com/openeuler/openEuler-25.09/ISO/x86_64/openEuler-25.09-netinst-x86_64-dvd.iso"
+            },
+            {
+              "id": "xtom-de",
+              "label": "xTom Germany",
+              "region": "europe",
+              "url": "https://mirrors.xtom.de/openeuler/openEuler-25.09/ISO/x86_64/openEuler-25.09-netinst-x86_64-dvd.iso"
+            }
+          ]
+        },
+        {
+          "name": "openEuler-25.09-netinst-aarch64-dvd.iso",
+          "edition": "Network install",
+          "arch": "aarch64",
+          "size": 1320384512,
+          "sha256": "07d7a4aaf77dc1875947fa0fa340a1d306f4de6427f5f618b8cd3abee6a709ce",
+          "sha512": null,
+          "url": "https://repo.openeuler.org/openEuler-25.09/ISO/aarch64/openEuler-25.09-netinst-aarch64-dvd.iso",
+          "mirrors": [
+            {
+              "id": "tuna",
+              "label": "Tsinghua University TUNA",
+              "region": "cn",
+              "url": "https://mirrors.tuna.tsinghua.edu.cn/openeuler/openEuler-25.09/ISO/aarch64/openEuler-25.09-netinst-aarch64-dvd.iso"
+            },
+            {
+              "id": "ustc",
+              "label": "USTC",
+              "region": "cn",
+              "url": "https://mirrors.ustc.edu.cn/openeuler/openEuler-25.09/ISO/aarch64/openEuler-25.09-netinst-aarch64-dvd.iso"
+            },
+            {
+              "id": "aliyun",
+              "label": "Alibaba Cloud",
+              "region": "cn",
+              "url": "https://mirrors.aliyun.com/openeuler/openEuler-25.09/ISO/aarch64/openEuler-25.09-netinst-aarch64-dvd.iso"
+            },
+            {
+              "id": "xtom-de",
+              "label": "xTom Germany",
+              "region": "europe",
+              "url": "https://mirrors.xtom.de/openeuler/openEuler-25.09/ISO/aarch64/openEuler-25.09-netinst-aarch64-dvd.iso"
+            }
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "25.03",
+      "label": "25.03",
+      "lts": false,
+      "released": null,
+      "eol": null,
+      "supported": null,
+      "files": [
+        {
+          "name": "openEuler-25.03-x86_64-dvd.iso",
+          "edition": "DVD",
+          "arch": "x86_64",
+          "size": 4620025856,
+          "sha256": "66d33e6a64bc772667f052df6000c97e27a5e788d8bec0e76dc8b777ed0d8c83",
+          "sha512": null,
+          "url": "https://repo.openeuler.org/openEuler-25.03/ISO/x86_64/openEuler-25.03-x86_64-dvd.iso",
+          "mirrors": [
+            {
+              "id": "tuna",
+              "label": "Tsinghua University TUNA",
+              "region": "cn",
+              "url": "https://mirrors.tuna.tsinghua.edu.cn/openeuler/openEuler-25.03/ISO/x86_64/openEuler-25.03-x86_64-dvd.iso"
+            },
+            {
+              "id": "ustc",
+              "label": "USTC",
+              "region": "cn",
+              "url": "https://mirrors.ustc.edu.cn/openeuler/openEuler-25.03/ISO/x86_64/openEuler-25.03-x86_64-dvd.iso"
+            },
+            {
+              "id": "aliyun",
+              "label": "Alibaba Cloud",
+              "region": "cn",
+              "url": "https://mirrors.aliyun.com/openeuler/openEuler-25.03/ISO/x86_64/openEuler-25.03-x86_64-dvd.iso"
+            },
+            {
+              "id": "xtom-de",
+              "label": "xTom Germany",
+              "region": "europe",
+              "url": "https://mirrors.xtom.de/openeuler/openEuler-25.03/ISO/x86_64/openEuler-25.03-x86_64-dvd.iso"
+            }
+          ]
+        },
+        {
+          "name": "openEuler-25.03-aarch64-dvd.iso",
+          "edition": "DVD",
+          "arch": "aarch64",
+          "size": 4190214144,
+          "sha256": "e3534295932b5c3ef9932ad6ca579ce90849344a16f766edd06bb1cb98128583",
+          "sha512": null,
+          "url": "https://repo.openeuler.org/openEuler-25.03/ISO/aarch64/openEuler-25.03-aarch64-dvd.iso",
+          "mirrors": [
+            {
+              "id": "tuna",
+              "label": "Tsinghua University TUNA",
+              "region": "cn",
+              "url": "https://mirrors.tuna.tsinghua.edu.cn/openeuler/openEuler-25.03/ISO/aarch64/openEuler-25.03-aarch64-dvd.iso"
+            },
+            {
+              "id": "ustc",
+              "label": "USTC",
+              "region": "cn",
+              "url": "https://mirrors.ustc.edu.cn/openeuler/openEuler-25.03/ISO/aarch64/openEuler-25.03-aarch64-dvd.iso"
+            },
+            {
+              "id": "aliyun",
+              "label": "Alibaba Cloud",
+              "region": "cn",
+              "url": "https://mirrors.aliyun.com/openeuler/openEuler-25.03/ISO/aarch64/openEuler-25.03-aarch64-dvd.iso"
+            },
+            {
+              "id": "xtom-de",
+              "label": "xTom Germany",
+              "region": "europe",
+              "url": "https://mirrors.xtom.de/openeuler/openEuler-25.03/ISO/aarch64/openEuler-25.03-aarch64-dvd.iso"
+            }
+          ]
+        },
+        {
+          "name": "openEuler-25.03-netinst-x86_64-dvd.iso",
+          "edition": "Network install",
+          "arch": "x86_64",
+          "size": 1054867456,
+          "sha256": "5cc5494ae03a4b100d969e3ebc8d186b054de9e10c6dcade37bb91dc680b11a5",
+          "sha512": null,
+          "url": "https://repo.openeuler.org/openEuler-25.03/ISO/x86_64/openEuler-25.03-netinst-x86_64-dvd.iso",
+          "mirrors": [
+            {
+              "id": "tuna",
+              "label": "Tsinghua University TUNA",
+              "region": "cn",
+              "url": "https://mirrors.tuna.tsinghua.edu.cn/openeuler/openEuler-25.03/ISO/x86_64/openEuler-25.03-netinst-x86_64-dvd.iso"
+            },
+            {
+              "id": "ustc",
+              "label": "USTC",
+              "region": "cn",
+              "url": "https://mirrors.ustc.edu.cn/openeuler/openEuler-25.03/ISO/x86_64/openEuler-25.03-netinst-x86_64-dvd.iso"
+            },
+            {
+              "id": "aliyun",
+              "label": "Alibaba Cloud",
+              "region": "cn",
+              "url": "https://mirrors.aliyun.com/openeuler/openEuler-25.03/ISO/x86_64/openEuler-25.03-netinst-x86_64-dvd.iso"
+            },
+            {
+              "id": "xtom-de",
+              "label": "xTom Germany",
+              "region": "europe",
+              "url": "https://mirrors.xtom.de/openeuler/openEuler-25.03/ISO/x86_64/openEuler-25.03-netinst-x86_64-dvd.iso"
+            }
+          ]
+        },
+        {
+          "name": "openEuler-25.03-netinst-aarch64-dvd.iso",
+          "edition": "Network install",
+          "arch": "aarch64",
+          "size": 1008721920,
+          "sha256": "539cede64b6b81e20a8465f3e42a004ff29045e8b9b7dfb63ef254325b0f8086",
+          "sha512": null,
+          "url": "https://repo.openeuler.org/openEuler-25.03/ISO/aarch64/openEuler-25.03-netinst-aarch64-dvd.iso",
+          "mirrors": [
+            {
+              "id": "tuna",
+              "label": "Tsinghua University TUNA",
+              "region": "cn",
+              "url": "https://mirrors.tuna.tsinghua.edu.cn/openeuler/openEuler-25.03/ISO/aarch64/openEuler-25.03-netinst-aarch64-dvd.iso"
+            },
+            {
+              "id": "ustc",
+              "label": "USTC",
+              "region": "cn",
+              "url": "https://mirrors.ustc.edu.cn/openeuler/openEuler-25.03/ISO/aarch64/openEuler-25.03-netinst-aarch64-dvd.iso"
+            },
+            {
+              "id": "aliyun",
+              "label": "Alibaba Cloud",
+              "region": "cn",
+              "url": "https://mirrors.aliyun.com/openeuler/openEuler-25.03/ISO/aarch64/openEuler-25.03-netinst-aarch64-dvd.iso"
+            },
+            {
+              "id": "xtom-de",
+              "label": "xTom Germany",
+              "region": "europe",
+              "url": "https://mirrors.xtom.de/openeuler/openEuler-25.03/ISO/aarch64/openEuler-25.03-netinst-aarch64-dvd.iso"
+            }
+          ]
+        }
+      ],
+      "links": []
+    }
+  ]
+}

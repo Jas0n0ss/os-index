@@ -17,9 +17,10 @@
 import { readFile, writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
+import { site } from './site.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const SITE = 'https://iso.404x.io';
+const SITE = site.origin;
 const LOG_PATH = path.join(ROOT, 'data', 'releases.json');
 const FEED_PATH = path.join(ROOT, 'feed.xml');
 const FEED_SIZE = 40;
@@ -99,7 +100,7 @@ const items = entries.slice(0, FEED_SIZE).map((entry) => {
         'Checksums and the nearest download mirror are on the product page.',
     ].filter(Boolean);
     return `  <entry>
-    <id>tag:iso.404x.io,2026:${xml(entry.key)}</id>
+    <id>tag:${xml(site.host)},2026:${xml(entry.key)}</id>
     <title>${xml(`${entry.name} ${entry.version} is available`)}</title>
     <link href="${xml(entry.url)}"/>
     <updated>${xml(entry.seen)}</updated>
@@ -111,12 +112,12 @@ const items = entries.slice(0, FEED_SIZE).map((entry) => {
 const feed = `<?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>${SITE}/feed.xml</id>
-  <title>iso.404x.io — new OS images</title>
-  <subtitle>New Windows, Linux and VMware releases as they reach the index.</subtitle>
+  <title>${xml(site.name)} — new OS images</title>
+  <subtitle>New Windows, Linux and virtualisation releases as they reach the index.</subtitle>
   <link rel="self" href="${SITE}/feed.xml"/>
   <link rel="alternate" href="${SITE}/"/>
   <updated>${xml(entries[0]?.seen ?? now)}</updated>
-  <author><name>iso.404x.io</name></author>
+  <author><name>${xml(site.name)}</name></author>
 ${items.join('\n')}
 </feed>
 `;

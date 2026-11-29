@@ -1,4 +1,4 @@
-/* iso.404x.io service worker.
+/* os.404x.io service worker.
    - Page shell (HTML, CSS, JS, fonts, logos) is precached and served
      stale-while-revalidate, so repeat visits open instantly and work offline.
    - Catalogue data (data/*.json, feed.xml) is network-first with the cached copy
@@ -7,9 +7,9 @@
    The deploy workflow replaces __BUILD__ with the commit hash, which retires old caches. */
 const VERSION = 'iso-__BUILD__';
 const SHELL = [
-    '/', '/index.html', '/windows.html', '/iso.html', '/office.html', '/chocolatey.html', '/activation.html', '/404.html',
+    '/', '/index.html', '/windows.html', '/iso.html', '/tools.html', '/office.html', '/chocolatey.html', '/activation.html', '/404.html',
     '/css/style.css', '/css/hub.css',
-    '/js/ui.js', '/js/i18n.js', '/js/logos.js', '/js/nav.js', '/js/palette.js', '/js/hub.js', '/js/iso.js', '/js/msdl.js', '/js/choco.js',
+    '/js/ui.js', '/js/i18n.js', '/js/logos.js', '/js/nav.js', '/js/palette.js', '/js/hub.js', '/js/iso.js', '/js/msdl.js', '/js/choco.js', '/js/tools.js', '/js/sha256-worker.js',
     '/fonts/jetbrains-mono-latin.woff2', '/fonts/space-grotesk-latin.woff2',
     '/favicon.svg', '/manifest.webmanifest',
 ];

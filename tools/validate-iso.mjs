@@ -36,6 +36,8 @@ for (const product of data.products ?? []) {
     check(!ids.has(product.id), `${label}: duplicate id`);
     ids.add(product.id);
     check(platforms.has(product.platform), `${label}: unknown platform "${product.platform}"`);
+    const groups = (data.platforms ?? []).find((platform) => platform.id === product.platform)?.groups ?? [];
+    check(groups.some((group) => group.id === product.group), `${label}: group "${product.group}" is not one of ${product.platform}'s menu groups`);
     check(typeof product.name === 'string' && product.name.length > 0, `${label}: missing name`);
     check(typeof product.summary === 'string' && product.summary.length > 0, `${label}: missing summary`);
     check(isHttps(product.homepage), `${label}: homepage must be https`);
@@ -57,8 +59,8 @@ for (const product of data.products ?? []) {
             check(Boolean(product.sources?.[id]), `${where}: mirror "${id}" has no source entry`);
         }
         for (const file of version.files ?? []) {
-            check(/^[0-9a-f]{64}$/.test(file.sha256 ?? ''), `${where}: ${file.name} has no SHA-256`);
-            check(/\.iso$/.test(file.name ?? ''), `${where}: ${file.name} is not an ISO`);
+            check(/^[0-9a-f]{64}$/.test(file.sha256 ?? '') || /^[0-9a-f]{128}$/.test(file.sha512 ?? ''), `${where}: ${file.name} has no SHA-256 or SHA-512`);
+            check(product.kind === 'playbook' || product.kind === 'tool' ? /\.(atlaspkg|apbx|exe|zip|tar\.gz|iso)$/.test(file.name ?? '') : /\.iso$/.test(file.name ?? ''), `${where}: ${file.name} is not an ISO`);
             check(Boolean(product.sources.official[file.tree]), `${where}: ${file.name} uses unknown tree "${file.tree}"`);
             check(typeof file.path === 'string' && !file.path.startsWith('/') && !file.path.includes('..'), `${where}: ${file.name} has a bad path`);
         }

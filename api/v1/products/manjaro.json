@@ -1,0 +1,55 @@
+{
+  "generated": "2026-11-29T15:29:19.787Z",
+  "updated": "2026-11-29T15:22:52.649Z",
+  "id": "manjaro",
+  "name": "Manjaro",
+  "platform": "linux",
+  "vendor": "Manjaro",
+  "signIn": null,
+  "homepage": "https://manjaro.org/products/download/x86",
+  "page": "https://os.404x.io/iso.html?id=manjaro",
+  "summary": "Arch-based rolling desktop with a graphical installer and tested package updates. Only the current image is kept online.",
+  "releases": [
+    {
+      "id": "26.1.0",
+      "label": "26.1.0",
+      "lts": false,
+      "released": null,
+      "eol": null,
+      "supported": null,
+      "files": [
+        {
+          "name": "manjaro-kde-26.1.0-260812-linux71.iso",
+          "edition": "KDE Plasma",
+          "arch": "x64",
+          "size": 5534201856,
+          "sha256": "711b64362abe0b45348dc33bd4a2c654641e069b50ae9ae37c01771da880aa99",
+          "sha512": null,
+          "url": "https://download.manjaro.org/kde/26.1.0/manjaro-kde-26.1.0-260812-linux71.iso",
+          "mirrors": []
+        },
+        {
+          "name": "manjaro-gnome-26.1.0-260812-linux71.iso",
+          "edition": "GNOME",
+          "arch": "x64",
+          "size": 5299992576,
+          "sha256": "b4c94d45c0da1992dfa9c7f3fbfd1bd5ebbdebaaa61f994660e0304357eb029f",
+          "sha512": null,
+          "url": "https://download.manjaro.org/gnome/26.1.0/manjaro-gnome-26.1.0-260812-linux71.iso",
+          "mirrors": []
+        },
+        {
+          "name": "manjaro-xfce-26.1.0-260812-linux71.iso",
+          "edition": "Xfce",
+          "arch": "x64",
+          "size": 5142491136,
+          "sha256": "eb8e3d3f455475c06b508f0115e2247e8764562e36176203a2315552c84afc98",
+          "sha512": null,
+          "url": "https://download.manjaro.org/xfce/26.1.0/manjaro-xfce-26.1.0-260812-linux71.iso",
+          "mirrors": []
+        }
+      ],
+      "links": []
+    }
+  ]
+}

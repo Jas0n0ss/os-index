@@ -1,0 +1,59 @@
+{
+  "generated": "2026-11-29T15:29:19.787Z",
+  "updated": "2026-11-29T15:22:52.649Z",
+  "id": "uos",
+  "name": "UOS",
+  "platform": "linux",
+  "vendor": "UnionTech",
+  "signIn": "UOS account",
+  "homepage": "https://www.chinauos.com/",
+  "page": "https://os.404x.io/iso.html?id=uos",
+  "summary": "UnionTech's commercial distribution. Images are handed out from the UOS site after you sign in and accept its licence.",
+  "releases": [
+    {
+      "id": "professional",
+      "label": "Desktop Professional",
+      "lts": false,
+      "released": null,
+      "eol": null,
+      "supported": null,
+      "files": [],
+      "links": [
+        {
+          "label": "UOS download page",
+          "url": "https://www.chinauos.com/resource/download-professional"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "label": "Desktop Home",
+      "lts": false,
+      "released": null,
+      "eol": null,
+      "supported": null,
+      "files": [],
+      "links": [
+        {
+          "label": "UOS download page",
+          "url": "https://www.chinauos.com/resource/download-home"
+        }
+      ]
+    },
+    {
+      "id": "server",
+      "label": "Server",
+      "lts": false,
+      "released": null,
+      "eol": null,
+      "supported": null,
+      "files": [],
+      "links": [
+        {
+          "label": "UOS download page",
+          "url": "https://www.chinauos.com/resource/download-server"
+        }
+      ]
+    }
+  ]
+}

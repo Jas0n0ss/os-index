@@ -15,7 +15,7 @@ concurrency:
 
 jobs:
   deploy:
-    name: Deploy iso.404x.io
+    name: Deploy the site (names from site.config.json)
     runs-on: ubuntu-latest
     timeout-minutes: 10
     env:
@@ -42,10 +42,13 @@ jobs:
       - name: Stamp the build id into the footer
         run: sed -i "s/__BUILD__/${GITHUB_SHA::7}/g" *.html sw.js
 
+      - name: Read the Pages project name from site.config.json
+        run: echo "PAGES_PROJECT=$(jq -r '.cloudflare.pagesProject' site.config.json)" >> "$GITHUB_ENV"
+
       - name: Publish to Cloudflare Pages
         if: env.CLOUDFLARE_API_TOKEN != ''
         uses: cloudflare/wrangler-action@v3
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          command: pages deploy . --project-name=msdl --branch=main
+          command: pages deploy . --project-name=${{ env.PAGES_PROJECT }} --branch=main

@@ -20,6 +20,7 @@ import { execFileSync } from 'node:child_process';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import os from 'node:os';
 import path from 'node:path';
+import { site } from './site.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = path.join(ROOT, 'img', 'og');
@@ -41,7 +42,15 @@ if (!CHROME) {
 const iso = JSON.parse(await readFile(path.join(ROOT, 'data', 'iso.json'), 'utf8'));
 const windows = JSON.parse(await readFile(path.join(ROOT, 'data', 'products.json'), 'utf8'));
 const logosSource = await readFile(path.join(ROOT, 'js', 'logos.js'), 'utf8');
-const logos = JSON.parse(logosSource.match(/window\.isoLogos = (\{[\s\S]*?\});/)[1]);
+// js/logos.js maps ids to files in img/logos/ (the vendors' own logos).
+const logoBlock = logosSource.match(/window\.isoLogos = \{([\s\S]*?)\};/)[1];
+const logos = Object.fromEntries([...logoBlock.matchAll(/'?([\w-]+)'?:\s*'([^']+)'/g)].map((m) => [m[1], m[2]]));
+const darkInk = new Set(['kali']);
+const logoData = async (file) => {
+    const type = file.endsWith('.svg') ? 'image/svg+xml' : 'image/png';
+    return `data:${type};base64,${(await readFile(path.join(ROOT, 'img', 'logos', file))).toString('base64')}`;
+};
+const logoUris = Object.fromEntries(await Promise.all(Object.entries(logos).map(async ([id, file]) => [id, await logoData(file)])));
 const alias = { 'windows-11': 'windows', 'windows-10': 'windows', 'windows-server': 'windows', activation: 'windows', workstation: 'vmware', fusion: 'vmware', esxi: 'vmware', vcenter: 'vmware' };
 const fontData = async (file) => (await readFile(path.join(ROOT, 'fonts', file))).toString('base64');
 const [mono, display] = await Promise.all([fontData('jetbrains-mono-latin.woff2'), fontData('space-grotesk-latin.woff2')]);
@@ -80,14 +89,19 @@ h1 { font: 700 84px/0.95 D, sans-serif; letter-spacing: -.045em; color: #fafafa;
 `;
 
 function card({ title, vendor, color, logo, monogram, label }) {
-    const path24 = logos[alias[logo] ?? logo];
-    const mark = path24 ? `<svg viewBox="0 0 24 24"><path d="${path24}"/></svg>` : `<span>${esc(monogram ?? title[0])}</span>`;
+    // Official logos sit on a neutral tile; monograms keep the brand colour.
+    const key = alias[logo] ?? logo;
+    const uri = logoUris[key];
+    const mark = uri
+        ? `<img src="${uri}" style="width:66%;height:66%;object-fit:contain${darkInk.has(key) ? ';filter:invert(1)' : ''}">`
+        : `<span>${esc(monogram ?? title[0])}</span>`;
+    if (uri) color = '#18181b';
     return `<!doctype html><meta charset="utf-8"><style>${style}</style>
 <div class="frame"><i class="c a"></i><i class="c b"></i><i class="c c2"></i><i class="c d"></i>
   <div class="top"><span>[ ISO_INDEX // <b>${esc(label)}</b> ]</span><span>● ONLINE</span></div>
   <div class="row"><div class="tile" style="background:${esc(color)}">${mark}</div>
     <div><h1>${esc(title)}</h1><p class="vendor">${esc(vendor)}</p></div></div>
-  <div class="foot"><span class="brand">iso.404x.io<i>_</i></span><span class="tag">LATEST 3 RELEASES · SHA-256 · NEAREST MIRROR</span></div>
+  <div class="foot"><span class="brand">${esc(site.name)}<i>_</i></span><span class="tag">LATEST 3 RELEASES · SHA-256 · NEAREST MIRROR</span></div>
 </div>`;
 }
 
@@ -95,8 +109,8 @@ const siteCard = `<!doctype html><meta charset="utf-8"><style>${style}</style>
 <div class="frame big"><i class="c a"></i><i class="c b"></i><i class="c c2"></i><i class="c d"></i>
   <div class="top"><span>[ OFFICIAL IMAGES // VERIFIED DAILY // NEAREST MIRROR ]</span><span>● ONLINE</span></div>
   <div style="margin-top:auto"><h1>Every OS image.<br><em>One index.</em></h1>
-  <p class="vendor">Windows · Linux · VMware — the latest three releases of each.</p></div>
-  <div class="foot"><span class="brand">iso.404x.io<i>_</i></span><span class="tag">UBUNTU · ROCKY · KALI · WINDOWS 11 · ESXI …</span></div>
+  <p class="vendor">Windows · Linux · Virtualisation — the latest three releases of each.</p></div>
+  <div class="foot"><span class="brand">${esc(site.name)}<i>_</i></span><span class="tag">UBUNTU · ROCKY · KALI · WINDOWS 11 · ESXI …</span></div>
 </div>`;
 
 const iconPage = `<!doctype html><meta charset="utf-8"><style>html,body{margin:0;width:512px;height:512px;background:#09090b}
@@ -107,7 +121,7 @@ const jobs = [
     { file: path.join(OUT, 'default.png'), html: siteCard, size: '1200,630' },
     { file: path.join(ROOT, 'img', 'icon-512.png'), html: iconPage, size: '512,512' },
 ];
-const platformLabel = { linux: 'LINUX', windows: 'MICROSOFT', vmware: 'VMWARE' };
+const platformLabel = { linux: 'LINUX', windows: 'MICROSOFT', virt: 'VIRTUALISATION' };
 for (const product of iso.products) {
     jobs.push({ file: path.join(OUT, `${product.id}.png`), size: '1200,630', html: card({ title: product.shortName ?? product.name, vendor: product.vendor, color: product.color, logo: product.id, monogram: product.monogram, label: platformLabel[product.platform] }) });
 }

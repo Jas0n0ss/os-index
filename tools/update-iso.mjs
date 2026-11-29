@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Regenerates data/iso.json — the Linux, VMware and SQL Server side of the index.
+ * Regenerates data/iso.json — the Linux, virtualisation and SQL Server side of the index.
  *
  * Every product keeps its latest `keep` releases (three by default). Products with
  * a scraper are read from the vendor's own download tree: the directory listing
@@ -19,12 +19,13 @@
 import { readFile, writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
+import { site } from './site.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const CONFIG_PATH = path.join(ROOT, 'data', 'iso.config.json');
 const OUTPUT_PATH = path.join(ROOT, 'data', 'iso.json');
 const DRY_RUN = process.argv.includes('--dry-run');
-const USER_AGENT = 'iso.404x.io-catalog-updater (+https://github.com/Jas0n0ss/msdl)';
+const USER_AGENT = site.userAgent('catalog-updater');
 const TIMEOUT_MS = 25_000;
 
 /* --------------------------------------------------------------- network */
@@ -37,7 +38,10 @@ async function request(url, { method = 'GET', timeout = TIMEOUT_MS } = {}) {
             method,
             redirect: 'follow',
             signal: controller.signal,
-            headers: { 'user-agent': USER_AGENT },
+            headers: {
+                'user-agent': USER_AGENT,
+                ...(process.env.GITHUB_TOKEN && url.startsWith('https://api.github.com/') ? { authorization: `Bearer ${process.env.GITHUB_TOKEN}` } : {}),
+            },
         });
     } finally {
         clearTimeout(timer);
@@ -96,6 +100,23 @@ async function mirrorHas(url) {
     } catch {
         return true;
     }
+}
+
+/**
+ * Whether the vendor's own server really serves a file: unlike mirrorHas, a
+ * timeout is not good enough here (two tries, then the file is left out).
+ */
+async function officialHas(url) {
+    for (let attempt = 0; attempt < 2; attempt += 1) {
+        try {
+            const response = await request(url, { method: 'HEAD', timeout: 30_000 });
+            if (response.ok) return true;
+            if (response.status === 404 || response.status === 410) return false;
+        } catch {
+            /* retry once */
+        }
+    }
+    return false;
 }
 
 /** Sub-directory names from an Apache/nginx style index page. */
@@ -167,6 +188,30 @@ function parseBsdSums(body) {
    Paths are relative to the mirror tree named by `tree`. */
 
 const scrapers = {
+    /** Releases published on GitHub, with the SHA-256 digests GitHub records for each asset. */
+    async github(product, keep) {
+        const body = await text(`https://api.github.com/repos/${product.repo}/releases?per_page=15`);
+        const releases = JSON.parse(body ?? '[]').filter((release) => !release.draft && !release.prerelease);
+        return releases.slice(0, keep + 2).map((release) => ({
+            id: release.tag_name,
+            label: release.tag_name.replace(/^v/, ''),
+            released: release.published_at?.slice(0, 10),
+            files: (release.assets ?? [])
+                .filter((asset) => /^sha256:[0-9a-f]{64}$/.test(asset.digest ?? ''))
+                .map((asset) => ({ asset, rule: (product.assets ?? []).find((rule) => new RegExp(rule.match, 'i').test(asset.name)) }))
+                .filter(({ rule }) => rule)
+                .map(({ asset, rule }) => ({
+                    edition: rule.edition,
+                    arch: rule.arch ?? 'x64',
+                    name: asset.name,
+                    tree: 'main',
+                    path: `${encodeURIComponent(release.tag_name)}/${encodeURIComponent(asset.name)}`,
+                    sha256: asset.digest.slice(7),
+                    size: asset.size,
+                })),
+        })).filter((release) => release.files.length > 0);
+    },
+
     async ubuntu(product, keep) {
         const base = product.official;
         const series = newestFirst((await listDirs(base.releases)).filter((name) => /^\d{2}\.\d{2}$/.test(name)));
@@ -226,6 +271,7 @@ const scrapers = {
 
     async rocky(product, keep) {
         const base = product.official.main;
+        const prefix = product.isoPrefix ?? 'Rocky';
         const majors = newestFirst((await listDirs(base)).filter((name) => /^\d+$/.test(name))).slice(0, keep);
         const releases = [];
 
@@ -236,7 +282,7 @@ const scrapers = {
                 const dir = `${major}/isos/${arch}/`;
                 const { sums, sizes } = parseBsdSums(await text(`${base}${dir}CHECKSUM`));
                 for (const [name, sha256] of sums) {
-                    const match = name.match(new RegExp(`^Rocky-(\\d+\\.\\d+)-(?:\\d{8}\\.\\d+-)?${arch}-(dvd1?|minimal|boot)\\.iso$`));
+                    const match = name.match(new RegExp(`^${prefix}-(\\d+\\.\\d+)-(?:\\d{8}\\.\\d+-)?${arch}-(dvd1?|minimal|boot)\\.iso$`));
                     if (!match) continue;
                     minor = minor && compareVersions(minor, match[1]) > 0 ? minor : match[1];
                     files.push({ edition: match[2].replace(/1$/, ''), arch, name, tree: 'main', path: `${dir}${name}`, sha256, size: sizes.get(name) ?? null });
@@ -245,11 +291,230 @@ const scrapers = {
             // A directory can hold the previous point release's images for a while; keep the newest.
             // Each image is published twice (dated and undated); the undated name outlives respins.
             const current = files
-                .filter((file) => file.name.startsWith(`Rocky-${minor}-`))
+                .filter((file) => file.name.startsWith(`${prefix}-${minor}-`))
                 .filter((file, _, all) => !/-\d{8}\.\d+-/.test(file.name) || !all.some((other) => other !== file && other.edition === file.edition && other.arch === file.arch && !/-\d{8}\.\d+-/.test(other.name)));
             if (current.length > 0) releases.push({ id: major, label: minor, files: current });
         }
         return releases;
+    },
+
+    /** VirtIO drivers for Windows guests: the virtio-win ISO and guest tools, newest builds first. */
+    async virtio(product, keep) {
+        const base = product.official.main;
+        const html = (await text(base)) ?? '';
+        const builds = newestFirst([...new Set([...html.matchAll(/href="(virtio-win-(0\.1\.\d+)-\d+)\/"/g)].map((match) => match[1]))]);
+        return builds.slice(0, keep).map((dir) => {
+            const version = dir.match(/0\.1\.\d+/)[0];
+            return {
+                id: version,
+                label: version,
+                links: [
+                    { label: 'virtio-win ISO', url: `${base}${dir}/virtio-win-${version}.iso`, direct: true },
+                    { label: 'Guest tools installer', url: `${base}${dir}/virtio-win-guest-tools.exe`, direct: true },
+                ],
+            };
+        });
+    },
+
+    async debian(product, keep) {
+        const { main, archive } = product.official;
+        const point = /^\d+\.\d+\.\d+$/;
+        const current = newestFirst((await listDirs(main)).filter((name) => point.test(name)))[0];
+        const newestPerMajor = new Map();
+        for (const version of newestFirst((await listDirs(archive)).filter((name) => point.test(name)))) {
+            const major = version.split('.')[0];
+            if (!newestPerMajor.has(major)) newestPerMajor.set(major, version);
+        }
+        const versions = [
+            ...(current ? [[current, 'main']] : []),
+            ...[...newestPerMajor.entries()]
+                .filter(([major]) => major !== current?.split('.')[0])
+                .sort((a, b) => Number(b[0]) - Number(a[0]))
+                .map(([, version]) => [version, 'archive']),
+        ];
+        const releases = [];
+        for (const [version, tree] of versions) {
+            if (releases.length >= keep) break;
+            const files = [];
+            for (const arch of ['amd64', 'arm64']) {
+                for (const [edition, dir, name] of [
+                    ['netinst', 'iso-cd', `debian-${version}-${arch}-netinst.iso`],
+                    ['dvd', 'iso-dvd', `debian-${version}-${arch}-DVD-1.iso`],
+                ]) {
+                    const sha256 = parseGnuSums(await text(`${product.official[tree]}${version}/${arch}/${dir}/SHA256SUMS`)).get(name);
+                    if (sha256) files.push({ edition, arch, name, tree, path: `${version}/${arch}/${dir}/${name}`, sha256 });
+                }
+            }
+            if (files.length) releases.push({ id: version, label: version, files });
+        }
+        return releases;
+    },
+
+    async fedora(product, keep) {
+        const base = product.official.main;
+        const releases = [];
+        for (const version of newestFirst((await listDirs(base)).filter((name) => /^\d+$/.test(name)))) {
+            if (releases.length >= keep) break;
+            const files = [];
+            const spins = [
+                ['workstation', 'Workstation', 'x86_64', /^Fedora-Workstation-Live-[\w.-]+\.iso$/],
+                ['workstation', 'Workstation', 'aarch64', /^Fedora-Workstation-Live-[\w.-]+\.iso$/],
+                ['server-dvd', 'Server', 'x86_64', /^Fedora-Server-dvd-[\w.-]+\.iso$/],
+            ];
+            for (const [edition, spin, arch, pattern] of spins) {
+                const dir = `${version}/${spin}/${arch}/iso/`;
+                const listing = await text(`${base}${dir}`);
+                const checksum = listing?.match(/href="(Fedora-[\w.-]+-CHECKSUM)"/)?.[1];
+                if (!checksum) continue;
+                const { sums, sizes } = parseBsdSums(await text(`${base}${dir}${checksum}`));
+                for (const [name, sha256] of sums) {
+                    if (pattern.test(name)) files.push({ edition, arch, name, tree: 'main', path: `${dir}${name}`, sha256, size: sizes.get(name) ?? null });
+                }
+            }
+            if (files.length) releases.push({ id: version, label: version, files });
+        }
+        return releases;
+    },
+
+    async opensuse(product, keep) {
+        const base = product.official.main;
+        const releases = [];
+        for (const version of newestFirst((await listDirs(base)).filter((name) => /^1[5-9]\.\d+$/.test(name)))) {
+            if (releases.length >= keep) break;
+            const files = [];
+            if (Number(version.split('.')[0]) >= 16) {
+                // Leap 16: offline installer, published with SHA-512 only.
+                const listing = (await text(`${base}${version}/offline/`)) ?? '';
+                for (const arch of ['x86_64', 'aarch64']) {
+                    const name = listing.match(new RegExp(`href="\\./(Leap-${version.replace('.', '\\.')}-offline-installer-${arch}-Build[\\d.]+\\.install\\.iso)"`))?.[1];
+                    if (!name) continue;
+                    const sha512 = (await text(`${base}${version}/offline/${name}.sha512`))?.match(/^[0-9a-f]{128}/)?.[0];
+                    if (sha512) files.push({ edition: 'installer', arch, name, tree: 'main', path: `${version}/offline/${name}`, sha512 });
+                }
+            } else {
+                const name = `openSUSE-Leap-${version}-DVD-x86_64-Media.iso`;
+                const sha256 = (await text(`${base}${version}/iso/${name}.sha256`))?.match(/^[0-9a-f]{64}/)?.[0];
+                if (sha256) files.push({ edition: 'dvd', arch: 'x86_64', name, tree: 'main', path: `${version}/iso/${name}`, sha256 });
+            }
+            if (files.length) releases.push({ id: version, label: `Leap ${version}`, files });
+        }
+        return releases;
+    },
+
+    async arch(product, keep) {
+        const base = product.official.main;
+        const releases = [];
+        for (const date of newestFirst((await listDirs(base)).filter((name) => /^\d{4}\.\d{2}\.\d{2}$/.test(name)))) {
+            if (releases.length >= keep) break;
+            const name = `archlinux-${date}-x86_64.iso`;
+            const sha256 = parseGnuSums(await text(`${base}${date}/sha256sums.txt`)).get(name);
+            if (sha256) releases.push({ id: date, label: date, released: date.replace(/\./g, '-'), files: [{ edition: 'installer', arch: 'x86_64', name, tree: 'main', path: `${date}/${name}`, sha256 }] });
+        }
+        return releases;
+    },
+
+    async proxmox(product, keep) {
+        const base = product.official.main;
+        const html = (await text(base)) ?? '';
+        const names = [...new Set([...html.matchAll(/href="\.?\/?(proxmox-ve_(\d+\.\d+-\d+)\.iso)"/g)].map((match) => match[1]))];
+        const releases = [];
+        for (const name of newestFirst(names)) {
+            if (releases.length >= keep) break;
+            const version = name.match(/_(\d+\.\d+-\d+)\.iso$/)[1];
+            const sha256 = parseGnuSums(await text(`${base}${name}.sha256`)).get(name);
+            if (sha256) releases.push({ id: version, label: version.replace(/-\d+$/, ''), files: [{ edition: 'installer', arch: 'amd64', name, tree: 'main', path: name, sha256 }] });
+        }
+        return releases;
+    },
+
+    async truenas(product, keep) {
+        const base = product.official.main;
+        const html = (await text(base)) ?? '';
+        // Newest point release of each of the newest trains (Goldeye, Fangtooth, …).
+        const byTrain = new Map();
+        for (const match of html.matchAll(/href="(TrueNAS-SCALE-([A-Za-z]+)\/([\d.]+)\/TrueNAS-SCALE-\3\.iso)"/g)) {
+            const [, path, train, version] = match;
+            const list = byTrain.get(train) ?? [];
+            list.push({ path, version });
+            byTrain.set(train, list);
+        }
+        const trains = [...byTrain.keys()].reverse().slice(0, keep);
+        const releases = [];
+        for (const train of trains) {
+            const newest = newestFirst(byTrain.get(train), (entry) => entry.version)[0];
+            const sha256 = (await text(`${base}${newest.path}.sha256`))?.match(/[0-9a-f]{64}/)?.[0];
+            if (sha256) releases.push({ id: newest.version, label: `${newest.version} (${train})`, files: [{ edition: 'installer', arch: 'amd64', name: newest.path.split('/').pop(), tree: 'main', path: newest.path, sha256 }] });
+        }
+        return releases;
+    },
+
+    /** Linux Mint: Cinnamon, MATE and Xfce editions of the newest point releases. */
+    async linuxmint(product, keep) {
+        const base = product.official.main;
+        const versions = newestFirst((await listDirs(base)).filter((name) => /^\d+(\.\d+)?$/.test(name)));
+        const releases = [];
+        for (const version of versions) {
+            if (releases.length >= keep) break;
+            const sums = parseGnuSums(await text(`${base}${version}/sha256sum.txt`));
+            const files = [...sums]
+                .filter(([name]) => /^linuxmint-[\d.]+-(cinnamon|mate|xfce)-64bit\.iso$/.test(name))
+                .map(([name, sha256]) => ({ edition: name.match(/-(cinnamon|mate|xfce)-/)[1], arch: 'x64', name, tree: 'main', path: `${version}/${name}`, sha256 }));
+            if (files.length > 0) releases.push({ id: version, label: version, files });
+        }
+        return releases;
+    },
+
+    /** Alpine Linux: newest point release of each of the newest branches, from latest-releases.yaml. */
+    async alpine(product, keep) {
+        const base = product.official.main;
+        const branches = newestFirst((await listDirs(base)).filter((name) => /^v\d+\.\d+$/.test(name)), (name) => name.slice(1));
+        const flavors = { 'alpine-standard': 'standard', 'alpine-extended': 'extended', 'alpine-virt': 'virt' };
+        const releases = [];
+        for (const branch of branches) {
+            if (releases.length >= keep) break;
+            const files = [];
+            let version = null;
+            let released;
+            for (const arch of ['x86_64', 'aarch64']) {
+                const yaml = (await text(`${base}${branch}/releases/${arch}/latest-releases.yaml`)) ?? '';
+                for (const block of yaml.split(/\n-\n/)) {
+                    const field = (key) => block.match(new RegExp(`^\\s*${key}:\\s*(.+)$`, 'm'))?.[1].trim();
+                    const edition = flavors[field('flavor')];
+                    const name = field('file');
+                    const sha256 = field('sha256');
+                    if (!edition || !name?.endsWith('.iso') || !/^[0-9a-f]{64}$/.test(sha256 ?? '')) continue;
+                    version ??= field('version');
+                    released ??= field('date');
+                    files.push({ edition, arch, name, tree: 'main', path: `${branch}/releases/${arch}/${name}`, sha256, size: Number(field('size')) || undefined });
+                }
+            }
+            if (files.length > 0) releases.push({ id: branch.slice(1), label: version ?? branch.slice(1), released, files });
+        }
+        return releases;
+    },
+
+    /** Manjaro: the current KDE, GNOME and Xfce images listed on manjaro.org (only the newest is kept online). */
+    async manjaro(product, keep) {
+        const html = (await text(product.listing)) ?? '';
+        const names = [...new Set([...html.matchAll(/download\.manjaro\.org\/((kde|gnome|xfce)\/([\d.]+)\/manjaro-\2-[\w.-]+\.iso)/g)].map((match) => match[1]))];
+        const byVersion = new Map();
+        for (const path of names) {
+            const [edition, version] = path.split('/');
+            const sha256 = (await text(`${product.official.main}${path}.sha256`))?.match(/^[0-9a-f]{64}/)?.[0];
+            if (!sha256) continue;
+            const list = byVersion.get(version) ?? [];
+            list.push({ edition, arch: 'x64', name: path.split('/').pop(), tree: 'main', path, sha256 });
+            byVersion.set(version, list);
+        }
+        return newestFirst([...byVersion.keys()]).slice(0, keep).map((version) => ({ id: version, label: version, files: byVersion.get(version) }));
+    },
+
+    /** fnOS: the vendor only serves the ISO from its own download page, so link there with the current version. */
+    async fnos(product) {
+        const html = ((await text(product.homepage)) ?? '').replace(/\\"/g, '"');
+        const version = html.match(/"download":\{"version":"([\d.]+)"/)?.[1];
+        if (!version) return [];
+        return [{ id: version, label: version, links: [{ label: 'Download from fnnas.com', url: product.homepage }] }];
     },
 
     async deepin(product, keep) {
@@ -328,6 +593,13 @@ const scrapers = {
 /* -------------------------------------------------------------- assembly */
 
 const EDITIONS = {
+    workstation: 'Workstation',
+    'server-dvd': 'Server DVD',
+    windows: 'Windows package',
+    linux: 'Linux package',
+    livecd: 'LiveCD',
+    package: 'Atlas package',
+    manager: 'Atlas Manager',
     desktop: 'Desktop',
     'live-server': 'Server',
     dvd: 'DVD',
@@ -336,10 +608,18 @@ const EDITIONS = {
     netinst: 'Network install',
     installer: 'Installer',
     live: 'Live',
+    cinnamon: 'Cinnamon',
+    mate: 'MATE',
+    xfce: 'Xfce',
+    kde: 'KDE Plasma',
+    gnome: 'GNOME',
+    standard: 'Standard',
+    extended: 'Extended',
+    virt: 'Virtual',
 };
 
 // Most useful image first on every page.
-const EDITION_ORDER = ['desktop', 'installer', 'dvd', 'dvd1', 'live-server', 'live', 'minimal', 'netinst', 'boot'];
+const EDITION_ORDER = ['package', 'manager', 'windows', 'linux', 'livecd', 'workstation', 'server-dvd', 'desktop', 'cinnamon', 'kde', 'standard', 'gnome', 'mate', 'xfce', 'extended', 'virt', 'installer', 'dvd', 'dvd1', 'live-server', 'live', 'minimal', 'netinst', 'boot'];
 
 /** Base URL of every tree a source serves for this product: { official: { tree: url }, tuna: {...} }. */
 function sourcesFor(product, registry) {
@@ -365,7 +645,7 @@ async function finishRelease(sources, release) {
         if (!file.size) file.size = await sizeOf(urlFor(sources, 'official', file));
     });
     // Checksum files can list images the server no longer hosts (Kali's live ISOs are torrent-only).
-    const hosted = await pool(release.files, 4, (file) => (file.size ? true : mirrorHas(urlFor(sources, 'official', file))));
+    const hosted = await pool(release.files, 4, (file) => (file.size ? true : officialHas(urlFor(sources, 'official', file))));
     release.files = release.files.filter((file, index) => hosted[index]);
     if (release.files.length === 0) return null;
 
@@ -380,6 +660,7 @@ async function finishRelease(sources, release) {
         label: release.label,
         ...(release.lts ? { lts: true } : {}),
         ...(release.build ? { build: release.build } : {}),
+        ...(release.released ? { released: release.released } : {}),
         mirrors: mirrorIds.filter((id, index) => available[index]),
         files: [...release.files].sort((a, b) => EDITION_ORDER.indexOf(a.edition) - EDITION_ORDER.indexOf(b.edition)).map((file) => ({
             edition: EDITIONS[file.edition] ?? file.edition,
@@ -388,7 +669,8 @@ async function finishRelease(sources, release) {
             tree: file.tree,
             path: file.path,
             size: file.size ?? null,
-            sha256: file.sha256,
+            ...(file.sha256 ? { sha256: file.sha256 } : {}),
+            ...(file.sha512 ? { sha512: file.sha512 } : {}),
         })),
     };
 }
@@ -442,13 +724,14 @@ async function withSupportDates(product, versions, keep) {
     }
 
     return list.map((version) => {
-        const key = product.eol.cycles?.[version.id] ?? version.id;
+        const key = product.eol.cycles?.[version.id] ?? (product.eol.major ? String(version.id).split(/[.-]/)[0] : version.id);
         const cycle = cycles.find((entry) => String(entry.cycle) === String(key));
         if (!cycle) return version;
         const released = isoDate(cycle.releaseDate);
         const eol = isoDate(cycle.eol);
         const supported = eol ? eol >= today : cycle.eol === false;
-        return { ...version, ...(released ? { released } : {}), ...(eol ? { eol } : {}), supported };
+        const latest = typeof cycle.latest === 'string' ? cycle.latest : null;
+        return { ...version, ...(released ? { released } : {}), ...(eol ? { eol } : {}), ...(latest ? { latest } : {}), supported };
     });
 }
 
@@ -491,6 +774,13 @@ async function main() {
         }
 
         try {
+            if (product.linksOnly) {
+                const versions = await withSupportDates(product, (await scrapers[product.scraper](product, keep)).slice(0, keep), keep);
+                if (!versions.length) throw new Error('no releases found');
+                products.push({ ...publicProduct(product), versions });
+                console.error(`${product.id}: ${versions.map((version) => version.label).join(' · ')}`);
+                continue;
+            }
             const candidates = await scrapers[product.scraper](product, keep);
             const allSources = sourcesFor(product, config.mirrors);
             const releases = [];

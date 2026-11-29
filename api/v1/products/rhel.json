@@ -1,0 +1,71 @@
+{
+  "generated": "2026-11-29T15:29:19.787Z",
+  "updated": "2026-11-29T15:22:52.649Z",
+  "id": "rhel",
+  "name": "Red Hat Enterprise Linux",
+  "platform": "linux",
+  "vendor": "Red Hat",
+  "signIn": "Red Hat account",
+  "homepage": "https://developers.redhat.com/products/rhel/download",
+  "page": "https://os.404x.io/iso.html?id=rhel",
+  "summary": "Red Hat's commercial distribution. The free Developer Subscription covers personal use; every download needs a Red Hat account.",
+  "releases": [
+    {
+      "id": "10",
+      "label": "10",
+      "lts": false,
+      "released": "2025-05-20",
+      "eol": "2035-05-31",
+      "supported": true,
+      "files": [],
+      "links": [
+        {
+          "label": "Red Hat Customer Portal",
+          "url": "https://access.redhat.com/downloads/content/rhel"
+        },
+        {
+          "label": "Developer Subscription",
+          "url": "https://developers.redhat.com/products/rhel/download"
+        }
+      ]
+    },
+    {
+      "id": "9",
+      "label": "9",
+      "lts": false,
+      "released": "2022-05-18",
+      "eol": "2032-05-31",
+      "supported": true,
+      "files": [],
+      "links": [
+        {
+          "label": "Red Hat Customer Portal",
+          "url": "https://access.redhat.com/downloads/content/rhel"
+        },
+        {
+          "label": "Developer Subscription",
+          "url": "https://developers.redhat.com/products/rhel/download"
+        }
+      ]
+    },
+    {
+      "id": "8",
+      "label": "8",
+      "lts": false,
+      "released": "2019-05-07",
+      "eol": "2029-05-31",
+      "supported": true,
+      "files": [],
+      "links": [
+        {
+          "label": "Red Hat Customer Portal",
+          "url": "https://access.redhat.com/downloads/content/rhel"
+        },
+        {
+          "label": "Developer Subscription",
+          "url": "https://developers.redhat.com/products/rhel/download"
+        }
+      ]
+    }
+  ]
+}

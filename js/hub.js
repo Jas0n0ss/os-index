@@ -1,5 +1,5 @@
 /* ==========================================================================
-   iso.404x.io — home hub (index.html)
+   Home hub (index.html)
    Mirror-ring instrument, catalogue bento and the web terminal, all fed from
    data/iso.json and data/products.json. Accent, telemetry and the status bar
    live in ui.js; location lookup is shared through window.isoUi.
@@ -16,6 +16,7 @@
     const REGION_LABEL = { cn: 'CN_MAINLAND', asia: 'ASIA', oceania: 'OCEANIA', europe: 'EUROPE', americas: 'AMERICAS' };
     const REGIONS = ['cn', 'asia', 'oceania', 'europe', 'americas'];
 
+    const SITE_NAME = window.isoSite?.name ?? location.host;
     let data = null;
     let raw = null; // data/iso.json as published, for the download command
     let where = { country: null, region: null, tz: '' };
@@ -34,7 +35,10 @@
                 id: family.id,
                 name: family.label,
                 versions: (versions[family.id] ?? []).slice(0, 3),
-                href: `windows.html?family=${family.id}`,
+                href: (() => {
+                    const product = (win?.products ?? []).find((entry) => entry.family === family.id && entry.arch !== 'arm64');
+                    return product ? `windows.html#${encodeURIComponent(product.id)}` : `windows.html?family=${family.id}`;
+                })(),
             })),
             products: iso.products.map((product) => ({
                 id: product.id,
@@ -67,7 +71,7 @@
     function render() {
         const products = data.products;
         const linux = products.filter((product) => product.platform === 'linux');
-        const vmware = products.filter((product) => product.platform === 'vmware');
+        const virt = products.filter((product) => product.platform === 'virt');
         const sql = products.filter((product) => product.platform === 'windows');
 
         $('#win-rows').innerHTML = [
@@ -76,7 +80,7 @@
             row('office.html', 'Office', 'LTSC 2024', 'office'),
         ].join('');
         $('#lin-rows').innerHTML = linux.map((product) => row(productHref(product.id), esc(product.name) + chips(product), product.versions[0], product.id)).join('');
-        $('#vm-rows').innerHTML = vmware.map((product) => row(productHref(product.id), esc(product.name), product.versions[0], product.id)).join('');
+        $('#vm-rows').innerHTML = virt.map((product) => row(productHref(product.id), esc(product.name) + chips(product), product.versions[0], product.id)).join('');
 
         $('#matrix tbody').innerHTML = linux
             .map((product) => `<tr><td><a href="${esc(productHref(product.id))}">${esc(product.name)}</a></td>${[0, 1, 2]
@@ -340,7 +344,8 @@
     };
     const pad = (text, size) => String(text).padEnd(size, ' ');
     const ids = () => [...data.products.map((product) => product.id), ...data.windows.map((entry) => entry.id), 'office', 'chocolatey', 'activation'];
-    const PLATFORMS = ['linux', 'microsoft', 'vmware'];
+    const PLATFORMS = ['linux', 'microsoft', 'virt'];
+    const PLATFORM_ALIASES = { windows: 'microsoft', vmware: 'virt', virtualisation: 'virt', virtualization: 'virt' };
     const TOOLS = { office: ['Office', 'office.html'], chocolatey: ['Chocolatey', 'chocolatey.html'], activation: ['Activation guide', 'activation.html'] };
 
     const COMMANDS = {
@@ -356,13 +361,13 @@
         about: {
             about: 'what this is',
             run() {
-                print('iso.404x.io — an unofficial index of official OS images.\nWindows via Microsoft\'s own download service; Linux read from each vendor\'s\ndownload tree daily; VMware and RHEL link to the vendor portal.\nEvery product keeps its latest three releases (N, N-1, N-2).');
+                print(`${esc(SITE_NAME)} — an unofficial index of official OS images.\nWindows via Microsoft\'s own download service; Linux read from each vendor\'s\ndownload tree daily; VMware and RHEL link to the vendor portal.\nEvery product keeps its latest three releases (N, N-1, N-2).`);
             },
         },
         ls: {
-            about: 'ls [linux|microsoft|vmware]',
+            about: 'ls [linux|microsoft|virt]',
             run([platform]) {
-                const groups = platform ? [platform === 'windows' ? 'microsoft' : platform] : PLATFORMS;
+                const groups = platform ? [PLATFORM_ALIASES[platform] ?? platform] : PLATFORMS;
                 for (const group of groups) {
                     if (!PLATFORMS.includes(group)) {
                         print(`ls: cannot access '${esc(group)}': No such platform`, 'err');
@@ -380,7 +385,7 @@
                         : data.products.filter((product) => product.platform === group).map((product) => [product.id, product.name + (product.gated ? ' *' : ''), product.versions.join(', ')]);
                     print(rows.map(([id, name, versions]) => `  ${pad(id, 15)}<span class="hi">${esc(pad(name, 24))}</span><span class="dim">${esc(versions)}</span>`).join('\n'));
                 }
-                if (!platform || platform !== 'microsoft') print('<span class="dim">  * vendor sign-in required</span>');
+                if (PLATFORM_ALIASES[platform] !== 'microsoft' && platform !== 'microsoft') print('<span class="dim">  * vendor sign-in required</span>');
             },
         },
         info: {
@@ -510,7 +515,7 @@
                 const block = '<span class="acc">██████</span>';
                 const ghost = '<span class="dim">██████</span>';
                 const synced = new Date(data.updated).toISOString().slice(0, 16).replace('T', ' ');
-                print(`  ${block}  ${block}   <span class="hi">guest</span>@<span class="hi">iso.404x.io</span>
+                print(`  ${block}  ${block}   <span class="hi">guest</span>@<span class="hi">${esc(SITE_NAME)}</span>
   ${block}  ${block}   ------------------
   ${block}  ${block}   <span class="acc">Catalog</span>  ${data.windows.length + data.products.length + 1} products
                    <span class="acc">Policy</span>   N, N-1, N-2
@@ -627,7 +632,7 @@
     async function boot() {
         $$('[data-scramble]').forEach((element, index) => scramble(element, 120 + index * 260));
         decorate();
-        print('<span class="acc">iso.404x.io</span> terminal v2.0 — type <span class="acc">help</span> to begin.');
+        print(`<span class="acc">${esc(SITE_NAME)}</span> terminal v2.0 — type <span class="acc">help</span> to begin.`);
         try {
             const [iso, win] = await Promise.all([
                 fetch('data/iso.json', { cache: 'no-cache' }).then((response) => response.json()),

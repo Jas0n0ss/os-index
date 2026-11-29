@@ -1,12 +1,12 @@
-/* Top menus, shared by every page: Linux, Microsoft and VMware.
+/* Top menus, shared by every page: Linux, Microsoft and Virtualisation.
    Each page ships the three triggers with empty native popovers (#menu-linux,
-   #menu-microsoft, #menu-vmware) plus one combined sheet for phones (#menu-all).
+   #menu-microsoft, #menu-virt) plus one combined sheet for phones (#menu-all).
    This script fills them from data/iso.json and data/products.json. The browser
    handles open/close, Esc, light dismiss, and closing one menu when another opens. */
 (() => {
     'use strict';
 
-    const MENUS = ['linux', 'microsoft', 'vmware'];
+    const MENUS = ['linux', 'microsoft', 'virt'];
     const panels = Object.fromEntries(MENUS.map((id) => [id, document.getElementById(`menu-${id}`)]));
     const sheet = document.getElementById('menu-all');
     if (!sheet && !panels.linux) return;
@@ -21,13 +21,14 @@
     const ICONS = {
         microsoft: '<svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M1 2.3 6.7 1.5v5.4H1zm6.4-.9L15 .3v6.6H7.4zM1 7.6h5.7V13L1 12.2zm6.4 0H15v6.6l-7.6-1.1z"/></svg>',
         linux: '<svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 1c-1.7 0-2.6 1.4-2.6 3.2 0 1-.2 1.6-.8 2.5C3.7 8 2.8 9.6 3 11.3c-.6.3-1 .9-.8 1.4.3.8 1.6.6 2.5 1.2.9.6 2 .6 2.5-.2h1.6c.5.8 1.6.8 2.5.2.9-.6 2.2-.4 2.5-1.2.2-.5-.2-1.1-.8-1.4.2-1.7-.7-3.3-1.6-4.6-.6-.9-.8-1.5-.8-2.5C10.6 2.4 9.7 1 8 1Z"/></svg>',
-        vmware: '<svg viewBox="0 0 16 16" aria-hidden="true"><rect x="1.5" y="3" width="13" height="8.5" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M5 14h6" stroke="currentColor" stroke-width="1.5"/></svg>',
+        virt: '<svg viewBox="0 0 16 16" aria-hidden="true"><rect x="1.5" y="3" width="13" height="8.5" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M5 14h6" stroke="currentColor" stroke-width="1.5"/></svg>',
     };
-    const LABELS = { linux: 'Linux', microsoft: 'Microsoft', vmware: 'VMware' };
+    const LABELS = { linux: 'Linux', microsoft: 'Microsoft', virt: 'Virtualisation' };
 
     const isCurrent = (href) => {
         const target = new URL(href, here);
         if ((target.pathname.split('/').pop().replace(/\.html$/, '') || 'index') !== page) return false;
+        if (target.hash && target.hash !== here.hash) return false;
         return ['id', 'family'].every((key) => (target.searchParams.get(key) ?? '') === (here.searchParams.get(key) ?? ''));
     };
 
@@ -45,10 +46,8 @@
 
     const group = (label, items) => (items.length ? `<p class="mega-group">${escapeHtml(label)}</p><ul>${items.join('')}</ul>` : '');
 
-    const tagsFor = (product) => [
-        ...(product.gated ? [{ kind: 'gated', label: 'Sign-in' }] : []),
-        ...(product.tag === 'cn' ? [{ kind: 'cn', label: 'China' }] : []),
-    ];
+    // The China group heading already says where those come from, so only sign-in is tagged.
+    const tagsFor = (product) => (product.gated ? [{ kind: 'gated', label: 'Sign-in' }] : []);
 
     const isoItem = (product) => {
         const latest = product.versions?.[0];
@@ -72,40 +71,50 @@
             { id: 'windows-server', label: 'Windows Server' },
         ];
         const latestOf = (familyId) => windowsData?.products?.find((product) => product.family === familyId)?.version ?? '';
+        // Straight to the newest x64 release of the family, not the whole catalogue.
+        const newestHref = (familyId) => {
+            const product = windowsData?.products?.find((entry) => entry.family === familyId && entry.arch !== 'arm64');
+            return product ? `windows.html#${encodeURIComponent(product.id)}` : `windows.html?family=${familyId}`;
+        };
 
-        const windows = families.map((family) => item({ href: `windows.html?family=${family.id}`, name: family.label, version: latestOf(family.id), logo: family.id }));
-        const serverApps = of('windows').map(isoItem);
+        const windows = families.map((family) => item({ href: newestHref(family.id), name: family.label, version: latestOf(family.id), logo: family.id }));
+        const inGroup = (platform, groupId) => of(platform).filter((product) => product.group === groupId).map(isoItem);
+        // Every group a platform defines (data/iso.config.json → platforms[].groups), in order.
+        const grouped = (platform) => (isoData?.platforms?.find((entry) => entry.id === platform)?.groups ?? [])
+            .map((entry) => group(entry.label, inGroup(platform, entry.id)))
+            .join('');
+        const windowsExtras = inGroup('windows', 'windows');
+        const windowsTools = inGroup('windows', 'tools');
+        const serverApps = inGroup('windows', 'apps');
         const office = [
             item({ href: 'office.html', name: 'Office', version: 'LTSC 2024', sub: 'Deployment tool and C2R images', logo: 'office' }),
             item({ href: 'chocolatey.html', name: 'Chocolatey', version: 'choco', sub: 'One command installs your software', logo: 'chocolatey' }),
             item({ href: 'activation.html', name: 'Activation', version: 'MAS', sub: 'Windows and Office, step by step', logo: 'activation' }),
         ];
         const linux = of('linux');
-        const vmware = of('vmware');
+        const virt = of('virt');
 
         return [
             {
                 id: 'linux',
                 count: linux.length,
                 unit: 'distributions',
-                body: `<ul>${linux.map(isoItem).join('')}</ul>`,
+                body: grouped('linux'),
                 more: ['iso.html#linux', 'All Linux ISOs'],
             },
             {
                 id: 'microsoft',
-                count: windows.length + serverApps.length + office.length,
+                count: windows.length + windowsExtras.length + serverApps.length + office.length + windowsTools.length,
                 unit: 'entries',
-                body: group('Windows', windows) + group('Server apps', serverApps) + group('Office & post-install', office),
+                body: group('Windows', [...windows, ...windowsExtras]) + group('Server apps', serverApps) + group('Office & post-install', office) + group('Tools', windowsTools),
                 more: ['windows.html', 'Windows catalogue'],
             },
             {
-                id: 'vmware',
-                count: vmware.length,
+                id: 'virt',
+                count: virt.length,
                 unit: 'products',
-                body:
-                    group('Desktop hypervisors', vmware.filter((product) => product.group === 'desktop').map(isoItem)) +
-                    group('Servers', vmware.filter((product) => product.group === 'server').map(isoItem)),
-                more: ['iso.html#vmware', 'All VMware products'],
+                body: grouped('virt'),
+                more: ['iso.html#virt', 'All virtualisation products'],
             },
         ];
     }
@@ -134,7 +143,7 @@
             const currentPlatform = isoData?.products?.find((product) => product.id === currentId)?.platform;
             const openId = ['windows', 'office', 'chocolatey', 'activation'].includes(page) || currentPlatform === 'windows'
                 ? 'microsoft'
-                : currentPlatform === 'vmware' ? 'vmware' : 'linux';
+                : currentPlatform === 'virt' ? 'virt' : 'linux';
             sheet.innerHTML = list.map((section) => `
                 <section class="mega-col" aria-labelledby="sheet-${section.id}">
                     <h2 class="mega-title"><button class="mega-head" type="button" id="sheet-${section.id}" aria-expanded="${section.id === openId}" aria-controls="sheet-list-${section.id}">${title(section)}</button></h2>
@@ -187,7 +196,7 @@
     if ('requestIdleCallback' in window) window.requestIdleCallback(() => fill(), { timeout: 2500 });
     else window.setTimeout(fill, 1200);
 
-    // Preview hook: ?menu=linux|microsoft|vmware|all shows that menu on load.
+    // Preview hook: ?menu=linux|microsoft|virt|all shows that menu on load.
     const preview = here.searchParams.get('menu');
     if (preview) {
         const id = `menu-${preview === 'open' ? 'linux' : preview}`;

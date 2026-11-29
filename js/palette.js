@@ -19,7 +19,7 @@
         const load = (url) => fetch(url, { cache: 'no-cache' }).then((response) => (response.ok ? response.json() : null)).catch(() => null);
         const [iso, windows] = await Promise.all([load('data/iso.json'), load('data/products.json')]);
         const list = [];
-        const platformLabel = { linux: 'Linux', windows: 'Microsoft', vmware: 'VMware' };
+        const platformLabel = { linux: 'Linux', windows: 'Microsoft', virt: 'Virtualisation' };
 
         for (const product of iso?.products ?? []) {
             const latest = product.versions[0];
@@ -48,7 +48,10 @@
                 logo: family.id,
                 title: family.label,
                 hint: latestByFamily.get(family.id) ?? '',
-                href: `windows.html?family=${family.id}`,
+                href: (() => {
+                    const product = (windows?.products ?? []).find((entry) => entry.family === family.id && entry.arch !== 'arm64');
+                    return product ? `windows.html#${encodeURIComponent(product.id)}` : `windows.html?family=${family.id}`;
+                })(),
                 keys: `${family.label} windows microsoft`,
             });
         }
@@ -57,6 +60,11 @@
             { group: 'Microsoft', logo: 'chocolatey', title: 'Chocolatey', hint: 'post-install', href: 'chocolatey.html', keys: 'chocolatey choco packages software' },
             { group: 'Microsoft', logo: 'activation', title: 'Activation', hint: 'MAS', href: 'activation.html', keys: 'activation activate mas kms hwid' },
             { group: 'Actions', title: 'Open the terminal', hint: '$', href: 'index.html#console', keys: 'terminal console shell cli' },
+            { group: 'Toolbox', title: 'Verify an ISO (SHA-256 in your browser)', hint: 'tool', href: 'tools.html#verify', keys: 'verify checksum sha256 hash iso' },
+            { group: 'Toolbox', title: 'Unattended Windows install (autounattend.xml)', hint: 'tool', href: 'tools.html#unattend', keys: 'autounattend unattend answer file tpm bypass local account' },
+            { group: 'Toolbox', title: 'KMS client keys (GVLK)', hint: 'tool', href: 'tools.html#kms', keys: 'kms gvlk volume license key slmgr' },
+            { group: 'Toolbox', title: 'Post-install commands (winget, apt, dnf…)', hint: 'tool', href: 'tools.html#postinstall', keys: 'winget apt dnf pacman zypper post install software' },
+            { group: 'Toolbox', title: 'JSON API', hint: 'api', href: 'tools.html#api', keys: 'api json automation' },
             { group: 'Actions', title: 'Support timeline', hint: 'EOL', href: 'iso.html#support', keys: 'support timeline eol end of life' },
             { group: 'Actions', title: 'Subscribe to new releases (Atom feed)', hint: 'RSS', href: 'feed.xml', keys: 'rss atom feed subscribe new releases' },
             { group: 'Actions', title: 'Switch accent: MATRIX_GREEN / AMBER_CRT', hint: 'theme', action: 'accent', keys: 'theme accent color green amber' },

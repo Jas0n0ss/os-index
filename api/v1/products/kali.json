@@ -1,0 +1,351 @@
+{
+  "generated": "2026-11-29T15:29:19.787Z",
+  "updated": "2026-11-29T15:22:52.649Z",
+  "id": "kali",
+  "name": "Kali Linux",
+  "platform": "linux",
+  "vendor": "OffSec",
+  "signIn": null,
+  "homepage": "https://www.kali.org/get-kali/",
+  "page": "https://os.404x.io/iso.html?id=kali",
+  "summary": "Debian-based distribution for penetration testing and security research, released quarterly.",
+  "releases": [
+    {
+      "id": "2026.3",
+      "label": "2026.3",
+      "lts": false,
+      "released": null,
+      "eol": null,
+      "supported": null,
+      "files": [
+        {
+          "name": "kali-linux-2026.3-installer-amd64.iso",
+          "edition": "Installer",
+          "arch": "amd64",
+          "size": 5047031808,
+          "sha256": "db9cbed33edb45727d16911813c2434fcd1419585007884153be22a03b30ec2f",
+          "sha512": null,
+          "url": "https://cdimage.kali.org/kali-2026.3/kali-linux-2026.3-installer-amd64.iso",
+          "mirrors": [
+            {
+              "id": "tuna",
+              "label": "Tsinghua University TUNA",
+              "region": "cn",
+              "url": "https://mirrors.tuna.tsinghua.edu.cn/kali-images/kali-2026.3/kali-linux-2026.3-installer-amd64.iso"
+            },
+            {
+              "id": "ustc",
+              "label": "USTC",
+              "region": "cn",
+              "url": "https://mirrors.ustc.edu.cn/kali-images/kali-2026.3/kali-linux-2026.3-installer-amd64.iso"
+            },
+            {
+              "id": "aliyun",
+              "label": "Alibaba Cloud",
+              "region": "cn",
+              "url": "https://mirrors.aliyun.com/kali-images/kali-2026.3/kali-linux-2026.3-installer-amd64.iso"
+            },
+            {
+              "id": "xtom-hk",
+              "label": "xTom Hong Kong",
+              "region": "asia",
+              "url": "https://mirror.xtom.com.hk/kali-images/kali-2026.3/kali-linux-2026.3-installer-amd64.iso"
+            },
+            {
+              "id": "xtom-jp",
+              "label": "xTom Japan",
+              "region": "asia",
+              "url": "https://mirrors.xtom.jp/kali-images/kali-2026.3/kali-linux-2026.3-installer-amd64.iso"
+            },
+            {
+              "id": "jaist",
+              "label": "JAIST",
+              "region": "asia",
+              "url": "https://ftp.jaist.ac.jp/pub/Linux/kali-images/kali-2026.3/kali-linux-2026.3-installer-amd64.iso"
+            },
+            {
+              "id": "freedif",
+              "label": "Freedif Singapore",
+              "region": "asia",
+              "url": "https://mirror.freedif.org/kali-images/kali-2026.3/kali-linux-2026.3-installer-amd64.iso"
+            },
+            {
+              "id": "xtom-au",
+              "label": "xTom Australia",
+              "region": "oceania",
+              "url": "https://mirrors.xtom.au/kali-images/kali-2026.3/kali-linux-2026.3-installer-amd64.iso"
+            },
+            {
+              "id": "init7",
+              "label": "Init7 Switzerland",
+              "region": "europe",
+              "url": "https://mirror.init7.net/kali-images/kali-2026.3/kali-linux-2026.3-installer-amd64.iso"
+            },
+            {
+              "id": "dotsrc",
+              "label": "dotsrc.org Denmark",
+              "region": "europe",
+              "url": "https://mirrors.dotsrc.org/kali-images/kali-2026.3/kali-linux-2026.3-installer-amd64.iso"
+            }
+          ]
+        },
+        {
+          "name": "kali-linux-2026.3-installer-arm64.iso",
+          "edition": "Installer",
+          "arch": "arm64",
+          "size": 4051513344,
+          "sha256": "c4a7f9bf3a0ff07c8263fe9e9b0edba0cc3d9b408f1d8f06c066df0afce23072",
+          "sha512": null,
+          "url": "https://cdimage.kali.org/kali-2026.3/kali-linux-2026.3-installer-arm64.iso",
+          "mirrors": [
+            {
+              "id": "tuna",
+              "label": "Tsinghua University TUNA",
+              "region": "cn",
+              "url": "https://mirrors.tuna.tsinghua.edu.cn/kali-images/kali-2026.3/kali-linux-2026.3-installer-arm64.iso"
+            },
+            {
+              "id": "ustc",
+              "label": "USTC",
+              "region": "cn",
+              "url": "https://mirrors.ustc.edu.cn/kali-images/kali-2026.3/kali-linux-2026.3-installer-arm64.iso"
+            },
+            {
+              "id": "aliyun",
+              "label": "Alibaba Cloud",
+              "region": "cn",
+              "url": "https://mirrors.aliyun.com/kali-images/kali-2026.3/kali-linux-2026.3-installer-arm64.iso"
+            },
+            {
+              "id": "xtom-hk",
+              "label": "xTom Hong Kong",
+              "region": "asia",
+              "url": "https://mirror.xtom.com.hk/kali-images/kali-2026.3/kali-linux-2026.3-installer-arm64.iso"
+            },
+            {
+              "id": "xtom-jp",
+              "label": "xTom Japan",
+              "region": "asia",
+              "url": "https://mirrors.xtom.jp/kali-images/kali-2026.3/kali-linux-2026.3-installer-arm64.iso"
+            },
+            {
+              "id": "jaist",
+              "label": "JAIST",
+              "region": "asia",
+              "url": "https://ftp.jaist.ac.jp/pub/Linux/kali-images/kali-2026.3/kali-linux-2026.3-installer-arm64.iso"
+            },
+            {
+              "id": "freedif",
+              "label": "Freedif Singapore",
+              "region": "asia",
+              "url": "https://mirror.freedif.org/kali-images/kali-2026.3/kali-linux-2026.3-installer-arm64.iso"
+            },
+            {
+              "id": "xtom-au",
+              "label": "xTom Australia",
+              "region": "oceania",
+              "url": "https://mirrors.xtom.au/kali-images/kali-2026.3/kali-linux-2026.3-installer-arm64.iso"
+            },
+            {
+              "id": "init7",
+              "label": "Init7 Switzerland",
+              "region": "europe",
+              "url": "https://mirror.init7.net/kali-images/kali-2026.3/kali-linux-2026.3-installer-arm64.iso"
+            },
+            {
+              "id": "dotsrc",
+              "label": "dotsrc.org Denmark",
+              "region": "europe",
+              "url": "https://mirrors.dotsrc.org/kali-images/kali-2026.3/kali-linux-2026.3-installer-arm64.iso"
+            }
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "2026.2",
+      "label": "2026.2",
+      "lts": false,
+      "released": null,
+      "eol": null,
+      "supported": null,
+      "files": [
+        {
+          "name": "kali-linux-2026.2-installer-amd64.iso",
+          "edition": "Installer",
+          "arch": "amd64",
+          "size": 4802531328,
+          "sha256": "6dbefacc95e3b556c19c48e8bae39b8b505e2d3a1aba0bfb7ab62b036c3d2ba3",
+          "sha512": null,
+          "url": "https://cdimage.kali.org/kali-2026.2/kali-linux-2026.2-installer-amd64.iso",
+          "mirrors": [
+            {
+              "id": "tuna",
+              "label": "Tsinghua University TUNA",
+              "region": "cn",
+              "url": "https://mirrors.tuna.tsinghua.edu.cn/kali-images/kali-2026.2/kali-linux-2026.2-installer-amd64.iso"
+            },
+            {
+              "id": "ustc",
+              "label": "USTC",
+              "region": "cn",
+              "url": "https://mirrors.ustc.edu.cn/kali-images/kali-2026.2/kali-linux-2026.2-installer-amd64.iso"
+            },
+            {
+              "id": "aliyun",
+              "label": "Alibaba Cloud",
+              "region": "cn",
+              "url": "https://mirrors.aliyun.com/kali-images/kali-2026.2/kali-linux-2026.2-installer-amd64.iso"
+            },
+            {
+              "id": "xtom-hk",
+              "label": "xTom Hong Kong",
+              "region": "asia",
+              "url": "https://mirror.xtom.com.hk/kali-images/kali-2026.2/kali-linux-2026.2-installer-amd64.iso"
+            },
+            {
+              "id": "xtom-jp",
+              "label": "xTom Japan",
+              "region": "asia",
+              "url": "https://mirrors.xtom.jp/kali-images/kali-2026.2/kali-linux-2026.2-installer-amd64.iso"
+            },
+            {
+              "id": "jaist",
+              "label": "JAIST",
+              "region": "asia",
+              "url": "https://ftp.jaist.ac.jp/pub/Linux/kali-images/kali-2026.2/kali-linux-2026.2-installer-amd64.iso"
+            },
+            {
+              "id": "freedif",
+              "label": "Freedif Singapore",
+              "region": "asia",
+              "url": "https://mirror.freedif.org/kali-images/kali-2026.2/kali-linux-2026.2-installer-amd64.iso"
+            },
+            {
+              "id": "xtom-au",
+              "label": "xTom Australia",
+              "region": "oceania",
+              "url": "https://mirrors.xtom.au/kali-images/kali-2026.2/kali-linux-2026.2-installer-amd64.iso"
+            },
+            {
+              "id": "init7",
+              "label": "Init7 Switzerland",
+              "region": "europe",
+              "url": "https://mirror.init7.net/kali-images/kali-2026.2/kali-linux-2026.2-installer-amd64.iso"
+            },
+            {
+              "id": "dotsrc",
+              "label": "dotsrc.org Denmark",
+              "region": "europe",
+              "url": "https://mirrors.dotsrc.org/kali-images/kali-2026.2/kali-linux-2026.2-installer-amd64.iso"
+            }
+          ]
+        },
+        {
+          "name": "kali-linux-2026.2-installer-arm64.iso",
+          "edition": "Installer",
+          "arch": "arm64",
+          "size": 3972624384,
+          "sha256": "b9a08050ee522fbee7cac703b1bc48178f79eb974c962d4ed9dc1ccfdfa77fb6",
+          "sha512": null,
+          "url": "https://cdimage.kali.org/kali-2026.2/kali-linux-2026.2-installer-arm64.iso",
+          "mirrors": [
+            {
+              "id": "tuna",
+              "label": "Tsinghua University TUNA",
+              "region": "cn",
+              "url": "https://mirrors.tuna.tsinghua.edu.cn/kali-images/kali-2026.2/kali-linux-2026.2-installer-arm64.iso"
+            },
+            {
+              "id": "ustc",
+              "label": "USTC",
+              "region": "cn",
+              "url": "https://mirrors.ustc.edu.cn/kali-images/kali-2026.2/kali-linux-2026.2-installer-arm64.iso"
+            },
+            {
+              "id": "aliyun",
+              "label": "Alibaba Cloud",
+              "region": "cn",
+              "url": "https://mirrors.aliyun.com/kali-images/kali-2026.2/kali-linux-2026.2-installer-arm64.iso"
+            },
+            {
+              "id": "xtom-hk",
+              "label": "xTom Hong Kong",
+              "region": "asia",
+              "url": "https://mirror.xtom.com.hk/kali-images/kali-2026.2/kali-linux-2026.2-installer-arm64.iso"
+            },
+            {
+              "id": "xtom-jp",
+              "label": "xTom Japan",
+              "region": "asia",
+              "url": "https://mirrors.xtom.jp/kali-images/kali-2026.2/kali-linux-2026.2-installer-arm64.iso"
+            },
+            {
+              "id": "jaist",
+              "label": "JAIST",
+              "region": "asia",
+              "url": "https://ftp.jaist.ac.jp/pub/Linux/kali-images/kali-2026.2/kali-linux-2026.2-installer-arm64.iso"
+            },
+            {
+              "id": "freedif",
+              "label": "Freedif Singapore",
+              "region": "asia",
+              "url": "https://mirror.freedif.org/kali-images/kali-2026.2/kali-linux-2026.2-installer-arm64.iso"
+            },
+            {
+              "id": "xtom-au",
+              "label": "xTom Australia",
+              "region": "oceania",
+              "url": "https://mirrors.xtom.au/kali-images/kali-2026.2/kali-linux-2026.2-installer-arm64.iso"
+            },
+            {
+              "id": "init7",
+              "label": "Init7 Switzerland",
+              "region": "europe",
+              "url": "https://mirror.init7.net/kali-images/kali-2026.2/kali-linux-2026.2-installer-arm64.iso"
+            },
+            {
+              "id": "dotsrc",
+              "label": "dotsrc.org Denmark",
+              "region": "europe",
+              "url": "https://mirrors.dotsrc.org/kali-images/kali-2026.2/kali-linux-2026.2-installer-arm64.iso"
+            }
+          ]
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "2026.1",
+      "label": "2026.1",
+      "lts": false,
+      "released": null,
+      "eol": null,
+      "supported": null,
+      "files": [
+        {
+          "name": "kali-linux-2026.1-installer-amd64.iso",
+          "edition": "Installer",
+          "arch": "amd64",
+          "size": null,
+          "sha256": "271477ad6ea2676c7346576971b9acc2d32fabd9c2bbaf0e6302397626149306",
+          "sha512": null,
+          "url": "https://old.kali.org/kali-images/kali-2026.1/kali-linux-2026.1-installer-amd64.iso",
+          "mirrors": []
+        },
+        {
+          "name": "kali-linux-2026.1-installer-arm64.iso",
+          "edition": "Installer",
+          "arch": "arm64",
+          "size": null,
+          "sha256": "c92c79d7267c93245962cf696c9da8105bf40855744513fbaaec41db17d307e1",
+          "sha512": null,
+          "url": "https://old.kali.org/kali-images/kali-2026.1/kali-linux-2026.1-installer-arm64.iso",
+          "mirrors": []
+        }
+      ],
+      "links": []
+    }
+  ]
+}

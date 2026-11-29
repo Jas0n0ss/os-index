@@ -1,7 +1,7 @@
-iso.404x.io
+os.404x.io
 ===========
 
-**[iso.404x.io](https://iso.404x.io)** (formerly MSDL) is a static index of
+**[os.404x.io](https://os.404x.io)** (formerly iso.404x.io and MSDL) is a static index of
 official operating system images:
 
 - **Windows** — every release Microsoft still serves (retail, Arm64, Server), plus Office and
@@ -164,6 +164,45 @@ differently); the next refresh probes it.
 The shared header (brand, ISO menu, page links) lives in `tools/sync-header.mjs`, which writes it
 into every page; CI fails when a page drifts (`node tools/sync-header.mjs --check`).
 
+Toolbox (tools.html)
+--------------------
+
+- **Verify an ISO** — drop a file; a Web Worker (`js/sha256-worker.js`) streams it through
+  SHA-256 in 8 MB slices and matches the result against every checksum in the index.
+  Nothing is uploaded.
+- **Unattended Windows install** — builds `autounattend.xml`: edition, language, local
+  account, optional TPM/Secure Boot/RAM check bypass, no-network OOBE, optional disk wipe.
+- **KMS client keys** — Microsoft's published GVLKs for Windows, Windows Server and Office
+  (`tools/update-kms.mjs` → `data/kms.json`, refreshed daily) with the `slmgr` / `ospp`
+  commands.
+- **Post-install commands** — winget for Windows; apt / dnf / pacman / zypper for Linux.
+- **JSON API** — `tools/build-api.mjs` writes `/api/v1/index.json` and
+  `/api/v1/products/<id>.json` (releases, files, SHA-256/512, official and mirror URLs,
+  support dates), CORS open.
+
+Product pages also carry VM one-liners (QEMU, virt-install, Hyper-V, VirtualBox), an
+install walkthrough and GPG verification for vendors that sign their checksums (Ubuntu,
+Debian, Fedora, Rocky, AlmaLinux, Kali, Arch).
+
+Catalogue sources
+-----------------
+
+The top menus are **Linux**, **Microsoft** and **Virtualisation**. Each product's menu and
+overview group comes from `platforms[].groups` in `data/iso.config.json` (for example Linux →
+General purpose, Enterprise (RHEL family), Desktop & security, China, NAS & storage), and
+`tools/validate-iso.mjs` fails if a product names a group its platform does not define.
+
+| Product | Source | Notes |
+| --- | --- | --- |
+| Ubuntu, CentOS Stream, Rocky, AlmaLinux, Debian, Linux Mint, Fedora, openSUSE Leap, Arch, Manjaro, Alpine, deepin, openEuler, Kali | each vendor's download tree | checksums from the vendor; openSUSE Leap 16 publishes SHA-512 |
+| Proxmox VE, TrueNAS | vendor download servers | Proxmox under Virtualisation, TrueNAS under Linux → NAS & storage |
+| Atlas OS, Ventoy | GitHub releases | GitHub's recorded SHA-256 per asset |
+| VirtIO drivers | fedorapeople.org | no published ISO checksum; direct links |
+| fnOS (飞牛 NAS) | fnnas.com download page | current version only; the vendor blocks downloads linked from other sites, so the page links to its download page |
+| SQL Server 2022 / 2019 | Microsoft fwlinks | direct Developer installers |
+| RHEL | Red Hat Customer Portal API | bring-your-own-token script, run locally |
+| VMware, UOS, ESXi/vCenter | vendor portals | sign-in required; no official public route |
+
 Download tools
 --------------
 
@@ -236,8 +275,8 @@ The site is static, so Pages serves the repository root as-is.
 
 1. Cloudflare dashboard → **Workers & Pages → Create → Pages → Connect to Git** and pick
    `Jas0n0ss/msdl`. Framework preset: *None*, build command: empty, output directory: `/`.
-2. **Custom domains → Set up a custom domain** → `iso.404x.io`, or run the *Set up custom domain*
-   workflow, which also adds a 301 redirect rule from the old `msdl.404x.io` (token needs
+2. **Custom domains → Set up a custom domain** → `os.404x.io`, or run the *Set up custom domain*
+   workflow, which also adds a 301 redirect rule from each old host in `redirectFrom` (`msdl.404x.io`, `iso.404x.io`) (token needs
    Zone → Single Redirect → Edit). The Pages project itself is still called `msdl` — Cloudflare
    cannot rename projects, and the name is never visible.
 3. `.github/workflows/deploy-cloudflare.yml` deploys on every push once two repository secrets
@@ -253,12 +292,31 @@ The download proxy is **not** part of Pages. It runs as a Worker with Browser Re
 
 ```bash
 cd worker && npm install && npx wrangler deploy
-# https://api.iso.404x.io/skuinfo?product_id=3813
-# https://api.iso.404x.io/proxy?product_id=3813&sku_id=27160
+# https://api.os.404x.io/skuinfo?product_id=3813
+# https://api.os.404x.io/proxy?product_id=3813&sku_id=27160
 ```
 
 `index.html` points `<meta name="iso-api">` at that Worker. A Node container (`server/`) is kept
 as an alternative for hosts without Browser Rendering.
+
+Moving to another domain
+------------------------
+
+Nothing in the code names the domain. `site.config.json` holds the site name, public
+origin, download API, repository and Cloudflare project names; `tools/sync-header.mjs`
+writes them into every page (titles, Open Graph tags, `<meta name="site-name">`), the CSP
+in `_headers`, the web app manifest and both `wrangler.toml` files, and CI reads the same
+file. The Pages Function and the scripts use the request's own origin.
+
+1. Edit `site.config.json` (`name`, `origin`, `api`, `cloudflare.*`; put the old host in
+   `redirectFrom` to keep old links working).
+2. `node tools/sync-header.mjs`, then commit. CI fails if a page was not synced.
+3. Push: Pages and the API Worker deploy under the configured names.
+4. Run the *Set up custom domain* workflow: DNS record, Pages custom domain, 301s from
+   `redirectFrom`.
+
+To run elsewhere than Cloudflare, serve the repository root with any static host; only
+the share-preview function (`functions/`), `_headers` and `_redirects` are Pages-specific.
 
 Running locally
 ---------------

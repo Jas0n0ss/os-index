@@ -1,5 +1,5 @@
 /* ==========================================================================
-   iso.404x.io — Linux, VMware and SQL Server images (iso.html)
+   Linux, virtualisation and SQL Server images (iso.html)
    iso.html           overview of every platform
    iso.html?id=ubuntu one product: its latest three releases, per architecture,
                       served from the mirror nearest the visitor.
@@ -42,9 +42,11 @@
         'Network install': 'Installs packages over the network',
         Installer: 'Offline installer',
         Live: 'Boots straight into a live desktop',
+        'Atlas package': 'Open it with Atlas Manager on a fresh Windows install',
+        'Atlas Manager': 'Applies the package; run it on Windows',
     };
 
-    const PLATFORM_LABELS = { windows: 'Microsoft', linux: 'Linux', vmware: 'VMware' };
+    const PLATFORM_LABELS = { windows: 'Microsoft', linux: 'Linux', virt: 'Virtualisation' };
 
     /* ------------------------------------------------------------ location */
 
@@ -205,18 +207,27 @@
     /* -------------------------------------------------------------- render */
 
     const markFor = (id, monogram) => window.isoLogoFor?.(id, 'iso-mark') || escapeHtml(monogram);
-    const logo = (product, extra = '') =>
-        `<span class="iso-logo${extra}" style="background:${escapeHtml(product.color ?? '#607078')}" aria-hidden="true">${markFor(product.id, product.monogram ?? product.name[0])}</span>`;
+    /** Official logos sit on a neutral tile; products without one keep a monogram on their brand colour. */
+    const tile = (id, color, monogram, extra = '') => {
+        const mark = window.isoLogoFor?.(id, 'iso-mark');
+        return mark
+            ? `<span class="iso-logo has-logo${extra}" aria-hidden="true">${mark}</span>`
+            : `<span class="iso-logo${extra}" style="background:${escapeHtml(color ?? '#607078')}" aria-hidden="true">${escapeHtml(monogram)}</span>`;
+    };
+    const logo = (product, extra = '') => tile(product.id, product.color, product.monogram ?? product.name[0], extra);
 
     const tagsFor = (product) =>
         (product.gated ? `<span class="tag tag-gated">${escapeHtml(tr('Sign-in'))}</span>` : '') +
         (product.tag === 'cn' ? `<span class="tag tag-cn">${escapeHtml(tr('China'))}</span>` : '');
 
     function renderOverview() {
-        document.title = 'ISO downloads — iso.404x.io';
+        document.title = `ISO downloads — ${window.isoSite?.name ?? location.host}`;
         const products = state.data.products;
         const windowsFamilies = (state.windows?.families ?? []).map((family) => ({
-            href: `windows.html?family=${family.id}`,
+            href: (() => {
+                const product = state.windows.products.find((entry) => entry.family === family.id && entry.arch !== 'arm64');
+                return product ? `windows.html#${encodeURIComponent(product.id)}` : `windows.html?family=${family.id}`;
+            })(),
             name: family.label,
             version: state.windows.products.find((product) => product.family === family.id)?.version ?? '',
             color: '#0078d4',
@@ -226,7 +237,7 @@
 
         const card = ({ href, name, version, color, monogram, tags = '', id }) => `
             <a class="iso-card" href="${escapeHtml(href)}">
-                <span class="iso-logo" style="background:${escapeHtml(color)}" aria-hidden="true">${markFor(id, monogram)}</span>
+                ${tile(id, color, monogram)}
                 <strong>${escapeHtml(name)}${tags}</strong>
                 <span>${escapeHtml(version)}</span>
             </a>`;
@@ -242,26 +253,36 @@
                 id: product.id,
             });
 
-        const section = (id, cards) => `
+        // One section per platform, split into the groups data/iso.config.json defines.
+        const groupsOf = (platform) => state.data.platforms?.find((entry) => entry.id === platform)?.groups ?? [];
+        const section = (id, groups) => `
             <section class="iso-platform" id="${id}" aria-labelledby="platform-${id}">
-                <header><h2 id="platform-${id}">${escapeHtml(PLATFORM_LABELS[id])}</h2></header>
-                <div class="iso-grid">${cards.join('')}</div>
+                <header><h2 id="platform-${id}">${escapeHtml(tr(PLATFORM_LABELS[id]))}</h2></header>
+                ${groups.filter((entry) => entry.cards.length).map((entry) => `
+                    <h3 class="iso-group-title">${escapeHtml(tr(entry.label))}</h3>
+                    <div class="iso-grid">${entry.cards.join('')}</div>`).join('')}
             </section>`;
+        const platformGroups = (platform, extra = {}) => groupsOf(platform).map((entry) => ({
+            label: entry.label,
+            cards: [...(extra[entry.id] ?? []), ...products.filter((product) => product.platform === platform && product.group === entry.id).map(productCard)],
+        }));
 
         main.innerHTML = `
             <section class="iso-hero" aria-labelledby="iso-title">
                 <h1 id="iso-title">Official OS images, in one index.</h1>
-                <p>Windows, Linux and VMware installers with the latest three releases of each. Checksums are read from every vendor daily, and downloads come from the mirror nearest you.</p>
+                <p>Windows, Linux and virtualisation installers with the latest three releases of each. Checksums are read from every vendor daily, and downloads come from the mirror nearest you.</p>
             </section>
-            ${section('linux', products.filter((product) => product.platform === 'linux').map(productCard))}
-            ${section('windows', [
-                ...windowsFamilies.map(card),
-                card({ href: 'office.html', name: 'Office', version: 'LTSC 2024', color: '#d83b01', monogram: 'O', id: 'office' }),
-                card({ href: 'chocolatey.html', name: 'Chocolatey', version: 'post-install', color: '#80b5e3', monogram: 'C', id: 'chocolatey' }),
-                card({ href: 'activation.html', name: 'Activation', version: 'post-install', color: '#2b2b33', monogram: 'A', id: 'activation' }),
-                ...products.filter((product) => product.platform === 'windows').map(productCard),
-            ])}
-            ${section('vmware', products.filter((product) => product.platform === 'vmware').map(productCard))}
+            ${section('linux', platformGroups('linux'))}
+            ${section('windows', (() => {
+                const groups = platformGroups('windows', { windows: windowsFamilies.map(card) });
+                groups.splice(1, 0, { label: 'Office & post-install', cards: [
+                    card({ href: 'office.html', name: 'Office', version: 'LTSC 2024', color: '#d83b01', monogram: 'O', id: 'office' }),
+                    card({ href: 'chocolatey.html', name: 'Chocolatey', version: 'post-install', color: '#80b5e3', monogram: 'C', id: 'chocolatey' }),
+                    card({ href: 'activation.html', name: 'Activation', version: 'post-install', color: '#2b2b33', monogram: 'A', id: 'activation' }),
+                ] });
+                return groups;
+            })())}
+            ${section('virt', platformGroups('virt'))}
             <section class="iso-platform" id="support" aria-labelledby="platform-support">
                 <header><h2 id="platform-support">${escapeHtml(tr('Support timeline'))}</h2></header>
                 ${timeline(products.flatMap((product) => product.versions.map((version) => ({
@@ -272,7 +293,9 @@
             </section>
             <div style="height:80px"></div>`;
 
-        if (window.location.hash) document.getElementById(window.location.hash.slice(1))?.scrollIntoView();
+        // Old links used #vmware for what is now the Virtualisation section.
+        const hash = window.location.hash.slice(1) === 'vmware' ? 'virt' : window.location.hash.slice(1);
+        if (hash) document.getElementById(hash)?.scrollIntoView();
     }
 
     function versionNote(release, index) {
@@ -287,7 +310,7 @@
         const { product } = state;
         const release = product.versions.find((entry) => entry.id === state.version) ?? product.versions[0];
         state.version = release.id;
-        document.title = `${product.name} ISO download — iso.404x.io`;
+        document.title = `${product.name} ${(['playbook', 'tool'].includes(product.kind)) ? 'download' : 'ISO download'} — ${window.isoSite?.name ?? location.host}`;
 
         const versions = product.versions
             .map((entry, index) => `
@@ -321,27 +344,66 @@
                     <h2 class="iso-label" id="versions-label">${escapeHtml(tr('Releases'))}</h2>
                     <ul>${versions}</ul>
                 </aside>
-                <section class="iso-pane" aria-live="polite">${product.gated ? gatedPane(product, release) : filesPane(product, release)}
+                <section class="iso-pane" aria-live="polite">${product.gated || !release.files?.length ? gatedPane(product, release) : filesPane(product, release)}
                     ${timeline(product.versions.map((entry) => ({ name: entry.label, released: entry.released, eol: entry.eol })), { caption: 'Support timeline' })}
                 </section>
             </div>`;
-        if (!product.gated) measureMirrors(product, release);
+        if (!product.gated && release.files?.length) measureMirrors(product, release);
     }
 
     function gatedPane(product, release) {
         const links = (release.links ?? [])
-            .map((link, index) => `<a class="button${index ? ' button-secondary' : ''}" href="${escapeHtml(safeUrl(link.url))}" target="_blank" rel="noreferrer noopener">${escapeHtml(tr(link.label))} ${ICON_EXTERNAL}</a>`)
+            .map((link, index) => link.direct
+                ? `<a class="button" href="${escapeHtml(safeUrl(link.url))}" rel="noreferrer noopener">${ICON_DOWNLOAD} ${escapeHtml(tr(link.label))}</a>`
+                : `<a class="button${index ? ' button-secondary' : ''}" href="${escapeHtml(safeUrl(link.url))}" target="_blank" rel="noreferrer noopener">${escapeHtml(tr(link.label))} ${ICON_EXTERNAL}</a>`)
             .join('');
-        const intro = product.platform === 'windows'
-            ? tr('Microsoft hands these installers out from its own pages. Pick a release here, then download it from Microsoft.')
-            : tr('This vendor only hands out its images after you sign in with a {account}. Pick a release here, then download it from the vendor’s portal.').replace('{account}', tr(product.gated));
+        const intro = product.gated
+            ? tr('This vendor only hands out its images after you sign in with a {account}. Pick a release here, then download it from the vendor’s portal.').replace('{account}', tr(product.gated))
+            : product.vendor === 'Microsoft'
+                ? tr('Microsoft hands these installers out from its own pages. Pick a release here, then download it from Microsoft.')
+                : (release.links ?? []).some((link) => link.direct)
+                    ? tr('Direct downloads from {vendor}’s own servers.').replace('{vendor}', product.vendor)
+                    : tr('{vendor} only serves this image from its own download page. Pick a release here, then download it there.').replace('{vendor}', product.vendor);
         return `
             <div class="iso-gated">
                 <h2 class="iso-label">${escapeHtml(product.name)} ${escapeHtml(release.label)}</h2>
                 <p>${escapeHtml(intro)}</p>
                 <div class="actions">${links}</div>
             </div>
+            ${product.directLink === 'redhat-api' ? redHatTokenPane(release) : ''}
             <p class="iso-links"><a href="${escapeHtml(safeUrl(product.homepage))}" target="_blank" rel="noreferrer noopener">${escapeHtml(tr('Product page'))}</a></p>`;
+    }
+
+    /**
+     * RHEL: with the visitor's own (free) Red Hat account, Red Hat's documented
+     * Customer Portal API hands out a signed direct ISO link. The script runs on
+     * the visitor's machine, so their token never reaches this site.
+     */
+    function redHatTokenPane(release) {
+        const version = release.latest ?? `${release.id}.0`;
+        const arch = state.arch === 'aarch64' ? 'aarch64' : 'x86_64';
+        const script = [
+            '# 1. Free account: https://developers.redhat.com/register',
+            '# 2. Offline token: https://access.redhat.com/management/api  →  Generate token',
+            "OFFLINE_TOKEN='paste-your-token-here'",
+            'ACCESS=$(curl -s https://sso.redhat.com/auth/realms/redhat-external/protocol/openid-connect/token \\',
+            '  -d grant_type=refresh_token -d client_id=rhsm-api -d refresh_token="$OFFLINE_TOKEN" | jq -r .access_token)',
+            `HREF=$(curl -s -H "Authorization: Bearer $ACCESS" https://api.access.redhat.com/management/v1/images/rhel/${version}/${arch} \\`,
+            "  | jq -r '[.body[] | select(.filename | test(\"dvd\\\\.iso$\"))][0].downloadHref')",
+            '# Prints a signed direct download link (valid for a few hours):',
+            `curl -s -o /dev/null -w '%{redirect_url}\\n' -H "Authorization: Bearer $ACCESS" "$HREF"`,
+        ].join('\n');
+        return `
+            <section class="iso-guide" aria-labelledby="rh-title">
+                <div class="iso-guide-head">
+                    <h2 class="iso-label" id="rh-title">${escapeHtml(tr('Get a direct ISO link with your own Red Hat account'))}</h2>
+                    <div class="seg" role="group" aria-label="${escapeHtml(tr('Architecture'))}">
+                        ${['x86_64', 'aarch64'].map((entry) => `<button type="button" data-arch="${entry}" aria-pressed="${entry === arch}">${entry}</button>`).join('')}
+                    </div>
+                </div>
+                <p class="iso-mirror-note">${escapeHtml(tr('Red Hat’s official API turns a free Developer account into a direct link for RHEL {version}. Run this on your own computer (needs curl and jq); your token never touches this site.').replace('{version}', version))}</p>
+                <pre class="iso-cmd"><code>${escapeHtml(script)}</code><button class="link-button" type="button" data-copy="${escapeHtml(script)}">${escapeHtml(tr('Copy'))}</button></pre>
+            </section>`;
     }
 
     function filesPane(product, release) {
@@ -372,7 +434,9 @@
         const where = state.location.country
             ? countryName(state.location.country)
             : state.location.region ? tr(REGION_LABELS[state.location.region]) : '';
-        const note = state.mirror !== 'auto'
+        const note = !(release.mirrors ?? []).length
+            ? tr('Downloads come straight from the vendor.')
+            : state.mirror !== 'auto'
             ? tr('Chosen by you. Pick Automatic to follow your location again.')
             : !where
                 ? tr('Location unknown, so the vendor’s own server is used.')
@@ -390,15 +454,15 @@
                     <div class="iso-meta">
                         <span class="name">${escapeHtml(file.name)}</span>
                         ${file.size ? `<span>${escapeHtml(formatSize(file.size))}</span>` : ''}
-                        <span class="iso-hash">SHA256 <span title="${escapeHtml(file.sha256)}">${escapeHtml(file.sha256.slice(0, 8))}…${escapeHtml(file.sha256.slice(-4))}</span>
-                            <button class="link-button" type="button" data-copy="${escapeHtml(file.sha256)}">${escapeHtml(tr('Copy'))}</button></span>
+                        <span class="iso-hash">${file.sha256 ? 'SHA256' : 'SHA512'} <span title="${escapeHtml(file.sha256 ?? file.sha512)}">${escapeHtml((file.sha256 ?? file.sha512).slice(0, 8))}…${escapeHtml((file.sha256 ?? file.sha512).slice(-4))}</span>
+                            <button class="link-button" type="button" data-copy="${escapeHtml(file.sha256 ?? file.sha512)}">${escapeHtml(tr('Copy'))}</button></span>
                     </div>
                     <div class="iso-cmds">
                         <span>${escapeHtml(tr('Copy command'))}</span>
                         <button class="link-button" type="button" data-copy="${escapeHtml(commands(fileUrl(product, mirrorId, file), file).sh)}" title="curl + sha256sum (Linux, macOS)">curl</button>
                         <button class="link-button" type="button" data-copy="${escapeHtml(commands(fileUrl(product, mirrorId, file), file).ps)}" title="PowerShell (Windows)">PowerShell</button>
                     </div>
-                    <a class="button" href="${escapeHtml(safeUrl(fileUrl(product, mirrorId, file)))}" rel="noreferrer noopener">${ICON_DOWNLOAD} ${escapeHtml(tr('Download ISO'))}</a>
+                    <a class="button" href="${escapeHtml(safeUrl(fileUrl(product, mirrorId, file)))}" rel="noreferrer noopener">${ICON_DOWNLOAD} ${escapeHtml(tr(product.kind === 'playbook' ? 'Download' : 'Download ISO'))}</a>
                 </div>`)
             .join('');
 
@@ -421,13 +485,26 @@
             <p class="iso-links">
                 <a href="${escapeHtml(safeUrl(product.homepage))}" target="_blank" rel="noreferrer noopener">${escapeHtml(tr('Vendor download page'))}</a>
             </p>
-            ${guidePane(release.files.find((file) => file.arch === state.arch) ?? release.files[0])}`;
+            ${product.kind === 'playbook'
+                ? `<section class="iso-guide"><h2 class="iso-label">${escapeHtml(tr('How to apply it'))}</h2><ol>
+                    <li>${escapeHtml(tr('Install a clean copy of Windows 11 or 10 first (see the Windows downloads).'))}</li>
+                    <li>${escapeHtml(tr('Download both files above and check their SHA-256.'))}</li>
+                    <li>${escapeHtml(tr('Run Atlas Manager, open the Atlas package, and follow the steps. Back up your data first.'))}</li>
+                </ol></section>`
+                : [
+                    guidePane(release.files.find((file) => file.arch === state.arch) ?? release.files[0]),
+                    vmPane(product, release.files.find((file) => file.arch === state.arch) ?? release.files[0]),
+                    installPane(product),
+                    gpgPane(product, release),
+                ].join('')}`;
     }
 
     /** Shell one-liners that download a file and verify its SHA-256. */
     function commands(url, file) {
-        const sh = `curl -fLO '${url}' && echo '${file.sha256}  ${file.name}' | (sha256sum -c 2>/dev/null || shasum -a 256 -c)`;
-        const ps = `Invoke-WebRequest '${url}' -OutFile '${file.name}'; if ((Get-FileHash '${file.name}').Hash -eq '${file.sha256.toUpperCase()}') { 'OK: checksum matches' } else { 'MISMATCH: delete the file' }`;
+        const bits = file.sha256 ? 256 : 512;
+        const hash = file.sha256 ?? file.sha512;
+        const sh = `curl -fLO '${url}' && echo '${hash}  ${file.name}' | (sha${bits}sum -c 2>/dev/null || shasum -a ${bits} -c)`;
+        const ps = `Invoke-WebRequest '${url}' -OutFile '${file.name}'; if ((Get-FileHash -Algorithm SHA${bits} '${file.name}').Hash -eq '${hash.toUpperCase()}') { 'OK: checksum matches' } else { 'MISMATCH: delete the file' }`;
         return { sh, ps };
     }
 
@@ -455,6 +532,131 @@ sudo dd if='${name}' of=/dev/rdiskN bs=4m status=progress && diskutil eject /dev
 sudo dd if='${name}' of=/dev/sdX bs=4M status=progress oflag=sync`,
         },
     };
+
+    /* ---- virtual machine one-liners for the selected ISO ---- */
+    const VM_TOOLS = {
+        qemu: { label: 'QEMU', cmd: (name, vm, arm) => arm
+            ? `qemu-img create -f qcow2 ${vm}.qcow2 40G\nqemu-system-aarch64 -M virt -accel hvf:kvm:tcg -cpu host -m 4096 -smp 4 \\\n  -bios QEMU_EFI.fd -drive file=${vm}.qcow2,if=virtio -cdrom '${name}' -device virtio-gpu-pci -display default`
+            : `qemu-img create -f qcow2 ${vm}.qcow2 40G\nqemu-system-x86_64 -accel kvm:hvf:whpx:tcg -m 4096 -smp 4 \\\n  -drive file=${vm}.qcow2,if=virtio -cdrom '${name}' -boot d -nic user,model=virtio` },
+        virt: { label: 'virt-install (KVM)', cmd: (name, vm) => `sudo virt-install --name ${vm} --memory 4096 --vcpus 4 \\\n  --disk size=40,format=qcow2 --cdrom "$PWD/${name}" \\\n  --os-variant detect=on,require=off --graphics spice --boot uefi` },
+        hyperv: { label: 'Hyper-V', cmd: (name, vm) => `New-VM -Name ${vm} -Generation 2 -MemoryStartupBytes 4GB -NewVHDPath "$PWD\\${vm}.vhdx" -NewVHDSizeBytes 40GB\nSet-VMProcessor ${vm} -Count 4\nAdd-VMDvdDrive -VMName ${vm} -Path "$PWD\\${name}"\nSet-VMFirmware ${vm} -FirstBootDevice (Get-VMDvdDrive -VMName ${vm}) -SecureBootTemplate MicrosoftUEFICertificateAuthority\nStart-VM ${vm}` },
+        vbox: { label: 'VirtualBox', cmd: (name, vm) => `VBoxManage createvm --name ${vm} --ostype Linux_64 --register\nVBoxManage modifyvm ${vm} --memory 4096 --cpus 4 --firmware efi --nic1 nat\nVBoxManage createmedium disk --filename ${vm}.vdi --size 40960\nVBoxManage storagectl ${vm} --name SATA --add sata --controller IntelAhci\nVBoxManage storageattach ${vm} --storagectl SATA --port 0 --type hdd --medium ${vm}.vdi\nVBoxManage storageattach ${vm} --storagectl SATA --port 1 --type dvddrive --medium '${name}'\nVBoxManage startvm ${vm}` },
+    };
+
+    function vmPane(product, file) {
+        state.vm ??= 'qemu';
+        const arm = /arm64|aarch64/.test(file.arch);
+        const vm = product.id.replace(/[^a-z0-9]/g, '');
+        const current = VM_TOOLS[state.vm];
+        const command = current.cmd(file.name, vm, arm);
+        return `
+            <section class="iso-guide" aria-labelledby="vm-title">
+                <div class="iso-guide-head">
+                    <h2 class="iso-label" id="vm-title">${escapeHtml(tr('Try it in a virtual machine'))}</h2>
+                    <div class="seg" role="group" aria-label="${escapeHtml(tr('Hypervisor'))}">${Object.entries(VM_TOOLS)
+                        .map(([id, entry]) => `<button type="button" data-vm="${id}" aria-pressed="${id === state.vm}">${escapeHtml(entry.label)}</button>`).join('')}</div>
+                </div>
+                <p class="iso-mirror-note">${escapeHtml(tr('4 GB RAM, 4 vCPUs and a 40 GB disk; run it in the folder that holds the ISO.'))}${arm && state.vm === 'qemu' ? ` ${escapeHtml(tr('Arm64 guests need the QEMU_EFI.fd firmware (package qemu-efi-aarch64).'))}` : ''}</p>
+                <pre class="iso-cmd"><code>${escapeHtml(command)}</code><button class="link-button" type="button" data-copy="${escapeHtml(command)}">${escapeHtml(tr('Copy'))}</button></pre>
+            </section>`;
+    }
+
+    /* ---- install walkthrough: shared steps plus what differs per distribution ---- */
+    const INSTALLERS = {
+        ubuntu: ['Subiquity / Ubiquity', 'ext4', 'Secure Boot works as is.'],
+        'centos-stream': ['Anaconda', 'XFS', 'Secure Boot works as is.'],
+        rocky: ['Anaconda', 'XFS', 'Secure Boot works as is.'],
+        deepin: ['deepin installer', 'ext4', 'Turn Secure Boot off if the stick does not boot.'],
+        openeuler: ['Anaconda', 'XFS', 'Turn Secure Boot off if the stick does not boot.'],
+        kali: ['Debian installer', 'ext4', 'Secure Boot works as is; pick “Graphical install”.'],
+        almalinux: ['Anaconda', 'XFS', 'Secure Boot works as is.'],
+        debian: ['Debian installer', 'ext4', 'Secure Boot works as is; netinst downloads the rest during setup.'],
+        fedora: ['Anaconda (Live: “Install to hard drive”)', 'Btrfs', 'Secure Boot works as is.'],
+        opensuse: ['Agama / YaST', 'Btrfs', 'Secure Boot works as is.'],
+        arch: ['archinstall (type archinstall at the prompt)', 'ext4 or Btrfs', 'Turn Secure Boot off unless you will sign your own boot chain.'],
+        proxmox: ['Proxmox installer', 'ZFS or ext4', 'Secure Boot is supported from Proxmox VE 8.1.'],
+        truenas: ['TrueNAS installer', 'ZFS (boot pool)', 'Install to a small dedicated boot disk, not your data disks.'],
+    };
+
+    function installPane(product) {
+        const info = INSTALLERS[product.id];
+        if (!info) return '';
+        const steps = [
+            tr('Back up the target disk; installing can erase it.'),
+            tr('Boot from the USB stick: open the boot menu (F12, F11, Esc or F8 at power-on; hold Option on a Mac) and pick the UEFI entry for the stick.'),
+            tr(info[2]),
+            tr('Start the installer ({installer}), choose language, keyboard and time zone.').replace('{installer}', info[0]),
+            tr('Disk: “use entire disk” is fine for a dedicated machine. Manual layout: 1 GB EFI (FAT32) + root ({fs}) + optional swap.').replace('{fs}', info[1]),
+            tr('Create your user, let it install, remove the stick and reboot.'),
+            tr('Update right away (apt / dnf), then add your software from the Toolbox post-install builder.'),
+        ];
+        return `
+            <section class="iso-guide" aria-labelledby="install-title">
+                <h2 class="iso-label" id="install-title">${escapeHtml(tr('Install it'))}</h2>
+                <ol>${steps.map((step) => `<li>${escapeHtml(step)}</li>`).join('')}</ol>
+                <p class="iso-links"><a href="tools.html#postinstall">${escapeHtml(tr('Post-install commands'))} →</a></p>
+            </section>`;
+    }
+
+    /* ---- GPG: verify the vendor-signed checksum file, then the ISO ---- */
+    function gpgPane(product, release) {
+        const file = release.files.find((entry) => entry.arch === state.arch) ?? release.files[0];
+        const base = product.sources?.official?.[file.tree];
+        if (!base) return '';
+        const dir = `${base}${file.path.split('/').slice(0, -1).join('/')}/`;
+        const recipes = {
+            ubuntu: [
+                `curl -fLO ${dir}SHA256SUMS -fLO ${dir}SHA256SUMS.gpg`,
+                'gpg --keyserver hkps://keyserver.ubuntu.com --recv-keys 843938DF228D22F7B3742BC0D94AA3F0EFE21092',
+                'gpg --verify SHA256SUMS.gpg SHA256SUMS',
+                `sha256sum -c SHA256SUMS --ignore-missing   # ${file.name}: OK`,
+            ],
+            kali: [
+                `curl -fLO ${dir}SHA256SUMS -fLO ${dir}SHA256SUMS.gpg`,
+                'curl -fsSL https://archive.kali.org/archive-key.asc | gpg --import',
+                'gpg --verify SHA256SUMS.gpg SHA256SUMS',
+                `sha256sum -c SHA256SUMS --ignore-missing   # ${file.name}: OK`,
+            ],
+            debian: [
+                `curl -fLO ${dir}SHA256SUMS -fLO ${dir}SHA256SUMS.sign`,
+                'gpg --keyserver keyring.debian.org --recv-keys DF9B9C49EAA9298432589D76DA87E80D6294BE9B',
+                'gpg --verify SHA256SUMS.sign SHA256SUMS',
+                `sha256sum -c SHA256SUMS --ignore-missing   # ${file.name}: OK`,
+            ],
+            fedora: [
+                `curl -fsSL ${dir} | grep -o 'Fedora-[A-Za-z0-9._-]*-CHECKSUM' | head -1 | xargs -I{} curl -fL -o CHECKSUM ${dir}{}`,
+                'curl -fsSLO https://fedoraproject.org/fedora.gpg',
+                'gpgv --keyring ./fedora.gpg CHECKSUM',
+                `sha256sum -c CHECKSUM --ignore-missing   # ${file.name}: OK`,
+            ],
+            almalinux: [
+                `curl -fLO ${dir}CHECKSUM`,
+                `curl -fsSL https://repo.almalinux.org/almalinux/RPM-GPG-KEY-AlmaLinux-${release.id} | gpg --import`,
+                'gpg --verify CHECKSUM',
+                `sha256sum -c CHECKSUM --ignore-missing   # ${file.name}: OK`,
+            ],
+            arch: [
+                `curl -fLO ${dir}${file.name}.sig`,
+                'gpg --auto-key-locate clear,wkd --locate-external-key pierre@archlinux.org',
+                `gpg --verify ${file.name}.sig ${file.name}`,
+            ],
+            rocky: [
+                `curl -fLO ${dir}CHECKSUM -fLO ${dir}CHECKSUM.asc`,
+                `curl -fsSL https://dl.rockylinux.org/pub/rocky/RPM-GPG-KEY-Rocky-${release.id} | gpg --import`,
+                'gpg --verify CHECKSUM.asc CHECKSUM',
+                `sha256sum -c CHECKSUM --ignore-missing   # ${file.name}: OK`,
+            ],
+        };
+        const steps = recipes[product.id];
+        if (!steps) return '';
+        const script = steps.join('\n');
+        return `
+            <section class="iso-guide" aria-labelledby="gpg-title">
+                <h2 class="iso-label" id="gpg-title">${escapeHtml(tr('Verify the signature (GPG)'))}</h2>
+                <p class="iso-mirror-note">${escapeHtml(tr('The checksum proves the download is intact; the vendor’s signature on the checksum file proves it is genuine. “Good signature” plus “OK” means both.'))}</p>
+                <pre class="iso-cmd"><code>${escapeHtml(script)}</code><button class="link-button" type="button" data-copy="${escapeHtml(script)}">${escapeHtml(tr('Copy'))}</button></pre>
+            </section>`;
+    }
 
     function guidePane(file) {
         const current = GUIDE[state.os] ?? GUIDE.linux;
@@ -506,7 +708,7 @@ sudo dd if='${name}' of=/dev/sdX bs=4M status=progress oflag=sync`,
     }
 
     function renderNotFound(id) {
-        document.title = 'Not in the index — iso.404x.io';
+        document.title = `Not in the index — ${window.isoSite?.name ?? location.host}`;
         main.innerHTML = `
             <section class="iso-hero">
                 <h1>${escapeHtml(tr('That product is not in the index.'))}</h1>
@@ -551,6 +753,12 @@ sudo dd if='${name}' of=/dev/sdX bs=4M status=progress oflag=sync`,
             event.preventDefault();
             state.version = version.dataset.version;
             syncUrl();
+            renderProduct();
+            return;
+        }
+        const vmButton = event.target.closest('[data-vm]');
+        if (vmButton) {
+            state.vm = vmButton.dataset.vm;
             renderProduct();
             return;
         }
