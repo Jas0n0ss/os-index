@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-29T18:51:47.622Z",
-  "updated": "2026-11-29T18:50:10.180Z",
+  "generated": "2026-11-29T19:10:50.513Z",
+  "updated": "2026-11-29T19:10:50.363Z",
   "id": "deepin",
   "name": "Deepin",
   "platform": "linux",
@@ -34,6 +34,12 @@
               "url": "https://mirrors.tuna.tsinghua.edu.cn/deepin-cd/25.3.0/amd64/deepin-desktop-community-25.3.0-amd64.iso"
             },
             {
+              "id": "ustc",
+              "label": "USTC",
+              "region": "cn",
+              "url": "https://mirrors.ustc.edu.cn/deepin-cd/25.3.0/amd64/deepin-desktop-community-25.3.0-amd64.iso"
+            },
+            {
               "id": "aliyun",
               "label": "Alibaba Cloud",
               "region": "cn",
@@ -44,6 +50,12 @@
               "label": "JAIST",
               "region": "asia",
               "url": "https://ftp.jaist.ac.jp/pub/Linux/deepin-cd/25.3.0/amd64/deepin-desktop-community-25.3.0-amd64.iso"
+            },
+            {
+              "id": "freedif",
+              "label": "Freedif Singapore",
+              "region": "asia",
+              "url": "https://mirror.freedif.org/deepin-cd/25.3.0/amd64/deepin-desktop-community-25.3.0-amd64.iso"
             },
             {
               "id": "aarnet",
@@ -81,6 +93,12 @@
               "url": "https://mirrors.tuna.tsinghua.edu.cn/deepin-cd/25.3.0/arm64/deepin-desktop-community-25.3.0-arm64.iso"
             },
             {
+              "id": "ustc",
+              "label": "USTC",
+              "region": "cn",
+              "url": "https://mirrors.ustc.edu.cn/deepin-cd/25.3.0/arm64/deepin-desktop-community-25.3.0-arm64.iso"
+            },
+            {
               "id": "aliyun",
               "label": "Alibaba Cloud",
               "region": "cn",
@@ -91,6 +109,12 @@
               "label": "JAIST",
               "region": "asia",
               "url": "https://ftp.jaist.ac.jp/pub/Linux/deepin-cd/25.3.0/arm64/deepin-desktop-community-25.3.0-arm64.iso"
+            },
+            {
+              "id": "freedif",
+              "label": "Freedif Singapore",
+              "region": "asia",
+              "url": "https://mirror.freedif.org/deepin-cd/25.3.0/arm64/deepin-desktop-community-25.3.0-arm64.iso"
             },
             {
               "id": "aarnet",
@@ -139,6 +163,12 @@
               "url": "https://mirrors.tuna.tsinghua.edu.cn/deepin-cd/25.2.0/amd64/deepin-desktop-community-25.2.0-amd64.iso"
             },
             {
+              "id": "ustc",
+              "label": "USTC",
+              "region": "cn",
+              "url": "https://mirrors.ustc.edu.cn/deepin-cd/25.2.0/amd64/deepin-desktop-community-25.2.0-amd64.iso"
+            },
+            {
               "id": "aliyun",
               "label": "Alibaba Cloud",
               "region": "cn",
@@ -149,6 +179,12 @@
               "label": "JAIST",
               "region": "asia",
               "url": "https://ftp.jaist.ac.jp/pub/Linux/deepin-cd/25.2.0/amd64/deepin-desktop-community-25.2.0-amd64.iso"
+            },
+            {
+              "id": "freedif",
+              "label": "Freedif Singapore",
+              "region": "asia",
+              "url": "https://mirror.freedif.org/deepin-cd/25.2.0/amd64/deepin-desktop-community-25.2.0-amd64.iso"
             },
             {
               "id": "aarnet",
@@ -186,6 +222,12 @@
               "url": "https://mirrors.tuna.tsinghua.edu.cn/deepin-cd/25.2.0/arm64/deepin-desktop-community-25.2.0-arm64.iso"
             },
             {
+              "id": "ustc",
+              "label": "USTC",
+              "region": "cn",
+              "url": "https://mirrors.ustc.edu.cn/deepin-cd/25.2.0/arm64/deepin-desktop-community-25.2.0-arm64.iso"
+            },
+            {
               "id": "aliyun",
               "label": "Alibaba Cloud",
               "region": "cn",
@@ -196,6 +238,12 @@
               "label": "JAIST",
               "region": "asia",
               "url": "https://ftp.jaist.ac.jp/pub/Linux/deepin-cd/25.2.0/arm64/deepin-desktop-community-25.2.0-arm64.iso"
+            },
+            {
+              "id": "freedif",
+              "label": "Freedif Singapore",
+              "region": "asia",
+              "url": "https://mirror.freedif.org/deepin-cd/25.2.0/arm64/deepin-desktop-community-25.2.0-arm64.iso"
             },
             {
               "id": "aarnet",
@@ -244,6 +292,12 @@
               "url": "https://mirrors.tuna.tsinghua.edu.cn/deepin-cd/25.1.0/amd64/deepin-desktop-community-25.1.0-amd64.iso"
             },
             {
+              "id": "ustc",
+              "label": "USTC",
+              "region": "cn",
+              "url": "https://mirrors.ustc.edu.cn/deepin-cd/25.1.0/amd64/deepin-desktop-community-25.1.0-amd64.iso"
+            },
+            {
               "id": "aliyun",
               "label": "Alibaba Cloud",
               "region": "cn",
@@ -254,6 +308,12 @@
               "label": "JAIST",
               "region": "asia",
               "url": "https://ftp.jaist.ac.jp/pub/Linux/deepin-cd/25.1.0/amd64/deepin-desktop-community-25.1.0-amd64.iso"
+            },
+            {
+              "id": "freedif",
+              "label": "Freedif Singapore",
+              "region": "asia",
+              "url": "https://mirror.freedif.org/deepin-cd/25.1.0/amd64/deepin-desktop-community-25.1.0-amd64.iso"
             },
             {
               "id": "aarnet",
@@ -291,6 +351,12 @@
               "url": "https://mirrors.tuna.tsinghua.edu.cn/deepin-cd/25.1.0/arm64/deepin-desktop-community-25.1.0-arm64.iso"
             },
             {
+              "id": "ustc",
+              "label": "USTC",
+              "region": "cn",
+              "url": "https://mirrors.ustc.edu.cn/deepin-cd/25.1.0/arm64/deepin-desktop-community-25.1.0-arm64.iso"
+            },
+            {
               "id": "aliyun",
               "label": "Alibaba Cloud",
               "region": "cn",
@@ -301,6 +367,12 @@
               "label": "JAIST",
               "region": "asia",
               "url": "https://ftp.jaist.ac.jp/pub/Linux/deepin-cd/25.1.0/arm64/deepin-desktop-community-25.1.0-arm64.iso"
+            },
+            {
+              "id": "freedif",
+              "label": "Freedif Singapore",
+              "region": "asia",
+              "url": "https://mirror.freedif.org/deepin-cd/25.1.0/arm64/deepin-desktop-community-25.1.0-arm64.iso"
             },
             {
               "id": "aarnet",

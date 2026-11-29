@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29T18:51:47.622Z",
+  "generated": "2026-11-29T19:10:50.513Z",
   "site": "https://os.404x.io",
   "products": [
     {
@@ -76,7 +76,7 @@
       "signIn": "Red Hat account",
       "homepage": "https://developers.redhat.com/products/rhel/download",
       "page": "https://os.404x.io/iso.html?id=rhel",
-      "latest": "10",
+      "latest": "10.3",
       "api": "https://os.404x.io/api/v1/products/rhel.json"
     },
     {

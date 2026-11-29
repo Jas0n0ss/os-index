@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-29T18:51:47.622Z",
-  "updated": "2026-11-29T18:50:10.180Z",
+  "generated": "2026-11-29T19:10:50.513Z",
+  "updated": "2026-11-29T19:10:50.363Z",
   "id": "opensuse",
   "name": "openSUSE Leap",
   "platform": "linux",
@@ -242,6 +242,12 @@
               "label": "Tsinghua University TUNA",
               "region": "cn",
               "url": "https://mirrors.tuna.tsinghua.edu.cn/opensuse/distribution/leap/15.6/iso/openSUSE-Leap-15.6-DVD-x86_64-Media.iso"
+            },
+            {
+              "id": "ustc",
+              "label": "USTC",
+              "region": "cn",
+              "url": "https://mirrors.ustc.edu.cn/opensuse/distribution/leap/15.6/iso/openSUSE-Leap-15.6-DVD-x86_64-Media.iso"
             },
             {
               "id": "aliyun",

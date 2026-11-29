@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-29T18:51:47.622Z",
-  "updated": "2026-11-29T18:50:10.180Z",
+  "generated": "2026-11-29T19:10:50.513Z",
+  "updated": "2026-11-29T19:10:50.363Z",
   "id": "linuxmint",
   "name": "Linux Mint",
   "platform": "linux",
@@ -46,6 +46,12 @@
               "url": "https://mirrors.aliyun.com/linuxmint-cd/stable/22.3/linuxmint-22.3-cinnamon-64bit.iso"
             },
             {
+              "id": "freedif",
+              "label": "Freedif Singapore",
+              "region": "asia",
+              "url": "https://mirror.freedif.org/linuxmint-cd/stable/22.3/linuxmint-22.3-cinnamon-64bit.iso"
+            },
+            {
               "id": "dotsrc",
               "label": "dotsrc.org Denmark",
               "region": "europe",
@@ -87,6 +93,12 @@
               "url": "https://mirrors.aliyun.com/linuxmint-cd/stable/22.3/linuxmint-22.3-mate-64bit.iso"
             },
             {
+              "id": "freedif",
+              "label": "Freedif Singapore",
+              "region": "asia",
+              "url": "https://mirror.freedif.org/linuxmint-cd/stable/22.3/linuxmint-22.3-mate-64bit.iso"
+            },
+            {
               "id": "dotsrc",
               "label": "dotsrc.org Denmark",
               "region": "europe",
@@ -126,6 +138,12 @@
               "label": "Alibaba Cloud",
               "region": "cn",
               "url": "https://mirrors.aliyun.com/linuxmint-cd/stable/22.3/linuxmint-22.3-xfce-64bit.iso"
+            },
+            {
+              "id": "freedif",
+              "label": "Freedif Singapore",
+              "region": "asia",
+              "url": "https://mirror.freedif.org/linuxmint-cd/stable/22.3/linuxmint-22.3-xfce-64bit.iso"
             },
             {
               "id": "dotsrc",
@@ -180,6 +198,12 @@
               "url": "https://mirrors.aliyun.com/linuxmint-cd/stable/22.2/linuxmint-22.2-cinnamon-64bit.iso"
             },
             {
+              "id": "freedif",
+              "label": "Freedif Singapore",
+              "region": "asia",
+              "url": "https://mirror.freedif.org/linuxmint-cd/stable/22.2/linuxmint-22.2-cinnamon-64bit.iso"
+            },
+            {
               "id": "dotsrc",
               "label": "dotsrc.org Denmark",
               "region": "europe",
@@ -221,6 +245,12 @@
               "url": "https://mirrors.aliyun.com/linuxmint-cd/stable/22.2/linuxmint-22.2-mate-64bit.iso"
             },
             {
+              "id": "freedif",
+              "label": "Freedif Singapore",
+              "region": "asia",
+              "url": "https://mirror.freedif.org/linuxmint-cd/stable/22.2/linuxmint-22.2-mate-64bit.iso"
+            },
+            {
               "id": "dotsrc",
               "label": "dotsrc.org Denmark",
               "region": "europe",
@@ -260,6 +290,12 @@
               "label": "Alibaba Cloud",
               "region": "cn",
               "url": "https://mirrors.aliyun.com/linuxmint-cd/stable/22.2/linuxmint-22.2-xfce-64bit.iso"
+            },
+            {
+              "id": "freedif",
+              "label": "Freedif Singapore",
+              "region": "asia",
+              "url": "https://mirror.freedif.org/linuxmint-cd/stable/22.2/linuxmint-22.2-xfce-64bit.iso"
             },
             {
               "id": "dotsrc",
@@ -314,6 +350,12 @@
               "url": "https://mirrors.aliyun.com/linuxmint-cd/stable/22.1/linuxmint-22.1-cinnamon-64bit.iso"
             },
             {
+              "id": "freedif",
+              "label": "Freedif Singapore",
+              "region": "asia",
+              "url": "https://mirror.freedif.org/linuxmint-cd/stable/22.1/linuxmint-22.1-cinnamon-64bit.iso"
+            },
+            {
               "id": "dotsrc",
               "label": "dotsrc.org Denmark",
               "region": "europe",
@@ -355,6 +397,12 @@
               "url": "https://mirrors.aliyun.com/linuxmint-cd/stable/22.1/linuxmint-22.1-mate-64bit.iso"
             },
             {
+              "id": "freedif",
+              "label": "Freedif Singapore",
+              "region": "asia",
+              "url": "https://mirror.freedif.org/linuxmint-cd/stable/22.1/linuxmint-22.1-mate-64bit.iso"
+            },
+            {
               "id": "dotsrc",
               "label": "dotsrc.org Denmark",
               "region": "europe",
@@ -394,6 +442,12 @@
               "label": "Alibaba Cloud",
               "region": "cn",
               "url": "https://mirrors.aliyun.com/linuxmint-cd/stable/22.1/linuxmint-22.1-xfce-64bit.iso"
+            },
+            {
+              "id": "freedif",
+              "label": "Freedif Singapore",
+              "region": "asia",
+              "url": "https://mirror.freedif.org/linuxmint-cd/stable/22.1/linuxmint-22.1-xfce-64bit.iso"
             },
             {
               "id": "dotsrc",

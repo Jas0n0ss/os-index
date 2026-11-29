@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-29T18:51:47.622Z",
-  "updated": "2026-11-29T18:50:10.180Z",
+  "generated": "2026-11-29T19:10:50.513Z",
+  "updated": "2026-11-29T19:10:50.363Z",
   "id": "openeuler",
   "name": "openEuler",
   "platform": "linux",
@@ -44,6 +44,12 @@
               "label": "Alibaba Cloud",
               "region": "cn",
               "url": "https://mirrors.aliyun.com/openeuler/openEuler-26.09/ISO/x86_64/openEuler-26.09-x86_64-dvd.iso"
+            },
+            {
+              "id": "freedif",
+              "label": "Freedif Singapore",
+              "region": "asia",
+              "url": "https://mirror.freedif.org/openeuler/openEuler-26.09/ISO/x86_64/openEuler-26.09-x86_64-dvd.iso"
             }
           ]
         },
@@ -73,6 +79,12 @@
               "label": "Alibaba Cloud",
               "region": "cn",
               "url": "https://mirrors.aliyun.com/openeuler/openEuler-26.09/ISO/aarch64/openEuler-26.09-aarch64-dvd.iso"
+            },
+            {
+              "id": "freedif",
+              "label": "Freedif Singapore",
+              "region": "asia",
+              "url": "https://mirror.freedif.org/openeuler/openEuler-26.09/ISO/aarch64/openEuler-26.09-aarch64-dvd.iso"
             }
           ]
         },
@@ -102,6 +114,12 @@
               "label": "Alibaba Cloud",
               "region": "cn",
               "url": "https://mirrors.aliyun.com/openeuler/openEuler-26.09/ISO/x86_64/openEuler-26.09-netinst-x86_64-dvd.iso"
+            },
+            {
+              "id": "freedif",
+              "label": "Freedif Singapore",
+              "region": "asia",
+              "url": "https://mirror.freedif.org/openeuler/openEuler-26.09/ISO/x86_64/openEuler-26.09-netinst-x86_64-dvd.iso"
             }
           ]
         },
@@ -131,6 +149,12 @@
               "label": "Alibaba Cloud",
               "region": "cn",
               "url": "https://mirrors.aliyun.com/openeuler/openEuler-26.09/ISO/aarch64/openEuler-26.09-netinst-aarch64-dvd.iso"
+            },
+            {
+              "id": "freedif",
+              "label": "Freedif Singapore",
+              "region": "asia",
+              "url": "https://mirror.freedif.org/openeuler/openEuler-26.09/ISO/aarch64/openEuler-26.09-netinst-aarch64-dvd.iso"
             }
           ]
         }
@@ -173,6 +197,12 @@
               "url": "https://mirrors.aliyun.com/openeuler/openEuler-25.09/ISO/x86_64/openEuler-25.09-x86_64-dvd.iso"
             },
             {
+              "id": "freedif",
+              "label": "Freedif Singapore",
+              "region": "asia",
+              "url": "https://mirror.freedif.org/openeuler/openEuler-25.09/ISO/x86_64/openEuler-25.09-x86_64-dvd.iso"
+            },
+            {
               "id": "xtom-de",
               "label": "xTom Germany",
               "region": "europe",
@@ -206,6 +236,12 @@
               "label": "Alibaba Cloud",
               "region": "cn",
               "url": "https://mirrors.aliyun.com/openeuler/openEuler-25.09/ISO/aarch64/openEuler-25.09-aarch64-dvd.iso"
+            },
+            {
+              "id": "freedif",
+              "label": "Freedif Singapore",
+              "region": "asia",
+              "url": "https://mirror.freedif.org/openeuler/openEuler-25.09/ISO/aarch64/openEuler-25.09-aarch64-dvd.iso"
             },
             {
               "id": "xtom-de",
@@ -243,6 +279,12 @@
               "url": "https://mirrors.aliyun.com/openeuler/openEuler-25.09/ISO/x86_64/openEuler-25.09-netinst-x86_64-dvd.iso"
             },
             {
+              "id": "freedif",
+              "label": "Freedif Singapore",
+              "region": "asia",
+              "url": "https://mirror.freedif.org/openeuler/openEuler-25.09/ISO/x86_64/openEuler-25.09-netinst-x86_64-dvd.iso"
+            },
+            {
               "id": "xtom-de",
               "label": "xTom Germany",
               "region": "europe",
@@ -276,6 +318,12 @@
               "label": "Alibaba Cloud",
               "region": "cn",
               "url": "https://mirrors.aliyun.com/openeuler/openEuler-25.09/ISO/aarch64/openEuler-25.09-netinst-aarch64-dvd.iso"
+            },
+            {
+              "id": "freedif",
+              "label": "Freedif Singapore",
+              "region": "asia",
+              "url": "https://mirror.freedif.org/openeuler/openEuler-25.09/ISO/aarch64/openEuler-25.09-netinst-aarch64-dvd.iso"
             },
             {
               "id": "xtom-de",
@@ -324,6 +372,12 @@
               "url": "https://mirrors.aliyun.com/openeuler/openEuler-25.03/ISO/x86_64/openEuler-25.03-x86_64-dvd.iso"
             },
             {
+              "id": "freedif",
+              "label": "Freedif Singapore",
+              "region": "asia",
+              "url": "https://mirror.freedif.org/openeuler/openEuler-25.03/ISO/x86_64/openEuler-25.03-x86_64-dvd.iso"
+            },
+            {
               "id": "xtom-de",
               "label": "xTom Germany",
               "region": "europe",
@@ -357,6 +411,12 @@
               "label": "Alibaba Cloud",
               "region": "cn",
               "url": "https://mirrors.aliyun.com/openeuler/openEuler-25.03/ISO/aarch64/openEuler-25.03-aarch64-dvd.iso"
+            },
+            {
+              "id": "freedif",
+              "label": "Freedif Singapore",
+              "region": "asia",
+              "url": "https://mirror.freedif.org/openeuler/openEuler-25.03/ISO/aarch64/openEuler-25.03-aarch64-dvd.iso"
             },
             {
               "id": "xtom-de",
@@ -394,6 +454,12 @@
               "url": "https://mirrors.aliyun.com/openeuler/openEuler-25.03/ISO/x86_64/openEuler-25.03-netinst-x86_64-dvd.iso"
             },
             {
+              "id": "freedif",
+              "label": "Freedif Singapore",
+              "region": "asia",
+              "url": "https://mirror.freedif.org/openeuler/openEuler-25.03/ISO/x86_64/openEuler-25.03-netinst-x86_64-dvd.iso"
+            },
+            {
               "id": "xtom-de",
               "label": "xTom Germany",
               "region": "europe",
@@ -427,6 +493,12 @@
               "label": "Alibaba Cloud",
               "region": "cn",
               "url": "https://mirrors.aliyun.com/openeuler/openEuler-25.03/ISO/aarch64/openEuler-25.03-netinst-aarch64-dvd.iso"
+            },
+            {
+              "id": "freedif",
+              "label": "Freedif Singapore",
+              "region": "asia",
+              "url": "https://mirror.freedif.org/openeuler/openEuler-25.03/ISO/aarch64/openEuler-25.03-netinst-aarch64-dvd.iso"
             },
             {
               "id": "xtom-de",

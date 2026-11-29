@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T18:50:10.180Z",
+  "updated": "2026-11-29T19:10:50.363Z",
   "keep": 3,
   "platforms": [
     {
@@ -95,9 +95,9 @@
       "region": "cn",
       "base": "https://mirrors.tuna.tsinghua.edu.cn/",
       "health": {
-        "ok": true,
-        "ms": 583,
-        "checked": "2026-11-29T18:50:08.611Z"
+        "ok": false,
+        "ms": null,
+        "checked": "2026-11-29T19:10:47.851Z"
       }
     },
     {
@@ -108,8 +108,8 @@
       "base": "https://mirrors.ustc.edu.cn/",
       "health": {
         "ok": true,
-        "ms": 935,
-        "checked": "2026-11-29T18:50:08.611Z"
+        "ms": 711,
+        "checked": "2026-11-29T19:10:47.851Z"
       }
     },
     {
@@ -120,8 +120,8 @@
       "base": "https://mirrors.aliyun.com/",
       "health": {
         "ok": true,
-        "ms": 1305,
-        "checked": "2026-11-29T18:50:08.611Z"
+        "ms": 2509,
+        "checked": "2026-11-29T19:10:47.851Z"
       }
     },
     {
@@ -132,8 +132,8 @@
       "base": "https://mirror.xtom.com.hk/",
       "health": {
         "ok": true,
-        "ms": 379,
-        "checked": "2026-11-29T18:50:08.611Z"
+        "ms": 565,
+        "checked": "2026-11-29T19:10:47.851Z"
       }
     },
     {
@@ -144,8 +144,8 @@
       "base": "https://mirrors.xtom.jp/",
       "health": {
         "ok": true,
-        "ms": 592,
-        "checked": "2026-11-29T18:50:08.611Z"
+        "ms": 542,
+        "checked": "2026-11-29T19:10:47.851Z"
       }
     },
     {
@@ -156,8 +156,8 @@
       "base": "https://ftp.jaist.ac.jp/pub/Linux/",
       "health": {
         "ok": true,
-        "ms": 785,
-        "checked": "2026-11-29T18:50:08.611Z"
+        "ms": 730,
+        "checked": "2026-11-29T19:10:47.851Z"
       }
     },
     {
@@ -167,9 +167,9 @@
       "region": "asia",
       "base": "https://mirror.freedif.org/",
       "health": {
-        "ok": true,
-        "ms": 342,
-        "checked": "2026-11-29T18:50:08.611Z"
+        "ok": false,
+        "ms": null,
+        "checked": "2026-11-29T19:10:47.851Z"
       }
     },
     {
@@ -180,8 +180,8 @@
       "base": "https://mirrors.xtom.au/",
       "health": {
         "ok": true,
-        "ms": 623,
-        "checked": "2026-11-29T18:50:08.611Z"
+        "ms": 575,
+        "checked": "2026-11-29T19:10:47.851Z"
       }
     },
     {
@@ -192,8 +192,8 @@
       "base": "https://mirror.aarnet.edu.au/pub/",
       "health": {
         "ok": true,
-        "ms": 851,
-        "checked": "2026-11-29T18:50:08.611Z"
+        "ms": 598,
+        "checked": "2026-11-29T19:10:47.851Z"
       }
     },
     {
@@ -204,8 +204,8 @@
       "base": "https://mirrors.xtom.de/",
       "health": {
         "ok": true,
-        "ms": 402,
-        "checked": "2026-11-29T18:50:08.611Z"
+        "ms": 282,
+        "checked": "2026-11-29T19:10:47.851Z"
       }
     },
     {
@@ -216,8 +216,8 @@
       "base": "https://mirrors.xtom.nl/",
       "health": {
         "ok": true,
-        "ms": 420,
-        "checked": "2026-11-29T18:50:08.611Z"
+        "ms": 284,
+        "checked": "2026-11-29T19:10:47.851Z"
       }
     },
     {
@@ -228,8 +228,8 @@
       "base": "https://mirror.init7.net/",
       "health": {
         "ok": true,
-        "ms": 473,
-        "checked": "2026-11-29T18:50:08.611Z"
+        "ms": 310,
+        "checked": "2026-11-29T19:10:47.851Z"
       }
     },
     {
@@ -240,8 +240,8 @@
       "base": "https://mirrors.dotsrc.org/",
       "health": {
         "ok": true,
-        "ms": 449,
-        "checked": "2026-11-29T18:50:08.611Z"
+        "ms": 319,
+        "checked": "2026-11-29T19:10:47.851Z"
       }
     },
     {
@@ -252,8 +252,8 @@
       "base": "https://mirrors.xtom.com/",
       "health": {
         "ok": true,
-        "ms": 786,
-        "checked": "2026-11-29T18:50:08.611Z"
+        "ms": 192,
+        "checked": "2026-11-29T19:10:47.851Z"
       }
     },
     {
@@ -264,8 +264,8 @@
       "base": "https://mirrors.edge.kernel.org/",
       "health": {
         "ok": true,
-        "ms": 385,
-        "checked": "2026-11-29T18:50:08.611Z"
+        "ms": 94,
+        "checked": "2026-11-29T19:10:47.851Z"
       }
     }
   ],
@@ -762,6 +762,9 @@
         "xtom-jp": {
           "main": "https://mirrors.xtom.jp/fedora/releases/"
         },
+        "freedif": {
+          "main": "https://mirror.freedif.org/fedora/releases/"
+        },
         "xtom-au": {
           "main": "https://mirrors.xtom.au/fedora/releases/"
         },
@@ -788,6 +791,7 @@
             "aliyun",
             "xtom-hk",
             "xtom-jp",
+            "freedif",
             "xtom-au",
             "xtom-de",
             "xtom-nl",
@@ -837,6 +841,7 @@
             "aliyun",
             "xtom-hk",
             "xtom-jp",
+            "freedif",
             "xtom-au",
             "xtom-de",
             "xtom-nl",
@@ -886,6 +891,7 @@
             "aliyun",
             "xtom-hk",
             "xtom-jp",
+            "freedif",
             "xtom-au",
             "xtom-de",
             "xtom-nl",
@@ -1035,6 +1041,7 @@
           "label": "Leap 15.6",
           "mirrors": [
             "tuna",
+            "ustc",
             "aliyun",
             "freedif",
             "aarnet",
@@ -1486,54 +1493,137 @@
       "versions": [
         {
           "id": "10",
-          "label": "10",
+          "label": "10.3",
+          "released": "2025-05-20",
           "links": [
             {
-              "label": "Red Hat Customer Portal",
-              "url": "https://access.redhat.com/downloads/content/rhel"
+              "label": "rhel-10.3-x86_64-boot.iso",
+              "url": "https://access.redhat.com/downloads/content/rhel",
+              "sha256": "a7d65755139a526b3fb62c012d41b14c1f247546419e831bebb564f91451a967"
+            },
+            {
+              "label": "rhel-10.3-x86_64-dvd.iso",
+              "url": "https://access.redhat.com/downloads/content/rhel",
+              "sha256": "e75131f850de8baef88d3822c63abe1f66434992be168afed30506906a69ceff"
+            },
+            {
+              "label": "rhel-rt-10.3-x86_64-dvd.iso",
+              "url": "https://access.redhat.com/downloads/content/rhel",
+              "sha256": "aeed8ff9c8e1327010f08eb46b992a718eb4ed04d3a735922e2adfd10d0c87fe"
+            },
+            {
+              "label": "rhel-10.3-aarch64-boot.iso",
+              "url": "https://access.redhat.com/downloads/content/rhel",
+              "sha256": "2e4a85e43e940ad3458e5a687e1b3a4786f0f2d1d8ca001da5a235b536d00011"
+            },
+            {
+              "label": "rhel-10.3-aarch64-dvd.iso",
+              "url": "https://access.redhat.com/downloads/content/rhel",
+              "sha256": "2cc3e29511d9fa0a85f97ffc3ef99688500c77239e9a12cbc77fe6bc48da5f7b"
+            },
+            {
+              "label": "rhel-rt-10.3-aarch64-dvd.iso",
+              "url": "https://access.redhat.com/downloads/content/rhel",
+              "sha256": "00077c50f52972c9d9c33a00d939eb060f25233928b67ce66a2b2139f699a01e"
+            },
+            {
+              "label": "rhel4nv-26.03-aarch64-boot.iso",
+              "url": "https://access.redhat.com/downloads/content/rhel",
+              "sha256": "ef5730ab9b5ef7656a1cd1b8ef0c30457900ea3482988e4ac746e4cfb2ad12a9"
+            },
+            {
+              "label": "rhel4nv-26.03-aarch64-dvd.iso",
+              "url": "https://access.redhat.com/downloads/content/rhel",
+              "sha256": "eb57b08c4a2d80bdec657bdf2c79e8d24cfbbf5ee08136701663e7bad32c91d8"
             },
             {
               "label": "Developer Subscription",
               "url": "https://developers.redhat.com/products/rhel/download"
             }
           ],
-          "released": "2025-05-20",
           "eol": "2035-05-31",
           "latest": "10.3",
           "supported": true
         },
         {
           "id": "9",
-          "label": "9",
+          "label": "9.9",
+          "released": "2022-05-18",
           "links": [
             {
-              "label": "Red Hat Customer Portal",
-              "url": "https://access.redhat.com/downloads/content/rhel"
+              "label": "rhel-9.9-x86_64-boot.iso",
+              "url": "https://access.redhat.com/downloads/content/rhel",
+              "sha256": "5b285d3634227ca1ceb5d5b8a6c0c046dee867b555770bd01f8564158b44a77e"
+            },
+            {
+              "label": "rhel-9.9-x86_64-dvd.iso",
+              "url": "https://access.redhat.com/downloads/content/rhel",
+              "sha256": "9833bfb1888a307228cc2487912c0529d5253ffe96c79ef1a5219011e4ab067e"
+            },
+            {
+              "label": "rhel-rt-9.9-x86_64-dvd.iso",
+              "url": "https://access.redhat.com/downloads/content/rhel",
+              "sha256": "676fc6ca44fd2a800e0192153575e45b2bab1ed09b819b8b2aef2a39df502e8f"
+            },
+            {
+              "label": "rhel-9.9-aarch64-boot.iso",
+              "url": "https://access.redhat.com/downloads/content/rhel",
+              "sha256": "3dfaf6500035995886ca22b4e82f1c71d978974cc2246884c671c7d1236fb496"
+            },
+            {
+              "label": "rhel-9.9-aarch64-dvd.iso",
+              "url": "https://access.redhat.com/downloads/content/rhel",
+              "sha256": "54ee36b11b18e0b419856af603cff66880e500b4b804645c74cee62ac7cf66ed"
+            },
+            {
+              "label": "rhel-rt-9.9-aarch64-dvd.iso",
+              "url": "https://access.redhat.com/downloads/content/rhel",
+              "sha256": "1bb87f6f73098feaf1e1d8eb3fafb6709558d33a6b4a6313c9486266eb9b75ed"
             },
             {
               "label": "Developer Subscription",
               "url": "https://developers.redhat.com/products/rhel/download"
             }
           ],
-          "released": "2022-05-18",
           "eol": "2032-05-31",
           "latest": "9.9",
           "supported": true
         },
         {
           "id": "8",
-          "label": "8",
+          "label": "8.10",
+          "released": "2019-05-07",
           "links": [
             {
-              "label": "Red Hat Customer Portal",
-              "url": "https://access.redhat.com/downloads/content/rhel"
+              "label": "rhel-8.10-x86_64-boot.iso",
+              "url": "https://access.redhat.com/downloads/content/rhel",
+              "sha256": "6ced368628750ff3ea8a2fc52a371ba368d3377b8307caafda69070849a9e4e7"
+            },
+            {
+              "label": "rhel-8.10-x86_64-dvd.iso",
+              "url": "https://access.redhat.com/downloads/content/rhel",
+              "sha256": "9b3c8e31bc2cdd2de9cf96abb3726347f5840ff3b176270647b3e66639af291b"
+            },
+            {
+              "label": "supp-supplementary-8.10-rhel-8-x86_64-dvd.iso",
+              "url": "https://access.redhat.com/downloads/content/rhel",
+              "sha256": "91c7e844993783e785d66156916dc180ef87ee51a3e0f466c22aa4c567168584"
+            },
+            {
+              "label": "rhel-8.10-aarch64-boot.iso",
+              "url": "https://access.redhat.com/downloads/content/rhel",
+              "sha256": "9faafdabba57b4bafc96304ba1d702d284d2c7cc35ec8d222aee8b37f481566d"
+            },
+            {
+              "label": "rhel-8.10-aarch64-dvd.iso",
+              "url": "https://access.redhat.com/downloads/content/rhel",
+              "sha256": "eb844f479ac369ef31a2670485c33c2cb851f6186af3e2ba5c990a23f9d715c2"
             },
             {
               "label": "Developer Subscription",
               "url": "https://developers.redhat.com/products/rhel/download"
             }
           ],
-          "released": "2019-05-07",
           "eol": "2029-05-31",
           "latest": "8.10",
           "supported": true
@@ -1569,6 +1659,9 @@
         "xtom-jp": {
           "main": "https://mirrors.xtom.jp/centos-stream/"
         },
+        "freedif": {
+          "main": "https://mirror.freedif.org/centos-stream/"
+        },
         "aarnet": {
           "main": "https://mirror.aarnet.edu.au/pub/centos-stream/"
         },
@@ -1596,6 +1689,7 @@
             "aliyun",
             "xtom-hk",
             "xtom-jp",
+            "freedif",
             "aarnet",
             "xtom-de",
             "xtom-nl",
@@ -1654,6 +1748,7 @@
             "aliyun",
             "xtom-hk",
             "xtom-jp",
+            "freedif",
             "aarnet",
             "xtom-de",
             "xtom-nl",
@@ -1718,6 +1813,9 @@
         "official": {
           "main": "https://download.rockylinux.org/pub/rocky/"
         },
+        "tuna": {
+          "main": "https://mirrors.tuna.tsinghua.edu.cn/rocky/"
+        },
         "ustc": {
           "main": "https://mirrors.ustc.edu.cn/rocky/"
         },
@@ -1757,6 +1855,7 @@
           "id": "10",
           "label": "10.3",
           "mirrors": [
+            "tuna",
             "ustc",
             "aliyun",
             "xtom-hk",
@@ -2001,6 +2100,12 @@
         "official": {
           "main": "https://repo.almalinux.org/almalinux/"
         },
+        "tuna": {
+          "main": "https://mirrors.tuna.tsinghua.edu.cn/almalinux/"
+        },
+        "ustc": {
+          "main": "https://mirrors.ustc.edu.cn/almalinux/"
+        },
         "aliyun": {
           "main": "https://mirrors.aliyun.com/almalinux/"
         },
@@ -2046,6 +2151,8 @@
           "id": "10",
           "label": "10.3",
           "mirrors": [
+            "tuna",
+            "ustc",
             "aliyun",
             "xtom-hk",
             "xtom-jp",
@@ -2125,6 +2232,8 @@
           "id": "9",
           "label": "9.9",
           "mirrors": [
+            "tuna",
+            "ustc",
             "aliyun",
             "xtom-hk",
             "xtom-jp",
@@ -2204,6 +2313,8 @@
           "id": "8",
           "label": "8.10",
           "mirrors": [
+            "tuna",
+            "ustc",
             "aliyun",
             "xtom-hk",
             "xtom-jp",
@@ -2304,6 +2415,9 @@
         "aliyun": {
           "main": "https://mirrors.aliyun.com/linuxmint-cd/stable/"
         },
+        "freedif": {
+          "main": "https://mirror.freedif.org/linuxmint-cd/stable/"
+        },
         "dotsrc": {
           "main": "https://mirrors.dotsrc.org/linuxmint-cd/stable/"
         },
@@ -2319,6 +2433,7 @@
             "tuna",
             "ustc",
             "aliyun",
+            "freedif",
             "dotsrc",
             "kernel"
           ],
@@ -2362,6 +2477,7 @@
             "tuna",
             "ustc",
             "aliyun",
+            "freedif",
             "dotsrc",
             "kernel"
           ],
@@ -2405,6 +2521,7 @@
             "tuna",
             "ustc",
             "aliyun",
+            "freedif",
             "dotsrc",
             "kernel"
           ],
@@ -2627,15 +2744,6 @@
               "path": "kali-2026.1/kali-linux-2026.1-installer-amd64.iso",
               "size": 4728471552,
               "sha256": "271477ad6ea2676c7346576971b9acc2d32fabd9c2bbaf0e6302397626149306"
-            },
-            {
-              "edition": "Installer",
-              "arch": "arm64",
-              "name": "kali-linux-2026.1-installer-arm64.iso",
-              "tree": "old",
-              "path": "kali-2026.1/kali-linux-2026.1-installer-arm64.iso",
-              "size": 3967463424,
-              "sha256": "c92c79d7267c93245962cf696c9da8105bf40855744513fbaaec41db17d307e1"
             }
           ]
         }
@@ -2659,11 +2767,17 @@
         "tuna": {
           "main": "https://mirrors.tuna.tsinghua.edu.cn/deepin-cd/"
         },
+        "ustc": {
+          "main": "https://mirrors.ustc.edu.cn/deepin-cd/"
+        },
         "aliyun": {
           "main": "https://mirrors.aliyun.com/deepin-cd/"
         },
         "jaist": {
           "main": "https://ftp.jaist.ac.jp/pub/Linux/deepin-cd/"
+        },
+        "freedif": {
+          "main": "https://mirror.freedif.org/deepin-cd/"
         },
         "aarnet": {
           "main": "https://mirror.aarnet.edu.au/pub/deepin-cd/"
@@ -2681,8 +2795,10 @@
           "label": "25.3.0",
           "mirrors": [
             "tuna",
+            "ustc",
             "aliyun",
             "jaist",
+            "freedif",
             "aarnet",
             "dotsrc",
             "kernel"
@@ -2713,8 +2829,10 @@
           "label": "25.2.0",
           "mirrors": [
             "tuna",
+            "ustc",
             "aliyun",
             "jaist",
+            "freedif",
             "aarnet",
             "dotsrc",
             "kernel"
@@ -2745,8 +2863,10 @@
           "label": "25.1.0",
           "mirrors": [
             "tuna",
+            "ustc",
             "aliyun",
             "jaist",
+            "freedif",
             "aarnet",
             "dotsrc",
             "kernel"
@@ -2919,6 +3039,9 @@
         "aliyun": {
           "main": "https://mirrors.aliyun.com/openeuler/"
         },
+        "freedif": {
+          "main": "https://mirror.freedif.org/openeuler/"
+        },
         "xtom-de": {
           "main": "https://mirrors.xtom.de/openeuler/"
         }
@@ -2930,7 +3053,8 @@
           "mirrors": [
             "tuna",
             "ustc",
-            "aliyun"
+            "aliyun",
+            "freedif"
           ],
           "files": [
             {
@@ -2978,6 +3102,7 @@
             "tuna",
             "ustc",
             "aliyun",
+            "freedif",
             "xtom-de"
           ],
           "files": [
@@ -3026,6 +3151,7 @@
             "tuna",
             "ustc",
             "aliyun",
+            "freedif",
             "xtom-de"
           ],
           "files": [
@@ -3440,6 +3566,9 @@
         "xtom-jp": {
           "main": "https://mirrors.xtom.jp/proxmox/iso/"
         },
+        "freedif": {
+          "main": "https://mirror.freedif.org/proxmox/iso/"
+        },
         "xtom-au": {
           "main": "https://mirrors.xtom.au/proxmox/iso/"
         },
@@ -3451,6 +3580,9 @@
         },
         "xtom-us": {
           "main": "https://mirrors.xtom.com/proxmox/iso/"
+        },
+        "kernel": {
+          "main": "https://mirrors.edge.kernel.org/proxmox/iso/"
         }
       },
       "versions": [
@@ -3463,6 +3595,7 @@
             "aliyun",
             "xtom-hk",
             "xtom-jp",
+            "freedif",
             "xtom-au",
             "xtom-de",
             "xtom-nl",
@@ -3492,6 +3625,7 @@
             "aliyun",
             "xtom-hk",
             "xtom-jp",
+            "freedif",
             "xtom-au",
             "xtom-de",
             "xtom-nl",
@@ -3521,10 +3655,12 @@
             "aliyun",
             "xtom-hk",
             "xtom-jp",
+            "freedif",
             "xtom-au",
             "xtom-de",
             "xtom-nl",
-            "xtom-us"
+            "xtom-us",
+            "kernel"
           ],
           "files": [
             {

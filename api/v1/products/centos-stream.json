@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-29T18:51:47.622Z",
-  "updated": "2026-11-29T18:50:10.180Z",
+  "generated": "2026-11-29T19:10:50.513Z",
+  "updated": "2026-11-29T19:10:50.363Z",
   "id": "centos-stream",
   "name": "CentOS Stream",
   "platform": "linux",
@@ -56,6 +56,12 @@
               "label": "xTom Japan",
               "region": "asia",
               "url": "https://mirrors.xtom.jp/centos-stream/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261124.0-x86_64-dvd1.iso"
+            },
+            {
+              "id": "freedif",
+              "label": "Freedif Singapore",
+              "region": "asia",
+              "url": "https://mirror.freedif.org/centos-stream/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261124.0-x86_64-dvd1.iso"
             },
             {
               "id": "aarnet",
@@ -129,6 +135,12 @@
               "url": "https://mirrors.xtom.jp/centos-stream/10-stream/BaseOS/aarch64/iso/CentOS-Stream-10-20261124.0-aarch64-dvd1.iso"
             },
             {
+              "id": "freedif",
+              "label": "Freedif Singapore",
+              "region": "asia",
+              "url": "https://mirror.freedif.org/centos-stream/10-stream/BaseOS/aarch64/iso/CentOS-Stream-10-20261124.0-aarch64-dvd1.iso"
+            },
+            {
               "id": "aarnet",
               "label": "AARNet",
               "region": "oceania",
@@ -200,6 +212,12 @@
               "url": "https://mirrors.xtom.jp/centos-stream/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261124.0-x86_64-boot.iso"
             },
             {
+              "id": "freedif",
+              "label": "Freedif Singapore",
+              "region": "asia",
+              "url": "https://mirror.freedif.org/centos-stream/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261124.0-x86_64-boot.iso"
+            },
+            {
               "id": "aarnet",
               "label": "AARNet",
               "region": "oceania",
@@ -269,6 +287,12 @@
               "label": "xTom Japan",
               "region": "asia",
               "url": "https://mirrors.xtom.jp/centos-stream/10-stream/BaseOS/aarch64/iso/CentOS-Stream-10-20261124.0-aarch64-boot.iso"
+            },
+            {
+              "id": "freedif",
+              "label": "Freedif Singapore",
+              "region": "asia",
+              "url": "https://mirror.freedif.org/centos-stream/10-stream/BaseOS/aarch64/iso/CentOS-Stream-10-20261124.0-aarch64-boot.iso"
             },
             {
               "id": "aarnet",
@@ -353,6 +377,12 @@
               "url": "https://mirrors.xtom.jp/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261124.0-x86_64-dvd1.iso"
             },
             {
+              "id": "freedif",
+              "label": "Freedif Singapore",
+              "region": "asia",
+              "url": "https://mirror.freedif.org/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261124.0-x86_64-dvd1.iso"
+            },
+            {
               "id": "aarnet",
               "label": "AARNet",
               "region": "oceania",
@@ -422,6 +452,12 @@
               "label": "xTom Japan",
               "region": "asia",
               "url": "https://mirrors.xtom.jp/centos-stream/9-stream/BaseOS/aarch64/iso/CentOS-Stream-9-20261124.0-aarch64-dvd1.iso"
+            },
+            {
+              "id": "freedif",
+              "label": "Freedif Singapore",
+              "region": "asia",
+              "url": "https://mirror.freedif.org/centos-stream/9-stream/BaseOS/aarch64/iso/CentOS-Stream-9-20261124.0-aarch64-dvd1.iso"
             },
             {
               "id": "aarnet",
@@ -495,6 +531,12 @@
               "url": "https://mirrors.xtom.jp/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261124.0-x86_64-boot.iso"
             },
             {
+              "id": "freedif",
+              "label": "Freedif Singapore",
+              "region": "asia",
+              "url": "https://mirror.freedif.org/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261124.0-x86_64-boot.iso"
+            },
+            {
               "id": "aarnet",
               "label": "AARNet",
               "region": "oceania",
@@ -564,6 +606,12 @@
               "label": "xTom Japan",
               "region": "asia",
               "url": "https://mirrors.xtom.jp/centos-stream/9-stream/BaseOS/aarch64/iso/CentOS-Stream-9-20261124.0-aarch64-boot.iso"
+            },
+            {
+              "id": "freedif",
+              "label": "Freedif Singapore",
+              "region": "asia",
+              "url": "https://mirror.freedif.org/centos-stream/9-stream/BaseOS/aarch64/iso/CentOS-Stream-9-20261124.0-aarch64-boot.iso"
             },
             {
               "id": "aarnet",

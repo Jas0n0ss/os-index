@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-29T18:51:47.622Z",
-  "updated": "2026-11-29T18:50:10.180Z",
+  "generated": "2026-11-29T19:10:50.513Z",
+  "updated": "2026-11-29T19:10:50.363Z",
   "id": "proxmox",
   "name": "Proxmox VE",
   "platform": "virt",
@@ -56,6 +56,12 @@
               "label": "xTom Japan",
               "region": "asia",
               "url": "https://mirrors.xtom.jp/proxmox/iso/proxmox-ve_9.3-1.iso"
+            },
+            {
+              "id": "freedif",
+              "label": "Freedif Singapore",
+              "region": "asia",
+              "url": "https://mirror.freedif.org/proxmox/iso/proxmox-ve_9.3-1.iso"
             },
             {
               "id": "xtom-au",
@@ -134,6 +140,12 @@
               "url": "https://mirrors.xtom.jp/proxmox/iso/proxmox-ve_9.2-1.iso"
             },
             {
+              "id": "freedif",
+              "label": "Freedif Singapore",
+              "region": "asia",
+              "url": "https://mirror.freedif.org/proxmox/iso/proxmox-ve_9.2-1.iso"
+            },
+            {
               "id": "xtom-au",
               "label": "xTom Australia",
               "region": "oceania",
@@ -210,6 +222,12 @@
               "url": "https://mirrors.xtom.jp/proxmox/iso/proxmox-ve_9.1-1.iso"
             },
             {
+              "id": "freedif",
+              "label": "Freedif Singapore",
+              "region": "asia",
+              "url": "https://mirror.freedif.org/proxmox/iso/proxmox-ve_9.1-1.iso"
+            },
+            {
               "id": "xtom-au",
               "label": "xTom Australia",
               "region": "oceania",
@@ -232,6 +250,12 @@
               "label": "xTom United States",
               "region": "americas",
               "url": "https://mirrors.xtom.com/proxmox/iso/proxmox-ve_9.1-1.iso"
+            },
+            {
+              "id": "kernel",
+              "label": "kernel.org",
+              "region": "americas",
+              "url": "https://mirrors.edge.kernel.org/proxmox/iso/proxmox-ve_9.1-1.iso"
             }
           ]
         }
