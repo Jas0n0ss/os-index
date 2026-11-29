@@ -113,6 +113,8 @@
         version: null,
         arch: null,
         mirror: 'auto',
+        // Which "after the download" tab is open; kept across re-renders.
+        next: 'usb',
         os: /Win/i.test(navigator.userAgentData?.platform ?? navigator.platform ?? '') ? 'windows' : /Mac/i.test(navigator.platform ?? '') ? 'macos' : 'linux',
         // productId:versionId → { fastest, ms: { mirrorId: milliseconds } } from the in-browser speed test
         speed: {},
@@ -276,6 +278,7 @@
                 <p>Windows, Linux and virtualisation installers with the latest three releases of each. Checksums are read from every vendor daily, and downloads come from the mirror nearest you.</p>
             </section>
             ${section('linux', platformGroups('linux'))}
+            <div class="iso-platform-row">
             ${section('windows', (() => {
                 const groups = platformGroups('windows', { windows: windowsFamilies.map(card) });
                 groups.splice(1, 0, { label: 'Office & post-install', cards: [
@@ -286,6 +289,7 @@
                 return groups;
             })())}
             ${section('virt', platformGroups('virt'))}
+            </div>
             ${section('tools', platformGroups('tools'))}
             <section class="iso-platform" id="support" aria-labelledby="platform-support">
                 <header><h2 id="platform-support">${escapeHtml(tr('Support timeline'))}</h2></header>
@@ -574,12 +578,32 @@
                     <li>${escapeHtml(tr('Download both files above and check their SHA-256.'))}</li>
                     <li>${escapeHtml(tr('Run Atlas Manager, open the Atlas package, and follow the steps. Back up your data first.'))}</li>
                 </ol></section>`
-                : [
-                    guidePane(release.files.find((file) => file.arch === state.arch) ?? release.files[0]),
-                    vmPane(product, release.files.find((file) => file.arch === state.arch) ?? release.files[0]),
-                    installPane(product),
-                    gpgPane(product, release),
-                ].join('')}`;
+                : nextSteps(product, release)}`;
+    }
+
+    /**
+     * The guides that follow a download (USB stick, virtual machine, install, signature),
+     * as one tabbed panel instead of four stacked boxes.
+     */
+    function nextSteps(product, release) {
+        const file = release.files.find((entry) => entry.arch === state.arch) ?? release.files[0];
+        // A program (Rufus, Etcher…) is run, not written to a stick or booted in a VM.
+        const bootable = /\.(iso|img)$/i.test(file?.name ?? '');
+        const panes = [
+            ['usb', 'USB stick', bootable ? guidePane(file) : ''],
+            ['vm', 'Virtual machine', bootable ? vmPane(product, file) : ''],
+            ['install', 'Install', installPane(product)],
+            ['gpg', 'Verify signature', gpgPane(product, release)],
+        ].filter(([, , html]) => html);
+        if (!panes.length) return '';
+        const active = panes.some(([id]) => id === state.next) ? state.next : panes[0][0];
+        return `
+            <section class="iso-next" aria-label="${escapeHtml(tr('After the download'))}">
+                <div class="iso-tabs" role="tablist" aria-label="${escapeHtml(tr('After the download'))}">${panes.map(([id, label]) => `
+                    <button type="button" role="tab" id="next-tab-${id}" aria-controls="next-panel-${id}" aria-selected="${id === active}" tabindex="${id === active ? 0 : -1}" data-next="${id}">${escapeHtml(tr(label))}</button>`).join('')}
+                </div>
+                ${panes.map(([id, , html]) => `<div class="iso-tabpanel" role="tabpanel" id="next-panel-${id}" aria-labelledby="next-tab-${id}"${id === active ? '' : ' hidden'}>${html}</div>`).join('')}
+            </section>`;
     }
 
     /** Shell one-liners that download a file and verify its SHA-256. */
@@ -830,6 +854,18 @@ sudo dd if='${name}' of=/dev/sdX bs=4M status=progress oflag=sync`,
 
     /* -------------------------------------------------------------- events */
 
+    // Tabs: left and right arrows move between them, as in a native tab list.
+    main.addEventListener('keydown', (event) => {
+        const tab = event.target.closest('[data-next]');
+        if (!tab || !['ArrowLeft', 'ArrowRight', 'Home', 'End'].includes(event.key)) return;
+        const tabs = [...main.querySelectorAll('[data-next]')];
+        const index = tabs.indexOf(tab);
+        const next = event.key === 'Home' ? 0 : event.key === 'End' ? tabs.length - 1 : (index + (event.key === 'ArrowRight' ? 1 : -1) + tabs.length) % tabs.length;
+        event.preventDefault();
+        tabs[next].focus();
+        tabs[next].click();
+    });
+
     main.addEventListener('click', async (event) => {
         const version = event.target.closest('[data-version]');
         if (version) {
@@ -837,6 +873,17 @@ sudo dd if='${name}' of=/dev/sdX bs=4M status=progress oflag=sync`,
             state.version = version.dataset.version;
             syncUrl();
             renderProduct();
+            return;
+        }
+        const nextTab = event.target.closest('[data-next]');
+        if (nextTab) {
+            state.next = nextTab.dataset.next;
+            main.querySelectorAll('[data-next]').forEach((tab) => {
+                const on = tab === nextTab;
+                tab.setAttribute('aria-selected', String(on));
+                tab.tabIndex = on ? 0 : -1;
+                document.getElementById(tab.getAttribute('aria-controls')).hidden = !on;
+            });
             return;
         }
         const vmButton = event.target.closest('[data-vm]');

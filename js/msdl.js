@@ -378,6 +378,7 @@
 
         document.title = `${splitName(product.name).title} — ${window.isoSite?.name ?? location.host}`;
         el.hero.hidden = true;
+        if (el.usb) el.usb.hidden = true;
         el.catalog.hidden = true;
         el.detail.hidden = false;
 
@@ -410,6 +411,7 @@
         el.detail.innerHTML = '';
         el.catalog.hidden = false;
         el.hero.hidden = false;
+        if (el.usb) el.usb.hidden = false;
         const select = document.getElementById('product-select');
         if (select) select.value = '';
         document.title = `Windows ISO downloads — ${window.isoSite?.name ?? location.host}`;
@@ -431,6 +433,7 @@
 
         el.detail.innerHTML = `
             <div class="detail-wrap">
+                <div class="detail-main">
                 <button class="detail-back" type="button" data-action="back">
                     ${icon('arrow-left')} All releases
                 </button>
@@ -473,9 +476,39 @@
                 </header>
 
                 <div id="detail-body"></div>
+                ${el.usb ? `<div class="detail-guide">${el.usb.innerHTML.replace(/ id="usb-title"/, '')}</div>` : ''}
+                </div>
+                ${detailRail(product)}
             </div>`;
 
         renderDetailBody();
+    }
+
+    /** Right column: the rest of this family, then what usually comes after installing. */
+    function detailRail(product) {
+        const family = (state.data.families ?? []).find((entry) => entry.id === product.family);
+        const others = state.data.products.filter((entry) => entry.family === product.family && entry.id !== product.id);
+        const release = (entry) => {
+            const { title } = splitName(entry.name);
+            const meta = [buildOf(entry), archLabel(entry.arch)].filter(Boolean).join(' · ');
+            return `<li><a href="#${encodeURIComponent(entry.id)}"><span>${escapeHtml(title)}</span><span>${escapeHtml(meta)}</span></a></li>`;
+        };
+        return `
+            <aside class="detail-rail">
+                ${others.length ? `<div class="detail-rail-block">
+                    <h2 class="detail-rail-title">${escapeHtml(tr('Other {family} releases').replace('{family}', family?.label ?? ''))}</h2>
+                    <ul class="detail-rail-list">${others.map(release).join('')}</ul>
+                </div>` : ''}
+                <div class="detail-rail-block">
+                    <h2 class="detail-rail-title">${escapeHtml(tr('After installing'))}</h2>
+                    <ul class="detail-rail-list">
+                        <li><a href="tools.html#unattend"><span>${escapeHtml(tr('Unattended install file'))}</span><span>autounattend.xml</span></a></li>
+                        <li><a href="office.html"><span>Office</span><span>LTSC 2024 · 365</span></a></li>
+                        <li><a href="chocolatey.html"><span>Chocolatey</span><span>${escapeHtml(tr('one-command software setup'))}</span></a></li>
+                        <li><a href="activation.html"><span>${escapeHtml(tr('Activation'))}</span><span>${escapeHtml(tr('Windows and Office'))}</span></a></li>
+                    </ul>
+                </div>
+            </aside>`;
     }
 
     function detailNote(text) {
@@ -1007,6 +1040,7 @@
             catalogUpdated: document.getElementById('catalog-updated'),
             resultCount: document.getElementById('result-count'),
             detail: document.getElementById('detail'),
+            usb: document.querySelector('[aria-labelledby="usb-title"]'),
             themeToggle: document.getElementById('theme-toggle'),
             manifestUpdated: document.getElementById('manifest-updated'),
             manifestEntries: document.getElementById('manifest-entries'),
