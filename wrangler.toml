@@ -2,6 +2,6 @@
 # The Pages project keeps its original name, "msdl": Cloudflare cannot rename a
 # project, and the site's address comes from its custom domain, not this name.
 # Deploy with: npx wrangler pages deploy . --project-name msdl
-name = "msdl"
+name = "os-index"
 compatibility_date = "2026-11-01"
 pages_build_output_dir = "."

@@ -277,8 +277,8 @@ The site is static, so Pages serves the repository root as-is.
    `Jas0n0ss/os-index`. Framework preset: *None*, build command: empty, output directory: `/`.
 2. **Custom domains → Set up a custom domain** → `os.404x.io`, or run the *Set up custom domain*
    workflow, which also adds a 301 redirect rule from each old host in `redirectFrom` (`msdl.404x.io`, `iso.404x.io`) (token needs
-   Zone → Single Redirect → Edit). The Pages project itself is still called `msdl` — Cloudflare
-   cannot rename projects, and the name is never visible.
+   Zone → Single Redirect → Edit). The Pages project is called `os-index`
+   (`cloudflare.pagesProject` in `site.config.json`).
 3. `.github/workflows/deploy-cloudflare.yml` deploys on every push once two repository secrets
    exist: `CLOUDFLARE_API_TOKEN` (Pages:Edit) and `CLOUDFLARE_ACCOUNT_ID`. If you use Pages' own
    Git integration instead, delete that workflow — running both deploys twice.
