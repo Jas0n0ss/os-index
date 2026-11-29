@@ -194,7 +194,8 @@ const scrapers = {
         const releases = JSON.parse(body ?? '[]').filter((release) => !release.draft && !release.prerelease);
         return releases.slice(0, keep + 2).map((release) => ({
             id: release.tag_name,
-            label: release.tag_name.replace(/^v/, ''),
+            // `labelMatch` pulls a readable version out of an awkward tag (ShredOS: 2025.11_32_x86-64_0.43.1 → 0.43.1).
+            label: (product.labelMatch && release.tag_name.match(new RegExp(product.labelMatch))?.[1]) || release.tag_name.replace(/^v/, ''),
             released: release.published_at?.slice(0, 10),
             files: (release.assets ?? [])
                 .filter((asset) => /^sha256:[0-9a-f]{64}$/.test(asset.digest ?? ''))
@@ -509,12 +510,17 @@ const scrapers = {
         return newestFirst([...byVersion.keys()]).slice(0, keep).map((version) => ({ id: version, label: version, files: byVersion.get(version) }));
     },
 
-    /** fnOS: the vendor only serves the ISO from its own download page, so link there with the current version. */
+    /** fnOS: the x86 ISO and the UEFI ARM ISO, read from fnnas.com's download pages (MD5 is all
+        fnOS publishes), plus a link to the per-board ARM images. */
     async fnos(product) {
-        const html = ((await text(product.homepage)) ?? '').replace(/\\"/g, '"');
-        const version = html.match(/"download":\{"version":"([\d.]+)"/)?.[1];
-        if (!version) return [];
-        return [{ id: version, label: version, links: [{ label: 'Download from fnnas.com', url: product.homepage }] }];
+        const page = async (url) => ((await text(url)) ?? '').replace(/\\"/g, '"');
+        const x86 = (await page(product.homepage)).match(/"download":\{"version":"([\d.]+)","url":"(https:[^"]+\.iso)","hash":"([0-9a-f]{32})"/);
+        if (!x86) return [];
+        const arm = (await page(product.armPage)).match(/"url":"(https:[^"]+\/arm\/iso\/[^"]+\.iso)","hash":"([0-9a-f]{32})"/);
+        const links = [{ label: 'x86_64 ISO', url: x86[2], md5: x86[3], direct: true }];
+        if (arm) links.push({ label: 'ARM64 UEFI ISO', url: arm[1], md5: arm[2], direct: true });
+        links.push({ label: 'ARM board images', url: product.armPage });
+        return [{ id: x86[1], label: x86[1], links }];
     },
 
     /**
@@ -541,6 +547,131 @@ const scrapers = {
             if (found.length > 0) releases.push({ id: release.id, label: release.label, released: release.released, files: found });
         }
         return releases;
+    },
+
+    /** Memtest86+: the newest releases on memtest.org, with the vendor's sha256sum.txt. */
+    async memtest(product, keep) {
+        const base = product.official.main;
+        const html = (await text(product.homepage)) ?? '';
+        const versions = newestFirst([...new Set([...html.matchAll(/\/download\/v([\d.]+)\//g)].map((match) => match[1]))]);
+        const wanted = { 'x86_64.iso.zip': ['iso', 'x64'], 'arm64.iso.zip': ['iso', 'arm64'], 'USB_Installer.exe': ['windows', 'x64'] };
+        const releases = [];
+        for (const version of versions) {
+            if (releases.length >= keep) break;
+            const sums = parseGnuSums(await text(`${base}v${version}/sha256sum.txt`));
+            const files = [];
+            for (const [entry, sha256] of sums) {
+                const name = entry.split('/').pop();
+                const suffix = Object.keys(wanted).find((key) => name === `mt86plus_${version}_${key}`);
+                if (suffix) files.push({ edition: wanted[suffix][0], arch: wanted[suffix][1], name, tree: 'main', path: `v${version}/${name}`, sha256 });
+            }
+            if (files.length > 0) releases.push({ id: version, label: version, files });
+        }
+        return releases;
+    },
+
+    /** SystemRescue: the current release from its download page, with the published .sha256. */
+    async systemrescue(product) {
+        const html = (await text(product.homepage)) ?? '';
+        const version = html.match(/releases\/([\d.]+)\/systemrescue-\1-amd64\.iso/)?.[1];
+        if (!version) return [];
+        const name = `systemrescue-${version}-amd64.iso`;
+        const sha256 = parseGnuSums(await text(`${product.official.main}${version}/${name}.sha256`)).get(name);
+        return sha256 ? [{ id: version, label: version, files: [{ edition: 'iso', arch: 'amd64', name, tree: 'main', path: `${version}/${name}`, sha256 }] }] : [];
+    },
+
+    /** Hiren's BootCD PE: a single current ISO; version and SHA-256 come from its download page. */
+    async hirens(product) {
+        const html = (await text(product.homepage)) ?? '';
+        const version = html.match(/\bv(1\.\d+\.\d+)\b/)?.[1];
+        const sha256 = html.match(/\b([0-9a-fA-F]{64})\b/)?.[1]?.toLowerCase();
+        if (!version || !sha256) return [];
+        return [{ id: version, label: version, files: [{ edition: 'iso', arch: 'x64', name: 'HBCD_PE_x64.iso', tree: 'main', path: 'HBCD_PE_x64.iso', sha256 }] }];
+    },
+
+    /** GParted Live: SourceForge's current stable file (MD5 is what SourceForge publishes). */
+    async gparted(product) {
+        const release = JSON.parse((await text('https://sourceforge.net/projects/gparted/best_release.json')) ?? '{}').release;
+        const version = release?.filename?.match(/gparted-live-([\d.]+-\d+)-amd64\.iso$/)?.[1];
+        if (!version) return [];
+        return [{
+            id: version,
+            label: version,
+            released: release.date?.slice(0, 10),
+            links: [
+                { label: 'amd64 ISO', url: `https://downloads.sourceforge.net/project/gparted${release.filename}`, md5: release.md5sum, direct: true },
+                { label: 'All GParted Live builds', url: product.homepage },
+            ],
+        }];
+    },
+
+    /** Clonezilla Live: the stable version named on clonezilla.org, served by SourceForge. */
+    async clonezilla(product) {
+        const html = (await text('https://clonezilla.org/downloads.php')) ?? '';
+        const version = html.match(/stable<\/b>\s*-\s*<font[^>]*>(\d+\.\d+\.\d+-\d+)</i)?.[1];
+        if (!version) return [];
+        const name = `clonezilla-live-${version}-amd64.iso`;
+        const sha256 = parseGnuSums(await text('https://clonezilla.org/downloads/stable/data/CHECKSUMS.TXT')).get(name);
+        return [{
+            id: version,
+            label: version,
+            links: [
+                { label: 'amd64 ISO', url: `https://downloads.sourceforge.net/project/clonezilla/clonezilla_live_stable/${version}/${name}`, sha256, direct: true },
+                { label: 'Other builds and checksums', url: product.homepage },
+            ],
+        }];
+    },
+
+    /**
+     * RHEL: with an offline token in RH_OFFLINE_TOKEN (a repository secret), read the
+     * newest point release of each major version, its image file names and SHA-256
+     * from Red Hat's Customer Portal API. Only that public metadata is published: the
+     * signed download links the API can issue belong to the token's account and are
+     * never written out, so visitors still download with their own Red Hat login.
+     * Without the secret the hand-written versions in the config are kept.
+     */
+    async rhel(product, keep) {
+        const offline = process.env.RH_OFFLINE_TOKEN;
+        if (!offline) return product.versions;
+        const exchange = await fetch('https://sso.redhat.com/auth/realms/redhat-external/protocol/openid-connect/token', {
+            method: 'POST',
+            headers: { 'content-type': 'application/x-www-form-urlencoded', 'user-agent': site.userAgent('iso-updater') },
+            body: new URLSearchParams({ grant_type: 'refresh_token', client_id: 'rhsm-api', refresh_token: offline }),
+        });
+        const access = exchange.ok ? (await exchange.json()).access_token : null;
+        if (!access) {
+            console.error(`rhel: token exchange failed (HTTP ${exchange.status}); keeping the configured versions`);
+            return product.versions;
+        }
+        const images = async (version, arch) => {
+            const response = await fetch(`https://api.access.redhat.com/management/v1/images/rhel/${version}/${arch}`, {
+                headers: { authorization: `Bearer ${access}`, 'user-agent': site.userAgent('iso-updater') },
+            });
+            if (!response.ok) return [];
+            return ((await response.json()).body ?? []).filter((image) => /\.iso$/.test(image.filename ?? '') && /^[0-9a-f]{64}$/.test(image.checksum ?? ''));
+        };
+        const portal = product.versions[0]?.links ?? [];
+        const releases = [];
+        for (const major of product.versions.map((version) => Number(version.id)).slice(0, keep)) {
+            for (let minor = 12; minor >= 0; minor -= 1) {
+                const version = `${major}.${minor}`;
+                const found = (await pool(['x86_64', 'aarch64'], 2, (arch) => images(version, arch))).flat();
+                if (found.length === 0) continue;
+                releases.push({
+                    id: String(major),
+                    label: version,
+                    released: found.map((image) => image.datePublished?.slice(0, 10)).filter(Boolean).sort()[0],
+                    links: [
+                        ...found
+                            .filter((image) => /(dvd|boot)\.iso$/.test(image.filename))
+                            .map((image) => ({ label: image.filename, url: portal[0]?.url, sha256: image.checksum })),
+                        ...portal.slice(1),
+                    ],
+                });
+                break;
+            }
+        }
+        return releases.length ? releases : product.versions;
     },
 
     async deepin(product, keep) {
@@ -643,6 +774,14 @@ const EDITIONS = {
     extended: 'Extended',
     virt: 'Virtual',
     education: 'Education',
+    iso: 'ISO image',
+    usb: 'USB image',
+    macos: 'macOS package',
+    portable: 'Portable',
+    efi: 'UEFI network boot',
+    kpxe: 'Legacy BIOS network boot',
+    secureboot: 'Secure Boot ISO',
+    appimage: 'AppImage',
 };
 
 // Most useful image first on every page.
@@ -704,7 +843,7 @@ async function finishRelease(sources, release) {
 
 function publicProduct(product) {
     // Scraper inputs stay out of the published catalogue.
-    const { scraper, official, mirrorPaths, versions, eol, releases, linkApi, listing, ...rest } = product;
+    const { scraper, official, mirrorPaths, versions, eol, releases, linkApi, listing, armPage, labelMatch, ...rest } = product;
     return rest;
 }
 

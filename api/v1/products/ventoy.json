@@ -1,9 +1,9 @@
 {
-  "generated": "2026-11-29T16:22:12.276Z",
-  "updated": "2026-11-29T16:22:06.078Z",
+  "generated": "2026-11-29T18:51:47.622Z",
+  "updated": "2026-11-29T18:50:10.180Z",
   "id": "ventoy",
   "name": "Ventoy",
-  "platform": "windows",
+  "platform": "tools",
   "vendor": "Ventoy project",
   "signIn": null,
   "homepage": "https://www.ventoy.net/",

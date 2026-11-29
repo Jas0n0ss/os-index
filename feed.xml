@@ -5,8 +5,200 @@
   <subtitle>New Windows, Linux and virtualisation releases as they reach the index.</subtitle>
   <link rel="self" href="https://os.404x.io/feed.xml"/>
   <link rel="alternate" href="https://os.404x.io/"/>
-  <updated>2026-11-29T16:22:12.352Z</updated>
+  <updated>2026-11-29T18:50:28.082Z</updated>
   <author><name>os.404x.io</name></author>
+  <entry>
+    <id>tag:os.404x.io,2026:clonezilla@3.3.5-3</id>
+    <title>Clonezilla Live 3.3.5-3 is available</title>
+    <link href="https://os.404x.io/iso.html?id=clonezilla&amp;v=3.3.5-3"/>
+    <updated>2026-11-29T18:50:28.082Z</updated>
+    <category term="clonezilla"/>
+    <summary>Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
+  <entry>
+    <id>tag:os.404x.io,2026:etcher@v2.1.7</id>
+    <title>balenaEtcher 2.1.7 is available</title>
+    <link href="https://os.404x.io/iso.html?id=etcher&amp;v=v2.1.7"/>
+    <updated>2026-11-29T18:50:28.082Z</updated>
+    <category term="etcher"/>
+    <summary>Released 2026-09-18. Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
+  <entry>
+    <id>tag:os.404x.io,2026:etcher@v2.1.8</id>
+    <title>balenaEtcher 2.1.8 is available</title>
+    <link href="https://os.404x.io/iso.html?id=etcher&amp;v=v2.1.8"/>
+    <updated>2026-11-29T18:50:28.082Z</updated>
+    <category term="etcher"/>
+    <summary>Released 2026-10-19. Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
+  <entry>
+    <id>tag:os.404x.io,2026:etcher@v2.1.9</id>
+    <title>balenaEtcher 2.1.9 is available</title>
+    <link href="https://os.404x.io/iso.html?id=etcher&amp;v=v2.1.9"/>
+    <updated>2026-11-29T18:50:28.082Z</updated>
+    <category term="etcher"/>
+    <summary>Released 2026-10-22. Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
+  <entry>
+    <id>tag:os.404x.io,2026:gparted@1.8.1-3</id>
+    <title>GParted Live 1.8.1-3 is available</title>
+    <link href="https://os.404x.io/iso.html?id=gparted&amp;v=1.8.1-3"/>
+    <updated>2026-11-29T18:50:28.082Z</updated>
+    <category term="gparted"/>
+    <summary>Released 2026-04-04. Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
+  <entry>
+    <id>tag:os.404x.io,2026:hirens@1.0.8</id>
+    <title>Hiren’s BootCD PE 1.0.8 is available</title>
+    <link href="https://os.404x.io/iso.html?id=hirens&amp;v=1.0.8"/>
+    <updated>2026-11-29T18:50:28.082Z</updated>
+    <category term="hirens"/>
+    <summary>Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
+  <entry>
+    <id>tag:os.404x.io,2026:ipxe@v2.0.0</id>
+    <title>iPXE 2.0.0 is available</title>
+    <link href="https://os.404x.io/iso.html?id=ipxe&amp;v=v2.0.0"/>
+    <updated>2026-11-29T18:50:28.082Z</updated>
+    <category term="ipxe"/>
+    <summary>Released 2026-03-06. Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
+  <entry>
+    <id>tag:os.404x.io,2026:iventoy@v1.0.49</id>
+    <title>iVentoy 1.0.49 is available</title>
+    <link href="https://os.404x.io/iso.html?id=iventoy&amp;v=v1.0.49"/>
+    <updated>2026-11-29T18:50:28.082Z</updated>
+    <category term="iventoy"/>
+    <summary>Released 2026-10-30. Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
+  <entry>
+    <id>tag:os.404x.io,2026:iventoy@v1.0.50</id>
+    <title>iVentoy 1.0.50 is available</title>
+    <link href="https://os.404x.io/iso.html?id=iventoy&amp;v=v1.0.50"/>
+    <updated>2026-11-29T18:50:28.082Z</updated>
+    <category term="iventoy"/>
+    <summary>Released 2026-11-13. Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
+  <entry>
+    <id>tag:os.404x.io,2026:iventoy@v1.0.51</id>
+    <title>iVentoy 1.0.51 is available</title>
+    <link href="https://os.404x.io/iso.html?id=iventoy&amp;v=v1.0.51"/>
+    <updated>2026-11-29T18:50:28.082Z</updated>
+    <category term="iventoy"/>
+    <summary>Released 2026-11-27. Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
+  <entry>
+    <id>tag:os.404x.io,2026:memtest86plus@9.00</id>
+    <title>Memtest86+ 9.00 is available</title>
+    <link href="https://os.404x.io/iso.html?id=memtest86plus&amp;v=9.00"/>
+    <updated>2026-11-29T18:50:28.082Z</updated>
+    <category term="memtest86plus"/>
+    <summary>Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
+  <entry>
+    <id>tag:os.404x.io,2026:netbootxyz@3.0.1</id>
+    <title>netboot.xyz 3.0.1 is available</title>
+    <link href="https://os.404x.io/iso.html?id=netbootxyz&amp;v=3.0.1"/>
+    <updated>2026-11-29T18:50:28.082Z</updated>
+    <category term="netbootxyz"/>
+    <summary>Released 2026-03-30. Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
+  <entry>
+    <id>tag:os.404x.io,2026:netbootxyz@3.0.2</id>
+    <title>netboot.xyz 3.0.2 is available</title>
+    <link href="https://os.404x.io/iso.html?id=netbootxyz&amp;v=3.0.2"/>
+    <updated>2026-11-29T18:50:28.082Z</updated>
+    <category term="netbootxyz"/>
+    <summary>Released 2026-05-06. Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
+  <entry>
+    <id>tag:os.404x.io,2026:netbootxyz@3.0.3</id>
+    <title>netboot.xyz 3.0.3 is available</title>
+    <link href="https://os.404x.io/iso.html?id=netbootxyz&amp;v=3.0.3"/>
+    <updated>2026-11-29T18:50:28.082Z</updated>
+    <category term="netbootxyz"/>
+    <summary>Released 2026-08-29. Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
+  <entry>
+    <id>tag:os.404x.io,2026:rpi-imager@v2.0.11</id>
+    <title>Raspberry Pi Imager 2.0.11 is available</title>
+    <link href="https://os.404x.io/iso.html?id=rpi-imager&amp;v=v2.0.11"/>
+    <updated>2026-11-29T18:50:28.082Z</updated>
+    <category term="rpi-imager"/>
+    <summary>Released 2026-08-14. Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
+  <entry>
+    <id>tag:os.404x.io,2026:rpi-imager@v2.0.11.1</id>
+    <title>Raspberry Pi Imager 2.0.11.1 is available</title>
+    <link href="https://os.404x.io/iso.html?id=rpi-imager&amp;v=v2.0.11.1"/>
+    <updated>2026-11-29T18:50:28.082Z</updated>
+    <category term="rpi-imager"/>
+    <summary>Released 2026-08-17. Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
+  <entry>
+    <id>tag:os.404x.io,2026:rpi-imager@v2.0.12</id>
+    <title>Raspberry Pi Imager 2.0.12 is available</title>
+    <link href="https://os.404x.io/iso.html?id=rpi-imager&amp;v=v2.0.12"/>
+    <updated>2026-11-29T18:50:28.082Z</updated>
+    <category term="rpi-imager"/>
+    <summary>Released 2026-10-08. Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
+  <entry>
+    <id>tag:os.404x.io,2026:rufus@v4.14</id>
+    <title>Rufus 4.14 is available</title>
+    <link href="https://os.404x.io/iso.html?id=rufus&amp;v=v4.14"/>
+    <updated>2026-11-29T18:50:28.082Z</updated>
+    <category term="rufus"/>
+    <summary>Released 2026-04-30. Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
+  <entry>
+    <id>tag:os.404x.io,2026:rufus@v4.15</id>
+    <title>Rufus 4.15 is available</title>
+    <link href="https://os.404x.io/iso.html?id=rufus&amp;v=v4.15"/>
+    <updated>2026-11-29T18:50:28.082Z</updated>
+    <category term="rufus"/>
+    <summary>Released 2026-06-30. Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
+  <entry>
+    <id>tag:os.404x.io,2026:rufus@v4.16</id>
+    <title>Rufus 4.16 is available</title>
+    <link href="https://os.404x.io/iso.html?id=rufus&amp;v=v4.16"/>
+    <updated>2026-11-29T18:50:28.082Z</updated>
+    <category term="rufus"/>
+    <summary>Released 2026-11-17. Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
+  <entry>
+    <id>tag:os.404x.io,2026:shredos@v2025.11_30_x86-64_0.41</id>
+    <title>ShredOS 0.41 is available</title>
+    <link href="https://os.404x.io/iso.html?id=shredos&amp;v=v2025.11_30_x86-64_0.41"/>
+    <updated>2026-11-29T18:50:28.082Z</updated>
+    <category term="shredos"/>
+    <summary>Released 2026-05-21. Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
+  <entry>
+    <id>tag:os.404x.io,2026:shredos@v2025.11_31_x86-64_0.42</id>
+    <title>ShredOS 0.42 is available</title>
+    <link href="https://os.404x.io/iso.html?id=shredos&amp;v=v2025.11_31_x86-64_0.42"/>
+    <updated>2026-11-29T18:50:28.082Z</updated>
+    <category term="shredos"/>
+    <summary>Released 2026-07-16. Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
+  <entry>
+    <id>tag:os.404x.io,2026:shredos@v2025.11_32_x86-64_0.43.1</id>
+    <title>ShredOS 0.43.1 is available</title>
+    <link href="https://os.404x.io/iso.html?id=shredos&amp;v=v2025.11_32_x86-64_0.43.1"/>
+    <updated>2026-11-29T18:50:28.082Z</updated>
+    <category term="shredos"/>
+    <summary>Released 2026-10-11. Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
+  <entry>
+    <id>tag:os.404x.io,2026:systemrescue@13.03</id>
+    <title>SystemRescue 13.03 is available</title>
+    <link href="https://os.404x.io/iso.html?id=systemrescue&amp;v=13.03"/>
+    <updated>2026-11-29T18:50:28.082Z</updated>
+    <category term="systemrescue"/>
+    <summary>Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
   <entry>
     <id>tag:os.404x.io,2026:uos@20-1070</id>
     <title>UOS V20 Professional 1070 is available</title>
@@ -134,197 +326,5 @@
     <updated>2026-11-29T14:45:37.076Z</updated>
     <category term="almalinux"/>
     <summary>Released 2021-03-30. Supported until 2029-05-31. Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:os.404x.io,2026:almalinux@9</id>
-    <title>AlmaLinux 9.9 is available</title>
-    <link href="https://iso.404x.io/iso.html?id=almalinux&amp;v=9"/>
-    <updated>2026-11-29T14:45:37.076Z</updated>
-    <category term="almalinux"/>
-    <summary>Released 2022-05-26. Supported until 2032-05-31. Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:os.404x.io,2026:arch@2026.09.01</id>
-    <title>Arch Linux 2026.09.01 is available</title>
-    <link href="https://iso.404x.io/iso.html?id=arch&amp;v=2026.09.01"/>
-    <updated>2026-11-29T14:45:37.076Z</updated>
-    <category term="arch"/>
-    <summary>Released 2026-09-01. Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:os.404x.io,2026:arch@2026.10.01</id>
-    <title>Arch Linux 2026.10.01 is available</title>
-    <link href="https://iso.404x.io/iso.html?id=arch&amp;v=2026.10.01"/>
-    <updated>2026-11-29T14:45:37.076Z</updated>
-    <category term="arch"/>
-    <summary>Released 2026-10-01. Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:os.404x.io,2026:arch@2026.11.01</id>
-    <title>Arch Linux 2026.11.01 is available</title>
-    <link href="https://iso.404x.io/iso.html?id=arch&amp;v=2026.11.01"/>
-    <updated>2026-11-29T14:45:37.076Z</updated>
-    <category term="arch"/>
-    <summary>Released 2026-11-01. Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:os.404x.io,2026:debian@11.11.0</id>
-    <title>Debian 11.11.0 is available</title>
-    <link href="https://iso.404x.io/iso.html?id=debian&amp;v=11.11.0"/>
-    <updated>2026-11-29T14:45:37.076Z</updated>
-    <category term="debian"/>
-    <summary>Released 2021-08-14. Supported until 2026-08-31. Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:os.404x.io,2026:debian@12.15.0</id>
-    <title>Debian 12.15.0 is available</title>
-    <link href="https://iso.404x.io/iso.html?id=debian&amp;v=12.15.0"/>
-    <updated>2026-11-29T14:45:37.076Z</updated>
-    <category term="debian"/>
-    <summary>Released 2023-06-10. Supported until 2028-06-30. Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:os.404x.io,2026:debian@13.8.0</id>
-    <title>Debian 13.8.0 is available</title>
-    <link href="https://iso.404x.io/iso.html?id=debian&amp;v=13.8.0"/>
-    <updated>2026-11-29T14:45:37.076Z</updated>
-    <category term="debian"/>
-    <summary>Released 2025-08-09. Supported until 2030-06-30. Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:os.404x.io,2026:fedora@43</id>
-    <title>Fedora 43 is available</title>
-    <link href="https://iso.404x.io/iso.html?id=fedora&amp;v=43"/>
-    <updated>2026-11-29T14:45:37.076Z</updated>
-    <category term="fedora"/>
-    <summary>Released 2025-10-28. Supported until 2026-12-01. Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:os.404x.io,2026:fedora@44</id>
-    <title>Fedora 44 is available</title>
-    <link href="https://iso.404x.io/iso.html?id=fedora&amp;v=44"/>
-    <updated>2026-11-29T14:45:37.076Z</updated>
-    <category term="fedora"/>
-    <summary>Released 2026-04-28. Supported until 2027-06-02. Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:os.404x.io,2026:fedora@45</id>
-    <title>Fedora 45 is available</title>
-    <link href="https://iso.404x.io/iso.html?id=fedora&amp;v=45"/>
-    <updated>2026-11-29T14:45:37.076Z</updated>
-    <category term="fedora"/>
-    <summary>Released 2026-11-03. Supported until 2027-12-08. Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:os.404x.io,2026:opensuse@15.6</id>
-    <title>openSUSE Leap Leap 15.6 is available</title>
-    <link href="https://iso.404x.io/iso.html?id=opensuse&amp;v=15.6"/>
-    <updated>2026-11-29T14:45:37.076Z</updated>
-    <category term="opensuse"/>
-    <summary>Released 2024-06-12. Supported until 2026-04-30. Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:os.404x.io,2026:opensuse@16.0</id>
-    <title>openSUSE Leap Leap 16.0 is available</title>
-    <link href="https://iso.404x.io/iso.html?id=opensuse&amp;v=16.0"/>
-    <updated>2026-11-29T14:45:37.076Z</updated>
-    <category term="opensuse"/>
-    <summary>Released 2025-10-01. Supported until 2027-10-31. Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:os.404x.io,2026:opensuse@16.1</id>
-    <title>openSUSE Leap Leap 16.1 is available</title>
-    <link href="https://iso.404x.io/iso.html?id=opensuse&amp;v=16.1"/>
-    <updated>2026-11-29T14:45:37.076Z</updated>
-    <category term="opensuse"/>
-    <summary>Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:os.404x.io,2026:proxmox@9.1-1</id>
-    <title>Proxmox VE 9.1 is available</title>
-    <link href="https://iso.404x.io/iso.html?id=proxmox&amp;v=9.1-1"/>
-    <updated>2026-11-29T14:45:37.076Z</updated>
-    <category term="proxmox"/>
-    <summary>Released 2025-08-05. Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:os.404x.io,2026:proxmox@9.2-1</id>
-    <title>Proxmox VE 9.2 is available</title>
-    <link href="https://iso.404x.io/iso.html?id=proxmox&amp;v=9.2-1"/>
-    <updated>2026-11-29T14:45:37.076Z</updated>
-    <category term="proxmox"/>
-    <summary>Released 2025-08-05. Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:os.404x.io,2026:proxmox@9.3-1</id>
-    <title>Proxmox VE 9.3 is available</title>
-    <link href="https://iso.404x.io/iso.html?id=proxmox&amp;v=9.3-1"/>
-    <updated>2026-11-29T14:45:37.076Z</updated>
-    <category term="proxmox"/>
-    <summary>Released 2025-08-05. Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:os.404x.io,2026:truenas@24.10.2.4</id>
-    <title>TrueNAS Community Edition 24.10.2.4 (ElectricEel) is available</title>
-    <link href="https://iso.404x.io/iso.html?id=truenas&amp;v=24.10.2.4"/>
-    <updated>2026-11-29T14:45:37.076Z</updated>
-    <category term="truenas"/>
-    <summary>Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:os.404x.io,2026:truenas@25.04.2.6</id>
-    <title>TrueNAS Community Edition 25.04.2.6 (Fangtooth) is available</title>
-    <link href="https://iso.404x.io/iso.html?id=truenas&amp;v=25.04.2.6"/>
-    <updated>2026-11-29T14:45:37.076Z</updated>
-    <category term="truenas"/>
-    <summary>Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:os.404x.io,2026:truenas@25.10.8</id>
-    <title>TrueNAS Community Edition 25.10.8 (Goldeye) is available</title>
-    <link href="https://iso.404x.io/iso.html?id=truenas&amp;v=25.10.8"/>
-    <updated>2026-11-29T14:45:37.076Z</updated>
-    <category term="truenas"/>
-    <summary>Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:os.404x.io,2026:ventoy@v1.1.16</id>
-    <title>Ventoy 1.1.16 is available</title>
-    <link href="https://iso.404x.io/iso.html?id=ventoy&amp;v=v1.1.16"/>
-    <updated>2026-11-29T14:45:37.076Z</updated>
-    <category term="ventoy"/>
-    <summary>Released 2026-06-25. Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:os.404x.io,2026:ventoy@v1.1.17</id>
-    <title>Ventoy 1.1.17 is available</title>
-    <link href="https://iso.404x.io/iso.html?id=ventoy&amp;v=v1.1.17"/>
-    <updated>2026-11-29T14:45:37.076Z</updated>
-    <category term="ventoy"/>
-    <summary>Released 2026-07-24. Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:os.404x.io,2026:ventoy@v1.1.18</id>
-    <title>Ventoy 1.1.18 is available</title>
-    <link href="https://iso.404x.io/iso.html?id=ventoy&amp;v=v1.1.18"/>
-    <updated>2026-11-29T14:45:37.076Z</updated>
-    <category term="ventoy"/>
-    <summary>Released 2026-10-09. Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:os.404x.io,2026:virtio@0.1.271</id>
-    <title>VirtIO drivers for Windows 0.1.271 is available</title>
-    <link href="https://iso.404x.io/iso.html?id=virtio&amp;v=0.1.271"/>
-    <updated>2026-11-29T14:45:37.076Z</updated>
-    <category term="virtio"/>
-    <summary>Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:os.404x.io,2026:virtio@0.1.285</id>
-    <title>VirtIO drivers for Windows 0.1.285 is available</title>
-    <link href="https://iso.404x.io/iso.html?id=virtio&amp;v=0.1.285"/>
-    <updated>2026-11-29T14:45:37.076Z</updated>
-    <category term="virtio"/>
-    <summary>Checksums and the nearest download mirror are on the product page.</summary>
   </entry>
 </feed>

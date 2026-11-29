@@ -28,6 +28,16 @@ window.isoLogos = {
     manjaro: 'manjaro.svg',
     alpine: 'alpine.svg',
     fnos: 'fnos.png',
+    rufus: 'rufus.png',
+    etcher: 'etcher.png',
+    'rpi-imager': 'rpi-imager.png',
+    iventoy: 'iventoy.png',
+    netbootxyz: 'netbootxyz.svg',
+    ipxe: 'ipxe.png',
+    gparted: 'gparted.png',
+    clonezilla: 'clonezilla.png',
+    systemrescue: 'systemrescue.png',
+    memtest86plus: 'memtest86plus.png',
 };
 
 /** Marks drawn in black that need inverting on the dark theme. */

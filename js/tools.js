@@ -1,6 +1,6 @@
 /* ==========================================================================
    Toolbox (tools.html): ISO verifier, unattended Windows install generator,
-   KMS client keys, post-install command builder, JSON API reference.
+   post-install command builder, JSON API reference.
    Everything runs in the browser; nothing the visitor enters leaves the page.
    ========================================================================== */
 (() => {
@@ -121,54 +121,6 @@
     }
 
     const sections = [];
-
-    /* ------------------------------------------------------ KMS client keys */
-
-    async function kms() {
-        const root = $('#kms');
-        if (!root) return;
-        const data = await load('data/kms.json');
-        const groups = data?.groups ?? [];
-        root.innerHTML = `
-            <header class="tool-head"><span class="tool-id">[03]</span><h2 id="kms-title">${esc(tr('KMS client keys'))}</h2></header>
-            <p class="tool-lede">${esc(tr('The Generic Volume License Keys Microsoft publishes for KMS clients. They do not activate anything on their own: they switch a volume-licensed copy to look for a KMS host on your network.'))}
-                <a href="${esc(data?.sources?.[0] ?? '#')}" target="_blank" rel="noreferrer noopener">Microsoft Learn ↗</a></p>
-            <label class="iso-field tool-field"><span>${esc(tr('Filter'))}</span>
-                <input class="tool-input" id="kms-filter" type="search" placeholder="${esc(tr('e.g. Windows 11 Pro, Server 2025, LTSC 2024'))}" autocomplete="off"></label>
-            <div id="kms-tables"></div>
-            <h3 class="iso-label" style="margin-top:22px">${esc(tr('Commands (elevated prompt)'))}</h3>
-            <pre class="tool-output" id="kms-commands"></pre>`;
-
-        const commands = (row, family) => family === 'office'
-            ? `cd "%ProgramFiles%\\Microsoft Office\\Office16"\ncscript ospp.vbs /inpkey:${row?.key ?? 'XXXXX-XXXXX-XXXXX-XXXXX-XXXXX'}\ncscript ospp.vbs /sethst:kms.example.lan   :: your KMS host\ncscript ospp.vbs /act\ncscript ospp.vbs /dstatus`
-            : `slmgr /ipk ${row?.key ?? 'XXXXX-XXXXX-XXXXX-XXXXX-XXXXX'}\nslmgr /skms kms.example.lan:1688   :: your KMS host\nslmgr /ato\nslmgr /dlv`;
-
-        const render = (query) => {
-            const words = query.toLowerCase().split(/\s+/).filter(Boolean);
-            const match = (row, group) => words.every((word) => `${row.edition} ${group.title}`.toLowerCase().includes(word));
-            $('#kms-tables').innerHTML = groups
-                .map((group) => {
-                    const rows = group.rows.filter((row) => match(row, group));
-                    if (!rows.length) return '';
-                    return `<h3 class="iso-label" style="margin-top:18px">${esc(group.title)}</h3>
-                        <table class="tool-table"><thead><tr><th>${esc(tr('Edition'))}</th><th>${esc(tr('Key'))}</th><th></th></tr></thead><tbody>${rows
-                            .map((row) => `<tr><td>${esc(row.edition)}</td><td><code>${esc(row.key)}</code></td>
-                                <td><button class="link-button" type="button" data-copy="${esc(row.key)}">${esc(tr('Copy'))}</button>
-                                <button class="link-button" type="button" data-kms="${esc(row.key)}" data-family="${esc(group.family)}">${esc(tr('Commands'))}</button></td></tr>`)
-                            .join('')}</tbody></table>`;
-                })
-                .join('') || `<p class="dim">${esc(tr('Nothing matches'))}</p>`;
-        };
-        render('');
-        $('#kms-commands').textContent = commands(null, 'windows');
-        $('#kms-filter').addEventListener('input', (event) => render(event.target.value));
-        root.addEventListener('click', (event) => {
-            const button = event.target.closest('[data-kms]');
-            if (!button) return;
-            $('#kms-commands').textContent = commands({ key: button.dataset.kms }, button.dataset.family);
-            $('#kms-commands').scrollIntoView({ block: 'nearest', behavior: 'smooth' });
-        });
-    }
 
     /* ---------------------------------------- unattended Windows install */
 
@@ -373,7 +325,7 @@ ${component('Microsoft-Windows-Shell-Setup', `${account}        <OOBE>
         const root = $('#postinstall');
         if (!root) return;
         root.innerHTML = `
-            <header class="tool-head"><span class="tool-id">[04]</span><h2 id="post-title">${esc(tr('Post-install commands'))}</h2></header>
+            <header class="tool-head"><span class="tool-id">[03]</span><h2 id="post-title">${esc(tr('Post-install commands'))}</h2></header>
             <p class="tool-lede">${esc(tr('Pick your software, copy one command. Windows uses winget (built into Windows 10 and 11); Linux uses the distribution’s own package manager.'))}
                 <a href="chocolatey.html">${esc(tr('Prefer Chocolatey?'))}</a></p>
             <div class="seg" role="group" aria-label="${esc(tr('System'))}" id="post-os">
@@ -432,7 +384,7 @@ ${component('Microsoft-Windows-Shell-Setup', `${account}        <OOBE>
         const origin = window.isoSite?.origin ?? location.origin;
         const example = `curl -s ${origin}/api/v1/index.json | jq -r '.products[] | "\\(.id)\\t\\(.latest)"'\ncurl -s ${origin}/api/v1/products/ubuntu.json | jq -r '.releases[0].files[] | "\\(.name)  \\(.sha256)  \\(.url)"'`;
         root.innerHTML = `
-            <header class="tool-head"><span class="tool-id">[05]</span><h2 id="api-title">${esc(tr('JSON API'))}</h2></header>
+            <header class="tool-head"><span class="tool-id">[04]</span><h2 id="api-title">${esc(tr('JSON API'))}</h2></header>
             <p class="tool-lede">${esc(tr('The whole catalogue as static JSON, refreshed daily, open to any origin: releases, files, SHA-256, official URLs, mirrors and support dates.'))}</p>
             <table class="tool-table"><tbody>
                 <tr><td><code>/api/v1/index.json</code></td><td>${esc(tr('Every product with its latest release'))}</td></tr>
@@ -442,7 +394,7 @@ ${component('Microsoft-Windows-Shell-Setup', `${account}        <OOBE>
             <pre class="tool-output">${esc(example)}</pre>`;
     }
 
-    sections.push(unattend, kms, postinstall, api);
+    sections.push(unattend, postinstall, api);
 
 
     function boot() {

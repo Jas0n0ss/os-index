@@ -46,7 +46,7 @@
         'Atlas Manager': 'Applies the package; run it on Windows',
     };
 
-    const PLATFORM_LABELS = { windows: 'Microsoft', linux: 'Linux', virt: 'Virtualisation' };
+    const PLATFORM_LABELS = { windows: 'Microsoft', linux: 'Linux', virt: 'Virtualisation', tools: 'Tools' };
 
     /* ------------------------------------------------------------ location */
 
@@ -283,6 +283,7 @@
                 return groups;
             })())}
             ${section('virt', platformGroups('virt'))}
+            ${section('tools', platformGroups('tools'))}
             <section class="iso-platform" id="support" aria-labelledby="platform-support">
                 <header><h2 id="platform-support">${escapeHtml(tr('Support timeline'))}</h2></header>
                 ${timeline(products.flatMap((product) => product.versions.map((version) => ({
@@ -351,11 +352,20 @@
         if (!product.gated && release.files?.length) measureMirrors(product, release);
     }
 
+    /** The checksum a vendor publishes next to a plain link (SHA-256 preferred, else MD5). */
+    function hashLine(link) {
+        const [kind, value] = link.sha256 ? ['SHA256', link.sha256] : link.md5 ? ['MD5', link.md5] : [];
+        if (!value) return '';
+        return `<span class="iso-hash">${kind} <span title="${escapeHtml(value)}">${escapeHtml(value.slice(0, 8))}…${escapeHtml(value.slice(-4))}</span> <button class="link-button" type="button" data-copy="${escapeHtml(value)}">${escapeHtml(tr('Copy'))}</button></span>`;
+    }
+
     function gatedPane(product, release) {
         const links = (release.links ?? [])
             .map((link, index) => link.direct
-                ? `<a class="button" href="${escapeHtml(safeUrl(link.url))}" rel="noreferrer noopener">${ICON_DOWNLOAD} ${escapeHtml(tr(link.label))}</a>`
-                : `<a class="button${index ? ' button-secondary' : ''}" href="${escapeHtml(safeUrl(link.url))}" target="_blank" rel="noreferrer noopener">${escapeHtml(tr(link.label))} ${ICON_EXTERNAL}</a>`)
+                ? `<span class="iso-gated-file"><a class="button" href="${escapeHtml(safeUrl(link.url))}" rel="noreferrer noopener">${ICON_DOWNLOAD} ${escapeHtml(tr(link.label))}</a>${hashLine(link)}</span>`
+                : link.sha256
+                    ? `<span class="iso-gated-file"><a class="button button-secondary" href="${escapeHtml(safeUrl(link.url))}" target="_blank" rel="noreferrer noopener">${escapeHtml(link.label)} ${ICON_EXTERNAL}</a>${hashLine(link)}</span>`
+                    : `<a class="button${index ? ' button-secondary' : ''}" href="${escapeHtml(safeUrl(link.url))}" target="_blank" rel="noreferrer noopener">${escapeHtml(tr(link.label))} ${ICON_EXTERNAL}</a>`)
             .join('');
         const intro = product.gated
             ? tr('This vendor only hands out its images after you sign in with a {account}. Pick a release here, then download it from the vendor’s portal.').replace('{account}', tr(product.gated))

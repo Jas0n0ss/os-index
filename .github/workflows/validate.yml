@@ -81,7 +81,6 @@ jobs:
           node --check js/palette.js
           node --check js/tools.js
           node --check js/sha256-worker.js
-          node --check tools/update-kms.mjs
           node --check tools/build-api.mjs
           node --check tools/site.mjs
           node --check sw.js

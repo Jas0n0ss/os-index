@@ -344,7 +344,7 @@
     };
     const pad = (text, size) => String(text).padEnd(size, ' ');
     const ids = () => [...data.products.map((product) => product.id), ...data.windows.map((entry) => entry.id), 'office', 'chocolatey', 'activation'];
-    const PLATFORMS = ['linux', 'microsoft', 'virt'];
+    const PLATFORMS = ['linux', 'microsoft', 'virt', 'tools'];
     const PLATFORM_ALIASES = { windows: 'microsoft', vmware: 'virt', virtualisation: 'virt', virtualization: 'virt' };
     const TOOLS = { office: ['Office', 'office.html'], chocolatey: ['Chocolatey', 'chocolatey.html'], activation: ['Activation guide', 'activation.html'] };
 
@@ -365,7 +365,7 @@
             },
         },
         ls: {
-            about: 'ls [linux|microsoft|virt]',
+            about: 'ls [linux|microsoft|virt|tools]',
             run([platform]) {
                 const groups = platform ? [PLATFORM_ALIASES[platform] ?? platform] : PLATFORMS;
                 for (const group of groups) {

@@ -1,6 +1,246 @@
 {
-  "updated": "2026-11-29T16:22:12.352Z",
+  "updated": "2026-11-29T18:51:54.891Z",
   "entries": [
+    {
+      "key": "clonezilla@3.3.5-3",
+      "product": "clonezilla",
+      "name": "Clonezilla Live",
+      "version": "3.3.5-3",
+      "url": "https://os.404x.io/iso.html?id=clonezilla&v=3.3.5-3",
+      "released": null,
+      "eol": null,
+      "seen": "2026-11-29T18:50:28.082Z"
+    },
+    {
+      "key": "etcher@v2.1.7",
+      "product": "etcher",
+      "name": "balenaEtcher",
+      "version": "2.1.7",
+      "url": "https://os.404x.io/iso.html?id=etcher&v=v2.1.7",
+      "released": "2026-09-18",
+      "eol": null,
+      "seen": "2026-11-29T18:50:28.082Z"
+    },
+    {
+      "key": "etcher@v2.1.8",
+      "product": "etcher",
+      "name": "balenaEtcher",
+      "version": "2.1.8",
+      "url": "https://os.404x.io/iso.html?id=etcher&v=v2.1.8",
+      "released": "2026-10-19",
+      "eol": null,
+      "seen": "2026-11-29T18:50:28.082Z"
+    },
+    {
+      "key": "etcher@v2.1.9",
+      "product": "etcher",
+      "name": "balenaEtcher",
+      "version": "2.1.9",
+      "url": "https://os.404x.io/iso.html?id=etcher&v=v2.1.9",
+      "released": "2026-10-22",
+      "eol": null,
+      "seen": "2026-11-29T18:50:28.082Z"
+    },
+    {
+      "key": "gparted@1.8.1-3",
+      "product": "gparted",
+      "name": "GParted Live",
+      "version": "1.8.1-3",
+      "url": "https://os.404x.io/iso.html?id=gparted&v=1.8.1-3",
+      "released": "2026-04-04",
+      "eol": null,
+      "seen": "2026-11-29T18:50:28.082Z"
+    },
+    {
+      "key": "hirens@1.0.8",
+      "product": "hirens",
+      "name": "Hiren’s BootCD PE",
+      "version": "1.0.8",
+      "url": "https://os.404x.io/iso.html?id=hirens&v=1.0.8",
+      "released": null,
+      "eol": null,
+      "seen": "2026-11-29T18:50:28.082Z"
+    },
+    {
+      "key": "ipxe@v2.0.0",
+      "product": "ipxe",
+      "name": "iPXE",
+      "version": "2.0.0",
+      "url": "https://os.404x.io/iso.html?id=ipxe&v=v2.0.0",
+      "released": "2026-03-06",
+      "eol": null,
+      "seen": "2026-11-29T18:50:28.082Z"
+    },
+    {
+      "key": "iventoy@v1.0.49",
+      "product": "iventoy",
+      "name": "iVentoy",
+      "version": "1.0.49",
+      "url": "https://os.404x.io/iso.html?id=iventoy&v=v1.0.49",
+      "released": "2026-10-30",
+      "eol": null,
+      "seen": "2026-11-29T18:50:28.082Z"
+    },
+    {
+      "key": "iventoy@v1.0.50",
+      "product": "iventoy",
+      "name": "iVentoy",
+      "version": "1.0.50",
+      "url": "https://os.404x.io/iso.html?id=iventoy&v=v1.0.50",
+      "released": "2026-11-13",
+      "eol": null,
+      "seen": "2026-11-29T18:50:28.082Z"
+    },
+    {
+      "key": "iventoy@v1.0.51",
+      "product": "iventoy",
+      "name": "iVentoy",
+      "version": "1.0.51",
+      "url": "https://os.404x.io/iso.html?id=iventoy&v=v1.0.51",
+      "released": "2026-11-27",
+      "eol": null,
+      "seen": "2026-11-29T18:50:28.082Z"
+    },
+    {
+      "key": "memtest86plus@9.00",
+      "product": "memtest86plus",
+      "name": "Memtest86+",
+      "version": "9.00",
+      "url": "https://os.404x.io/iso.html?id=memtest86plus&v=9.00",
+      "released": null,
+      "eol": null,
+      "seen": "2026-11-29T18:50:28.082Z"
+    },
+    {
+      "key": "netbootxyz@3.0.1",
+      "product": "netbootxyz",
+      "name": "netboot.xyz",
+      "version": "3.0.1",
+      "url": "https://os.404x.io/iso.html?id=netbootxyz&v=3.0.1",
+      "released": "2026-03-30",
+      "eol": null,
+      "seen": "2026-11-29T18:50:28.082Z"
+    },
+    {
+      "key": "netbootxyz@3.0.2",
+      "product": "netbootxyz",
+      "name": "netboot.xyz",
+      "version": "3.0.2",
+      "url": "https://os.404x.io/iso.html?id=netbootxyz&v=3.0.2",
+      "released": "2026-05-06",
+      "eol": null,
+      "seen": "2026-11-29T18:50:28.082Z"
+    },
+    {
+      "key": "netbootxyz@3.0.3",
+      "product": "netbootxyz",
+      "name": "netboot.xyz",
+      "version": "3.0.3",
+      "url": "https://os.404x.io/iso.html?id=netbootxyz&v=3.0.3",
+      "released": "2026-08-29",
+      "eol": null,
+      "seen": "2026-11-29T18:50:28.082Z"
+    },
+    {
+      "key": "rpi-imager@v2.0.11",
+      "product": "rpi-imager",
+      "name": "Raspberry Pi Imager",
+      "version": "2.0.11",
+      "url": "https://os.404x.io/iso.html?id=rpi-imager&v=v2.0.11",
+      "released": "2026-08-14",
+      "eol": null,
+      "seen": "2026-11-29T18:50:28.082Z"
+    },
+    {
+      "key": "rpi-imager@v2.0.11.1",
+      "product": "rpi-imager",
+      "name": "Raspberry Pi Imager",
+      "version": "2.0.11.1",
+      "url": "https://os.404x.io/iso.html?id=rpi-imager&v=v2.0.11.1",
+      "released": "2026-08-17",
+      "eol": null,
+      "seen": "2026-11-29T18:50:28.082Z"
+    },
+    {
+      "key": "rpi-imager@v2.0.12",
+      "product": "rpi-imager",
+      "name": "Raspberry Pi Imager",
+      "version": "2.0.12",
+      "url": "https://os.404x.io/iso.html?id=rpi-imager&v=v2.0.12",
+      "released": "2026-10-08",
+      "eol": null,
+      "seen": "2026-11-29T18:50:28.082Z"
+    },
+    {
+      "key": "rufus@v4.14",
+      "product": "rufus",
+      "name": "Rufus",
+      "version": "4.14",
+      "url": "https://os.404x.io/iso.html?id=rufus&v=v4.14",
+      "released": "2026-04-30",
+      "eol": null,
+      "seen": "2026-11-29T18:50:28.082Z"
+    },
+    {
+      "key": "rufus@v4.15",
+      "product": "rufus",
+      "name": "Rufus",
+      "version": "4.15",
+      "url": "https://os.404x.io/iso.html?id=rufus&v=v4.15",
+      "released": "2026-06-30",
+      "eol": null,
+      "seen": "2026-11-29T18:50:28.082Z"
+    },
+    {
+      "key": "rufus@v4.16",
+      "product": "rufus",
+      "name": "Rufus",
+      "version": "4.16",
+      "url": "https://os.404x.io/iso.html?id=rufus&v=v4.16",
+      "released": "2026-11-17",
+      "eol": null,
+      "seen": "2026-11-29T18:50:28.082Z"
+    },
+    {
+      "key": "shredos@v2025.11_30_x86-64_0.41",
+      "product": "shredos",
+      "name": "ShredOS",
+      "version": "0.41",
+      "url": "https://os.404x.io/iso.html?id=shredos&v=v2025.11_30_x86-64_0.41",
+      "released": "2026-05-21",
+      "eol": null,
+      "seen": "2026-11-29T18:50:28.082Z"
+    },
+    {
+      "key": "shredos@v2025.11_31_x86-64_0.42",
+      "product": "shredos",
+      "name": "ShredOS",
+      "version": "0.42",
+      "url": "https://os.404x.io/iso.html?id=shredos&v=v2025.11_31_x86-64_0.42",
+      "released": "2026-07-16",
+      "eol": null,
+      "seen": "2026-11-29T18:50:28.082Z"
+    },
+    {
+      "key": "shredos@v2025.11_32_x86-64_0.43.1",
+      "product": "shredos",
+      "name": "ShredOS",
+      "version": "0.43.1",
+      "url": "https://os.404x.io/iso.html?id=shredos&v=v2025.11_32_x86-64_0.43.1",
+      "released": "2026-10-11",
+      "eol": null,
+      "seen": "2026-11-29T18:50:28.082Z"
+    },
+    {
+      "key": "systemrescue@13.03",
+      "product": "systemrescue",
+      "name": "SystemRescue",
+      "version": "13.03",
+      "url": "https://os.404x.io/iso.html?id=systemrescue&v=13.03",
+      "released": null,
+      "eol": null,
+      "seen": "2026-11-29T18:50:28.082Z"
+    },
     {
       "key": "uos@20-1070",
       "product": "uos",

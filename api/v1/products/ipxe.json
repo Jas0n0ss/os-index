@@ -1,0 +1,65 @@
+{
+  "generated": "2026-11-29T18:51:47.622Z",
+  "updated": "2026-11-29T18:50:10.180Z",
+  "id": "ipxe",
+  "name": "iPXE",
+  "platform": "tools",
+  "vendor": "iPXE project",
+  "signIn": null,
+  "homepage": "https://ipxe.org/",
+  "page": "https://os.404x.io/iso.html?id=ipxe",
+  "summary": "Open-source network boot firmware: boot from HTTP, iSCSI or PXE, or chain-load it from an existing PXE ROM.",
+  "releases": [
+    {
+      "id": "v2.0.0",
+      "label": "2.0.0",
+      "lts": false,
+      "released": "2026-03-06",
+      "eol": null,
+      "supported": null,
+      "files": [
+        {
+          "name": "ipxe-arm64-sb.iso",
+          "edition": "Secure Boot ISO",
+          "arch": "arm64",
+          "size": 4194304,
+          "sha256": "8ae8d7d9822f9431e32a66691306030534f78c6b4522b6444544c31cf7e65526",
+          "sha512": null,
+          "url": "https://github.com/ipxe/ipxe/releases/download/v2.0.0/ipxe-arm64-sb.iso",
+          "mirrors": []
+        },
+        {
+          "name": "ipxe-x86_64-sb.iso",
+          "edition": "Secure Boot ISO",
+          "arch": "x64",
+          "size": 4194304,
+          "sha256": "23d56089da9879ce8cc7d1ace1b7e917a23d13b1ae352f72e5136f7b7c7c234d",
+          "sha512": null,
+          "url": "https://github.com/ipxe/ipxe/releases/download/v2.0.0/ipxe-x86_64-sb.iso",
+          "mirrors": []
+        },
+        {
+          "name": "ipxe.iso",
+          "edition": "ISO image",
+          "arch": "x64",
+          "size": 9437184,
+          "sha256": "c5320fdb63d05b63aa9b42f7ff3184f2dccb7c9ed2545fbf3f1a2f2ba130a563",
+          "sha512": null,
+          "url": "https://github.com/ipxe/ipxe/releases/download/v2.0.0/ipxe.iso",
+          "mirrors": []
+        },
+        {
+          "name": "ipxe.usb",
+          "edition": "USB image",
+          "arch": "x64",
+          "size": 8773632,
+          "sha256": "deaa45f496bbdafd6c9ce7c0c4e8382f07bbcd18a7a11c6f2e718d089f4d2b17",
+          "sha512": null,
+          "url": "https://github.com/ipxe/ipxe/releases/download/v2.0.0/ipxe.usb",
+          "mirrors": []
+        }
+      ],
+      "links": []
+    }
+  ]
+}

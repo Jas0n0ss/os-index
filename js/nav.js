@@ -1,12 +1,12 @@
-/* Top menus, shared by every page: Linux, Microsoft and Virtualisation.
+/* Top menus, shared by every page: Linux, Microsoft, Virtualisation and Tools.
    Each page ships the three triggers with empty native popovers (#menu-linux,
-   #menu-microsoft, #menu-virt) plus one combined sheet for phones (#menu-all).
+   #menu-microsoft, #menu-virt, #menu-tools) plus one combined sheet for phones (#menu-all).
    This script fills them from data/iso.json and data/products.json. The browser
    handles open/close, Esc, light dismiss, and closing one menu when another opens. */
 (() => {
     'use strict';
 
-    const MENUS = ['linux', 'microsoft', 'virt'];
+    const MENUS = ['linux', 'microsoft', 'virt', 'tools'];
     const panels = Object.fromEntries(MENUS.map((id) => [id, document.getElementById(`menu-${id}`)]));
     const sheet = document.getElementById('menu-all');
     if (!sheet && !panels.linux) return;
@@ -23,7 +23,8 @@
         linux: '<svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 1c-1.7 0-2.6 1.4-2.6 3.2 0 1-.2 1.6-.8 2.5C3.7 8 2.8 9.6 3 11.3c-.6.3-1 .9-.8 1.4.3.8 1.6.6 2.5 1.2.9.6 2 .6 2.5-.2h1.6c.5.8 1.6.8 2.5.2.9-.6 2.2-.4 2.5-1.2.2-.5-.2-1.1-.8-1.4.2-1.7-.7-3.3-1.6-4.6-.6-.9-.8-1.5-.8-2.5C10.6 2.4 9.7 1 8 1Z"/></svg>',
         virt: '<svg viewBox="0 0 16 16" aria-hidden="true"><rect x="1.5" y="3" width="13" height="8.5" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M5 14h6" stroke="currentColor" stroke-width="1.5"/></svg>',
     };
-    const LABELS = { linux: 'Linux', microsoft: 'Microsoft', virt: 'Virtualisation' };
+    ICONS.tools = '<svg viewBox="0 0 16 16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" d="M10.2 2.2a3.3 3.3 0 0 0-3.9 4.4L2 10.9a1.4 1.4 0 0 0 2 2l4.4-4.3a3.3 3.3 0 0 0 4.4-3.9l-2 2-1.7-.4-.4-1.7z"/></svg>';
+    const LABELS = { linux: 'Linux', microsoft: 'Microsoft', virt: 'Virtualisation', tools: 'Tools' };
 
     const isCurrent = (href) => {
         const target = new URL(href, here);
@@ -84,7 +85,6 @@
             .map((entry) => group(entry.label, inGroup(platform, entry.id)))
             .join('');
         const windowsExtras = inGroup('windows', 'windows');
-        const windowsTools = inGroup('windows', 'tools');
         const serverApps = inGroup('windows', 'apps');
         const office = [
             item({ href: 'office.html', name: 'Office', version: 'LTSC 2024', sub: 'Deployment tool and C2R images', logo: 'office' }),
@@ -93,6 +93,13 @@
         ];
         const linux = of('linux');
         const virt = of('virt');
+        // The toolbox page's own utilities, which run in the browser.
+        const browserTools = [
+            item({ href: 'tools.html#verify', name: 'Verify an ISO', version: 'SHA-256', sub: 'Hash a download locally, match it to the index', logo: null }),
+            item({ href: 'tools.html#unattend', name: 'Unattended Windows install', version: 'XML', sub: 'Generate autounattend.xml', logo: null }),
+            item({ href: 'tools.html#postinstall', name: 'Post-install commands', version: 'winget · apt', sub: 'One command for your usual software', logo: null }),
+            item({ href: 'tools.html#api', name: 'JSON API', version: 'v1', sub: 'The whole catalogue for scripts', logo: null }),
+        ];
 
         return [
             {
@@ -104,9 +111,9 @@
             },
             {
                 id: 'microsoft',
-                count: windows.length + windowsExtras.length + serverApps.length + office.length + windowsTools.length,
+                count: windows.length + windowsExtras.length + serverApps.length + office.length,
                 unit: 'entries',
-                body: group('Windows', [...windows, ...windowsExtras]) + group('Server apps', serverApps) + group('Office & post-install', office) + group('Tools', windowsTools),
+                body: group('Windows', [...windows, ...windowsExtras]) + group('Server apps', serverApps) + group('Office & post-install', office),
                 more: ['windows.html', 'Windows catalogue'],
             },
             {
@@ -115,6 +122,13 @@
                 unit: 'products',
                 body: grouped('virt'),
                 more: ['iso.html#virt', 'All virtualisation products'],
+            },
+            {
+                id: 'tools',
+                count: of('tools').length + browserTools.length,
+                unit: 'tools',
+                body: grouped('tools') + group('In your browser', browserTools),
+                more: ['iso.html#tools', 'All tools'],
             },
         ];
     }
@@ -143,7 +157,8 @@
             const currentPlatform = isoData?.products?.find((product) => product.id === currentId)?.platform;
             const openId = ['windows', 'office', 'chocolatey', 'activation'].includes(page) || currentPlatform === 'windows'
                 ? 'microsoft'
-                : currentPlatform === 'virt' ? 'virt' : 'linux';
+                : currentPlatform === 'virt' ? 'virt'
+                    : page === 'tools' || currentPlatform === 'tools' ? 'tools' : 'linux';
             sheet.innerHTML = list.map((section) => `
                 <section class="mega-col" aria-labelledby="sheet-${section.id}">
                     <h2 class="mega-title"><button class="mega-head" type="button" id="sheet-${section.id}" aria-expanded="${section.id === openId}" aria-controls="sheet-list-${section.id}">${title(section)}</button></h2>
@@ -196,7 +211,7 @@
     if ('requestIdleCallback' in window) window.requestIdleCallback(() => fill(), { timeout: 2500 });
     else window.setTimeout(fill, 1200);
 
-    // Preview hook: ?menu=linux|microsoft|virt|all shows that menu on load.
+    // Preview hook: ?menu=linux|microsoft|virt|tools|all shows that menu on load.
     const preview = here.searchParams.get('menu');
     if (preview) {
         const id = `menu-${preview === 'open' ? 'linux' : preview}`;

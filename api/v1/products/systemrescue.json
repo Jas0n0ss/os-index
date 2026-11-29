@@ -1,0 +1,35 @@
+{
+  "generated": "2026-11-29T18:51:47.622Z",
+  "updated": "2026-11-29T18:50:10.180Z",
+  "id": "systemrescue",
+  "name": "SystemRescue",
+  "platform": "tools",
+  "vendor": "SystemRescue project",
+  "signIn": null,
+  "homepage": "https://www.system-rescue.org/Download/",
+  "page": "https://os.404x.io/iso.html?id=systemrescue",
+  "summary": "Linux rescue system with GParted, disk and file-system tools, networking and a desktop, booted from USB.",
+  "releases": [
+    {
+      "id": "13.03",
+      "label": "13.03",
+      "lts": false,
+      "released": null,
+      "eol": null,
+      "supported": null,
+      "files": [
+        {
+          "name": "systemrescue-13.03-amd64.iso",
+          "edition": "ISO image",
+          "arch": "amd64",
+          "size": 1434386432,
+          "sha256": "b71b98ba6b92145524cb1a72206b9888a59861ad6fb05d127faf618ca0136891",
+          "sha512": null,
+          "url": "https://fastly-cdn.system-rescue.org/releases/13.03/systemrescue-13.03-amd64.iso",
+          "mirrors": []
+        }
+      ],
+      "links": []
+    }
+  ]
+}

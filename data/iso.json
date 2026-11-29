@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T16:22:06.078Z",
+  "updated": "2026-11-29T18:50:10.180Z",
   "keep": 3,
   "platforms": [
     {
@@ -39,10 +39,6 @@
         {
           "id": "apps",
           "label": "Server apps"
-        },
-        {
-          "id": "tools",
-          "label": "Tools"
         }
       ]
     },
@@ -67,6 +63,28 @@
           "label": "Guest drivers"
         }
       ]
+    },
+    {
+      "id": "tools",
+      "label": "Tools",
+      "groups": [
+        {
+          "id": "writers",
+          "label": "USB & image writers"
+        },
+        {
+          "id": "disk",
+          "label": "Partition, cloning & wipe"
+        },
+        {
+          "id": "pxe",
+          "label": "Network boot (PXE)"
+        },
+        {
+          "id": "rescue",
+          "label": "Rescue & diagnostics"
+        }
+      ]
     }
   ],
   "mirrors": [
@@ -78,8 +96,8 @@
       "base": "https://mirrors.tuna.tsinghua.edu.cn/",
       "health": {
         "ok": true,
-        "ms": 179,
-        "checked": "2026-11-29T16:22:04.664Z"
+        "ms": 583,
+        "checked": "2026-11-29T18:50:08.611Z"
       }
     },
     {
@@ -90,8 +108,8 @@
       "base": "https://mirrors.ustc.edu.cn/",
       "health": {
         "ok": true,
-        "ms": 386,
-        "checked": "2026-11-29T16:22:04.664Z"
+        "ms": 935,
+        "checked": "2026-11-29T18:50:08.611Z"
       }
     },
     {
@@ -102,8 +120,8 @@
       "base": "https://mirrors.aliyun.com/",
       "health": {
         "ok": true,
-        "ms": 1414,
-        "checked": "2026-11-29T16:22:04.664Z"
+        "ms": 1305,
+        "checked": "2026-11-29T18:50:08.611Z"
       }
     },
     {
@@ -114,8 +132,8 @@
       "base": "https://mirror.xtom.com.hk/",
       "health": {
         "ok": true,
-        "ms": 523,
-        "checked": "2026-11-29T16:22:04.664Z"
+        "ms": 379,
+        "checked": "2026-11-29T18:50:08.611Z"
       }
     },
     {
@@ -126,8 +144,8 @@
       "base": "https://mirrors.xtom.jp/",
       "health": {
         "ok": true,
-        "ms": 177,
-        "checked": "2026-11-29T16:22:04.664Z"
+        "ms": 592,
+        "checked": "2026-11-29T18:50:08.611Z"
       }
     },
     {
@@ -138,8 +156,8 @@
       "base": "https://ftp.jaist.ac.jp/pub/Linux/",
       "health": {
         "ok": true,
-        "ms": 747,
-        "checked": "2026-11-29T16:22:04.664Z"
+        "ms": 785,
+        "checked": "2026-11-29T18:50:08.611Z"
       }
     },
     {
@@ -150,8 +168,8 @@
       "base": "https://mirror.freedif.org/",
       "health": {
         "ok": true,
-        "ms": 85,
-        "checked": "2026-11-29T16:22:04.664Z"
+        "ms": 342,
+        "checked": "2026-11-29T18:50:08.611Z"
       }
     },
     {
@@ -162,8 +180,8 @@
       "base": "https://mirrors.xtom.au/",
       "health": {
         "ok": true,
-        "ms": 184,
-        "checked": "2026-11-29T16:22:04.664Z"
+        "ms": 623,
+        "checked": "2026-11-29T18:50:08.611Z"
       }
     },
     {
@@ -174,8 +192,8 @@
       "base": "https://mirror.aarnet.edu.au/pub/",
       "health": {
         "ok": true,
-        "ms": 281,
-        "checked": "2026-11-29T16:22:04.664Z"
+        "ms": 851,
+        "checked": "2026-11-29T18:50:08.611Z"
       }
     },
     {
@@ -186,8 +204,8 @@
       "base": "https://mirrors.xtom.de/",
       "health": {
         "ok": true,
-        "ms": 168,
-        "checked": "2026-11-29T16:22:04.664Z"
+        "ms": 402,
+        "checked": "2026-11-29T18:50:08.611Z"
       }
     },
     {
@@ -198,8 +216,8 @@
       "base": "https://mirrors.xtom.nl/",
       "health": {
         "ok": true,
-        "ms": 127,
-        "checked": "2026-11-29T16:22:04.664Z"
+        "ms": 420,
+        "checked": "2026-11-29T18:50:08.611Z"
       }
     },
     {
@@ -210,8 +228,8 @@
       "base": "https://mirror.init7.net/",
       "health": {
         "ok": true,
-        "ms": 126,
-        "checked": "2026-11-29T16:22:04.664Z"
+        "ms": 473,
+        "checked": "2026-11-29T18:50:08.611Z"
       }
     },
     {
@@ -222,8 +240,8 @@
       "base": "https://mirrors.dotsrc.org/",
       "health": {
         "ok": true,
-        "ms": 217,
-        "checked": "2026-11-29T16:22:04.664Z"
+        "ms": 449,
+        "checked": "2026-11-29T18:50:08.611Z"
       }
     },
     {
@@ -234,8 +252,8 @@
       "base": "https://mirrors.xtom.com/",
       "health": {
         "ok": true,
-        "ms": 307,
-        "checked": "2026-11-29T16:22:04.664Z"
+        "ms": 786,
+        "checked": "2026-11-29T18:50:08.611Z"
       }
     },
     {
@@ -246,8 +264,8 @@
       "base": "https://mirrors.edge.kernel.org/",
       "health": {
         "ok": true,
-        "ms": 176,
-        "checked": "2026-11-29T16:22:04.664Z"
+        "ms": 385,
+        "checked": "2026-11-29T18:50:08.611Z"
       }
     }
   ],
@@ -1464,6 +1482,7 @@
       "homepage": "https://developers.redhat.com/products/rhel/download",
       "gated": "Red Hat account",
       "directLink": "redhat-api",
+      "linksOnly": true,
       "versions": [
         {
           "id": "10",
@@ -2606,7 +2625,7 @@
               "name": "kali-linux-2026.1-installer-amd64.iso",
               "tree": "old",
               "path": "kali-2026.1/kali-linux-2026.1-installer-amd64.iso",
-              "size": null,
+              "size": 4728471552,
               "sha256": "271477ad6ea2676c7346576971b9acc2d32fabd9c2bbaf0e6302397626149306"
             },
             {
@@ -3124,7 +3143,7 @@
       "name": "fnOS (飞牛 NAS)",
       "shortName": "fnOS",
       "vendor": "fnnas.com",
-      "summary": "Free Debian-based NAS operating system from China with photo, media and file apps. The ISO is only served from the vendor’s own download page.",
+      "summary": "Free Debian-based NAS operating system from China with photo, media and file apps. x86 and ARM installers come straight from fnnas.com; ARM boards have their own images.",
       "monogram": "F",
       "color": "#1f6bff",
       "homepage": "https://www.fnnas.com/download",
@@ -3135,8 +3154,20 @@
           "label": "1.2.1011",
           "links": [
             {
-              "label": "Download from fnnas.com",
-              "url": "https://www.fnnas.com/download"
+              "label": "x86_64 ISO",
+              "url": "https://iso.liveupdate.fnnas.com/x86_64/trim/fnos_Mainland-PE_x86_1.2.1011_3121.iso",
+              "md5": "1714f802cdca5118a80e0991897b7a92",
+              "direct": true
+            },
+            {
+              "label": "ARM64 UEFI ISO",
+              "url": "https://iso.liveupdate.fnnas.com/arm/iso/armsr/fnos_Mainland-PE_arm_1.2.1011_armsr_3133.iso",
+              "md5": "1e2073528f7ffee774012a6a9646bd98",
+              "direct": true
+            },
+            {
+              "label": "ARM board images",
+              "url": "https://www.fnnas.com/download-arm"
             }
           ]
         }
@@ -3320,145 +3351,6 @@
           "eol": "2030-01-08",
           "latest": "15.0.4510.2 CU32+GDR",
           "supported": true
-        }
-      ]
-    },
-    {
-      "id": "ventoy",
-      "platform": "windows",
-      "group": "tools",
-      "kind": "tool",
-      "name": "Ventoy",
-      "vendor": "Ventoy project",
-      "summary": "Install it once on a USB stick, then copy any number of ISOs onto it and pick one at boot.",
-      "monogram": "V",
-      "color": "#1c7ed6",
-      "homepage": "https://www.ventoy.net/",
-      "repo": "ventoy/Ventoy",
-      "assets": [
-        {
-          "match": "windows\\.zip$",
-          "edition": "windows"
-        },
-        {
-          "match": "linux\\.tar\\.gz$",
-          "edition": "linux"
-        },
-        {
-          "match": "livecd\\.iso$",
-          "edition": "livecd"
-        }
-      ],
-      "sources": {
-        "official": {
-          "main": "https://github.com/ventoy/Ventoy/releases/download/"
-        }
-      },
-      "versions": [
-        {
-          "id": "v1.1.18",
-          "label": "1.1.18",
-          "released": "2026-10-09",
-          "mirrors": [],
-          "files": [
-            {
-              "edition": "Windows package",
-              "arch": "x64",
-              "name": "ventoy-1.1.18-windows.zip",
-              "tree": "main",
-              "path": "v1.1.18/ventoy-1.1.18-windows.zip",
-              "size": 16680699,
-              "sha256": "082c478e8c432e1ac653899fcf50e3a4077a2851bc6112b5ddd30545962164a9"
-            },
-            {
-              "edition": "Linux package",
-              "arch": "x64",
-              "name": "ventoy-1.1.18-linux.tar.gz",
-              "tree": "main",
-              "path": "v1.1.18/ventoy-1.1.18-linux.tar.gz",
-              "size": 20320548,
-              "sha256": "d86ff9de63d94c8b8f1f6b14d23c55af4b88e8207bf2893890892a6a97b1ad54"
-            },
-            {
-              "edition": "LiveCD",
-              "arch": "x64",
-              "name": "ventoy-1.1.18-livecd.iso",
-              "tree": "main",
-              "path": "v1.1.18/ventoy-1.1.18-livecd.iso",
-              "size": 195989504,
-              "sha256": "ee3917bd5a9973c0b2f8f3ef85048bf68ae089ec88f5561ad78b6ad308b51ab5"
-            }
-          ]
-        },
-        {
-          "id": "v1.1.17",
-          "label": "1.1.17",
-          "released": "2026-07-24",
-          "mirrors": [],
-          "files": [
-            {
-              "edition": "Windows package",
-              "arch": "x64",
-              "name": "ventoy-1.1.17-windows.zip",
-              "tree": "main",
-              "path": "v1.1.17/ventoy-1.1.17-windows.zip",
-              "size": 16650853,
-              "sha256": "d250e97a7595fdac4f97debc630d7a8da942319274a76cb32384596b659dbaeb"
-            },
-            {
-              "edition": "Linux package",
-              "arch": "x64",
-              "name": "ventoy-1.1.17-linux.tar.gz",
-              "tree": "main",
-              "path": "v1.1.17/ventoy-1.1.17-linux.tar.gz",
-              "size": 20291141,
-              "sha256": "7fb4ed08cef6a6b4d39dd19260d8c80291a78dfdf9af7d461571e23cbbc43805"
-            },
-            {
-              "edition": "LiveCD",
-              "arch": "x64",
-              "name": "ventoy-1.1.17-livecd.iso",
-              "tree": "main",
-              "path": "v1.1.17/ventoy-1.1.17-livecd.iso",
-              "size": 195956736,
-              "sha256": "a8c66e94e04ee8c7ec4a8474ea576f4fbf26641e344ad223d711752628d0a814"
-            }
-          ]
-        },
-        {
-          "id": "v1.1.16",
-          "label": "1.1.16",
-          "released": "2026-06-25",
-          "mirrors": [],
-          "files": [
-            {
-              "edition": "Windows package",
-              "arch": "x64",
-              "name": "ventoy-1.1.16-windows.zip",
-              "tree": "main",
-              "path": "v1.1.16/ventoy-1.1.16-windows.zip",
-              "size": 16652563,
-              "sha256": "7db5b3a1e23af39d0a648843c263eb5cf51493ccbf2a38c6a4315db80a4f9b58"
-            },
-            {
-              "edition": "Linux package",
-              "arch": "x64",
-              "name": "ventoy-1.1.16-linux.tar.gz",
-              "tree": "main",
-              "path": "v1.1.16/ventoy-1.1.16-linux.tar.gz",
-              "size": 20292474,
-              "sha256": "a9ffd7bd5e26df486cafff924b8dbcb6caae20cbe2b179a009fe59ae740c7572"
-            },
-            {
-              "edition": "LiveCD",
-              "arch": "x64",
-              "name": "ventoy-1.1.16-livecd.iso",
-              "tree": "main",
-              "path": "v1.1.16/ventoy-1.1.16-livecd.iso",
-              "size": 195960832,
-              "sha256": "6bf8e53de52289b8281705610a6a2c47c731e285ce28cfd18efa1b00b45ca535"
-            }
-          ]
         }
       ]
     },
@@ -3858,6 +3750,1292 @@
               "label": "Guest tools installer",
               "url": "https://fedorapeople.org/groups/virt/virtio-win/direct-downloads/archive-virtio/virtio-win-0.1.271-1/virtio-win-guest-tools.exe",
               "direct": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ventoy",
+      "platform": "tools",
+      "group": "writers",
+      "kind": "tool",
+      "name": "Ventoy",
+      "vendor": "Ventoy project",
+      "summary": "Install it once on a USB stick, then copy any number of ISOs onto it and pick one at boot.",
+      "monogram": "V",
+      "color": "#1c7ed6",
+      "homepage": "https://www.ventoy.net/",
+      "repo": "ventoy/Ventoy",
+      "assets": [
+        {
+          "match": "windows\\.zip$",
+          "edition": "windows"
+        },
+        {
+          "match": "linux\\.tar\\.gz$",
+          "edition": "linux"
+        },
+        {
+          "match": "livecd\\.iso$",
+          "edition": "livecd"
+        }
+      ],
+      "sources": {
+        "official": {
+          "main": "https://github.com/ventoy/Ventoy/releases/download/"
+        }
+      },
+      "versions": [
+        {
+          "id": "v1.1.18",
+          "label": "1.1.18",
+          "released": "2026-10-09",
+          "mirrors": [],
+          "files": [
+            {
+              "edition": "Windows package",
+              "arch": "x64",
+              "name": "ventoy-1.1.18-windows.zip",
+              "tree": "main",
+              "path": "v1.1.18/ventoy-1.1.18-windows.zip",
+              "size": 16680699,
+              "sha256": "082c478e8c432e1ac653899fcf50e3a4077a2851bc6112b5ddd30545962164a9"
+            },
+            {
+              "edition": "Linux package",
+              "arch": "x64",
+              "name": "ventoy-1.1.18-linux.tar.gz",
+              "tree": "main",
+              "path": "v1.1.18/ventoy-1.1.18-linux.tar.gz",
+              "size": 20320548,
+              "sha256": "d86ff9de63d94c8b8f1f6b14d23c55af4b88e8207bf2893890892a6a97b1ad54"
+            },
+            {
+              "edition": "LiveCD",
+              "arch": "x64",
+              "name": "ventoy-1.1.18-livecd.iso",
+              "tree": "main",
+              "path": "v1.1.18/ventoy-1.1.18-livecd.iso",
+              "size": 195989504,
+              "sha256": "ee3917bd5a9973c0b2f8f3ef85048bf68ae089ec88f5561ad78b6ad308b51ab5"
+            }
+          ]
+        },
+        {
+          "id": "v1.1.17",
+          "label": "1.1.17",
+          "released": "2026-07-24",
+          "mirrors": [],
+          "files": [
+            {
+              "edition": "Windows package",
+              "arch": "x64",
+              "name": "ventoy-1.1.17-windows.zip",
+              "tree": "main",
+              "path": "v1.1.17/ventoy-1.1.17-windows.zip",
+              "size": 16650853,
+              "sha256": "d250e97a7595fdac4f97debc630d7a8da942319274a76cb32384596b659dbaeb"
+            },
+            {
+              "edition": "Linux package",
+              "arch": "x64",
+              "name": "ventoy-1.1.17-linux.tar.gz",
+              "tree": "main",
+              "path": "v1.1.17/ventoy-1.1.17-linux.tar.gz",
+              "size": 20291141,
+              "sha256": "7fb4ed08cef6a6b4d39dd19260d8c80291a78dfdf9af7d461571e23cbbc43805"
+            },
+            {
+              "edition": "LiveCD",
+              "arch": "x64",
+              "name": "ventoy-1.1.17-livecd.iso",
+              "tree": "main",
+              "path": "v1.1.17/ventoy-1.1.17-livecd.iso",
+              "size": 195956736,
+              "sha256": "a8c66e94e04ee8c7ec4a8474ea576f4fbf26641e344ad223d711752628d0a814"
+            }
+          ]
+        },
+        {
+          "id": "v1.1.16",
+          "label": "1.1.16",
+          "released": "2026-06-25",
+          "mirrors": [],
+          "files": [
+            {
+              "edition": "Windows package",
+              "arch": "x64",
+              "name": "ventoy-1.1.16-windows.zip",
+              "tree": "main",
+              "path": "v1.1.16/ventoy-1.1.16-windows.zip",
+              "size": 16652563,
+              "sha256": "7db5b3a1e23af39d0a648843c263eb5cf51493ccbf2a38c6a4315db80a4f9b58"
+            },
+            {
+              "edition": "Linux package",
+              "arch": "x64",
+              "name": "ventoy-1.1.16-linux.tar.gz",
+              "tree": "main",
+              "path": "v1.1.16/ventoy-1.1.16-linux.tar.gz",
+              "size": 20292474,
+              "sha256": "a9ffd7bd5e26df486cafff924b8dbcb6caae20cbe2b179a009fe59ae740c7572"
+            },
+            {
+              "edition": "LiveCD",
+              "arch": "x64",
+              "name": "ventoy-1.1.16-livecd.iso",
+              "tree": "main",
+              "path": "v1.1.16/ventoy-1.1.16-livecd.iso",
+              "size": 195960832,
+              "sha256": "6bf8e53de52289b8281705610a6a2c47c731e285ce28cfd18efa1b00b45ca535"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rufus",
+      "platform": "tools",
+      "group": "writers",
+      "kind": "tool",
+      "name": "Rufus",
+      "vendor": "Pete Batard",
+      "summary": "Writes bootable USB sticks on Windows, including Windows To Go and TPM-free Windows 11 media.",
+      "monogram": "R",
+      "color": "#2b6cb0",
+      "homepage": "https://rufus.ie/",
+      "repo": "pbatard/rufus",
+      "assets": [
+        {
+          "match": "^rufus-[\\d.]+\\.exe$",
+          "edition": "windows",
+          "arch": "x64"
+        },
+        {
+          "match": "^rufus-[\\d.]+p\\.exe$",
+          "edition": "portable",
+          "arch": "x64"
+        },
+        {
+          "match": "^rufus-[\\d.]+_arm64\\.exe$",
+          "edition": "windows",
+          "arch": "arm64"
+        }
+      ],
+      "sources": {
+        "official": {
+          "main": "https://github.com/pbatard/rufus/releases/download/"
+        }
+      },
+      "versions": [
+        {
+          "id": "v4.16",
+          "label": "4.16",
+          "released": "2026-11-17",
+          "mirrors": [],
+          "files": [
+            {
+              "edition": "Portable",
+              "arch": "x64",
+              "name": "rufus-4.16p.exe",
+              "tree": "main",
+              "path": "v4.16/rufus-4.16p.exe",
+              "size": 1985016,
+              "sha256": "8351a56c134aa6dd26a930d702cc3fd57f11ef90b17e55a8de960d5a73d46cfc"
+            },
+            {
+              "edition": "Windows package",
+              "arch": "x64",
+              "name": "rufus-4.16.exe",
+              "tree": "main",
+              "path": "v4.16/rufus-4.16.exe",
+              "size": 1985016,
+              "sha256": "8351a56c134aa6dd26a930d702cc3fd57f11ef90b17e55a8de960d5a73d46cfc"
+            },
+            {
+              "edition": "Windows package",
+              "arch": "arm64",
+              "name": "rufus-4.16_arm64.exe",
+              "tree": "main",
+              "path": "v4.16/rufus-4.16_arm64.exe",
+              "size": 5490168,
+              "sha256": "301e7bfe41d7fa15bf75da189302eb797986a77629ea4e41b172431beef2744c"
+            }
+          ]
+        },
+        {
+          "id": "v4.15",
+          "label": "4.15",
+          "released": "2026-06-30",
+          "mirrors": [],
+          "files": [
+            {
+              "edition": "Portable",
+              "arch": "x64",
+              "name": "rufus-4.15p.exe",
+              "tree": "main",
+              "path": "v4.15/rufus-4.15p.exe",
+              "size": 1989992,
+              "sha256": "84c8a437f8af89257524478489e5c85f1edf25f761d299e2bcde46ac0afbe106"
+            },
+            {
+              "edition": "Windows package",
+              "arch": "x64",
+              "name": "rufus-4.15.exe",
+              "tree": "main",
+              "path": "v4.15/rufus-4.15.exe",
+              "size": 1989992,
+              "sha256": "84c8a437f8af89257524478489e5c85f1edf25f761d299e2bcde46ac0afbe106"
+            },
+            {
+              "edition": "Windows package",
+              "arch": "arm64",
+              "name": "rufus-4.15_arm64.exe",
+              "tree": "main",
+              "path": "v4.15/rufus-4.15_arm64.exe",
+              "size": 5491048,
+              "sha256": "af01a2136db7391eb8a52de7001fd231f0731cd27e042318dc2743d87fa35c1c"
+            }
+          ]
+        },
+        {
+          "id": "v4.14",
+          "label": "4.14",
+          "released": "2026-04-30",
+          "mirrors": [],
+          "files": [
+            {
+              "edition": "Portable",
+              "arch": "x64",
+              "name": "rufus-4.14p.exe",
+              "tree": "main",
+              "path": "v4.14/rufus-4.14p.exe",
+              "size": 2002280,
+              "sha256": "9fcad316c82ba3d0c3130c9f43fb0fe147e9eb62e1bf830716a0bbb6c58d24ee"
+            },
+            {
+              "edition": "Windows package",
+              "arch": "x64",
+              "name": "rufus-4.14.exe",
+              "tree": "main",
+              "path": "v4.14/rufus-4.14.exe",
+              "size": 2002280,
+              "sha256": "9fcad316c82ba3d0c3130c9f43fb0fe147e9eb62e1bf830716a0bbb6c58d24ee"
+            },
+            {
+              "edition": "Windows package",
+              "arch": "arm64",
+              "name": "rufus-4.14_arm64.exe",
+              "tree": "main",
+              "path": "v4.14/rufus-4.14_arm64.exe",
+              "size": 5353832,
+              "sha256": "65461a08dd88f0f2d7bb08fe0e8feae33ebc75bc68f25f8dd7803b8f42bc5267"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "etcher",
+      "platform": "tools",
+      "group": "writers",
+      "kind": "tool",
+      "name": "balenaEtcher",
+      "vendor": "balena",
+      "summary": "Flashes images to USB sticks and SD cards on Windows, macOS and Linux, and checks the write.",
+      "monogram": "E",
+      "color": "#ff4e94",
+      "homepage": "https://etcher.balena.io/",
+      "repo": "balena-io/etcher",
+      "assets": [
+        {
+          "match": "\\.Setup\\.exe$",
+          "edition": "windows",
+          "arch": "x64"
+        },
+        {
+          "match": "-x64\\.dmg$",
+          "edition": "macos",
+          "arch": "x64"
+        },
+        {
+          "match": "-arm64\\.dmg$",
+          "edition": "macos",
+          "arch": "arm64"
+        },
+        {
+          "match": "linux-x64-[\\d.]+\\.zip$",
+          "edition": "linux",
+          "arch": "x64"
+        }
+      ],
+      "sources": {
+        "official": {
+          "main": "https://github.com/balena-io/etcher/releases/download/"
+        }
+      },
+      "versions": [
+        {
+          "id": "v2.1.9",
+          "label": "2.1.9",
+          "released": "2026-10-22",
+          "mirrors": [],
+          "files": [
+            {
+              "edition": "macOS package",
+              "arch": "arm64",
+              "name": "balenaEtcher-2.1.9-arm64.dmg",
+              "tree": "main",
+              "path": "v2.1.9/balenaEtcher-2.1.9-arm64.dmg",
+              "size": 201565645,
+              "sha256": "44baa43cc425e6e236a7e6fc405fe9562e4955ddedc6e6f27e22d6e5905759fe"
+            },
+            {
+              "edition": "macOS package",
+              "arch": "x64",
+              "name": "balenaEtcher-2.1.9-x64.dmg",
+              "tree": "main",
+              "path": "v2.1.9/balenaEtcher-2.1.9-x64.dmg",
+              "size": 211122614,
+              "sha256": "1e896b335987afda8a2b97d92a4113e18a3cf3f52a46b9ce86ec5f4d8aecc884"
+            },
+            {
+              "edition": "Windows package",
+              "arch": "x64",
+              "name": "balenaEtcher-2.1.9.Setup.exe",
+              "tree": "main",
+              "path": "v2.1.9/balenaEtcher-2.1.9.Setup.exe",
+              "size": 274253464,
+              "sha256": "3fa63ea453e75c0338f8f1444b511f38decdd002e17922a910aec5e29b85b751"
+            },
+            {
+              "edition": "Linux package",
+              "arch": "x64",
+              "name": "balenaEtcher-linux-x64-2.1.9.zip",
+              "tree": "main",
+              "path": "v2.1.9/balenaEtcher-linux-x64-2.1.9.zip",
+              "size": 202150269,
+              "sha256": "21ac9eb72a3f4d737623f85fc5ddd4073febb08b40e601b8051e99634da4fb09"
+            }
+          ]
+        },
+        {
+          "id": "v2.1.8",
+          "label": "2.1.8",
+          "released": "2026-10-19",
+          "mirrors": [],
+          "files": [
+            {
+              "edition": "macOS package",
+              "arch": "arm64",
+              "name": "balenaEtcher-2.1.8-arm64.dmg",
+              "tree": "main",
+              "path": "v2.1.8/balenaEtcher-2.1.8-arm64.dmg",
+              "size": 154634362,
+              "sha256": "77dec2292a8eadb8505f65c8da904f65ffdbfff74b8b1ae8439eeaf22b3d5143"
+            },
+            {
+              "edition": "macOS package",
+              "arch": "x64",
+              "name": "balenaEtcher-2.1.8-x64.dmg",
+              "tree": "main",
+              "path": "v2.1.8/balenaEtcher-2.1.8-x64.dmg",
+              "size": 166242705,
+              "sha256": "4f20070d465a89345be2ad292fa829639ceb599473e013c14fe7fd2d3e45ea7b"
+            },
+            {
+              "edition": "Windows package",
+              "arch": "x64",
+              "name": "balenaEtcher-2.1.8.Setup.exe",
+              "tree": "main",
+              "path": "v2.1.8/balenaEtcher-2.1.8.Setup.exe",
+              "size": 200108184,
+              "sha256": "6b812ccb4264a5f955d75260f02a081f027a2d66901984c57e96c20a5d37589d"
+            },
+            {
+              "edition": "Linux package",
+              "arch": "x64",
+              "name": "balenaEtcher-linux-x64-2.1.8.zip",
+              "tree": "main",
+              "path": "v2.1.8/balenaEtcher-linux-x64-2.1.8.zip",
+              "size": 163329803,
+              "sha256": "45b51cad0c8e1ebad3fde1d9c2e4c90c409d533b736b307d4b26f82fb3f05ce5"
+            }
+          ]
+        },
+        {
+          "id": "v2.1.7",
+          "label": "2.1.7",
+          "released": "2026-09-18",
+          "mirrors": [],
+          "files": [
+            {
+              "edition": "macOS package",
+              "arch": "arm64",
+              "name": "balenaEtcher-2.1.7-arm64.dmg",
+              "tree": "main",
+              "path": "v2.1.7/balenaEtcher-2.1.7-arm64.dmg",
+              "size": 154704595,
+              "sha256": "7408b5c5d3382e337f27a81aec8cc122b875b47809aca9b60a5a513100292344"
+            },
+            {
+              "edition": "macOS package",
+              "arch": "x64",
+              "name": "balenaEtcher-2.1.7-x64.dmg",
+              "tree": "main",
+              "path": "v2.1.7/balenaEtcher-2.1.7-x64.dmg",
+              "size": 166251987,
+              "sha256": "01dfd649a9bfbab4b3d9b5c45d0b80146bc0b7c5c8077456bdf5c6d1b350bff0"
+            },
+            {
+              "edition": "Windows package",
+              "arch": "x64",
+              "name": "balenaEtcher-2.1.7.Setup.exe",
+              "tree": "main",
+              "path": "v2.1.7/balenaEtcher-2.1.7.Setup.exe",
+              "size": 200093336,
+              "sha256": "386bb45da6e0edeb20e065427cdef30a876e4d2a59579f8add329d8510ac12f8"
+            },
+            {
+              "edition": "Linux package",
+              "arch": "x64",
+              "name": "balenaEtcher-linux-x64-2.1.7.zip",
+              "tree": "main",
+              "path": "v2.1.7/balenaEtcher-linux-x64-2.1.7.zip",
+              "size": 163379817,
+              "sha256": "6602dc2195f422daf7c5bc3eaf0eaff1def7ccd8aba0cd9b36e8966b4e0e6d16"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rpi-imager",
+      "platform": "tools",
+      "group": "writers",
+      "kind": "tool",
+      "name": "Raspberry Pi Imager",
+      "vendor": "Raspberry Pi",
+      "summary": "Official tool for writing Raspberry Pi OS and other images to SD cards and USB drives.",
+      "monogram": "R",
+      "color": "#c51a4a",
+      "homepage": "https://www.raspberrypi.com/software/",
+      "repo": "raspberrypi/rpi-imager",
+      "assets": [
+        {
+          "match": "^imager-v[\\d.]+\\.exe$",
+          "edition": "windows",
+          "arch": "x64"
+        },
+        {
+          "match": "\\.dmg$",
+          "edition": "macos",
+          "arch": "x64"
+        },
+        {
+          "match": "desktop-x86_64\\.AppImage$",
+          "edition": "appimage",
+          "arch": "x64"
+        }
+      ],
+      "shortName": "Pi Imager",
+      "sources": {
+        "official": {
+          "main": "https://github.com/raspberrypi/rpi-imager/releases/download/"
+        }
+      },
+      "versions": [
+        {
+          "id": "v2.0.12",
+          "label": "2.0.12",
+          "released": "2026-10-08",
+          "mirrors": [],
+          "files": [
+            {
+              "edition": "AppImage",
+              "arch": "x64",
+              "name": "Raspberry_Pi_Imager-v2.0.12-desktop-x86_64.AppImage",
+              "tree": "main",
+              "path": "v2.0.12/Raspberry_Pi_Imager-v2.0.12-desktop-x86_64.AppImage",
+              "size": 35154424,
+              "sha256": "9589b1619b12008de8d2ed9e928d8d58901c1013f3305091c5cc238a5c9691e5"
+            },
+            {
+              "edition": "macOS package",
+              "arch": "x64",
+              "name": "rpi-imager-v2.0.12.dmg",
+              "tree": "main",
+              "path": "v2.0.12/rpi-imager-v2.0.12.dmg",
+              "size": 36609779,
+              "sha256": "15b1a94c712c0032750855653c2bf129dceb401329fbce0a83d7cf05dc58a421"
+            },
+            {
+              "edition": "Windows package",
+              "arch": "x64",
+              "name": "imager-v2.0.12.exe",
+              "tree": "main",
+              "path": "v2.0.12/imager-v2.0.12.exe",
+              "size": 22315568,
+              "sha256": "98bff90afe23339d0768915f6f68d35ac254740ec1eac2082ebeaa9ba41bc8e3"
+            }
+          ]
+        },
+        {
+          "id": "v2.0.11.1",
+          "label": "2.0.11.1",
+          "released": "2026-08-17",
+          "mirrors": [],
+          "files": [
+            {
+              "edition": "macOS package",
+              "arch": "x64",
+              "name": "rpi-imager-v2.0.11.1.dmg",
+              "tree": "main",
+              "path": "v2.0.11.1/rpi-imager-v2.0.11.1.dmg",
+              "size": 51904566,
+              "sha256": "2b4c5324c5ff04aa3bfb216795ae9e01cb54400752727353e13fb21e66c528a9"
+            },
+            {
+              "edition": "Windows package",
+              "arch": "x64",
+              "name": "imager-v2.0.11.1.exe",
+              "tree": "main",
+              "path": "v2.0.11.1/imager-v2.0.11.1.exe",
+              "size": 22498400,
+              "sha256": "94ffded522f3e2a38bdb9505440229e1411b80992a616ba16b2d7e73bd794130"
+            }
+          ]
+        },
+        {
+          "id": "v2.0.11",
+          "label": "2.0.11",
+          "released": "2026-08-14",
+          "mirrors": [],
+          "files": [
+            {
+              "edition": "AppImage",
+              "arch": "x64",
+              "name": "Raspberry_Pi_Imager-v2.0.11-desktop-x86_64.AppImage",
+              "tree": "main",
+              "path": "v2.0.11/Raspberry_Pi_Imager-v2.0.11-desktop-x86_64.AppImage",
+              "size": 34023928,
+              "sha256": "d7338d88440c04f8114d2a5cb526e5ba604250b78b267c3bb2f58b1df04cbda7"
+            },
+            {
+              "edition": "macOS package",
+              "arch": "x64",
+              "name": "rpi-imager-v2.0.11.dmg",
+              "tree": "main",
+              "path": "v2.0.11/rpi-imager-v2.0.11.dmg",
+              "size": 51896529,
+              "sha256": "7af0c2c3038c69d1bbc565daf4bfb8830bbf8413a1634ac31b89f90700a7add7"
+            },
+            {
+              "edition": "Windows package",
+              "arch": "x64",
+              "name": "imager-v2.0.11.exe",
+              "tree": "main",
+              "path": "v2.0.11/imager-v2.0.11.exe",
+              "size": 22485216,
+              "sha256": "1b24af0818973a91f2f6998c6fd6c2fd1d3ccdf3884928c498a84591bb8b9518"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gparted",
+      "platform": "tools",
+      "group": "disk",
+      "kind": "tool",
+      "name": "GParted Live",
+      "vendor": "GParted project",
+      "summary": "Bootable partition editor: resize, move, copy and create partitions without installing anything.",
+      "monogram": "G",
+      "color": "#9b2c2c",
+      "homepage": "https://gparted.org/download.php",
+      "linksOnly": true,
+      "versions": [
+        {
+          "id": "1.8.1-3",
+          "label": "1.8.1-3",
+          "released": "2026-04-04",
+          "links": [
+            {
+              "label": "amd64 ISO",
+              "url": "https://downloads.sourceforge.net/project/gparted/gparted-live-stable/1.8.1-3/gparted-live-1.8.1-3-amd64.iso",
+              "md5": "a4c701431cd41f24b6557622d922918e",
+              "direct": true
+            },
+            {
+              "label": "All GParted Live builds",
+              "url": "https://gparted.org/download.php"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clonezilla",
+      "platform": "tools",
+      "group": "disk",
+      "kind": "tool",
+      "name": "Clonezilla Live",
+      "vendor": "NCHC Free Software Labs",
+      "summary": "Disk and partition imaging and cloning, from a single machine or many at once over the network.",
+      "monogram": "C",
+      "color": "#2f855a",
+      "homepage": "https://clonezilla.org/downloads.php",
+      "linksOnly": true,
+      "versions": [
+        {
+          "id": "3.3.5-3",
+          "label": "3.3.5-3",
+          "links": [
+            {
+              "label": "amd64 ISO",
+              "url": "https://downloads.sourceforge.net/project/clonezilla/clonezilla_live_stable/3.3.5-3/clonezilla-live-3.3.5-3-amd64.iso",
+              "sha256": "3231a6bfd259b635a2bbf82e694f1bd3a3ab36b6b7f6c115d2a81a16f2ec8abb",
+              "direct": true
+            },
+            {
+              "label": "Other builds and checksums",
+              "url": "https://clonezilla.org/downloads.php"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shredos",
+      "platform": "tools",
+      "group": "disk",
+      "kind": "tool",
+      "name": "ShredOS",
+      "vendor": "PartialVolume",
+      "summary": "Boots straight into nwipe to securely erase disks; a modern replacement for DBAN.",
+      "monogram": "S",
+      "color": "#4a5568",
+      "homepage": "https://github.com/PartialVolume/shredos.x86_64",
+      "repo": "PartialVolume/shredos.x86_64",
+      "assets": [
+        {
+          "match": "_x86-64_v[\\d.]+_\\d+\\.iso$",
+          "edition": "iso",
+          "arch": "x64"
+        },
+        {
+          "match": "_x86-64_v[\\d.]+_\\d+\\.img$",
+          "edition": "usb",
+          "arch": "x64"
+        }
+      ],
+      "sources": {
+        "official": {
+          "main": "https://github.com/PartialVolume/shredos.x86_64/releases/download/"
+        }
+      },
+      "versions": [
+        {
+          "id": "v2025.11_32_x86-64_0.43.1",
+          "label": "0.43.1",
+          "released": "2026-10-11",
+          "mirrors": [],
+          "files": [
+            {
+              "edition": "USB image",
+              "arch": "x64",
+              "name": "shredos-2025.11_32_x86-64_v0.43.1_20261010.img",
+              "tree": "main",
+              "path": "v2025.11_32_x86-64_0.43.1/shredos-2025.11_32_x86-64_v0.43.1_20261010.img",
+              "size": 372612864,
+              "sha256": "c856cfb91ebd525e23caffc284d84764e9d9b5427ee1925783773642e3d50ae4"
+            },
+            {
+              "edition": "ISO image",
+              "arch": "x64",
+              "name": "shredos-2025.11_32_x86-64_v0.43.1_20261010.iso",
+              "tree": "main",
+              "path": "v2025.11_32_x86-64_0.43.1/shredos-2025.11_32_x86-64_v0.43.1_20261010.iso",
+              "size": 358612992,
+              "sha256": "d0ffb8d7b346289db93094dbf1d2a64692b7f7cb179cc1ca76b74fdffbac1414"
+            }
+          ]
+        },
+        {
+          "id": "v2025.11_31_x86-64_0.42",
+          "label": "0.42",
+          "released": "2026-07-16",
+          "mirrors": [],
+          "files": [
+            {
+              "edition": "USB image",
+              "arch": "x64",
+              "name": "shredos-2025.11_31_x86-64_v0.42_20260716.img",
+              "tree": "main",
+              "path": "v2025.11_31_x86-64_0.42/shredos-2025.11_31_x86-64_v0.42_20260716.img",
+              "size": 374886144,
+              "sha256": "1f76afd2f0de8c1aa7d07490ce3a7fabe5ccc8ca01d2c4ff96459f66e2b9cc64"
+            },
+            {
+              "edition": "ISO image",
+              "arch": "x64",
+              "name": "shredos-2025.11_31_x86-64_v0.42_20260716.iso",
+              "tree": "main",
+              "path": "v2025.11_31_x86-64_0.42/shredos-2025.11_31_x86-64_v0.42_20260716.iso",
+              "size": 360710144,
+              "sha256": "8b731180f9c00f488fcf65dd25f624bfb8445f0096be58d735def4d469d830a6"
+            }
+          ]
+        },
+        {
+          "id": "v2025.11_30_x86-64_0.41",
+          "label": "0.41",
+          "released": "2026-05-21",
+          "mirrors": [],
+          "files": [
+            {
+              "edition": "USB image",
+              "arch": "x64",
+              "name": "shredos-2025.11_30_x86-64_v0.41_20260520.img",
+              "tree": "main",
+              "path": "v2025.11_30_x86-64_0.41/shredos-2025.11_30_x86-64_v0.41_20260520.img",
+              "size": 374902528,
+              "sha256": "7f75443b5149c343106ddb0bf3a4bf21d1f27702091a2cd25161bc5a963ed106"
+            },
+            {
+              "edition": "ISO image",
+              "arch": "x64",
+              "name": "shredos-2025.11_30_x86-64_v0.41_20260520.iso",
+              "tree": "main",
+              "path": "v2025.11_30_x86-64_0.41/shredos-2025.11_30_x86-64_v0.41_20260520.iso",
+              "size": 360710144,
+              "sha256": "32b7538b2ddc8ea30dc3e990649a183b741299899533ceff3c2a51e161814b7f"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "iventoy",
+      "platform": "tools",
+      "group": "pxe",
+      "kind": "tool",
+      "name": "iVentoy",
+      "vendor": "Ventoy project",
+      "summary": "PXE server from the Ventoy author: put ISOs in a folder and boot them over the network, no per-image setup.",
+      "monogram": "i",
+      "color": "#1c7ed6",
+      "homepage": "https://www.iventoy.com/",
+      "repo": "ventoy/PXE",
+      "assets": [
+        {
+          "match": "win64-free\\.zip$",
+          "edition": "windows",
+          "arch": "x64"
+        },
+        {
+          "match": "linux-x86_64-free\\.tar\\.gz$",
+          "edition": "linux",
+          "arch": "x64"
+        }
+      ],
+      "sources": {
+        "official": {
+          "main": "https://github.com/ventoy/PXE/releases/download/"
+        }
+      },
+      "versions": [
+        {
+          "id": "v1.0.51",
+          "label": "1.0.51",
+          "released": "2026-11-27",
+          "mirrors": [],
+          "files": [
+            {
+              "edition": "Windows package",
+              "arch": "x64",
+              "name": "iventoy-1.0.51-win64-free.zip",
+              "tree": "main",
+              "path": "v1.0.51/iventoy-1.0.51-win64-free.zip",
+              "size": 24840674,
+              "sha256": "4228f1ba5ee8bfae9b214fd296d154d255f62ae537433974a784b5efbf817f41"
+            },
+            {
+              "edition": "Linux package",
+              "arch": "x64",
+              "name": "iventoy-1.0.51-linux-x86_64-free.tar.gz",
+              "tree": "main",
+              "path": "v1.0.51/iventoy-1.0.51-linux-x86_64-free.tar.gz",
+              "size": 27942602,
+              "sha256": "3968c26f944166c2e0101a73183fe46a6ba7803043586da27f3b59413491fa17"
+            }
+          ]
+        },
+        {
+          "id": "v1.0.50",
+          "label": "1.0.50",
+          "released": "2026-11-13",
+          "mirrors": [],
+          "files": [
+            {
+              "edition": "Windows package",
+              "arch": "x64",
+              "name": "iventoy-1.0.50-win64-free.zip",
+              "tree": "main",
+              "path": "v1.0.50/iventoy-1.0.50-win64-free.zip",
+              "size": 22449588,
+              "sha256": "fd90bd32df22fc643945ce5626439685351a3b4f16f4c19c6c97b4633da047ae"
+            },
+            {
+              "edition": "Linux package",
+              "arch": "x64",
+              "name": "iventoy-1.0.50-linux-x86_64-free.tar.gz",
+              "tree": "main",
+              "path": "v1.0.50/iventoy-1.0.50-linux-x86_64-free.tar.gz",
+              "size": 25286800,
+              "sha256": "07ad1ce9c81c3b1697471cedeb9483a7c92485eff016d140d5759c96c5eac0d0"
+            }
+          ]
+        },
+        {
+          "id": "v1.0.49",
+          "label": "1.0.49",
+          "released": "2026-10-30",
+          "mirrors": [],
+          "files": [
+            {
+              "edition": "Windows package",
+              "arch": "x64",
+              "name": "iventoy-1.0.49-win64-free.zip",
+              "tree": "main",
+              "path": "v1.0.49/iventoy-1.0.49-win64-free.zip",
+              "size": 21945241,
+              "sha256": "e25f01d7948e345b6b1a82f2d1c4e8eb6ca17cc4c3d3efb010256967d04885cf"
+            },
+            {
+              "edition": "Linux package",
+              "arch": "x64",
+              "name": "iventoy-1.0.49-linux-x86_64-free.tar.gz",
+              "tree": "main",
+              "path": "v1.0.49/iventoy-1.0.49-linux-x86_64-free.tar.gz",
+              "size": 24774458,
+              "sha256": "5f7983b9c8139c55812ad5a75e9f5b72dda53fd201546cbbc6455b9df0a0f342"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "netbootxyz",
+      "platform": "tools",
+      "group": "pxe",
+      "kind": "tool",
+      "name": "netboot.xyz",
+      "vendor": "netboot.xyz",
+      "summary": "Network-boots dozens of installers and live systems from one iPXE menu; boot it from USB, ISO or your PXE server.",
+      "monogram": "n",
+      "color": "#00b5ad",
+      "homepage": "https://netboot.xyz/",
+      "repo": "netbootxyz/netboot.xyz",
+      "assets": [
+        {
+          "match": "^netboot\\.xyz\\.iso$",
+          "edition": "iso",
+          "arch": "x64"
+        },
+        {
+          "match": "^netboot\\.xyz\\.img$",
+          "edition": "usb",
+          "arch": "x64"
+        },
+        {
+          "match": "^netboot\\.xyz\\.efi$",
+          "edition": "efi",
+          "arch": "x64"
+        },
+        {
+          "match": "^netboot\\.xyz\\.kpxe$",
+          "edition": "kpxe",
+          "arch": "x64"
+        },
+        {
+          "match": "^netboot\\.xyz-arm64\\.iso$",
+          "edition": "iso",
+          "arch": "arm64"
+        }
+      ],
+      "sources": {
+        "official": {
+          "main": "https://github.com/netbootxyz/netboot.xyz/releases/download/"
+        }
+      },
+      "versions": [
+        {
+          "id": "3.0.3",
+          "label": "3.0.3",
+          "released": "2026-08-29",
+          "mirrors": [],
+          "files": [
+            {
+              "edition": "ISO image",
+              "arch": "arm64",
+              "name": "netboot.xyz-arm64.iso",
+              "tree": "main",
+              "path": "3.0.3/netboot.xyz-arm64.iso",
+              "size": 2007040,
+              "sha256": "78bdf716c48a667ce6535082532347f4e2283cf5bcbf806f2bf12542b57b2496"
+            },
+            {
+              "edition": "UEFI network boot",
+              "arch": "x64",
+              "name": "netboot.xyz.efi",
+              "tree": "main",
+              "path": "3.0.3/netboot.xyz.efi",
+              "size": 1185280,
+              "sha256": "56bb21e9f6d79eadb947e7031a088c9afcc48aa1eb99b2502d161f0b1c586a82"
+            },
+            {
+              "edition": "USB image",
+              "arch": "x64",
+              "name": "netboot.xyz.img",
+              "tree": "main",
+              "path": "3.0.3/netboot.xyz.img",
+              "size": 2097152,
+              "sha256": "bcb1f30942a2d5f2a81326fd6c585a0687578a49c33d3713dff951c777c27885"
+            },
+            {
+              "edition": "ISO image",
+              "arch": "x64",
+              "name": "netboot.xyz.iso",
+              "tree": "main",
+              "path": "3.0.3/netboot.xyz.iso",
+              "size": 2428928,
+              "sha256": "2206b05c1c7a8ec7a7a4356dd5f811e19c8081d7d5e2bc856f1f3f4059c5fed1"
+            },
+            {
+              "edition": "Legacy BIOS network boot",
+              "arch": "x64",
+              "name": "netboot.xyz.kpxe",
+              "tree": "main",
+              "path": "3.0.3/netboot.xyz.kpxe",
+              "size": 413908,
+              "sha256": "a1aba898b89a29d165089470ee15a742ebc39529236a06608464d5cb6c892d93"
+            }
+          ]
+        },
+        {
+          "id": "3.0.2",
+          "label": "3.0.2",
+          "released": "2026-05-06",
+          "mirrors": [],
+          "files": [
+            {
+              "edition": "ISO image",
+              "arch": "arm64",
+              "name": "netboot.xyz-arm64.iso",
+              "tree": "main",
+              "path": "3.0.2/netboot.xyz-arm64.iso",
+              "size": 2007040,
+              "sha256": "52155435f750040c6bb25663c8c49b6f45d1d46ef992495badf19e52fcdff925"
+            },
+            {
+              "edition": "UEFI network boot",
+              "arch": "x64",
+              "name": "netboot.xyz.efi",
+              "tree": "main",
+              "path": "3.0.2/netboot.xyz.efi",
+              "size": 1177088,
+              "sha256": "e0f6c1c593e1da0ad083f9d7a0e3a3580851f6026a360479de8ae2014aefd22f"
+            },
+            {
+              "edition": "USB image",
+              "arch": "x64",
+              "name": "netboot.xyz.img",
+              "tree": "main",
+              "path": "3.0.2/netboot.xyz.img",
+              "size": 2097152,
+              "sha256": "2bda3f30158c6c0357a18ee662510b21288827155bac4d8ef4f18ad7e90937a7"
+            },
+            {
+              "edition": "ISO image",
+              "arch": "x64",
+              "name": "netboot.xyz.iso",
+              "tree": "main",
+              "path": "3.0.2/netboot.xyz.iso",
+              "size": 2424832,
+              "sha256": "e1b14fc231ff19fe72af87d93a360c6026c0d1d1d1481e651b19ccc0e1195039"
+            },
+            {
+              "edition": "Legacy BIOS network boot",
+              "arch": "x64",
+              "name": "netboot.xyz.kpxe",
+              "tree": "main",
+              "path": "3.0.2/netboot.xyz.kpxe",
+              "size": 410421,
+              "sha256": "cc2cf2f57b648ec6a142cac8eb144ad909232dadaa5bdd6cb552f8e5a5790dac"
+            }
+          ]
+        },
+        {
+          "id": "3.0.1",
+          "label": "3.0.1",
+          "released": "2026-03-30",
+          "mirrors": [],
+          "files": [
+            {
+              "edition": "ISO image",
+              "arch": "arm64",
+              "name": "netboot.xyz-arm64.iso",
+              "tree": "main",
+              "path": "3.0.1/netboot.xyz-arm64.iso",
+              "size": 2007040,
+              "sha256": "73493cc550814b0e3b79e808b5e5f0d52bc02ab4715d1e7b2ee222b13827d480"
+            },
+            {
+              "edition": "UEFI network boot",
+              "arch": "x64",
+              "name": "netboot.xyz.efi",
+              "tree": "main",
+              "path": "3.0.1/netboot.xyz.efi",
+              "size": 1176576,
+              "sha256": "fcc3a80292108d78e84206f4434ef990fe88c5bb83bb368797a135e1eee7cd83"
+            },
+            {
+              "edition": "USB image",
+              "arch": "x64",
+              "name": "netboot.xyz.img",
+              "tree": "main",
+              "path": "3.0.1/netboot.xyz.img",
+              "size": 2097152,
+              "sha256": "6981e46ea0cb14eeb11414d9a812bd741aed64a3d3f5882e7cff857ab72521e0"
+            },
+            {
+              "edition": "ISO image",
+              "arch": "x64",
+              "name": "netboot.xyz.iso",
+              "tree": "main",
+              "path": "3.0.1/netboot.xyz.iso",
+              "size": 2424832,
+              "sha256": "1416191c96e55b0ee0ca1899349928a4cf7d56040865abc7a18f75818ce63a37"
+            },
+            {
+              "edition": "Legacy BIOS network boot",
+              "arch": "x64",
+              "name": "netboot.xyz.kpxe",
+              "tree": "main",
+              "path": "3.0.1/netboot.xyz.kpxe",
+              "size": 410450,
+              "sha256": "6c90d3297ea8316bffdb9f9aa566b9f30f156107961cc03cbbc6be44be3e9a33"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ipxe",
+      "platform": "tools",
+      "group": "pxe",
+      "kind": "tool",
+      "name": "iPXE",
+      "vendor": "iPXE project",
+      "summary": "Open-source network boot firmware: boot from HTTP, iSCSI or PXE, or chain-load it from an existing PXE ROM.",
+      "monogram": "i",
+      "color": "#3182ce",
+      "homepage": "https://ipxe.org/",
+      "repo": "ipxe/ipxe",
+      "assets": [
+        {
+          "match": "^ipxe\\.iso$",
+          "edition": "iso",
+          "arch": "x64"
+        },
+        {
+          "match": "^ipxe\\.usb$",
+          "edition": "usb",
+          "arch": "x64"
+        },
+        {
+          "match": "^ipxe-x86_64-sb\\.iso$",
+          "edition": "secureboot",
+          "arch": "x64"
+        },
+        {
+          "match": "^ipxe-arm64-sb\\.iso$",
+          "edition": "secureboot",
+          "arch": "arm64"
+        }
+      ],
+      "sources": {
+        "official": {
+          "main": "https://github.com/ipxe/ipxe/releases/download/"
+        }
+      },
+      "versions": [
+        {
+          "id": "v2.0.0",
+          "label": "2.0.0",
+          "released": "2026-03-06",
+          "mirrors": [],
+          "files": [
+            {
+              "edition": "Secure Boot ISO",
+              "arch": "arm64",
+              "name": "ipxe-arm64-sb.iso",
+              "tree": "main",
+              "path": "v2.0.0/ipxe-arm64-sb.iso",
+              "size": 4194304,
+              "sha256": "8ae8d7d9822f9431e32a66691306030534f78c6b4522b6444544c31cf7e65526"
+            },
+            {
+              "edition": "Secure Boot ISO",
+              "arch": "x64",
+              "name": "ipxe-x86_64-sb.iso",
+              "tree": "main",
+              "path": "v2.0.0/ipxe-x86_64-sb.iso",
+              "size": 4194304,
+              "sha256": "23d56089da9879ce8cc7d1ace1b7e917a23d13b1ae352f72e5136f7b7c7c234d"
+            },
+            {
+              "edition": "ISO image",
+              "arch": "x64",
+              "name": "ipxe.iso",
+              "tree": "main",
+              "path": "v2.0.0/ipxe.iso",
+              "size": 9437184,
+              "sha256": "c5320fdb63d05b63aa9b42f7ff3184f2dccb7c9ed2545fbf3f1a2f2ba130a563"
+            },
+            {
+              "edition": "USB image",
+              "arch": "x64",
+              "name": "ipxe.usb",
+              "tree": "main",
+              "path": "v2.0.0/ipxe.usb",
+              "size": 8773632,
+              "sha256": "deaa45f496bbdafd6c9ce7c0c4e8382f07bbcd18a7a11c6f2e718d089f4d2b17"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "systemrescue",
+      "platform": "tools",
+      "group": "rescue",
+      "name": "SystemRescue",
+      "vendor": "SystemRescue project",
+      "summary": "Linux rescue system with GParted, disk and file-system tools, networking and a desktop, booted from USB.",
+      "monogram": "S",
+      "color": "#2b6cb0",
+      "homepage": "https://www.system-rescue.org/Download/",
+      "sources": {
+        "official": {
+          "main": "https://fastly-cdn.system-rescue.org/releases/"
+        }
+      },
+      "versions": [
+        {
+          "id": "13.03",
+          "label": "13.03",
+          "mirrors": [],
+          "files": [
+            {
+              "edition": "ISO image",
+              "arch": "amd64",
+              "name": "systemrescue-13.03-amd64.iso",
+              "tree": "main",
+              "path": "13.03/systemrescue-13.03-amd64.iso",
+              "size": 1434386432,
+              "sha256": "b71b98ba6b92145524cb1a72206b9888a59861ad6fb05d127faf618ca0136891"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hirens",
+      "platform": "tools",
+      "group": "rescue",
+      "name": "Hiren’s BootCD PE",
+      "shortName": "Hiren’s BootCD",
+      "vendor": "Hiren’s BootCD",
+      "summary": "Windows PE based rescue disc with tools for repair, data recovery, passwords and disk work.",
+      "monogram": "H",
+      "color": "#2c5282",
+      "homepage": "https://www.hirensbootcd.org/download/",
+      "sources": {
+        "official": {
+          "main": "https://www.hirensbootcd.org/files/"
+        }
+      },
+      "versions": [
+        {
+          "id": "1.0.8",
+          "label": "1.0.8",
+          "mirrors": [],
+          "files": [
+            {
+              "edition": "ISO image",
+              "arch": "x64",
+              "name": "HBCD_PE_x64.iso",
+              "tree": "main",
+              "path": "HBCD_PE_x64.iso",
+              "size": 3291686912,
+              "sha256": "8c4c670c9c84d6c4b5a9c32e0aa5a55d8c23de851d259207d54679ea774c2498"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "memtest86plus",
+      "platform": "tools",
+      "group": "rescue",
+      "kind": "tool",
+      "name": "Memtest86+",
+      "vendor": "Memtest86+ project",
+      "summary": "Bootable memory tester for x86-64, ARM64 and LoongArch, with a Windows USB installer.",
+      "monogram": "M",
+      "color": "#2d3748",
+      "homepage": "https://memtest.org/",
+      "sources": {
+        "official": {
+          "main": "https://memtest.org/download/"
+        }
+      },
+      "versions": [
+        {
+          "id": "9.00",
+          "label": "9.00",
+          "mirrors": [],
+          "files": [
+            {
+              "edition": "ISO image",
+              "arch": "arm64",
+              "name": "mt86plus_9.00_arm64.iso.zip",
+              "tree": "main",
+              "path": "v9.00/mt86plus_9.00_arm64.iso.zip",
+              "size": 182273,
+              "sha256": "8e4f27c2f9b1db9222de40b03c625bf3c9c4b006dabefc3a9c710c36c32b34a6"
+            },
+            {
+              "edition": "ISO image",
+              "arch": "x64",
+              "name": "mt86plus_9.00_x86_64.iso.zip",
+              "tree": "main",
+              "path": "v9.00/mt86plus_9.00_x86_64.iso.zip",
+              "size": 311796,
+              "sha256": "55d378c0d7d2e1a99edb6a1ff4bd5c78c179801b1f7cfe5893786c397bc19702"
+            },
+            {
+              "edition": "Windows package",
+              "arch": "x64",
+              "name": "mt86plus_9.00_USB_Installer.exe",
+              "tree": "main",
+              "path": "v9.00/mt86plus_9.00_USB_Installer.exe",
+              "size": 528924,
+              "sha256": "2d955d634c9701502d3a1dadd3f1a7112b91be1feb616b5575c5e7586575538b"
             }
           ]
         }

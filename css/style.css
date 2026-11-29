@@ -2299,6 +2299,7 @@ button.nav-link:hover {
 .plat-windows { background: #0078d4; }
 .plat-linux { background: #f2b51b; color: #1d1d1f; }
 .plat-virt { background: #607078; }
+.plat-tools { background: #8a5a2b; }
 
 .mega-group {
     padding: 10px 10px 4px;
@@ -2747,6 +2748,17 @@ button.nav-link:hover {
     margin-top: 16px;
 }
 
+/* A direct download with its published hash underneath. */
+.iso-gated-file {
+    display: inline-flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.iso-gated-file .iso-hash {
+    font-size: 12px;
+}
+
 .iso-links {
     display: flex;
     flex-wrap: wrap;
@@ -3183,9 +3195,11 @@ button.nav-link:hover,
     [popovertarget="menu-linux"] { anchor-name: --menu-linux; }
     [popovertarget="menu-microsoft"] { anchor-name: --menu-microsoft; }
     [popovertarget="menu-virt"] { anchor-name: --menu-virt; }
+    [popovertarget="menu-tools"] { anchor-name: --menu-tools; }
     #menu-linux { position-anchor: --menu-linux; }
     #menu-microsoft { position-anchor: --menu-microsoft; }
     #menu-virt { position-anchor: --menu-virt; }
+    #menu-tools { position-anchor: --menu-tools; }
 }
 
 .drop:is(:popover-open, .\:popover-open) {
@@ -3218,13 +3232,15 @@ button.nav-link:hover,
     }
 }
 
-/* Linux has the longest list: two columns where there is room. */
+/* Linux and Tools have the longest lists: two columns where there is room. */
 @media (min-width: 760px) {
-    #menu-linux {
+    #menu-linux,
+    #menu-tools {
         width: min(680px, calc(100dvw - 32px));
     }
 
-    #menu-linux .drop-body ul {
+    #menu-linux .drop-body ul,
+    #menu-tools .drop-body ul {
         display: grid;
         grid-template-columns: 1fr 1fr;
         column-gap: 4px;

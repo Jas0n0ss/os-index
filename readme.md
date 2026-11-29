@@ -172,9 +172,6 @@ Toolbox (tools.html)
   Nothing is uploaded.
 - **Unattended Windows install** — builds `autounattend.xml`: edition, language, local
   account, optional TPM/Secure Boot/RAM check bypass, no-network OOBE, optional disk wipe.
-- **KMS client keys** — Microsoft's published GVLKs for Windows, Windows Server and Office
-  (`tools/update-kms.mjs` → `data/kms.json`, refreshed daily) with the `slmgr` / `ospp`
-  commands.
 - **Post-install commands** — winget for Windows; apt / dnf / pacman / zypper for Linux.
 - **JSON API** — `tools/build-api.mjs` writes `/api/v1/index.json` and
   `/api/v1/products/<id>.json` (releases, files, SHA-256/512, official and mirror URLs,
@@ -187,7 +184,7 @@ Debian, Fedora, Rocky, AlmaLinux, Kali, Arch).
 Catalogue sources
 -----------------
 
-The top menus are **Linux**, **Microsoft** and **Virtualisation**. Each product's menu and
+The top menus are **Linux**, **Microsoft**, **Virtualisation** and **Tools**. Each product's menu and
 overview group comes from `platforms[].groups` in `data/iso.config.json` (for example Linux →
 General purpose, Enterprise (RHEL family), Desktop & security, China, NAS & storage), and
 `tools/validate-iso.mjs` fails if a product names a group its platform does not define.
@@ -196,12 +193,16 @@ General purpose, Enterprise (RHEL family), Desktop & security, China, NAS & stor
 | --- | --- | --- |
 | Ubuntu, CentOS Stream, Rocky, AlmaLinux, Debian, Linux Mint, Fedora, openSUSE Leap, Arch, Manjaro, Alpine, deepin, openEuler, Kali | each vendor's download tree | checksums from the vendor; openSUSE Leap 16 publishes SHA-512 |
 | Proxmox VE, TrueNAS | vendor download servers | Proxmox under Virtualisation, TrueNAS under Linux → NAS & storage |
-| Atlas OS, Ventoy | GitHub releases | GitHub's recorded SHA-256 per asset |
+| Atlas OS, Ventoy, Rufus, balenaEtcher, Raspberry Pi Imager, iVentoy, netboot.xyz, iPXE, ShredOS | GitHub releases | GitHub's recorded SHA-256 per asset |
+| Memtest86+, SystemRescue, Hiren's BootCD PE | vendor sites | SHA-256 from each vendor |
+| GParted Live, Clonezilla Live | SourceForge | MD5 (GParted) / SHA-256 from clonezilla.org |
+| fnOS | fnnas.com | x86 and UEFI ARM ISOs with MD5; per-board ARM images linked |
+| UOS desktop | UnionTech link API | `/uos/` route on the API worker fetches a fresh link per download |
 | VirtIO drivers | fedorapeople.org | no published ISO checksum; direct links |
 | fnOS (飞牛 NAS) | fnnas.com download page | current version only; the vendor blocks downloads linked from other sites, so the page links to its download page |
 | SQL Server 2022 / 2019 | Microsoft fwlinks | direct Developer installers |
-| RHEL | Red Hat Customer Portal API | bring-your-own-token script, run locally |
-| VMware, UOS, ESXi/vCenter | vendor portals | sign-in required; no official public route |
+| RHEL | Red Hat Customer Portal API | optional `RH_OFFLINE_TOKEN` secret: the daily job reads point releases and SHA-256 (metadata only); downloads stay on Red Hat's portal with each visitor's own login, plus a bring-your-own-token script |
+| VMware Workstation/Fusion, ESXi/vCenter, UOS server | vendor portals | sign-in or registration required; no official public route |
 
 Download tools
 --------------

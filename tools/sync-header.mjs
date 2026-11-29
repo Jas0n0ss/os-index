@@ -5,7 +5,7 @@
  *
  *   - an early <script> that applies the saved accent (MATRIX_GREEN / AMBER_CRT)
  *     before first paint,
- *   - the status-bar header (brand, the Linux / Microsoft / Virtualisation menus, system readout,
+ *   - the status-bar header (brand, the Linux / Microsoft / Virtualisation / Tools menus, system readout,
  *     language and accent switches),
  *   - the telemetry footer (FPS, viewport, build, uptime) with a per-page note.
  *
@@ -74,8 +74,10 @@ const header = `<header class="site-header">
                 <div class="drop" id="menu-microsoft" popover="auto"><p class="mega-fallback"><a href="windows.html">Windows</a><a href="office.html">Office</a></p></div>
                 <button class="nav-link menu-trigger" type="button" popovertarget="menu-virt" aria-expanded="false" aria-controls="menu-virt">Virtualisation ${CHEVRON}</button>
                 <div class="drop" id="menu-virt" popover="auto"><p class="mega-fallback"><a href="iso.html#virt">All virtualisation products</a></p></div>
+                <button class="nav-link menu-trigger" type="button" popovertarget="menu-tools" aria-expanded="false" aria-controls="menu-tools">Tools ${CHEVRON}</button>
+                <div class="drop" id="menu-tools" popover="auto"><p class="mega-fallback"><a href="iso.html#tools">All tools</a><a href="tools.html">Toolbox</a></p></div>
                 <button class="nav-link menu-trigger menu-all-trigger" type="button" popovertarget="menu-all" aria-expanded="false" aria-controls="menu-all">Menu ${CHEVRON}</button>
-                <div class="mega" id="menu-all" popover="auto"><p class="mega-fallback"><a href="iso.html#linux">Linux</a><a href="windows.html">Microsoft</a><a href="iso.html#virt">Virtualisation</a></p></div>
+                <div class="mega" id="menu-all" popover="auto"><p class="mega-fallback"><a href="iso.html#linux">Linux</a><a href="windows.html">Microsoft</a><a href="iso.html#virt">Virtualisation</a><a href="iso.html#tools">Tools</a></p></div>
             </nav>
 
             <div class="header-tools">

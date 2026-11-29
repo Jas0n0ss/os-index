@@ -39,10 +39,6 @@
         {
           "id": "apps",
           "label": "Server apps"
-        },
-        {
-          "id": "tools",
-          "label": "Tools"
         }
       ]
     },
@@ -65,6 +61,28 @@
         {
           "id": "drivers",
           "label": "Guest drivers"
+        }
+      ]
+    },
+    {
+      "id": "tools",
+      "label": "Tools",
+      "groups": [
+        {
+          "id": "writers",
+          "label": "USB & image writers"
+        },
+        {
+          "id": "disk",
+          "label": "Partition, cloning & wipe"
+        },
+        {
+          "id": "pxe",
+          "label": "Network boot (PXE)"
+        },
+        {
+          "id": "rescue",
+          "label": "Rescue & diagnostics"
         }
       ]
     }
@@ -370,7 +388,9 @@
       "eol": {
         "slug": "rhel"
       },
-      "directLink": "redhat-api"
+      "directLink": "redhat-api",
+      "scraper": "rhel",
+      "linksOnly": true
     },
     {
       "id": "centos-stream",
@@ -635,12 +655,13 @@
       "name": "fnOS (飞牛 NAS)",
       "shortName": "fnOS",
       "vendor": "fnnas.com",
-      "summary": "Free Debian-based NAS operating system from China with photo, media and file apps. The ISO is only served from the vendor’s own download page.",
+      "summary": "Free Debian-based NAS operating system from China with photo, media and file apps. x86 and ARM installers come straight from fnnas.com; ARM boards have their own images.",
       "monogram": "F",
       "color": "#1f6bff",
       "homepage": "https://www.fnnas.com/download",
       "scraper": "fnos",
-      "linksOnly": true
+      "linksOnly": true,
+      "armPage": "https://www.fnnas.com/download-arm"
     },
     {
       "id": "atlas",
@@ -736,37 +757,6 @@
           "2022": "16.0",
           "2019": "15.0"
         }
-      }
-    },
-    {
-      "id": "ventoy",
-      "platform": "windows",
-      "group": "tools",
-      "kind": "tool",
-      "name": "Ventoy",
-      "vendor": "Ventoy project",
-      "summary": "Install it once on a USB stick, then copy any number of ISOs onto it and pick one at boot.",
-      "monogram": "V",
-      "color": "#1c7ed6",
-      "homepage": "https://www.ventoy.net/",
-      "scraper": "github",
-      "repo": "ventoy/Ventoy",
-      "assets": [
-        {
-          "match": "windows\\.zip$",
-          "edition": "windows"
-        },
-        {
-          "match": "linux\\.tar\\.gz$",
-          "edition": "linux"
-        },
-        {
-          "match": "livecd\\.iso$",
-          "edition": "livecd"
-        }
-      ],
-      "official": {
-        "main": "https://github.com/ventoy/Ventoy/releases/download/"
       }
     },
     {
@@ -996,6 +986,362 @@
       "linksOnly": true,
       "official": {
         "main": "https://fedorapeople.org/groups/virt/virtio-win/direct-downloads/archive-virtio/"
+      }
+    },
+    {
+      "id": "ventoy",
+      "platform": "tools",
+      "group": "writers",
+      "kind": "tool",
+      "name": "Ventoy",
+      "vendor": "Ventoy project",
+      "summary": "Install it once on a USB stick, then copy any number of ISOs onto it and pick one at boot.",
+      "monogram": "V",
+      "color": "#1c7ed6",
+      "homepage": "https://www.ventoy.net/",
+      "scraper": "github",
+      "repo": "ventoy/Ventoy",
+      "assets": [
+        {
+          "match": "windows\\.zip$",
+          "edition": "windows"
+        },
+        {
+          "match": "linux\\.tar\\.gz$",
+          "edition": "linux"
+        },
+        {
+          "match": "livecd\\.iso$",
+          "edition": "livecd"
+        }
+      ],
+      "official": {
+        "main": "https://github.com/ventoy/Ventoy/releases/download/"
+      }
+    },
+    {
+      "id": "rufus",
+      "platform": "tools",
+      "group": "writers",
+      "kind": "tool",
+      "name": "Rufus",
+      "vendor": "Pete Batard",
+      "summary": "Writes bootable USB sticks on Windows, including Windows To Go and TPM-free Windows 11 media.",
+      "monogram": "R",
+      "color": "#2b6cb0",
+      "homepage": "https://rufus.ie/",
+      "scraper": "github",
+      "repo": "pbatard/rufus",
+      "assets": [
+        {
+          "match": "^rufus-[\\d.]+\\.exe$",
+          "edition": "windows",
+          "arch": "x64"
+        },
+        {
+          "match": "^rufus-[\\d.]+p\\.exe$",
+          "edition": "portable",
+          "arch": "x64"
+        },
+        {
+          "match": "^rufus-[\\d.]+_arm64\\.exe$",
+          "edition": "windows",
+          "arch": "arm64"
+        }
+      ],
+      "official": {
+        "main": "https://github.com/pbatard/rufus/releases/download/"
+      }
+    },
+    {
+      "id": "etcher",
+      "platform": "tools",
+      "group": "writers",
+      "kind": "tool",
+      "name": "balenaEtcher",
+      "vendor": "balena",
+      "summary": "Flashes images to USB sticks and SD cards on Windows, macOS and Linux, and checks the write.",
+      "monogram": "E",
+      "color": "#ff4e94",
+      "homepage": "https://etcher.balena.io/",
+      "scraper": "github",
+      "repo": "balena-io/etcher",
+      "assets": [
+        {
+          "match": "\\.Setup\\.exe$",
+          "edition": "windows",
+          "arch": "x64"
+        },
+        {
+          "match": "-x64\\.dmg$",
+          "edition": "macos",
+          "arch": "x64"
+        },
+        {
+          "match": "-arm64\\.dmg$",
+          "edition": "macos",
+          "arch": "arm64"
+        },
+        {
+          "match": "linux-x64-[\\d.]+\\.zip$",
+          "edition": "linux",
+          "arch": "x64"
+        }
+      ],
+      "official": {
+        "main": "https://github.com/balena-io/etcher/releases/download/"
+      }
+    },
+    {
+      "id": "rpi-imager",
+      "platform": "tools",
+      "group": "writers",
+      "kind": "tool",
+      "name": "Raspberry Pi Imager",
+      "vendor": "Raspberry Pi",
+      "summary": "Official tool for writing Raspberry Pi OS and other images to SD cards and USB drives.",
+      "monogram": "R",
+      "color": "#c51a4a",
+      "homepage": "https://www.raspberrypi.com/software/",
+      "scraper": "github",
+      "repo": "raspberrypi/rpi-imager",
+      "assets": [
+        {
+          "match": "^imager-v[\\d.]+\\.exe$",
+          "edition": "windows",
+          "arch": "x64"
+        },
+        {
+          "match": "\\.dmg$",
+          "edition": "macos",
+          "arch": "x64"
+        },
+        {
+          "match": "desktop-x86_64\\.AppImage$",
+          "edition": "appimage",
+          "arch": "x64"
+        }
+      ],
+      "official": {
+        "main": "https://github.com/raspberrypi/rpi-imager/releases/download/"
+      },
+      "shortName": "Pi Imager"
+    },
+    {
+      "id": "gparted",
+      "platform": "tools",
+      "group": "disk",
+      "kind": "tool",
+      "name": "GParted Live",
+      "vendor": "GParted project",
+      "summary": "Bootable partition editor: resize, move, copy and create partitions without installing anything.",
+      "monogram": "G",
+      "color": "#9b2c2c",
+      "homepage": "https://gparted.org/download.php",
+      "scraper": "gparted",
+      "linksOnly": true
+    },
+    {
+      "id": "clonezilla",
+      "platform": "tools",
+      "group": "disk",
+      "kind": "tool",
+      "name": "Clonezilla Live",
+      "vendor": "NCHC Free Software Labs",
+      "summary": "Disk and partition imaging and cloning, from a single machine or many at once over the network.",
+      "monogram": "C",
+      "color": "#2f855a",
+      "homepage": "https://clonezilla.org/downloads.php",
+      "scraper": "clonezilla",
+      "linksOnly": true
+    },
+    {
+      "id": "shredos",
+      "platform": "tools",
+      "group": "disk",
+      "kind": "tool",
+      "name": "ShredOS",
+      "vendor": "PartialVolume",
+      "summary": "Boots straight into nwipe to securely erase disks; a modern replacement for DBAN.",
+      "monogram": "S",
+      "color": "#4a5568",
+      "homepage": "https://github.com/PartialVolume/shredos.x86_64",
+      "scraper": "github",
+      "repo": "PartialVolume/shredos.x86_64",
+      "assets": [
+        {
+          "match": "_x86-64_v[\\d.]+_\\d+\\.iso$",
+          "edition": "iso",
+          "arch": "x64"
+        },
+        {
+          "match": "_x86-64_v[\\d.]+_\\d+\\.img$",
+          "edition": "usb",
+          "arch": "x64"
+        }
+      ],
+      "official": {
+        "main": "https://github.com/PartialVolume/shredos.x86_64/releases/download/"
+      },
+      "labelMatch": "_v?(\\d+\\.\\d+(?:\\.\\d+)?)$"
+    },
+    {
+      "id": "iventoy",
+      "platform": "tools",
+      "group": "pxe",
+      "kind": "tool",
+      "name": "iVentoy",
+      "vendor": "Ventoy project",
+      "summary": "PXE server from the Ventoy author: put ISOs in a folder and boot them over the network, no per-image setup.",
+      "monogram": "i",
+      "color": "#1c7ed6",
+      "homepage": "https://www.iventoy.com/",
+      "scraper": "github",
+      "repo": "ventoy/PXE",
+      "assets": [
+        {
+          "match": "win64-free\\.zip$",
+          "edition": "windows",
+          "arch": "x64"
+        },
+        {
+          "match": "linux-x86_64-free\\.tar\\.gz$",
+          "edition": "linux",
+          "arch": "x64"
+        }
+      ],
+      "official": {
+        "main": "https://github.com/ventoy/PXE/releases/download/"
+      }
+    },
+    {
+      "id": "netbootxyz",
+      "platform": "tools",
+      "group": "pxe",
+      "kind": "tool",
+      "name": "netboot.xyz",
+      "vendor": "netboot.xyz",
+      "summary": "Network-boots dozens of installers and live systems from one iPXE menu; boot it from USB, ISO or your PXE server.",
+      "monogram": "n",
+      "color": "#00b5ad",
+      "homepage": "https://netboot.xyz/",
+      "scraper": "github",
+      "repo": "netbootxyz/netboot.xyz",
+      "assets": [
+        {
+          "match": "^netboot\\.xyz\\.iso$",
+          "edition": "iso",
+          "arch": "x64"
+        },
+        {
+          "match": "^netboot\\.xyz\\.img$",
+          "edition": "usb",
+          "arch": "x64"
+        },
+        {
+          "match": "^netboot\\.xyz\\.efi$",
+          "edition": "efi",
+          "arch": "x64"
+        },
+        {
+          "match": "^netboot\\.xyz\\.kpxe$",
+          "edition": "kpxe",
+          "arch": "x64"
+        },
+        {
+          "match": "^netboot\\.xyz-arm64\\.iso$",
+          "edition": "iso",
+          "arch": "arm64"
+        }
+      ],
+      "official": {
+        "main": "https://github.com/netbootxyz/netboot.xyz/releases/download/"
+      }
+    },
+    {
+      "id": "ipxe",
+      "platform": "tools",
+      "group": "pxe",
+      "kind": "tool",
+      "name": "iPXE",
+      "vendor": "iPXE project",
+      "summary": "Open-source network boot firmware: boot from HTTP, iSCSI or PXE, or chain-load it from an existing PXE ROM.",
+      "monogram": "i",
+      "color": "#3182ce",
+      "homepage": "https://ipxe.org/",
+      "scraper": "github",
+      "repo": "ipxe/ipxe",
+      "assets": [
+        {
+          "match": "^ipxe\\.iso$",
+          "edition": "iso",
+          "arch": "x64"
+        },
+        {
+          "match": "^ipxe\\.usb$",
+          "edition": "usb",
+          "arch": "x64"
+        },
+        {
+          "match": "^ipxe-x86_64-sb\\.iso$",
+          "edition": "secureboot",
+          "arch": "x64"
+        },
+        {
+          "match": "^ipxe-arm64-sb\\.iso$",
+          "edition": "secureboot",
+          "arch": "arm64"
+        }
+      ],
+      "official": {
+        "main": "https://github.com/ipxe/ipxe/releases/download/"
+      }
+    },
+    {
+      "id": "systemrescue",
+      "platform": "tools",
+      "group": "rescue",
+      "name": "SystemRescue",
+      "vendor": "SystemRescue project",
+      "summary": "Linux rescue system with GParted, disk and file-system tools, networking and a desktop, booted from USB.",
+      "monogram": "S",
+      "color": "#2b6cb0",
+      "homepage": "https://www.system-rescue.org/Download/",
+      "scraper": "systemrescue",
+      "official": {
+        "main": "https://fastly-cdn.system-rescue.org/releases/"
+      }
+    },
+    {
+      "id": "hirens",
+      "platform": "tools",
+      "group": "rescue",
+      "name": "Hiren’s BootCD PE",
+      "shortName": "Hiren’s BootCD",
+      "vendor": "Hiren’s BootCD",
+      "summary": "Windows PE based rescue disc with tools for repair, data recovery, passwords and disk work.",
+      "monogram": "H",
+      "color": "#2c5282",
+      "homepage": "https://www.hirensbootcd.org/download/",
+      "scraper": "hirens",
+      "official": {
+        "main": "https://www.hirensbootcd.org/files/"
+      }
+    },
+    {
+      "id": "memtest86plus",
+      "platform": "tools",
+      "group": "rescue",
+      "kind": "tool",
+      "name": "Memtest86+",
+      "vendor": "Memtest86+ project",
+      "summary": "Bootable memory tester for x86-64, ARM64 and LoongArch, with a Windows USB installer.",
+      "monogram": "M",
+      "color": "#2d3748",
+      "homepage": "https://memtest.org/",
+      "scraper": "memtest",
+      "official": {
+        "main": "https://memtest.org/download/"
       }
     }
   ]

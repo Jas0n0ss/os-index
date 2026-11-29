@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29T16:22:12.276Z",
+  "generated": "2026-11-29T18:51:47.622Z",
   "site": "https://os.404x.io",
   "products": [
     {
@@ -223,17 +223,6 @@
       "api": "https://os.404x.io/api/v1/products/sql-server.json"
     },
     {
-      "id": "ventoy",
-      "name": "Ventoy",
-      "platform": "windows",
-      "vendor": "Ventoy project",
-      "signIn": null,
-      "homepage": "https://www.ventoy.net/",
-      "page": "https://os.404x.io/iso.html?id=ventoy",
-      "latest": "1.1.18",
-      "api": "https://os.404x.io/api/v1/products/ventoy.json"
-    },
-    {
       "id": "esxi",
       "name": "VMware ESXi",
       "platform": "virt",
@@ -298,6 +287,149 @@
       "page": "https://os.404x.io/iso.html?id=virtio",
       "latest": "0.1.302",
       "api": "https://os.404x.io/api/v1/products/virtio.json"
+    },
+    {
+      "id": "ventoy",
+      "name": "Ventoy",
+      "platform": "tools",
+      "vendor": "Ventoy project",
+      "signIn": null,
+      "homepage": "https://www.ventoy.net/",
+      "page": "https://os.404x.io/iso.html?id=ventoy",
+      "latest": "1.1.18",
+      "api": "https://os.404x.io/api/v1/products/ventoy.json"
+    },
+    {
+      "id": "rufus",
+      "name": "Rufus",
+      "platform": "tools",
+      "vendor": "Pete Batard",
+      "signIn": null,
+      "homepage": "https://rufus.ie/",
+      "page": "https://os.404x.io/iso.html?id=rufus",
+      "latest": "4.16",
+      "api": "https://os.404x.io/api/v1/products/rufus.json"
+    },
+    {
+      "id": "etcher",
+      "name": "balenaEtcher",
+      "platform": "tools",
+      "vendor": "balena",
+      "signIn": null,
+      "homepage": "https://etcher.balena.io/",
+      "page": "https://os.404x.io/iso.html?id=etcher",
+      "latest": "2.1.9",
+      "api": "https://os.404x.io/api/v1/products/etcher.json"
+    },
+    {
+      "id": "rpi-imager",
+      "name": "Raspberry Pi Imager",
+      "platform": "tools",
+      "vendor": "Raspberry Pi",
+      "signIn": null,
+      "homepage": "https://www.raspberrypi.com/software/",
+      "page": "https://os.404x.io/iso.html?id=rpi-imager",
+      "latest": "2.0.12",
+      "api": "https://os.404x.io/api/v1/products/rpi-imager.json"
+    },
+    {
+      "id": "gparted",
+      "name": "GParted Live",
+      "platform": "tools",
+      "vendor": "GParted project",
+      "signIn": null,
+      "homepage": "https://gparted.org/download.php",
+      "page": "https://os.404x.io/iso.html?id=gparted",
+      "latest": "1.8.1-3",
+      "api": "https://os.404x.io/api/v1/products/gparted.json"
+    },
+    {
+      "id": "clonezilla",
+      "name": "Clonezilla Live",
+      "platform": "tools",
+      "vendor": "NCHC Free Software Labs",
+      "signIn": null,
+      "homepage": "https://clonezilla.org/downloads.php",
+      "page": "https://os.404x.io/iso.html?id=clonezilla",
+      "latest": "3.3.5-3",
+      "api": "https://os.404x.io/api/v1/products/clonezilla.json"
+    },
+    {
+      "id": "shredos",
+      "name": "ShredOS",
+      "platform": "tools",
+      "vendor": "PartialVolume",
+      "signIn": null,
+      "homepage": "https://github.com/PartialVolume/shredos.x86_64",
+      "page": "https://os.404x.io/iso.html?id=shredos",
+      "latest": "0.43.1",
+      "api": "https://os.404x.io/api/v1/products/shredos.json"
+    },
+    {
+      "id": "iventoy",
+      "name": "iVentoy",
+      "platform": "tools",
+      "vendor": "Ventoy project",
+      "signIn": null,
+      "homepage": "https://www.iventoy.com/",
+      "page": "https://os.404x.io/iso.html?id=iventoy",
+      "latest": "1.0.51",
+      "api": "https://os.404x.io/api/v1/products/iventoy.json"
+    },
+    {
+      "id": "netbootxyz",
+      "name": "netboot.xyz",
+      "platform": "tools",
+      "vendor": "netboot.xyz",
+      "signIn": null,
+      "homepage": "https://netboot.xyz/",
+      "page": "https://os.404x.io/iso.html?id=netbootxyz",
+      "latest": "3.0.3",
+      "api": "https://os.404x.io/api/v1/products/netbootxyz.json"
+    },
+    {
+      "id": "ipxe",
+      "name": "iPXE",
+      "platform": "tools",
+      "vendor": "iPXE project",
+      "signIn": null,
+      "homepage": "https://ipxe.org/",
+      "page": "https://os.404x.io/iso.html?id=ipxe",
+      "latest": "2.0.0",
+      "api": "https://os.404x.io/api/v1/products/ipxe.json"
+    },
+    {
+      "id": "systemrescue",
+      "name": "SystemRescue",
+      "platform": "tools",
+      "vendor": "SystemRescue project",
+      "signIn": null,
+      "homepage": "https://www.system-rescue.org/Download/",
+      "page": "https://os.404x.io/iso.html?id=systemrescue",
+      "latest": "13.03",
+      "api": "https://os.404x.io/api/v1/products/systemrescue.json"
+    },
+    {
+      "id": "hirens",
+      "name": "Hiren’s BootCD PE",
+      "platform": "tools",
+      "vendor": "Hiren’s BootCD",
+      "signIn": null,
+      "homepage": "https://www.hirensbootcd.org/download/",
+      "page": "https://os.404x.io/iso.html?id=hirens",
+      "latest": "1.0.8",
+      "api": "https://os.404x.io/api/v1/products/hirens.json"
+    },
+    {
+      "id": "memtest86plus",
+      "name": "Memtest86+",
+      "platform": "tools",
+      "vendor": "Memtest86+ project",
+      "signIn": null,
+      "homepage": "https://memtest.org/",
+      "page": "https://os.404x.io/iso.html?id=memtest86plus",
+      "latest": "9.00",
+      "api": "https://os.404x.io/api/v1/products/memtest86plus.json"
     },
     {
       "id": "windows-11",

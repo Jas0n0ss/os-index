@@ -10,14 +10,14 @@
     <meta name="color-scheme" content="dark">
     <meta name="theme-color" content="#09090b">
     <meta name="description"
-        content="OS toolbox: verify an ISO in your browser, generate an unattended Windows install file, look up KMS client keys, and build Winget or Linux post-install commands." data-zh-title="工具箱 — os.404x.io">
+        content="OS toolbox: verify an ISO in your browser, generate an unattended Windows install file and build Winget or Linux post-install commands." data-zh-title="工具箱 — os.404x.io">
 
     <meta name="twitter:card" content="summary_large_image">
     <meta property="og:site_name" content="os.404x.io">
     <meta property="og:title" content="Toolbox — os.404x.io">
     <meta property="og:type" content="website">
     <meta property="og:description"
-        content="Verify ISOs, generate autounattend.xml, look up KMS client keys, build Winget and Linux post-install commands.">
+        content="Verify ISOs, generate autounattend.xml, build Winget and Linux post-install commands.">
     <meta property="og:image" content="https://os.404x.io/img/og/default.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
@@ -56,8 +56,10 @@
                 <div class="drop" id="menu-microsoft" popover="auto"><p class="mega-fallback"><a href="windows.html">Windows</a><a href="office.html">Office</a></p></div>
                 <button class="nav-link menu-trigger" type="button" popovertarget="menu-virt" aria-expanded="false" aria-controls="menu-virt">Virtualisation <svg class="chev" aria-hidden="true" focusable="false" viewBox="0 0 10 10"><path d="m2 3.5 3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
                 <div class="drop" id="menu-virt" popover="auto"><p class="mega-fallback"><a href="iso.html#virt">All virtualisation products</a></p></div>
+                <button class="nav-link menu-trigger" type="button" popovertarget="menu-tools" aria-expanded="false" aria-controls="menu-tools">Tools <svg class="chev" aria-hidden="true" focusable="false" viewBox="0 0 10 10"><path d="m2 3.5 3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
+                <div class="drop" id="menu-tools" popover="auto"><p class="mega-fallback"><a href="iso.html#tools">All tools</a><a href="tools.html">Toolbox</a></p></div>
                 <button class="nav-link menu-trigger menu-all-trigger" type="button" popovertarget="menu-all" aria-expanded="false" aria-controls="menu-all">Menu <svg class="chev" aria-hidden="true" focusable="false" viewBox="0 0 10 10"><path d="m2 3.5 3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
-                <div class="mega" id="menu-all" popover="auto"><p class="mega-fallback"><a href="iso.html#linux">Linux</a><a href="windows.html">Microsoft</a><a href="iso.html#virt">Virtualisation</a></p></div>
+                <div class="mega" id="menu-all" popover="auto"><p class="mega-fallback"><a href="iso.html#linux">Linux</a><a href="windows.html">Microsoft</a><a href="iso.html#virt">Virtualisation</a><a href="iso.html#tools">Tools</a></p></div>
             </nav>
 
             <div class="header-tools">
@@ -73,11 +75,10 @@
     <main id="main" class="shell tools">
         <section class="iso-hero" aria-labelledby="tools-title">
             <h1 id="tools-title">Toolbox.</h1>
-            <p>Everything between the download and a working machine: check the ISO, install unattended, activate, and set up your software. All of it runs in your browser.</p>
+            <p>Everything between the download and a working machine: check the ISO, install unattended and set up your software. All of it runs in your browser.</p>
             <nav class="tools-nav" aria-label="Tools">
                 <a href="#verify">Verify an ISO</a>
                 <a href="#unattend">Unattended Windows install</a>
-                <a href="#kms">KMS client keys</a>
                 <a href="#postinstall">Post-install commands</a>
                 <a href="#api">JSON API</a>
             </nav>
@@ -98,7 +99,6 @@
         </section>
 
         <section class="tool" id="unattend" aria-labelledby="unattend-title"></section>
-        <section class="tool" id="kms" aria-labelledby="kms-title"></section>
         <section class="tool" id="postinstall" aria-labelledby="post-title"></section>
         <section class="tool" id="api" aria-labelledby="api-title"></section>
     </main>

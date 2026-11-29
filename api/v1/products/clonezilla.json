@@ -1,0 +1,35 @@
+{
+  "generated": "2026-11-29T18:51:47.622Z",
+  "updated": "2026-11-29T18:50:10.180Z",
+  "id": "clonezilla",
+  "name": "Clonezilla Live",
+  "platform": "tools",
+  "vendor": "NCHC Free Software Labs",
+  "signIn": null,
+  "homepage": "https://clonezilla.org/downloads.php",
+  "page": "https://os.404x.io/iso.html?id=clonezilla",
+  "summary": "Disk and partition imaging and cloning, from a single machine or many at once over the network.",
+  "releases": [
+    {
+      "id": "3.3.5-3",
+      "label": "3.3.5-3",
+      "lts": false,
+      "released": null,
+      "eol": null,
+      "supported": null,
+      "files": [],
+      "links": [
+        {
+          "label": "amd64 ISO",
+          "url": "https://downloads.sourceforge.net/project/clonezilla/clonezilla_live_stable/3.3.5-3/clonezilla-live-3.3.5-3-amd64.iso",
+          "sha256": "3231a6bfd259b635a2bbf82e694f1bd3a3ab36b6b7f6c115d2a81a16f2ec8abb",
+          "direct": true
+        },
+        {
+          "label": "Other builds and checksums",
+          "url": "https://clonezilla.org/downloads.php"
+        }
+      ]
+    }
+  ]
+}

@@ -35,3 +35,13 @@ to the symbol.
 | manjaro.svg | https://manjaro.org/logo.svg |
 | alpine.svg | https://alpinelinux.org/favicon.svg |
 | fnos.png | https://www.fnnas.com/favicon.ico |
+| rufus.png | https://rufus.ie/favicon.ico |
+| etcher.png | https://etcher.balena.io/images/webclip.png |
+| rpi-imager.png | https://www.raspberrypi.com/favicon.ico |
+| iventoy.png | https://www.iventoy.com/favicon.ico |
+| netbootxyz.svg | https://netboot.xyz/img/nbxyz-logo.svg |
+| ipxe.png | https://ipxe.org/lib/tpl/doogiestpl/images/apple-touch-icon.png |
+| gparted.png | https://gparted.org/images/gparted-64x42.png |
+| clonezilla.png | https://clonezilla.org/images/clonezilla_logo_small.png |
+| systemrescue.png | https://www.system-rescue.org/favicon.ico |
+| memtest86plus.png | https://memtest.org/assets/media/logos/favicon.ico |

@@ -56,16 +56,14 @@ jobs:
         if: ${{ !inputs.dry_run }}
         env:
           GITHUB_TOKEN: ${{ github.token }}
+          # Optional: lets the RHEL entry list exact point releases and SHA-256 (metadata only).
+          RH_OFFLINE_TOKEN: ${{ secrets.RH_OFFLINE_TOKEN }}
         run: node tools/update-iso.mjs
 
       - name: Validate the generated catalogues
         run: |
           node tools/validate-products.mjs
           node tools/validate-iso.mjs
-
-      - name: Refresh the KMS client keys
-        if: ${{ !inputs.dry_run }}
-        run: node tools/update-kms.mjs
 
       - name: Update the release log, Atom feed, JSON API and CSP
         if: ${{ !inputs.dry_run }}
@@ -99,14 +97,14 @@ jobs:
       - name: Commit and push when something changed
         if: ${{ !inputs.dry_run }}
         run: |
-          if git diff --quiet -- data/products.json data/chocolatey.json data/iso.json data/releases.json data/kms.json feed.xml _headers && [ -z "$(git status --porcelain -- img/og api)" ]; then
+          if git diff --quiet -- data/products.json data/chocolatey.json data/iso.json data/releases.json feed.xml _headers && [ -z "$(git status --porcelain -- img/og api)" ]; then
             echo "Catalog is already current — nothing to commit."
             exit 0
           fi
 
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/products.json data/chocolatey.json data/iso.json data/releases.json data/kms.json feed.xml _headers img/og api
+          git add data/products.json data/chocolatey.json data/iso.json data/releases.json feed.xml _headers img/og api
           git commit -m "chore(data): refresh product and package catalogues"
 
           for attempt in 1 2 3; do
