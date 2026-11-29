@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "Download-link proxy for MSDL. Warms a Microsoft connector session and mirrors the /skuinfo and /proxy endpoints.",
+  "description": "Download-link proxy for iso.404x.io. Warms a Microsoft connector session and mirrors the /skuinfo and /proxy endpoints.",
   "scripts": {
     "start": "node index.mjs"
   },

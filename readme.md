@@ -1,20 +1,30 @@
-Microsoft Software Download Listing
-===================================
+iso.404x.io
+===========
 
-**MSDL** is a static index of every official Windows release Microsoft still serves — retail,
-Arm64 and Server images — plus a Chocolatey command builder that turns a list of software into
-one install line.
+**[iso.404x.io](https://iso.404x.io)** (formerly MSDL) is a static index of
+official operating system images:
+
+- **Windows** — every release Microsoft still serves (retail, Arm64, Server), plus Office and
+  SQL Server;
+- **Linux** — Ubuntu, CentOS Stream, Rocky Linux, Red Hat Enterprise Linux, Deepin, UOS,
+  openEuler and Kali;
+- **VMware** — Workstation Pro and Fusion Pro (desktop), ESXi and vCenter Server (server).
+
+Every product lists its **latest three releases**. Linux downloads come from the mirror nearest
+the visitor, worldwide, with the vendor's SHA-256 next to every file. There is also a Chocolatey
+command builder that turns a list of software into one install line.
 
 Plain HTML, CSS and JavaScript: no build step, no framework, no tracker. The catalogues are
-regenerated from Microsoft's own services and from the Chocolatey community feed by GitHub
-Actions, daily.
+regenerated from Microsoft's services, from each Linux vendor's download tree and from the
+Chocolatey community feed by GitHub Actions, daily.
 
 Pages
 -----
 
 | Page | What it does |
 | --- | --- |
-| `index.html` | Browse and download Windows, pick a product from the picker, copy a download link |
+| `index.html` | Browse and download Windows, pick a product from the picker, copy a download link (`?family=windows-11` opens one family) |
+| `iso.html` | Every ISO by platform; `iso.html?id=ubuntu` shows a product's last three releases per architecture, served from the nearest mirror |
 | `chocolatey.html` | Install Chocolatey and build a `choco install` command from 150+ packages |
 | `office.html` | Download and install Office: ODT route, ready-made C2R images, checks |
 | `activation.html` | Step-by-step guide to the MAS one-line command for Windows and Office |
@@ -117,11 +127,42 @@ Deploy it with `server/Dockerfile` on any Node 20+ host, then point the site at 
 in `index.html`:
 
 ```html
-<meta name="msdl-api" content="https://your-proxy.example">
+<meta name="iso-api" content="https://your-proxy.example">
 ```
 
 Without a proxy the site still works — it shows a clear error plus a link to Microsoft's own
 download page.
+
+Linux, VMware and SQL Server
+----------------------------
+
+`data/iso.json` is **generated** by `tools/update-iso.mjs` from `data/iso.config.json`:
+
+```bash
+node tools/update-iso.mjs            # refresh data/iso.json
+node tools/update-iso.mjs --dry-run  # print instead of writing
+node tools/validate-iso.mjs          # structural check (runs in CI)
+```
+
+- Products with a `scraper` (Ubuntu, CentOS Stream, Rocky, Deepin, openEuler, Kali) are read from
+  the vendor's own download tree: the directory listing gives the releases, the vendor's
+  checksum file gives each ISO's SHA-256, and the checksum file or a HEAD request gives its size.
+  Images the server no longer hosts are dropped.
+- Products behind a vendor sign-in (RHEL, UOS, VMware) and SQL Server keep their three
+  releases in the config by hand and link to the vendor's portal.
+- If a vendor is unreachable the previous entry is kept, so one flaky server never empties a page.
+
+**Nearest mirror.** `iso.config.json` lists public mirrors worldwide with their country and
+region (mainland China, Asia, Oceania, Europe, Americas). For every release the updater asks
+each mirror for the release's first file and only offers the mirrors that have it. In the
+browser, `js/iso.js` reads the visitor's country from Cloudflare's `/cdn-cgi/trace` (time zone
+as the fallback) and picks a mirror in the same country, then the same region, else the
+vendor's own server. Visitors can override it; the choice is remembered. To add a mirror,
+append it to `mirrors` with its base URL (and a `paths` override when it names a directory
+differently); the next refresh probes it.
+
+The shared header (brand, ISO menu, page links) lives in `tools/sync-header.mjs`, which writes it
+into every page; CI fails when a page drifts (`node tools/sync-header.mjs --check`).
 
 Chocolatey builder
 ------------------
@@ -167,25 +208,28 @@ The site is static, so Pages serves the repository root as-is.
 
 1. Cloudflare dashboard → **Workers & Pages → Create → Pages → Connect to Git** and pick
    `Jas0n0ss/msdl`. Framework preset: *None*, build command: empty, output directory: `/`.
-2. **Custom domains → Set up a custom domain** → `msdl.404x.io`. The `404x.io` zone must be in
-   the same Cloudflare account; the CNAME is created automatically.
+2. **Custom domains → Set up a custom domain** → `iso.404x.io`, or run the *Set up custom domain*
+   workflow, which also adds a 301 redirect rule from the old `msdl.404x.io` (token needs
+   Zone → Single Redirect → Edit). The Pages project itself is still called `msdl` — Cloudflare
+   cannot rename projects, and the name is never visible.
 3. `.github/workflows/deploy-cloudflare.yml` deploys on every push once two repository secrets
    exist: `CLOUDFLARE_API_TOKEN` (Pages:Edit) and `CLOUDFLARE_ACCOUNT_ID`. If you use Pages' own
    Git integration instead, delete that workflow — running both deploys twice.
 
 `_headers` sets security and cache headers (HTML revalidates, fonts are immutable, JSON is
-cached for five minutes). `_redirects` maps the short paths (`/catalog`, `/choco`, `/activate`).
+cached for five minutes). `_redirects` maps the short paths (`/catalog`, `/choco`, `/activate`,
+`/linux`, `/vmware`).
 
 The download proxy is **not** part of Pages. It runs as a Worker with Browser Rendering
 (`worker/`), which drives Microsoft's page in a real browser so Sentinel accepts the request:
 
 ```bash
 cd worker && npm install && npx wrangler deploy
-# https://api.msdl.404x.io/skuinfo?product_id=3813
-# https://api.msdl.404x.io/proxy?product_id=3813&sku_id=27160
+# https://api.iso.404x.io/skuinfo?product_id=3813
+# https://api.iso.404x.io/proxy?product_id=3813&sku_id=27160
 ```
 
-`index.html` points `<meta name="msdl-api">` at that Worker. A Node container (`server/`) is kept
+`index.html` points `<meta name="iso-api">` at that Worker. A Node container (`server/`) is kept
 as an alternative for hosts without Browser Rendering.
 
 Running locally
@@ -204,14 +248,19 @@ Layout
 ------
 
 ```
-index.html                  the catalogue
+index.html                  the Windows catalogue
+iso.html                    Linux / VMware / SQL Server images
 chocolatey.html             the package builder
 404.html                    self-contained not-found page
 css/style.css               design tokens, layout, components
 js/msdl.js                  catalogue, picker, routing, download flow
+js/nav.js                   ISO download menu (all pages)
+js/iso.js                   ISO pages and nearest-mirror choice
 js/choco.js                 Chocolatey builder
 data/products.json          generated Windows catalogue
 data/catalog.config.json    curation policy
+data/iso.json               generated Linux / VMware catalogue
+data/iso.config.json        its products, mirrors and curation policy
 data/chocolatey.json        generated package catalogue
 data/chocolatey.config.json package curation policy
 fonts/                      JetBrains Mono woff2 subset (SIL OFL 1.1)

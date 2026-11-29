@@ -4,7 +4,7 @@
  *
  * The page has no bundler, so a renamed stylesheet, script or font only shows up
  * as a silent 404 in production. This script resolves every local reference in
- * index.html and css/style.css and fails when one of them is missing.
+ * every page and css/style.css and fails when one of them is missing.
  *
  *   node tools/check-assets.mjs
  */
@@ -67,6 +67,7 @@ await checkReferences('chocolatey.html');
 await checkReferences('activation.html');
 await checkReferences('office.html');
 await checkReferences('404.html');
+await checkReferences('iso.html');
 await checkCssUrls('css/style.css');
 
 if (missing.length > 0) {

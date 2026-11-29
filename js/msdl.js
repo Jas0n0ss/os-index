@@ -1,5 +1,5 @@
 /* ==========================================================================
-   MSDL — product catalogue and download flow
+   iso.404x.io — Windows catalogue and download flow
    Vanilla ES2020, no build step. Data comes from data/products.json, which is
    regenerated nightly by tools/update-products.mjs (see .github/workflows).
    ========================================================================== */
@@ -8,7 +8,7 @@
     'use strict';
 
     const API_BASE = (
-        document.querySelector('meta[name="msdl-api"]')?.getAttribute('content') ||
+        document.querySelector('meta[name="iso-api"]')?.getAttribute('content') ||
         'https://api.gravesoft.dev/msdl'
     ).replace(/\/+$/, '');
     const MICROSOFT_DOWNLOAD_PAGE = 'https://www.microsoft.com/software-download';
@@ -168,6 +168,10 @@
 
             state.data = data;
             state.loading = false;
+
+            // index.html?family=windows-11 (from the ISO menu) opens on that family.
+            const family = new URLSearchParams(window.location.search).get('family');
+            if (family && (data.families ?? []).some((entry) => entry.id === family)) state.family = family;
             state.error = null;
             el.catalogBody.setAttribute('aria-busy', 'false');
 
@@ -407,7 +411,7 @@
         state.error = null;
         state.loading = product.source === 'connector';
 
-        document.title = `${splitName(product.name).title} — MSDL`;
+        document.title = `${splitName(product.name).title} — iso.404x.io`;
         el.hero.hidden = true;
         el.catalog.hidden = true;
         el.detail.hidden = false;
@@ -443,7 +447,7 @@
         el.hero.hidden = false;
         const select = document.getElementById('product-select');
         if (select) select.value = '';
-        document.title = 'MSDL — Microsoft Software Download Listing';
+        document.title = 'Windows ISO downloads — iso.404x.io';
 
         if (focus) {
             window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -852,6 +856,14 @@
         if (!el.detail.hidden || fromLoad) closeProduct({ focus: false });
     }
 
+    /** Keeps ?family= in step with the filter, so the address can be shared. */
+    function syncFamilyParam() {
+        const url = new URL(window.location.href);
+        if (state.family === 'all') url.searchParams.delete('family');
+        else url.searchParams.set('family', state.family);
+        history.replaceState(null, '', url);
+    }
+
     function navigateToProduct(id) {
         window.location.hash = encodeURIComponent(id);
     }
@@ -859,6 +871,7 @@
     function resetFilters() {
         state.query = '';
         state.family = 'all';
+        syncFamilyParam();
         el.search.value = '';
         renderFilters();
         renderCatalog();
@@ -879,6 +892,7 @@
             const button = event.target.closest('[data-family]');
             if (!button) return;
             state.family = button.dataset.family;
+            syncFamilyParam();
             el.filters.querySelectorAll('[data-family]').forEach((filter) => {
                 filter.setAttribute('aria-pressed', String(filter === button));
             });

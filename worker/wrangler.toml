@@ -15,5 +15,5 @@ tag = "v1"
 new_sqlite_classes = ["Coordinator"]
 
 [[routes]]
-pattern = "api.msdl.404x.io"
+pattern = "api.iso.404x.io"
 custom_domain = true

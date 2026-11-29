@@ -14,11 +14,7 @@
         'Office installs through click-to-run (C2R), not an MSI. There are two sane ways to get it: build it yourself with Microsoft’s Office Deployment Tool, or take a ready-made C2R image. This page walks both, then hands you to the activation guide.':
             'Office 通过 click-to-run（C2R）安装，而不是 MSI。获取方式有两种：用微软的 Office 部署工具自行构建，或直接使用现成的 C2R 镜像。本页两条路线都会讲，最后交给激活指南。',
         'Source': '源码', 'Search products': '搜索产品', 'Switch to dark appearance': '切换到深色模式',
-        'An unofficial index of Microsoft software. Downloads are served by Microsoft; MSDL is not affiliated with Microsoft.':
-            '微软软件的第三方索引。下载由微软提供，MSDL 与微软无关。',
         'An unofficial index. Activation content is sourced from massgrave.dev.': '非官方索引。激活内容来自 massgrave.dev。',
-        'An unofficial index of Microsoft software. Downloads are served by Microsoft; MSDL is not affiliated with Microsoft. ':
-            '微软软件的第三方索引。下载由微软提供，MSDL 与微软无关。',
         // home
         'Microsoft Software Download': 'Microsoft 软件下载',
         'Every official Windows release.': '每一份官方 Windows 版本，',
@@ -182,6 +178,92 @@
         '3 · Route B — ready-made C2R image': '3 · 路线 B —— 现成的 C2R 镜像',
         '4 · Install, then check': '4 · 安装并检查',
         'Activate Office next': '下一步：激活 Office',
+        // iso.404x.io: ISO menu and image pages
+        "Desktop and server distribution from Canonical. LTS releases get five years of standard support.": "Canonical 发布的桌面与服务器发行版，LTS 版本提供五年标准支持。",
+        "The continuously delivered upstream of Red Hat Enterprise Linux. Images are rebuilt from the latest compose.": "Red Hat Enterprise Linux 的持续交付上游，镜像随最新构建更新。",
+        "A community enterprise distribution, bug-for-bug compatible with Red Hat Enterprise Linux.": "社区维护的企业级发行版，与 Red Hat Enterprise Linux 逐个缺陷兼容。",
+        "Red Hat's commercial distribution. The free Developer Subscription covers personal use; every download needs a Red Hat account.": "Red Hat 的商业发行版。免费的开发者订阅可用于个人用途，所有下载都需要 Red Hat 账号。",
+        "Community desktop distribution from China, built around its own DDE desktop environment.": "来自中国的社区桌面发行版，基于自研的 DDE 桌面环境。",
+        "UnionTech's commercial distribution. Images are handed out from the UOS site after you sign in and accept its licence.": "统信软件的商业发行版，登录 UOS 官网并接受许可协议后提供镜像。",
+        "Server and cloud distribution governed by the OpenAtom Foundation. LTS releases are serviced through SP updates.": "由开放原子开源基金会治理的服务器与云发行版，LTS 版本通过 SP 更新维护。",
+        "Debian-based distribution for penetration testing and security research, released quarterly.": "基于 Debian 的渗透测试与安全研究发行版，每季度发布一次。",
+        "Microsoft's database server. The Evaluation Center hands out a 180-day evaluation installer; the Developer edition is free for non-production use.": "微软的数据库服务器。评估中心提供 180 天评估版安装程序，Developer 版可免费用于非生产环境。",
+        "Desktop hypervisor for Windows and Linux hosts, free for personal and commercial use since 2024. Downloads come from the Broadcom support portal.": "适用于 Windows 与 Linux 主机的桌面虚拟机软件，自 2024 年起个人与商业使用均免费，从 Broadcom 支持门户下载。",
+        "Desktop hypervisor for macOS on Apple silicon and Intel, free for personal and commercial use since 2024. Downloads come from the Broadcom support portal.": "适用于 Apple 芯片与 Intel Mac 的桌面虚拟机软件，自 2024 年起个人与商业使用均免费，从 Broadcom 支持门户下载。",
+        "Bare-metal hypervisor at the heart of vSphere. Installer ISOs are entitlement-bound and come from the Broadcom support portal.": "vSphere 的核心裸金属虚拟化平台，安装镜像需授权，从 Broadcom 支持门户下载。",
+        "Central management appliance for ESXi hosts. Installer ISOs are entitlement-bound and come from the Broadcom support portal.": "管理 ESXi 主机的集中管理设备，安装镜像需授权，从 Broadcom 支持门户下载。",
+        "ISO downloads": "ISO 下载",
+        "products": "个产品",
+        "distributions": "个发行版",
+        "Desktop hypervisors": "桌面虚拟化",
+        "Servers": "服务器",
+        "Sign-in": "需登录",
+        "China": "国产",
+        "Links go to each vendor's own servers or the mirror nearest you, checked daily.": "链接直达各厂商官方服务器或离你最近的镜像站，每日校验。",
+        "Browse all ISOs": "浏览全部镜像",
+        "All ISO downloads": "全部 ISO 下载",
+        "Windows and Linux hosts": "Windows 与 Linux 主机",
+        "macOS, Apple silicon and Intel": "macOS，Apple 芯片与 Intel",
+        "Desktop Professional": "桌面专业版",
+        "Desktop Home": "桌面家庭版",
+        "Server": "服务器版",
+        "Official OS images, in one index.": "官方系统镜像，一个索引。",
+        "Windows, Linux and VMware installers with the latest three releases of each. Checksums are read from every vendor daily, and downloads come from the mirror nearest you.": "Windows、Linux 与 VMware 安装镜像，每个产品提供最新的三个版本。校验值每天从各厂商读取，下载自动走离你最近的镜像站。",
+        "Releases": "版本",
+        "latest": "最新",
+        "Distributed by": "发行方",
+        "Served from": "来源",
+        "Checked": "校验于",
+        "Download from": "下载源",
+        "Automatic": "自动",
+        "Official server": "官方服务器",
+        "Mainland China": "中国大陆",
+        "Asia": "亚洲",
+        "Oceania": "大洋洲",
+        "Europe": "欧洲",
+        "Americas": "美洲",
+        "Chosen by you. Pick Automatic to follow your location again.": "由你手动选择。选「自动」可恢复按位置选择。",
+        "Location unknown, so the vendor’s own server is used.": "无法判断你的位置，使用厂商官方服务器。",
+        "No mirror near {where} carries this release, so the vendor’s own server is used.": "{where}附近的镜像站没有这个版本，使用厂商官方服务器。",
+        "Nearest mirror for visitors in {where}.": "按你所在的{where}选择了最近的镜像站。",
+        "This vendor only hands out its images after you sign in with a {account}. Pick a release here, then download it from the vendor’s portal.": "该厂商只在你登录{account}后提供镜像。先在这里选好版本，再到厂商门户下载。",
+        "Microsoft hands these installers out from its own pages. Pick a release here, then download it from Microsoft.": "这些安装程序由微软官网提供。先在这里选好版本，再到微软下载。",
+        "Red Hat account": "Red Hat 账号",
+        "UOS account": "UOS 账号",
+        "Broadcom account": "Broadcom 账号",
+        "Red Hat Customer Portal": "Red Hat 客户门户",
+        "Developer Subscription": "开发者订阅",
+        "UOS download page": "UOS 下载页",
+        "Evaluation Center": "评估中心",
+        "Developer edition": "Developer 版",
+        "Broadcom support portal": "Broadcom 支持门户",
+        "Copied": "已复制",
+        "Copy failed": "复制失败",
+        "Download ISO": "下载 ISO",
+        "Vendor download page": "厂商下载页",
+        "Product page": "产品页",
+        "Desktop": "桌面版",
+        "DVD": "完整版 DVD",
+        "Boot": "引导镜像",
+        "Minimal": "最小安装",
+        "Network install": "网络安装",
+        "Installer": "安装版",
+        "Live": "Live 版",
+        "Graphical desktop installer": "带图形桌面的安装程序",
+        "Server installer, no desktop": "服务器安装程序，无桌面",
+        "Full offline installer": "完整离线安装",
+        "Small boot image, installs over the network": "小体积引导镜像，联网安装",
+        "Minimal package set": "最小软件包集合",
+        "Installs packages over the network": "通过网络安装软件包",
+        "Offline installer": "离线安装程序",
+        "Boots straight into a live desktop": "直接启动进入 Live 桌面",
+        "That product is not in the index.": "索引里没有这个产品。",
+        "See every ISO": "查看全部镜像",
+        "The image list could not be loaded.": "镜像列表加载失败。",
+        "Loading the catalogue…": "正在加载目录…",
+        "An unofficial index of operating system images. Downloads come from each vendor or a public mirror; iso.404x.io is not affiliated with them.": "操作系统镜像的第三方索引。下载来自各厂商或公共镜像站，iso.404x.io 与它们无关。",
+        "Source on GitHub": "GitHub 源码",
+        "iso.404x.io is not affiliated with Chocolatey.": "iso.404x.io 与 Chocolatey 无关。",
     };
     const DICT = { zh: ZH, en: {} };
     let lang = 'en';
@@ -208,12 +290,15 @@
         node.nodeValue = lead + hit + trail;
     }
 
+    // data-en-* keys must be valid dataset names: aria-label → enariaLabel (data-enaria-label).
+    const enKey = (attr) => 'en' + attr.replace(/-([a-z])/g, (_, c) => c.toUpperCase());
+
     function translateAttr(el, attr) {
         const value = el.getAttribute(attr);
         if (!value) return;
         const hit = DICT[lang]?.[norm(value)];
         if (!hit) return;
-        if (!el.dataset['en' + attr]) el.dataset['en' + attr] = value;
+        if (!el.dataset[enKey(attr)]) el.dataset[enKey(attr)] = value;
         el.setAttribute(attr, hit);
     }
 
@@ -238,7 +323,7 @@
             nodes.forEach((node) => { if (originals.has(node)) { node.nodeValue = originals.get(node); originals.delete(node); } });
             document.querySelectorAll('[data-enplaceholder],[data-enaria-label],[data-entitle],[data-enalt]').forEach((el) => {
                 ['placeholder', 'aria-label', 'title', 'alt'].forEach((attr) => {
-                    const stored = el.dataset['en' + attr];
+                    const stored = el.dataset[enKey(attr)];
                     if (stored) el.setAttribute(attr, stored);
                 });
             });

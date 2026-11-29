@@ -8,7 +8,7 @@
       "label": "Windows 11",
       "source": "connector",
       "match": "^Windows 11\\b",
-      "retain": 8
+      "retain": 6
     },
     {
       "id": "windows-10",

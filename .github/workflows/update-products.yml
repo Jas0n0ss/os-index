@@ -23,7 +23,7 @@ concurrency:
 
 jobs:
   update:
-    name: Refresh data/products.json
+    name: Refresh the Windows, Linux and package catalogues
     runs-on: ubuntu-latest
     timeout-minutes: 20
 
@@ -52,20 +52,26 @@ jobs:
         if: ${{ !inputs.dry_run }}
         run: node tools/update-chocolatey.mjs
 
-      - name: Validate the generated catalog
-        run: node tools/validate-products.mjs
+      - name: Regenerate the Linux and VMware catalogue
+        if: ${{ !inputs.dry_run }}
+        run: node tools/update-iso.mjs
+
+      - name: Validate the generated catalogues
+        run: |
+          node tools/validate-products.mjs
+          node tools/validate-iso.mjs
 
       - name: Commit and push when something changed
         if: ${{ !inputs.dry_run }}
         run: |
-          if git diff --quiet -- data/products.json data/chocolatey.json; then
+          if git diff --quiet -- data/products.json data/chocolatey.json data/iso.json; then
             echo "Catalog is already current — nothing to commit."
             exit 0
           fi
 
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/products.json data/chocolatey.json
+          git add data/products.json data/chocolatey.json data/iso.json
           git commit -m "chore(data): refresh product and package catalogues"
 
           for attempt in 1 2 3; do
@@ -87,7 +93,7 @@ jobs:
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: |
           body=$(cat <<EOF
-          The scheduled catalogue refresh failed, so \`data/products.json\` may be out of date.
+          The scheduled catalogue refresh failed, so \`data/products.json\` or \`data/iso.json\` may be out of date.
 
           - Run: ${RUN_URL}
           - Commit: ${{ github.sha }}

@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * MSDL download proxy.
+ * iso.404x.io download proxy (formerly MSDL).
  *
  * Microsoft's download connector is protected by Sentinel: a session has to be
  * "warmed" by a real browser once, after which plain HTTP calls with that
@@ -11,7 +11,7 @@
  *   GET /proxy?product_id=3262&sku_id=19675
  *
  * Deploy it anywhere Node 20+ runs (Docker image included) and point the site at
- * it with <meta name="msdl-api" content="https://your-proxy.example">.
+ * it with <meta name="iso-api" content="https://your-proxy.example">.
  */
 
 import { createServer } from 'node:http';

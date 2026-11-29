@@ -1,5 +1,5 @@
 /**
- * MSDL download API — Cloudflare Worker + Browser Rendering.
+ * iso.404x.io download API — Cloudflare Worker + Browser Rendering.
  *
  * Requests are forwarded to a single Durable Object that owns the browser work,
  * the cache and the queue, so parallel visitors never trip the Browser
@@ -56,7 +56,7 @@ export default {
 
         try {
             if (url.pathname === '/health') {
-                return json({ ok: true, service: 'msdl-api' });
+                return json({ ok: true, service: 'iso-api' });
             }
 
             if (url.pathname === '/skuinfo') {

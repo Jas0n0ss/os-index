@@ -15,7 +15,7 @@ concurrency:
 
 jobs:
   deploy:
-    name: Deploy msdl
+    name: Deploy iso.404x.io
     runs-on: ubuntu-latest
     timeout-minutes: 10
     env:
@@ -29,6 +29,8 @@ jobs:
         run: |
           node tools/check-assets.mjs
           node tools/validate-products.mjs
+          node tools/validate-iso.mjs
+          node tools/sync-header.mjs --check
 
       - name: Explain what is missing
         if: env.CLOUDFLARE_API_TOKEN == ''

@@ -8,14 +8,16 @@ permissions:
 
 jobs:
   domain:
-    name: Point msdl.404x.io at the Pages project
+    name: Point iso.404x.io at the Pages project
     runs-on: ubuntu-latest
     timeout-minutes: 10
     env:
       CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
       CF_ACCOUNT: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
       ZONE_NAME: 404x.io
-      HOST: msdl
+      HOST: iso
+      OLD_HOST: msdl
+      # The Pages project keeps its original name; Cloudflare cannot rename projects.
       PROJECT: msdl
 
     steps:
@@ -58,3 +60,35 @@ jobs:
           auth="Authorization: Bearer ${CF_TOKEN}"
           curl -sS -H "$auth" "$api/accounts/$CF_ACCOUNT/pages/projects/$PROJECT/domains/$HOST.$ZONE_NAME" \
             | jq '{status: .result.status, verification: .result.verification_data.status}'
+
+      - name: Redirect the old msdl.404x.io address to iso.404x.io
+        run: |
+          set -euo pipefail
+          api="https://api.cloudflare.com/client/v4"
+          auth="Authorization: Bearer ${CF_TOKEN}"
+          zone=$(curl -sS -H "$auth" "$api/zones?name=$ZONE_NAME" | jq -r '.result[0].id')
+          phase="$api/zones/$zone/rulesets/phases/http_request_dynamic_redirect/entrypoint"
+
+          # Keep every other redirect rule in the zone; replace only ours.
+          existing=$(curl -sS -H "$auth" "$phase")
+          if [ "$(echo "$existing" | jq -r '.success')" != "true" ] && [ "$(echo "$existing" | jq -r '.errors[0].code // empty')" != "10003" ]; then
+            echo "$existing" | jq '.errors'
+            echo "::error::The token cannot read redirect rules. Add Zone → Single Redirect → Edit (or Zone → Dynamic Redirect → Edit) to CLOUDFLARE_API_TOKEN."
+            exit 1
+          fi
+
+          rule=$(jq -n --arg old "$OLD_HOST.$ZONE_NAME" --arg new "$HOST.$ZONE_NAME" '{
+            ref: "msdl-to-iso",
+            description: "Moved: \($old) → \($new)",
+            expression: "(http.host eq \"\($old)\")",
+            action: "redirect",
+            action_parameters: { from_value: {
+              status_code: 301,
+              target_url: { expression: "concat(\"https://\($new)\", http.request.uri.path)" },
+              preserve_query_string: true
+            } }
+          }')
+
+          rules=$(echo "$existing" | jq --argjson rule "$rule" '[(.result.rules // [])[] | select(.ref != "msdl-to-iso") | {ref, description, expression, action, action_parameters, enabled}] + [$rule]')
+          curl -sS -X PUT -H "$auth" -H 'content-type: application/json' "$phase" \
+            -d "$(jq -n --argjson rules "$rules" '{rules: $rules}')" | jq '{success, errors}'

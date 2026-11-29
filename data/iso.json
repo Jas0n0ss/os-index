@@ -1,0 +1,1567 @@
+{
+  "updated": "2026-11-29T08:32:58.227Z",
+  "keep": 3,
+  "platforms": [
+    {
+      "id": "windows",
+      "label": "Windows"
+    },
+    {
+      "id": "linux",
+      "label": "Linux"
+    },
+    {
+      "id": "vmware",
+      "label": "VMware"
+    }
+  ],
+  "mirrors": [
+    {
+      "id": "tuna",
+      "label": "Tsinghua University TUNA",
+      "country": "CN",
+      "region": "cn"
+    },
+    {
+      "id": "ustc",
+      "label": "USTC",
+      "country": "CN",
+      "region": "cn"
+    },
+    {
+      "id": "aliyun",
+      "label": "Alibaba Cloud",
+      "country": "CN",
+      "region": "cn"
+    },
+    {
+      "id": "xtom-hk",
+      "label": "xTom Hong Kong",
+      "country": "HK",
+      "region": "asia"
+    },
+    {
+      "id": "xtom-jp",
+      "label": "xTom Japan",
+      "country": "JP",
+      "region": "asia"
+    },
+    {
+      "id": "jaist",
+      "label": "JAIST",
+      "country": "JP",
+      "region": "asia"
+    },
+    {
+      "id": "freedif",
+      "label": "Freedif Singapore",
+      "country": "SG",
+      "region": "asia"
+    },
+    {
+      "id": "xtom-au",
+      "label": "xTom Australia",
+      "country": "AU",
+      "region": "oceania"
+    },
+    {
+      "id": "aarnet",
+      "label": "AARNet",
+      "country": "AU",
+      "region": "oceania"
+    },
+    {
+      "id": "xtom-de",
+      "label": "xTom Germany",
+      "country": "DE",
+      "region": "europe"
+    },
+    {
+      "id": "xtom-nl",
+      "label": "xTom Netherlands",
+      "country": "NL",
+      "region": "europe"
+    },
+    {
+      "id": "init7",
+      "label": "Init7 Switzerland",
+      "country": "CH",
+      "region": "europe"
+    },
+    {
+      "id": "dotsrc",
+      "label": "dotsrc.org Denmark",
+      "country": "DK",
+      "region": "europe"
+    },
+    {
+      "id": "xtom-us",
+      "label": "xTom United States",
+      "country": "US",
+      "region": "americas"
+    },
+    {
+      "id": "kernel",
+      "label": "kernel.org",
+      "country": "US",
+      "region": "americas"
+    }
+  ],
+  "products": [
+    {
+      "id": "ubuntu",
+      "platform": "linux",
+      "name": "Ubuntu",
+      "vendor": "Canonical",
+      "summary": "Desktop and server distribution from Canonical. LTS releases get five years of standard support.",
+      "monogram": "U",
+      "color": "#e95420",
+      "homepage": "https://ubuntu.com/download",
+      "sources": {
+        "official": {
+          "releases": "https://releases.ubuntu.com/",
+          "cdimage": "https://cdimage.ubuntu.com/releases/"
+        },
+        "tuna": {
+          "releases": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu-releases/"
+        },
+        "ustc": {
+          "releases": "https://mirrors.ustc.edu.cn/ubuntu-releases/"
+        },
+        "aliyun": {
+          "releases": "https://mirrors.aliyun.com/ubuntu-releases/"
+        },
+        "xtom-hk": {
+          "releases": "https://mirror.xtom.com.hk/ubuntu-releases/"
+        },
+        "xtom-jp": {
+          "releases": "https://mirrors.xtom.jp/ubuntu-releases/"
+        },
+        "jaist": {
+          "releases": "https://ftp.jaist.ac.jp/pub/Linux/ubuntu-releases/"
+        },
+        "freedif": {
+          "releases": "https://mirror.freedif.org/ubuntu-releases/"
+        },
+        "xtom-au": {
+          "releases": "https://mirrors.xtom.au/ubuntu-releases/"
+        },
+        "xtom-de": {
+          "releases": "https://mirrors.xtom.de/ubuntu-releases/"
+        },
+        "xtom-nl": {
+          "releases": "https://mirrors.xtom.nl/ubuntu-releases/"
+        },
+        "init7": {
+          "releases": "https://mirror.init7.net/ubuntu-releases/"
+        },
+        "xtom-us": {
+          "releases": "https://mirrors.xtom.com/ubuntu-releases/"
+        },
+        "kernel": {
+          "releases": "https://mirrors.edge.kernel.org/ubuntu-releases/"
+        }
+      },
+      "versions": [
+        {
+          "id": "26.10",
+          "label": "26.10",
+          "mirrors": [
+            "tuna",
+            "ustc",
+            "aliyun",
+            "xtom-hk",
+            "xtom-jp",
+            "jaist",
+            "freedif",
+            "xtom-au",
+            "xtom-de",
+            "xtom-nl",
+            "init7",
+            "xtom-us",
+            "kernel"
+          ],
+          "files": [
+            {
+              "edition": "Desktop",
+              "arch": "amd64",
+              "name": "ubuntu-26.10-desktop-amd64.iso",
+              "tree": "releases",
+              "path": "26.10/ubuntu-26.10-desktop-amd64.iso",
+              "size": 6615449600,
+              "sha256": "19efc38dde60055b192526bfbba075ac1da23992f1b006ddd41cbd30db0d9b0c"
+            },
+            {
+              "edition": "Desktop",
+              "arch": "arm64",
+              "name": "ubuntu-26.10-desktop-arm64.iso",
+              "tree": "cdimage",
+              "path": "26.10/release/ubuntu-26.10-desktop-arm64.iso",
+              "size": 4601491456,
+              "sha256": "9242a38c47eb53a5beb153c249d4843e4366f8955e9b972663e4ab7989311e9f"
+            },
+            {
+              "edition": "Server",
+              "arch": "amd64",
+              "name": "ubuntu-26.10-live-server-amd64.iso",
+              "tree": "releases",
+              "path": "26.10/ubuntu-26.10-live-server-amd64.iso",
+              "size": 2897321984,
+              "sha256": "c8e9d797f718404bdb1e282f8466fe6f5f2e9f03c814bdf11b31326d45200929"
+            },
+            {
+              "edition": "Server",
+              "arch": "arm64",
+              "name": "ubuntu-26.10-live-server-arm64.iso",
+              "tree": "cdimage",
+              "path": "26.10/release/ubuntu-26.10-live-server-arm64.iso",
+              "size": 3075813376,
+              "sha256": "45fec674fbce001b46447747a6d36964de3d2da2a5fbe2ece111b72dd769b4de"
+            }
+          ]
+        },
+        {
+          "id": "26.04",
+          "label": "26.04.1",
+          "lts": true,
+          "mirrors": [
+            "tuna",
+            "ustc",
+            "aliyun",
+            "xtom-hk",
+            "xtom-jp",
+            "jaist",
+            "freedif",
+            "xtom-au",
+            "xtom-de",
+            "xtom-nl",
+            "init7",
+            "xtom-us",
+            "kernel"
+          ],
+          "files": [
+            {
+              "edition": "Desktop",
+              "arch": "amd64",
+              "name": "ubuntu-26.04.1-desktop-amd64.iso",
+              "tree": "releases",
+              "path": "26.04/ubuntu-26.04.1-desktop-amd64.iso",
+              "size": 6482409472,
+              "sha256": "601e30fbf5d97759367c632e2c33630665039b7e2158fd068403da3ccf1bda1f"
+            },
+            {
+              "edition": "Desktop",
+              "arch": "arm64",
+              "name": "ubuntu-26.04.1-desktop-arm64.iso",
+              "tree": "cdimage",
+              "path": "26.04/release/ubuntu-26.04.1-desktop-arm64.iso",
+              "size": 4154798080,
+              "sha256": "c54d196489d3c867975fb3bbb72ca52ec2e137456e305481f81096304e4d2517"
+            },
+            {
+              "edition": "Server",
+              "arch": "amd64",
+              "name": "ubuntu-26.04.1-live-server-amd64.iso",
+              "tree": "releases",
+              "path": "26.04/ubuntu-26.04.1-live-server-amd64.iso",
+              "size": 2927861760,
+              "sha256": "cc8a95cde20f6ced61a322420de00f10cc3c90ced545daa46cb9c1a117f1d927"
+            },
+            {
+              "edition": "Server",
+              "arch": "arm64",
+              "name": "ubuntu-26.04.1-live-server-arm64.iso",
+              "tree": "cdimage",
+              "path": "26.04/release/ubuntu-26.04.1-live-server-arm64.iso",
+              "size": 3076861952,
+              "sha256": "af78753c94b924c85c4964c670692a853f7c80299a4064e317edad95462e3168"
+            }
+          ]
+        },
+        {
+          "id": "25.10",
+          "label": "25.10",
+          "mirrors": [
+            "tuna",
+            "ustc",
+            "aliyun",
+            "xtom-hk",
+            "xtom-jp",
+            "jaist",
+            "freedif",
+            "xtom-au",
+            "xtom-de",
+            "xtom-nl",
+            "init7",
+            "xtom-us",
+            "kernel"
+          ],
+          "files": [
+            {
+              "edition": "Desktop",
+              "arch": "amd64",
+              "name": "ubuntu-25.10-desktop-amd64.iso",
+              "tree": "releases",
+              "path": "25.10/ubuntu-25.10-desktop-amd64.iso",
+              "size": 5702520832,
+              "sha256": "32e30d72ae4798c633323a2684d94a11582bb03a6ab38d2b0d5ae5eabc5e577b"
+            },
+            {
+              "edition": "Desktop",
+              "arch": "arm64",
+              "name": "ubuntu-25.10-desktop-arm64.iso",
+              "tree": "cdimage",
+              "path": "25.10/release/ubuntu-25.10-desktop-arm64.iso",
+              "size": 4981665792,
+              "sha256": "9d383dd57220dec520fdec3be05da258d27d435c02fe6e296c5d0a505741a787"
+            },
+            {
+              "edition": "Server",
+              "arch": "amd64",
+              "name": "ubuntu-25.10-live-server-amd64.iso",
+              "tree": "releases",
+              "path": "25.10/ubuntu-25.10-live-server-amd64.iso",
+              "size": 2283360256,
+              "sha256": "dc54870e5261c0abad19f74b8146659d10e625971792bd42d7ecde820b60a1d0"
+            },
+            {
+              "edition": "Server",
+              "arch": "arm64",
+              "name": "ubuntu-25.10-live-server-arm64.iso",
+              "tree": "cdimage",
+              "path": "25.10/release/ubuntu-25.10-live-server-arm64.iso",
+              "size": 2394763264,
+              "sha256": "ecf579664c0be9e4a68ae7b617399ce943c2dee49eb1fcc6702a5671a4f88320"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "centos-stream",
+      "platform": "linux",
+      "name": "CentOS Stream",
+      "vendor": "CentOS Project",
+      "summary": "The continuously delivered upstream of Red Hat Enterprise Linux. Images are rebuilt from the latest compose.",
+      "monogram": "C",
+      "color": "#a14f8c",
+      "homepage": "https://www.centos.org/centos-stream/",
+      "sources": {
+        "official": {
+          "main": "https://mirror.stream.centos.org/"
+        },
+        "tuna": {
+          "main": "https://mirrors.tuna.tsinghua.edu.cn/centos-stream/"
+        },
+        "ustc": {
+          "main": "https://mirrors.ustc.edu.cn/centos-stream/"
+        },
+        "aliyun": {
+          "main": "https://mirrors.aliyun.com/centos-stream/"
+        },
+        "xtom-hk": {
+          "main": "https://mirror.xtom.com.hk/centos-stream/"
+        },
+        "xtom-jp": {
+          "main": "https://mirrors.xtom.jp/centos-stream/"
+        },
+        "aarnet": {
+          "main": "https://mirror.aarnet.edu.au/pub/centos-stream/"
+        },
+        "xtom-de": {
+          "main": "https://mirrors.xtom.de/centos-stream/"
+        },
+        "xtom-nl": {
+          "main": "https://mirrors.xtom.nl/centos-stream/"
+        },
+        "dotsrc": {
+          "main": "https://mirrors.dotsrc.org/centos-stream/"
+        },
+        "xtom-us": {
+          "main": "https://mirrors.xtom.com/centos-stream/"
+        }
+      },
+      "versions": [
+        {
+          "id": "10",
+          "label": "10",
+          "build": "20261124.0",
+          "mirrors": [
+            "tuna",
+            "ustc",
+            "aliyun",
+            "xtom-hk",
+            "xtom-jp",
+            "aarnet",
+            "xtom-de",
+            "xtom-nl",
+            "dotsrc",
+            "xtom-us"
+          ],
+          "files": [
+            {
+              "edition": "DVD",
+              "arch": "x86_64",
+              "name": "CentOS-Stream-10-20261124.0-x86_64-dvd1.iso",
+              "tree": "main",
+              "path": "10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261124.0-x86_64-dvd1.iso",
+              "size": 10950148096,
+              "sha256": "17cec1c482bafca469dba52ab1d5df5bc48be30c3798de83606deab70c06237e"
+            },
+            {
+              "edition": "DVD",
+              "arch": "aarch64",
+              "name": "CentOS-Stream-10-20261124.0-aarch64-dvd1.iso",
+              "tree": "main",
+              "path": "10-stream/BaseOS/aarch64/iso/CentOS-Stream-10-20261124.0-aarch64-dvd1.iso",
+              "size": 10331684864,
+              "sha256": "0b7c0e7d76f4ff7fa3f9a26edc794b74c0f4c277ecf66ed1493a0d1eb4c778b7"
+            },
+            {
+              "edition": "Boot",
+              "arch": "x86_64",
+              "name": "CentOS-Stream-10-20261124.0-x86_64-boot.iso",
+              "tree": "main",
+              "path": "10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261124.0-x86_64-boot.iso",
+              "size": 984705024,
+              "sha256": "6a5905f3a6a3112a1392eddb6a4fb558154e0eb461f8fed11ad7144041ee9f9a"
+            },
+            {
+              "edition": "Boot",
+              "arch": "aarch64",
+              "name": "CentOS-Stream-10-20261124.0-aarch64-boot.iso",
+              "tree": "main",
+              "path": "10-stream/BaseOS/aarch64/iso/CentOS-Stream-10-20261124.0-aarch64-boot.iso",
+              "size": 1058867200,
+              "sha256": "4c8b23829894d6af1f327ff79a5340a822f044fca7bdf41df223edceb0734bf1"
+            }
+          ]
+        },
+        {
+          "id": "9",
+          "label": "9",
+          "build": "20261124.0",
+          "mirrors": [
+            "tuna",
+            "ustc",
+            "aliyun",
+            "xtom-hk",
+            "xtom-jp",
+            "aarnet",
+            "xtom-de",
+            "xtom-nl",
+            "dotsrc",
+            "xtom-us"
+          ],
+          "files": [
+            {
+              "edition": "DVD",
+              "arch": "x86_64",
+              "name": "CentOS-Stream-9-20261124.0-x86_64-dvd1.iso",
+              "tree": "main",
+              "path": "9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261124.0-x86_64-dvd1.iso",
+              "size": 15987441664,
+              "sha256": "ca10afabe302b84ba5f4616d451df6694394afe4689cc81c1f014f0f5b89773a"
+            },
+            {
+              "edition": "DVD",
+              "arch": "aarch64",
+              "name": "CentOS-Stream-9-20261124.0-aarch64-dvd1.iso",
+              "tree": "main",
+              "path": "9-stream/BaseOS/aarch64/iso/CentOS-Stream-9-20261124.0-aarch64-dvd1.iso",
+              "size": 13821345792,
+              "sha256": "9a2c7cd878d0767fe275905da150c098c67c8cb1898d2af83af24570fa2dc2ea"
+            },
+            {
+              "edition": "Boot",
+              "arch": "x86_64",
+              "name": "CentOS-Stream-9-20261124.0-x86_64-boot.iso",
+              "tree": "main",
+              "path": "9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261124.0-x86_64-boot.iso",
+              "size": 1605894144,
+              "sha256": "343ea124ce30d8211dc0a29413fbef6467458e526ae3a9686353a916b130c54a"
+            },
+            {
+              "edition": "Boot",
+              "arch": "aarch64",
+              "name": "CentOS-Stream-9-20261124.0-aarch64-boot.iso",
+              "tree": "main",
+              "path": "9-stream/BaseOS/aarch64/iso/CentOS-Stream-9-20261124.0-aarch64-boot.iso",
+              "size": 1539166208,
+              "sha256": "d2d71d5feb4aea87031a5fd3ab1bbe6cc38ff4f9b302b31792ca252efaee998c"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rocky",
+      "platform": "linux",
+      "name": "Rocky Linux",
+      "vendor": "Rocky Enterprise Software Foundation",
+      "summary": "A community enterprise distribution, bug-for-bug compatible with Red Hat Enterprise Linux.",
+      "monogram": "R",
+      "color": "#10b981",
+      "homepage": "https://rockylinux.org/download",
+      "sources": {
+        "official": {
+          "main": "https://download.rockylinux.org/pub/rocky/"
+        },
+        "ustc": {
+          "main": "https://mirrors.ustc.edu.cn/rocky/"
+        },
+        "aliyun": {
+          "main": "https://mirrors.aliyun.com/rockylinux/"
+        },
+        "xtom-hk": {
+          "main": "https://mirror.xtom.com.hk/rocky/"
+        },
+        "xtom-jp": {
+          "main": "https://mirrors.xtom.jp/rocky/"
+        },
+        "jaist": {
+          "main": "https://ftp.jaist.ac.jp/pub/Linux/rocky/"
+        },
+        "freedif": {
+          "main": "https://mirror.freedif.org/rocky/"
+        },
+        "xtom-au": {
+          "main": "https://mirrors.xtom.au/rocky/"
+        },
+        "aarnet": {
+          "main": "https://mirror.aarnet.edu.au/pub/rocky/"
+        },
+        "xtom-de": {
+          "main": "https://mirrors.xtom.de/rocky/"
+        },
+        "xtom-nl": {
+          "main": "https://mirrors.xtom.nl/rocky/"
+        },
+        "xtom-us": {
+          "main": "https://mirrors.xtom.com/rocky/"
+        }
+      },
+      "versions": [
+        {
+          "id": "10",
+          "label": "10.3",
+          "mirrors": [
+            "ustc",
+            "aliyun",
+            "xtom-hk",
+            "xtom-jp",
+            "jaist",
+            "freedif",
+            "xtom-au",
+            "aarnet",
+            "xtom-de",
+            "xtom-nl",
+            "xtom-us"
+          ],
+          "files": [
+            {
+              "edition": "DVD",
+              "arch": "x86_64",
+              "name": "Rocky-10.3-x86_64-dvd1.iso",
+              "tree": "main",
+              "path": "10/isos/x86_64/Rocky-10.3-x86_64-dvd1.iso",
+              "size": 10823598080,
+              "sha256": "de2e4426cd5177ff9f4760bfa2b5b4dea44f771dfef5daeffde1680d6223e1d0"
+            },
+            {
+              "edition": "DVD",
+              "arch": "aarch64",
+              "name": "Rocky-10.3-aarch64-dvd1.iso",
+              "tree": "main",
+              "path": "10/isos/aarch64/Rocky-10.3-aarch64-dvd1.iso",
+              "size": 10236133376,
+              "sha256": "a12a68503346e9bf0a513704231821fd539e13d4b1a7afc46f984a2badd81375"
+            },
+            {
+              "edition": "Minimal",
+              "arch": "x86_64",
+              "name": "Rocky-10.3-x86_64-minimal.iso",
+              "tree": "main",
+              "path": "10/isos/x86_64/Rocky-10.3-x86_64-minimal.iso",
+              "size": 1592983552,
+              "sha256": "878a3f92281d3eb91ca9d1a195794d47b5bce4e02a85f351c606709e98481cc4"
+            },
+            {
+              "edition": "Minimal",
+              "arch": "aarch64",
+              "name": "Rocky-10.3-aarch64-minimal.iso",
+              "tree": "main",
+              "path": "10/isos/aarch64/Rocky-10.3-aarch64-minimal.iso",
+              "size": 1646985216,
+              "sha256": "8d6c133ce49897e2ca5d29bfa223abd392a19e252887bc92c5f18791e73b2668"
+            },
+            {
+              "edition": "Boot",
+              "arch": "x86_64",
+              "name": "Rocky-10.3-x86_64-boot.iso",
+              "tree": "main",
+              "path": "10/isos/x86_64/Rocky-10.3-x86_64-boot.iso",
+              "size": 955719680,
+              "sha256": "3018fdb8c0a648dbf3e13798b9afadae4f739b79d817b05d20277cfcb2dd7ada"
+            },
+            {
+              "edition": "Boot",
+              "arch": "aarch64",
+              "name": "Rocky-10.3-aarch64-boot.iso",
+              "tree": "main",
+              "path": "10/isos/aarch64/Rocky-10.3-aarch64-boot.iso",
+              "size": 1062293504,
+              "sha256": "3713f3f4a782c94ecd239c6f756cb18d8a9a287dbf4c5f44e6ad13c8e1b3af6e"
+            }
+          ]
+        },
+        {
+          "id": "9",
+          "label": "9.9",
+          "mirrors": [
+            "ustc",
+            "aliyun",
+            "xtom-hk",
+            "xtom-jp",
+            "jaist",
+            "freedif",
+            "xtom-au",
+            "aarnet",
+            "xtom-de",
+            "xtom-nl",
+            "xtom-us"
+          ],
+          "files": [
+            {
+              "edition": "DVD",
+              "arch": "x86_64",
+              "name": "Rocky-9.9-x86_64-dvd.iso",
+              "tree": "main",
+              "path": "9/isos/x86_64/Rocky-9.9-x86_64-dvd.iso",
+              "size": 15918825472,
+              "sha256": "ace30c575470160d8f6bad42e751bde492d117034da63d4ec55c9b9f04da9263"
+            },
+            {
+              "edition": "DVD",
+              "arch": "aarch64",
+              "name": "Rocky-9.9-aarch64-dvd.iso",
+              "tree": "main",
+              "path": "9/isos/aarch64/Rocky-9.9-aarch64-dvd.iso",
+              "size": 13675921408,
+              "sha256": "f22b7c8e0d02d9d8bfcdcb98d84c7ba0811d7eee2ffa315755f01883821a5213"
+            },
+            {
+              "edition": "Minimal",
+              "arch": "x86_64",
+              "name": "Rocky-9.9-x86_64-minimal.iso",
+              "tree": "main",
+              "path": "9/isos/x86_64/Rocky-9.9-x86_64-minimal.iso",
+              "size": 2950234112,
+              "sha256": "56772c6c07464ea8e55b64cb5ec2448d16e1b4673b8041678dacfd540131401c"
+            },
+            {
+              "edition": "Minimal",
+              "arch": "aarch64",
+              "name": "Rocky-9.9-aarch64-minimal.iso",
+              "tree": "main",
+              "path": "9/isos/aarch64/Rocky-9.9-aarch64-minimal.iso",
+              "size": 2723479552,
+              "sha256": "8e0376c4cf4e17b5f16024adbcae18d0bc56c58b5e6062be8053af302b7ea7e2"
+            },
+            {
+              "edition": "Boot",
+              "arch": "x86_64",
+              "name": "Rocky-9.9-x86_64-boot.iso",
+              "tree": "main",
+              "path": "9/isos/x86_64/Rocky-9.9-x86_64-boot.iso",
+              "size": 1563197440,
+              "sha256": "2fda244142dcf746dcbfb476acd66f3ca757081edfa560f907c125142c47617c"
+            },
+            {
+              "edition": "Boot",
+              "arch": "aarch64",
+              "name": "Rocky-9.9-aarch64-boot.iso",
+              "tree": "main",
+              "path": "9/isos/aarch64/Rocky-9.9-aarch64-boot.iso",
+              "size": 1502394368,
+              "sha256": "4f0bd148a7b9dad1c25f431125b6606afbf3b3f021ff379a5a6d3a9b7082cbd0"
+            }
+          ]
+        },
+        {
+          "id": "8",
+          "label": "8.10",
+          "mirrors": [
+            "ustc",
+            "aliyun",
+            "xtom-hk",
+            "xtom-jp",
+            "jaist",
+            "freedif",
+            "xtom-au",
+            "aarnet",
+            "xtom-de",
+            "xtom-nl",
+            "xtom-us"
+          ],
+          "files": [
+            {
+              "edition": "DVD",
+              "arch": "x86_64",
+              "name": "Rocky-8.10-x86_64-dvd1.iso",
+              "tree": "main",
+              "path": "8/isos/x86_64/Rocky-8.10-x86_64-dvd1.iso",
+              "size": 16487612416,
+              "sha256": "260e253a09146c85b253d0cccf1e3fb05dc514b5cd5791f87132055a3094cb24"
+            },
+            {
+              "edition": "DVD",
+              "arch": "aarch64",
+              "name": "Rocky-8.10-aarch64-dvd1.iso",
+              "tree": "main",
+              "path": "8/isos/aarch64/Rocky-8.10-aarch64-dvd1.iso",
+              "size": 13147439104,
+              "sha256": "4e3c2339f61510a293b631495571e72d1df852b1f2b765100defad193433467f"
+            },
+            {
+              "edition": "Minimal",
+              "arch": "x86_64",
+              "name": "Rocky-8.10-x86_64-minimal.iso",
+              "tree": "main",
+              "path": "8/isos/x86_64/Rocky-8.10-x86_64-minimal.iso",
+              "size": 3368943616,
+              "sha256": "231d21db029e900b305d8e23ff7a61d06bb4e873cb170bd4a85f4e6dd896748f"
+            },
+            {
+              "edition": "Minimal",
+              "arch": "aarch64",
+              "name": "Rocky-8.10-aarch64-minimal.iso",
+              "tree": "main",
+              "path": "8/isos/aarch64/Rocky-8.10-aarch64-minimal.iso",
+              "size": 3017539584,
+              "sha256": "911a048c8b7b70eb671c3e6e161b02b47d182cd0b68c1ab97d16dc95a0d466d9"
+            },
+            {
+              "edition": "Boot",
+              "arch": "x86_64",
+              "name": "Rocky-8.10-x86_64-boot.iso",
+              "tree": "main",
+              "path": "8/isos/x86_64/Rocky-8.10-x86_64-boot.iso",
+              "size": 1442840576,
+              "sha256": "5987b4b0bdbb3189e91248353d45e0bf37f05747b0ba746664a2d1e8e7936ed7"
+            },
+            {
+              "edition": "Boot",
+              "arch": "aarch64",
+              "name": "Rocky-8.10-aarch64-boot.iso",
+              "tree": "main",
+              "path": "8/isos/aarch64/Rocky-8.10-aarch64-boot.iso",
+              "size": 1359646720,
+              "sha256": "ea439ff35f987d263ddbdebb55424b092eed516a73e44be1992a550237c6a36c"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rhel",
+      "platform": "linux",
+      "name": "Red Hat Enterprise Linux",
+      "shortName": "Red Hat Enterprise",
+      "vendor": "Red Hat",
+      "summary": "Red Hat's commercial distribution. The free Developer Subscription covers personal use; every download needs a Red Hat account.",
+      "monogram": "R",
+      "color": "#ee0000",
+      "homepage": "https://developers.redhat.com/products/rhel/download",
+      "gated": "Red Hat account",
+      "versions": [
+        {
+          "id": "10",
+          "label": "10",
+          "links": [
+            {
+              "label": "Red Hat Customer Portal",
+              "url": "https://access.redhat.com/downloads/content/rhel"
+            },
+            {
+              "label": "Developer Subscription",
+              "url": "https://developers.redhat.com/products/rhel/download"
+            }
+          ]
+        },
+        {
+          "id": "9",
+          "label": "9",
+          "links": [
+            {
+              "label": "Red Hat Customer Portal",
+              "url": "https://access.redhat.com/downloads/content/rhel"
+            },
+            {
+              "label": "Developer Subscription",
+              "url": "https://developers.redhat.com/products/rhel/download"
+            }
+          ]
+        },
+        {
+          "id": "8",
+          "label": "8",
+          "links": [
+            {
+              "label": "Red Hat Customer Portal",
+              "url": "https://access.redhat.com/downloads/content/rhel"
+            },
+            {
+              "label": "Developer Subscription",
+              "url": "https://developers.redhat.com/products/rhel/download"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "deepin",
+      "platform": "linux",
+      "name": "Deepin",
+      "vendor": "Deepin Technology",
+      "summary": "Community desktop distribution from China, built around its own DDE desktop environment.",
+      "monogram": "D",
+      "color": "#0b8ee8",
+      "homepage": "https://www.deepin.org/download/",
+      "tag": "cn",
+      "sources": {
+        "official": {
+          "main": "https://cdimage.deepin.com/releases/"
+        },
+        "tuna": {
+          "main": "https://mirrors.tuna.tsinghua.edu.cn/deepin-cd/"
+        },
+        "aliyun": {
+          "main": "https://mirrors.aliyun.com/deepin-cd/"
+        },
+        "jaist": {
+          "main": "https://ftp.jaist.ac.jp/pub/Linux/deepin-cd/"
+        },
+        "aarnet": {
+          "main": "https://mirror.aarnet.edu.au/pub/deepin-cd/"
+        },
+        "dotsrc": {
+          "main": "https://mirrors.dotsrc.org/deepin-cd/"
+        },
+        "kernel": {
+          "main": "https://mirrors.edge.kernel.org/deepin-cd/"
+        }
+      },
+      "versions": [
+        {
+          "id": "25.3.0",
+          "label": "25.3.0",
+          "mirrors": [
+            "tuna",
+            "aliyun",
+            "jaist",
+            "aarnet",
+            "dotsrc",
+            "kernel"
+          ],
+          "files": [
+            {
+              "edition": "Desktop",
+              "arch": "amd64",
+              "name": "deepin-desktop-community-25.3.0-amd64.iso",
+              "tree": "main",
+              "path": "25.3.0/amd64/deepin-desktop-community-25.3.0-amd64.iso",
+              "size": 7232917504,
+              "sha256": "580b40c25ab5c437581db27dbd0fa3157499145e76dfcfefa0ec3c69ff3fe4ef"
+            },
+            {
+              "edition": "Desktop",
+              "arch": "arm64",
+              "name": "deepin-desktop-community-25.3.0-arm64.iso",
+              "tree": "main",
+              "path": "25.3.0/arm64/deepin-desktop-community-25.3.0-arm64.iso",
+              "size": 5181286400,
+              "sha256": "8ebedac44fdbc408183f4acbdf9243abdf683e760698dbbe66bef87574ee6f3a"
+            }
+          ]
+        },
+        {
+          "id": "25.2.0",
+          "label": "25.2.0",
+          "mirrors": [
+            "tuna",
+            "aliyun",
+            "jaist",
+            "aarnet",
+            "dotsrc",
+            "kernel"
+          ],
+          "files": [
+            {
+              "edition": "Desktop",
+              "arch": "amd64",
+              "name": "deepin-desktop-community-25.2.0-amd64.iso",
+              "tree": "main",
+              "path": "25.2.0/amd64/deepin-desktop-community-25.2.0-amd64.iso",
+              "size": 6976131072,
+              "sha256": "f875c9a605bfe6a8425d1d353a3c1ec755bf37f5b0a3231ca19e2145da0ff450"
+            },
+            {
+              "edition": "Desktop",
+              "arch": "arm64",
+              "name": "deepin-desktop-community-25.2.0-arm64.iso",
+              "tree": "main",
+              "path": "25.2.0/arm64/deepin-desktop-community-25.2.0-arm64.iso",
+              "size": 5509810176,
+              "sha256": "7c5cb76cec53532313f2b1f435d477a651f9b5f7ca2435dfc12eb7be8d3340fe"
+            }
+          ]
+        },
+        {
+          "id": "25.1.0",
+          "label": "25.1.0",
+          "mirrors": [
+            "tuna",
+            "aliyun",
+            "jaist",
+            "aarnet",
+            "dotsrc",
+            "kernel"
+          ],
+          "files": [
+            {
+              "edition": "Desktop",
+              "arch": "amd64",
+              "name": "deepin-desktop-community-25.1.0-amd64.iso",
+              "tree": "main",
+              "path": "25.1.0/amd64/deepin-desktop-community-25.1.0-amd64.iso",
+              "size": 6797948928,
+              "sha256": "116305900c5e1ee33b6de168b7bd61503d6682b96a3ac8e09be5ba62ffc8d515"
+            },
+            {
+              "edition": "Desktop",
+              "arch": "arm64",
+              "name": "deepin-desktop-community-25.1.0-arm64.iso",
+              "tree": "main",
+              "path": "25.1.0/arm64/deepin-desktop-community-25.1.0-arm64.iso",
+              "size": 5472620544,
+              "sha256": "940ac105e99974251363b06868c4399fa62e719491114867e590b364d117c103"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "uos",
+      "platform": "linux",
+      "name": "UOS",
+      "vendor": "UnionTech",
+      "summary": "UnionTech's commercial distribution. Images are handed out from the UOS site after you sign in and accept its licence.",
+      "monogram": "U",
+      "color": "#2a6df4",
+      "homepage": "https://www.chinauos.com/",
+      "tag": "cn",
+      "gated": "UOS account",
+      "versions": [
+        {
+          "id": "professional",
+          "label": "Desktop Professional",
+          "links": [
+            {
+              "label": "UOS download page",
+              "url": "https://www.chinauos.com/resource/download-professional"
+            }
+          ]
+        },
+        {
+          "id": "home",
+          "label": "Desktop Home",
+          "links": [
+            {
+              "label": "UOS download page",
+              "url": "https://www.chinauos.com/resource/download-home"
+            }
+          ]
+        },
+        {
+          "id": "server",
+          "label": "Server",
+          "links": [
+            {
+              "label": "UOS download page",
+              "url": "https://www.chinauos.com/resource/download-server"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "openeuler",
+      "platform": "linux",
+      "name": "openEuler",
+      "vendor": "OpenAtom Foundation",
+      "summary": "Server and cloud distribution governed by the OpenAtom Foundation. LTS releases are serviced through SP updates.",
+      "monogram": "o",
+      "color": "#002fa7",
+      "homepage": "https://www.openeuler.org/en/download/",
+      "tag": "cn",
+      "sources": {
+        "official": {
+          "main": "https://repo.openeuler.org/"
+        },
+        "tuna": {
+          "main": "https://mirrors.tuna.tsinghua.edu.cn/openeuler/"
+        },
+        "ustc": {
+          "main": "https://mirrors.ustc.edu.cn/openeuler/"
+        },
+        "aliyun": {
+          "main": "https://mirrors.aliyun.com/openeuler/"
+        },
+        "xtom-de": {
+          "main": "https://mirrors.xtom.de/openeuler/"
+        }
+      },
+      "versions": [
+        {
+          "id": "26.09",
+          "label": "26.09",
+          "mirrors": [
+            "tuna",
+            "ustc",
+            "aliyun"
+          ],
+          "files": [
+            {
+              "edition": "DVD",
+              "arch": "x86_64",
+              "name": "openEuler-26.09-x86_64-dvd.iso",
+              "tree": "main",
+              "path": "openEuler-26.09/ISO/x86_64/openEuler-26.09-x86_64-dvd.iso",
+              "size": 5039456256,
+              "sha256": "7555a4a7e98a8350daec0589e6c19a3e3e03fc1fd12811911d222762a4aeee97"
+            },
+            {
+              "edition": "DVD",
+              "arch": "aarch64",
+              "name": "openEuler-26.09-aarch64-dvd.iso",
+              "tree": "main",
+              "path": "openEuler-26.09/ISO/aarch64/openEuler-26.09-aarch64-dvd.iso",
+              "size": 4834349056,
+              "sha256": "be9f4460da424082f58ffc4652e0b9ce4dd7b60bf7f76b72942b801dc8a40a92"
+            },
+            {
+              "edition": "Network install",
+              "arch": "x86_64",
+              "name": "openEuler-26.09-netinst-x86_64-dvd.iso",
+              "tree": "main",
+              "path": "openEuler-26.09/ISO/x86_64/openEuler-26.09-netinst-x86_64-dvd.iso",
+              "size": 1565523968,
+              "sha256": "55924dfbf478a625ab175ffbcbb76cd764ff748067dc0982945782a3a3339273"
+            },
+            {
+              "edition": "Network install",
+              "arch": "aarch64",
+              "name": "openEuler-26.09-netinst-aarch64-dvd.iso",
+              "tree": "main",
+              "path": "openEuler-26.09/ISO/aarch64/openEuler-26.09-netinst-aarch64-dvd.iso",
+              "size": 1500903424,
+              "sha256": "dc4b885297bfa8432e578a790c2cf44517ec673f33238e4b7f205e86cbee84ec"
+            }
+          ]
+        },
+        {
+          "id": "25.09",
+          "label": "25.09",
+          "mirrors": [
+            "tuna",
+            "ustc",
+            "aliyun",
+            "xtom-de"
+          ],
+          "files": [
+            {
+              "edition": "DVD",
+              "arch": "x86_64",
+              "name": "openEuler-25.09-x86_64-dvd.iso",
+              "tree": "main",
+              "path": "openEuler-25.09/ISO/x86_64/openEuler-25.09-x86_64-dvd.iso",
+              "size": 4834983936,
+              "sha256": "184363bd13960e69443eaaafc32e5aee832fbf5dd828febb1f9c471094fa07b6"
+            },
+            {
+              "edition": "DVD",
+              "arch": "aarch64",
+              "name": "openEuler-25.09-aarch64-dvd.iso",
+              "tree": "main",
+              "path": "openEuler-25.09/ISO/aarch64/openEuler-25.09-aarch64-dvd.iso",
+              "size": 4501254144,
+              "sha256": "e514704124c775e78cc706d627ad421833c74d1dacd5052d76ba94472a32924a"
+            },
+            {
+              "edition": "Network install",
+              "arch": "x86_64",
+              "name": "openEuler-25.09-netinst-x86_64-dvd.iso",
+              "tree": "main",
+              "path": "openEuler-25.09/ISO/x86_64/openEuler-25.09-netinst-x86_64-dvd.iso",
+              "size": 1377828864,
+              "sha256": "6bc13d05cf36f856306ce7bf88ff256b07ed2d76540c9b0ff91e5d7991a74d73"
+            },
+            {
+              "edition": "Network install",
+              "arch": "aarch64",
+              "name": "openEuler-25.09-netinst-aarch64-dvd.iso",
+              "tree": "main",
+              "path": "openEuler-25.09/ISO/aarch64/openEuler-25.09-netinst-aarch64-dvd.iso",
+              "size": 1320384512,
+              "sha256": "07d7a4aaf77dc1875947fa0fa340a1d306f4de6427f5f618b8cd3abee6a709ce"
+            }
+          ]
+        },
+        {
+          "id": "25.03",
+          "label": "25.03",
+          "mirrors": [
+            "tuna",
+            "ustc",
+            "aliyun",
+            "xtom-de"
+          ],
+          "files": [
+            {
+              "edition": "DVD",
+              "arch": "x86_64",
+              "name": "openEuler-25.03-x86_64-dvd.iso",
+              "tree": "main",
+              "path": "openEuler-25.03/ISO/x86_64/openEuler-25.03-x86_64-dvd.iso",
+              "size": 4620025856,
+              "sha256": "66d33e6a64bc772667f052df6000c97e27a5e788d8bec0e76dc8b777ed0d8c83"
+            },
+            {
+              "edition": "DVD",
+              "arch": "aarch64",
+              "name": "openEuler-25.03-aarch64-dvd.iso",
+              "tree": "main",
+              "path": "openEuler-25.03/ISO/aarch64/openEuler-25.03-aarch64-dvd.iso",
+              "size": 4190214144,
+              "sha256": "e3534295932b5c3ef9932ad6ca579ce90849344a16f766edd06bb1cb98128583"
+            },
+            {
+              "edition": "Network install",
+              "arch": "x86_64",
+              "name": "openEuler-25.03-netinst-x86_64-dvd.iso",
+              "tree": "main",
+              "path": "openEuler-25.03/ISO/x86_64/openEuler-25.03-netinst-x86_64-dvd.iso",
+              "size": 1054867456,
+              "sha256": "5cc5494ae03a4b100d969e3ebc8d186b054de9e10c6dcade37bb91dc680b11a5"
+            },
+            {
+              "edition": "Network install",
+              "arch": "aarch64",
+              "name": "openEuler-25.03-netinst-aarch64-dvd.iso",
+              "tree": "main",
+              "path": "openEuler-25.03/ISO/aarch64/openEuler-25.03-netinst-aarch64-dvd.iso",
+              "size": 1008721920,
+              "sha256": "539cede64b6b81e20a8465f3e42a004ff29045e8b9b7dfb63ef254325b0f8086"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kali",
+      "platform": "linux",
+      "name": "Kali Linux",
+      "vendor": "OffSec",
+      "summary": "Debian-based distribution for penetration testing and security research, released quarterly.",
+      "monogram": "K",
+      "color": "#367bf0",
+      "homepage": "https://www.kali.org/get-kali/",
+      "sources": {
+        "official": {
+          "main": "https://cdimage.kali.org/",
+          "old": "https://old.kali.org/kali-images/"
+        },
+        "tuna": {
+          "main": "https://mirrors.tuna.tsinghua.edu.cn/kali-images/"
+        },
+        "ustc": {
+          "main": "https://mirrors.ustc.edu.cn/kali-images/"
+        },
+        "aliyun": {
+          "main": "https://mirrors.aliyun.com/kali-images/"
+        },
+        "xtom-hk": {
+          "main": "https://mirror.xtom.com.hk/kali-images/"
+        },
+        "xtom-jp": {
+          "main": "https://mirrors.xtom.jp/kali-images/"
+        },
+        "jaist": {
+          "main": "https://ftp.jaist.ac.jp/pub/Linux/kali-images/"
+        },
+        "freedif": {
+          "main": "https://mirror.freedif.org/kali-images/"
+        },
+        "xtom-au": {
+          "main": "https://mirrors.xtom.au/kali-images/"
+        },
+        "init7": {
+          "main": "https://mirror.init7.net/kali-images/"
+        },
+        "dotsrc": {
+          "main": "https://mirrors.dotsrc.org/kali-images/"
+        }
+      },
+      "versions": [
+        {
+          "id": "2026.3",
+          "label": "2026.3",
+          "mirrors": [
+            "tuna",
+            "ustc",
+            "aliyun",
+            "xtom-hk",
+            "xtom-jp",
+            "jaist",
+            "freedif",
+            "xtom-au",
+            "init7",
+            "dotsrc"
+          ],
+          "files": [
+            {
+              "edition": "Installer",
+              "arch": "amd64",
+              "name": "kali-linux-2026.3-installer-amd64.iso",
+              "tree": "main",
+              "path": "kali-2026.3/kali-linux-2026.3-installer-amd64.iso",
+              "size": 5047031808,
+              "sha256": "db9cbed33edb45727d16911813c2434fcd1419585007884153be22a03b30ec2f"
+            },
+            {
+              "edition": "Installer",
+              "arch": "arm64",
+              "name": "kali-linux-2026.3-installer-arm64.iso",
+              "tree": "main",
+              "path": "kali-2026.3/kali-linux-2026.3-installer-arm64.iso",
+              "size": 4051513344,
+              "sha256": "c4a7f9bf3a0ff07c8263fe9e9b0edba0cc3d9b408f1d8f06c066df0afce23072"
+            }
+          ]
+        },
+        {
+          "id": "2026.2",
+          "label": "2026.2",
+          "mirrors": [
+            "tuna",
+            "ustc",
+            "aliyun",
+            "xtom-hk",
+            "xtom-jp",
+            "jaist",
+            "freedif",
+            "xtom-au",
+            "init7",
+            "dotsrc"
+          ],
+          "files": [
+            {
+              "edition": "Installer",
+              "arch": "amd64",
+              "name": "kali-linux-2026.2-installer-amd64.iso",
+              "tree": "main",
+              "path": "kali-2026.2/kali-linux-2026.2-installer-amd64.iso",
+              "size": 4802531328,
+              "sha256": "6dbefacc95e3b556c19c48e8bae39b8b505e2d3a1aba0bfb7ab62b036c3d2ba3"
+            },
+            {
+              "edition": "Installer",
+              "arch": "arm64",
+              "name": "kali-linux-2026.2-installer-arm64.iso",
+              "tree": "main",
+              "path": "kali-2026.2/kali-linux-2026.2-installer-arm64.iso",
+              "size": 3972624384,
+              "sha256": "b9a08050ee522fbee7cac703b1bc48178f79eb974c962d4ed9dc1ccfdfa77fb6"
+            }
+          ]
+        },
+        {
+          "id": "2026.1",
+          "label": "2026.1",
+          "mirrors": [],
+          "files": [
+            {
+              "edition": "Installer",
+              "arch": "amd64",
+              "name": "kali-linux-2026.1-installer-amd64.iso",
+              "tree": "old",
+              "path": "kali-2026.1/kali-linux-2026.1-installer-amd64.iso",
+              "size": 4728471552,
+              "sha256": "271477ad6ea2676c7346576971b9acc2d32fabd9c2bbaf0e6302397626149306"
+            },
+            {
+              "edition": "Installer",
+              "arch": "arm64",
+              "name": "kali-linux-2026.1-installer-arm64.iso",
+              "tree": "old",
+              "path": "kali-2026.1/kali-linux-2026.1-installer-arm64.iso",
+              "size": null,
+              "sha256": "c92c79d7267c93245962cf696c9da8105bf40855744513fbaaec41db17d307e1"
+            },
+            {
+              "edition": "Live",
+              "arch": "amd64",
+              "name": "kali-linux-2026.1-live-amd64.iso",
+              "tree": "old",
+              "path": "kali-2026.1/kali-linux-2026.1-live-amd64.iso",
+              "size": null,
+              "sha256": "c2096dc2194c915cf94c273b907a84043ea6adfcba18509f15a8c1d1bbfb211c"
+            },
+            {
+              "edition": "Live",
+              "arch": "arm64",
+              "name": "kali-linux-2026.1-live-arm64.iso",
+              "tree": "old",
+              "path": "kali-2026.1/kali-linux-2026.1-live-arm64.iso",
+              "size": null,
+              "sha256": "790e5cf5b9a67fcaa716f4a44a450ec912605d55c68fad5c57ca24bb0cb04c49"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sql-server",
+      "platform": "windows",
+      "name": "SQL Server",
+      "vendor": "Microsoft",
+      "summary": "Microsoft's database server. The Evaluation Center hands out a 180-day evaluation installer; the Developer edition is free for non-production use.",
+      "monogram": "S",
+      "color": "#a91d22",
+      "homepage": "https://www.microsoft.com/sql-server/sql-server-downloads",
+      "versions": [
+        {
+          "id": "2025",
+          "label": "2025",
+          "links": [
+            {
+              "label": "Evaluation Center",
+              "url": "https://www.microsoft.com/en-us/evalcenter/download-sql-server-2025"
+            },
+            {
+              "label": "Developer edition",
+              "url": "https://www.microsoft.com/sql-server/sql-server-downloads"
+            }
+          ]
+        },
+        {
+          "id": "2022",
+          "label": "2022",
+          "links": [
+            {
+              "label": "Evaluation Center",
+              "url": "https://www.microsoft.com/en-us/evalcenter/download-sql-server-2022"
+            },
+            {
+              "label": "Developer edition",
+              "url": "https://www.microsoft.com/sql-server/sql-server-downloads"
+            }
+          ]
+        },
+        {
+          "id": "2019",
+          "label": "2019",
+          "links": [
+            {
+              "label": "Evaluation Center",
+              "url": "https://www.microsoft.com/en-us/evalcenter/download-sql-server-2019"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "workstation",
+      "platform": "vmware",
+      "group": "desktop",
+      "name": "VMware Workstation Pro",
+      "shortName": "Workstation Pro",
+      "vendor": "Broadcom",
+      "hosts": "Windows and Linux hosts",
+      "summary": "Desktop hypervisor for Windows and Linux hosts, free for personal and commercial use since 2024. Downloads come from the Broadcom support portal.",
+      "monogram": "W",
+      "color": "#607078",
+      "homepage": "https://www.vmware.com/products/desktop-hypervisor/workstation-and-fusion",
+      "gated": "Broadcom account",
+      "versions": [
+        {
+          "id": "25h2",
+          "label": "25H2",
+          "links": [
+            {
+              "label": "Broadcom support portal",
+              "url": "https://support.broadcom.com/group/ecx/productdownloads?subfamily=VMware%20Workstation%20Pro"
+            }
+          ]
+        },
+        {
+          "id": "17.6",
+          "label": "17.6",
+          "links": [
+            {
+              "label": "Broadcom support portal",
+              "url": "https://support.broadcom.com/group/ecx/productdownloads?subfamily=VMware%20Workstation%20Pro"
+            }
+          ]
+        },
+        {
+          "id": "17.5",
+          "label": "17.5",
+          "links": [
+            {
+              "label": "Broadcom support portal",
+              "url": "https://support.broadcom.com/group/ecx/productdownloads?subfamily=VMware%20Workstation%20Pro"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fusion",
+      "platform": "vmware",
+      "group": "desktop",
+      "name": "VMware Fusion Pro",
+      "shortName": "Fusion Pro",
+      "vendor": "Broadcom",
+      "hosts": "macOS, Apple silicon and Intel",
+      "summary": "Desktop hypervisor for macOS on Apple silicon and Intel, free for personal and commercial use since 2024. Downloads come from the Broadcom support portal.",
+      "monogram": "F",
+      "color": "#607078",
+      "homepage": "https://www.vmware.com/products/desktop-hypervisor/workstation-and-fusion",
+      "gated": "Broadcom account",
+      "versions": [
+        {
+          "id": "25h2",
+          "label": "25H2",
+          "links": [
+            {
+              "label": "Broadcom support portal",
+              "url": "https://support.broadcom.com/group/ecx/productdownloads?subfamily=VMware%20Fusion"
+            }
+          ]
+        },
+        {
+          "id": "13.6",
+          "label": "13.6",
+          "links": [
+            {
+              "label": "Broadcom support portal",
+              "url": "https://support.broadcom.com/group/ecx/productdownloads?subfamily=VMware%20Fusion"
+            }
+          ]
+        },
+        {
+          "id": "13.5",
+          "label": "13.5",
+          "links": [
+            {
+              "label": "Broadcom support portal",
+              "url": "https://support.broadcom.com/group/ecx/productdownloads?subfamily=VMware%20Fusion"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esxi",
+      "platform": "vmware",
+      "group": "server",
+      "name": "VMware ESXi",
+      "shortName": "ESXi",
+      "vendor": "Broadcom",
+      "summary": "Bare-metal hypervisor at the heart of vSphere. Installer ISOs are entitlement-bound and come from the Broadcom support portal.",
+      "monogram": "E",
+      "color": "#607078",
+      "homepage": "https://www.vmware.com/products/cloud-infrastructure/vsphere",
+      "gated": "Broadcom account",
+      "versions": [
+        {
+          "id": "9.0",
+          "label": "9.0",
+          "links": [
+            {
+              "label": "Broadcom support portal",
+              "url": "https://support.broadcom.com/group/ecx/productdownloads?subfamily=VMware%20vSphere"
+            }
+          ]
+        },
+        {
+          "id": "8.0u3",
+          "label": "8.0 Update 3",
+          "links": [
+            {
+              "label": "Broadcom support portal",
+              "url": "https://support.broadcom.com/group/ecx/productdownloads?subfamily=VMware%20vSphere"
+            }
+          ]
+        },
+        {
+          "id": "7.0u3",
+          "label": "7.0 Update 3",
+          "links": [
+            {
+              "label": "Broadcom support portal",
+              "url": "https://support.broadcom.com/group/ecx/productdownloads?subfamily=VMware%20vSphere"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vcenter",
+      "platform": "vmware",
+      "group": "server",
+      "name": "VMware vCenter Server",
+      "shortName": "vCenter Server",
+      "vendor": "Broadcom",
+      "summary": "Central management appliance for ESXi hosts. Installer ISOs are entitlement-bound and come from the Broadcom support portal.",
+      "monogram": "V",
+      "color": "#607078",
+      "homepage": "https://www.vmware.com/products/cloud-infrastructure/vsphere",
+      "gated": "Broadcom account",
+      "versions": [
+        {
+          "id": "9.0",
+          "label": "9.0",
+          "links": [
+            {
+              "label": "Broadcom support portal",
+              "url": "https://support.broadcom.com/group/ecx/productdownloads?subfamily=VMware%20vSphere"
+            }
+          ]
+        },
+        {
+          "id": "8.0u3",
+          "label": "8.0 Update 3",
+          "links": [
+            {
+              "label": "Broadcom support portal",
+              "url": "https://support.broadcom.com/group/ecx/productdownloads?subfamily=VMware%20vSphere"
+            }
+          ]
+        },
+        {
+          "id": "7.0u3",
+          "label": "7.0 Update 3",
+          "links": [
+            {
+              "label": "Broadcom support portal",
+              "url": "https://support.broadcom.com/group/ecx/productdownloads?subfamily=VMware%20vSphere"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

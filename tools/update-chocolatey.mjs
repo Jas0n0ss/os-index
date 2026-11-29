@@ -65,7 +65,7 @@ async function fetchPage(feed, skip, top) {
         `&$skip=${skip}&$top=${top}&$select=Id,Title,Summary,DownloadCount`;
 
     const response = await fetch(url, {
-        headers: { accept: 'application/atom+xml', 'user-agent': 'msdl-catalog-updater' },
+        headers: { accept: 'application/atom+xml', 'user-agent': 'iso.404x.io-catalog-updater' },
         signal: AbortSignal.timeout(30_000),
     });
 
@@ -77,7 +77,7 @@ async function fetchOne(feed, id) {
     const url = `${feed}?$filter=Id%20eq%20'${encodeURIComponent(id)}'%20and%20IsLatestVersion&$top=1&$select=Id,Title,Summary,DownloadCount`;
     try {
         const response = await fetch(url, {
-            headers: { accept: 'application/atom+xml', 'user-agent': 'msdl-catalog-updater' },
+            headers: { accept: 'application/atom+xml', 'user-agent': 'iso.404x.io-catalog-updater' },
             signal: AbortSignal.timeout(30_000),
         });
         if (!response.ok) return null;

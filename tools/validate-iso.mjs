@@ -1,0 +1,76 @@
+#!/usr/bin/env node
+/**
+ * Structural check for data/iso.json, run in CI after every refresh so a bad
+ * vendor response can never publish a broken page.
+ *
+ *   node tools/validate-iso.mjs
+ */
+
+import { readFile } from 'node:fs/promises';
+import { fileURLToPath } from 'node:url';
+import path from 'node:path';
+
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const data = JSON.parse(await readFile(path.join(ROOT, 'data', 'iso.json'), 'utf8'));
+const config = JSON.parse(await readFile(path.join(ROOT, 'data', 'iso.config.json'), 'utf8'));
+
+const errors = [];
+const check = (condition, message) => {
+    if (!condition) errors.push(message);
+};
+const isHttps = (value) => typeof value === 'string' && /^https:\/\//.test(value);
+
+check(!Number.isNaN(Date.parse(data.updated)), 'top level: "updated" must be a timestamp');
+const keep = data.keep ?? 3;
+const platforms = new Set((data.platforms ?? []).map((platform) => platform.id));
+const mirrors = new Set((data.mirrors ?? []).map((mirror) => mirror.id));
+
+for (const mirror of data.mirrors ?? []) {
+    check(/^[A-Z]{2}$/.test(mirror.country ?? ''), `mirror ${mirror.id}: country must be an ISO 3166 code`);
+    check(['cn', 'asia', 'oceania', 'europe', 'americas'].includes(mirror.region), `mirror ${mirror.id}: unknown region "${mirror.region}"`);
+}
+
+const ids = new Set();
+for (const product of data.products ?? []) {
+    const label = product.id ?? '<unknown>';
+    check(!ids.has(product.id), `${label}: duplicate id`);
+    ids.add(product.id);
+    check(platforms.has(product.platform), `${label}: unknown platform "${product.platform}"`);
+    check(typeof product.name === 'string' && product.name.length > 0, `${label}: missing name`);
+    check(typeof product.summary === 'string' && product.summary.length > 0, `${label}: missing summary`);
+    check(isHttps(product.homepage), `${label}: homepage must be https`);
+    check(Array.isArray(product.versions) && product.versions.length > 0, `${label}: no versions`);
+    check((product.versions ?? []).length <= keep, `${label}: more than ${keep} versions`);
+
+    for (const version of product.versions ?? []) {
+        const where = `${label} ${version.label}`;
+        if (product.gated || !product.sources) {
+            check(Array.isArray(version.links) && version.links.length > 0, `${where}: a sign-in product needs download links`);
+            for (const link of version.links ?? []) check(isHttps(link.url), `${where}: link "${link.label}" must be https`);
+            continue;
+        }
+
+        check(isHttps(product.sources?.official && Object.values(product.sources.official)[0]), `${label}: missing official source`);
+        check(Array.isArray(version.files) && version.files.length > 0, `${where}: no files`);
+        for (const id of version.mirrors ?? []) {
+            check(mirrors.has(id), `${where}: unknown mirror "${id}"`);
+            check(Boolean(product.sources?.[id]), `${where}: mirror "${id}" has no source entry`);
+        }
+        for (const file of version.files ?? []) {
+            check(/^[0-9a-f]{64}$/.test(file.sha256 ?? ''), `${where}: ${file.name} has no SHA-256`);
+            check(/\.iso$/.test(file.name ?? ''), `${where}: ${file.name} is not an ISO`);
+            check(Boolean(product.sources.official[file.tree]), `${where}: ${file.name} uses unknown tree "${file.tree}"`);
+            check(typeof file.path === 'string' && !file.path.startsWith('/') && !file.path.includes('..'), `${where}: ${file.name} has a bad path`);
+        }
+    }
+}
+
+for (const product of config.products) {
+    check(ids.has(product.id), `${product.id}: listed in iso.config.json but missing from iso.json`);
+}
+
+if (errors.length > 0) {
+    console.error(`data/iso.json failed validation:\n  - ${errors.join('\n  - ')}`);
+    process.exit(1);
+}
+console.log(`data/iso.json ok: ${ids.size} products, ${mirrors.size} mirrors`);
