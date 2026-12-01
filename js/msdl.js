@@ -75,6 +75,17 @@
 
     const safeUrl = (value) => (/^https?:\/\//i.test(String(value ?? '')) ? String(value) : '#');
 
+    /** Only well-formed BitTorrent magnets reach an href — anything else stays inert. */
+    const magnetUrl = (value) =>
+        /^magnet:\?xt=urn:btih:[0-9a-f]{40}(?:&[^"'<>\s]*)?$/i.test(String(value ?? '')) ? String(value) : '#';
+
+    const formatSize = (bytes) => {
+        const value = Number(bytes);
+        if (!Number.isFinite(value) || value <= 0) return '';
+        const gb = value / 1024 ** 3;
+        return gb >= 1 ? `${gb.toFixed(1)} GB` : `${Math.round(value / 1024 ** 2)} MB`;
+    };
+
     const archLabel = (arch) => (arch === 'arm64' ? 'Arm64' : arch === 'x64' ? 'x64' : '');
 
     const LOCALE_LABELS = {
@@ -380,7 +391,7 @@
         if (!product) return;
 
         state.product = product;
-        state.step = 'languages';
+        state.step = product.source === 'archive' ? 'archive' : 'languages';
         state.selectedSku = null;
         state.languages = [];
         state.links = [];
@@ -397,6 +408,8 @@
 
         if (state.loading) {
             loadLanguages(product);
+        } else if (product.source === 'archive') {
+            prepareArchive();
         } else {
             prepareEvalLinks(product);
         }
@@ -440,7 +453,8 @@
         const { title } = splitName(product.name);
         const build = buildOf(product);
         const isEval = product.source === 'evalcenter';
-        const languageCount = isEval ? (product.links ?? []).length : product.skus ?? 0;
+        const isArchive = product.source === 'archive';
+        const languageCount = isEval || isArchive ? (product.links ?? []).length : product.skus ?? 0;
 
         el.detail.innerHTML = `
             <div class="detail-wrap">
@@ -455,7 +469,7 @@
                         <span class="sep" aria-hidden="true">/</span>
                         <span>${escapeHtml(product.id)}</span>
                         <span class="sep" aria-hidden="true">/</span>
-                        <span>${isEval ? 'evaluation' : 'retail'}</span>
+                        <span>${isEval ? 'evaluation' : isArchive ? 'archive' : 'retail'}</span>
                     </p>
                     <h1 class="detail-title" id="detail-title" tabindex="-1">${escapeHtml(title)}</h1>
 
@@ -476,16 +490,17 @@
                             <dd>${escapeHtml(archLabel(product.arch) || '—')}</dd>
                         </div>
                         <div class="fact-cell">
-                            <dt>Languages</dt>
+                            <dt>${isArchive ? 'Files' : 'Languages'}</dt>
                             <dd>${languageCount ? pad2(languageCount) : '—'}</dd>
                         </div>
                         <div class="fact-cell">
                             <dt>Channel</dt>
-                            <dd>${isEval ? 'Evaluation' : 'Retail'}</dd>
+                            <dd>${isEval ? 'Evaluation' : isArchive ? 'Archive' : 'Retail'}</dd>
                         </div>
                     </dl>
                 </header>
 
+                ${torrentPanel(product)}
                 <div id="detail-body"></div>
                 ${el.usb ? `<div class="detail-guide">${el.usb.innerHTML.replace(/ id="usb-title"/, '')}</div>` : ''}
                 </div>
@@ -507,7 +522,7 @@
         return `
             <aside class="detail-rail">
                 ${others.length ? `<div class="detail-rail-block">
-                    <h2 class="detail-rail-title">${escapeHtml(tr('Other {family} releases').replace('{family}', family?.label ?? ''))}</h2>
+                    <h2 class="detail-rail-title">${escapeHtml(tr('Other {family} releases').replace('{family}', tr(family?.label ?? '')))}</h2>
                     <ul class="detail-rail-list">${others.map(release).join('')}</ul>
                 </div>` : ''}
                 <div class="detail-rail-block">
@@ -524,6 +539,44 @@
 
     function detailNote(text) {
         return `<p class="note">${icon('info')}<span>${text}</span></p>`;
+    }
+
+    /** The Chinese retail ISO, shared as a magnet link beside Microsoft's evaluation ISOs. */
+    function torrentPanel(product) {
+        const torrents = product?.torrents ?? [];
+        if (torrents.length === 0) return '';
+
+        return `
+            <section class="panel torrent-panel" aria-labelledby="torrent-title">
+                <div class="panel-head">
+                    <div>
+                        <h2 class="panel-title" id="torrent-title">${escapeHtml(tr('Chinese ISO (BitTorrent)'))}</h2>
+                        <p class="panel-note">${escapeHtml(tr('The retail Simplified Chinese image, shared as a magnet link. Your torrent client picks it up; the language list below is Microsoft’s evaluation ISO.'))}</p>
+                    </div>
+                </div>
+
+                <ul class="links">
+                    ${torrents
+                        .map(
+                            (torrent) => `
+                        <li>
+                            <a class="link-row" href="${escapeHtml(magnetUrl(torrent.magnet))}">
+                                ${icon('download')}
+                                <span class="link-text">
+                                    <span class="link-title">${escapeHtml(tr(torrent.label))}</span>
+                                    <span class="link-sub">${escapeHtml([torrent.file, formatSize(torrent.size)].filter(Boolean).join(' · '))}</span>
+                                </span>
+                            </a>
+                            <button class="copy" type="button" data-copy="${escapeHtml(torrent.magnet)}" data-copy-label="Magnet link" aria-label="Copy magnet link">
+                                ${icon('copy')}
+                            </button>
+                        </li>`,
+                        )
+                        .join('')}
+                </ul>
+
+                ${detailNote(escapeHtml(tr('The link opens in your torrent client. Check the file name and size before you install.')))}
+            </section>`;
     }
 
     function renderDetailBody() {
@@ -560,6 +613,11 @@
             return;
         }
 
+        if (state.step === 'archive') {
+            renderArchive();
+            return;
+        }
+
         if (state.step === 'links' && state.links.length > 0) {
             renderLinks();
             return;
@@ -582,7 +640,7 @@
                     <div>
                         <h2 class="panel-title">Choose a language</h2>
                         <p class="panel-note">${isEval
-                            ? 'Microsoft publishes a separate evaluation ISO per language. Picking one opens its official download.'
+                            ? 'Microsoft publishes a separate evaluation ISO per language; this index lists Chinese (Simplified) and English. Picking one opens its official download.'
                             : 'Microsoft generates a fresh download link for the language you pick — use the same language when you install.'}</p>
                     </div>
                     <span class="group-count">${escapeHtml(tr('{n} available').replace('{n}', pad2(languages.length)))}</span>
@@ -703,11 +761,13 @@
                 );
             }
 
+            // Microsoft ships a SKU per language; this index keeps Chinese and English only.
             state.languages = skus
                 .map((sku) => ({
                     id: sku.Id,
                     label: sku.LocalizedLanguage ?? sku.Language ?? sku.Id,
                 }))
+                .filter((language) => /^(Chinese \(Simplified\)|Chinese Simplified|English)/i.test(language.label))
                 .sort((a, b) => a.label.localeCompare(b.label));
 
             state.loading = false;
@@ -790,6 +850,54 @@
                   }
                 : null;
         renderDetailBody();
+    }
+
+    /** Windows 7 / 8.1 / LTSC: the ISO list is the whole page — no language step. */
+    function prepareArchive() {
+        state.step = 'archive';
+        state.loading = false;
+        state.error = null;
+        renderDetailBody();
+    }
+
+    function renderArchive() {
+        const body = document.getElementById('detail-body');
+        if (!body) return;
+
+        const links = state.product?.links ?? [];
+        body.innerHTML = `
+            <div class="panel">
+                <div class="panel-head">
+                    <div>
+                        <h2 class="panel-title">${escapeHtml(tr('Archive download'))}</h2>
+                        <p class="panel-note">${escapeHtml(tr('Microsoft no longer serves this release from its download pages. Each file below is the original ISO, mirrored over HTTP by massgrave.dev.'))}</p>
+                    </div>
+                    <span class="group-count">${escapeHtml(tr('{n} files').replace('{n}', pad2(links.length)))}</span>
+                </div>
+
+                <ul class="links">
+                    ${links
+                        .map(
+                            (link) => `
+                        <li>
+                            <a class="link-row" href="${escapeHtml(safeUrl(link.url))}" target="_blank" rel="noreferrer noopener">
+                                ${icon('download')}
+                                <span class="link-text">
+                                    <span class="link-title">${escapeHtml(link.file ?? link.url)}</span>
+                                    <span class="link-sub">${escapeHtml([languageName(link.locale), link.arch, formatSize(link.size)].filter(Boolean).join(' · '))}</span>
+                                </span>
+                                ${icon('external')}
+                            </a>
+                            <button class="copy" type="button" data-copy="${escapeHtml(link.url)}" data-copy-label="Download link" aria-label="Copy download link">
+                                ${icon('copy')}
+                            </button>
+                        </li>`,
+                        )
+                        .join('')}
+                </ul>
+
+                ${detailNote(escapeHtml(tr('These are Microsoft’s own ISO images, hosted by massgrave.dev. Check the SHA-256 against Microsoft’s catalogue where one is published.')))}
+            </div>`;
     }
 
     /* --------------------------------------------------------------- copy */

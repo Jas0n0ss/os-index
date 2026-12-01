@@ -84,8 +84,15 @@
         const grouped = (platform) => (isoData?.platforms?.find((entry) => entry.id === platform)?.groups ?? [])
             .map((entry) => group(entry.label, inGroup(platform, entry.id)))
             .join('');
-        const windowsExtras = inGroup('windows', 'windows');
-        const serverApps = inGroup('windows', 'apps');
+        // Every group the Microsoft platform defines, with the Windows families merged into the first.
+        const windowsGroups = (isoData?.platforms?.find((entry) => entry.id === 'windows')?.groups ?? []).map((entry) => ({
+            label: entry.label,
+            items: entry.id === 'windows' ? [...windows, ...inGroup('windows', entry.id)] : inGroup('windows', entry.id),
+        }));
+        const sources = [
+            item({ href: 'uup.html', name: 'UUP dump', version: 'ISO', sub: 'Build any build, language or edition from Windows Update', logo: null }),
+            item({ href: 'https://massgrave.dev/genuine-installation-media', name: 'massgrave.dev', version: 'mirrors', sub: 'HTTP mirrors of Microsoft’s ISOs', logo: null }),
+        ];
         const office = [
             item({ href: 'office.html', name: 'Office', version: 'LTSC 2024', sub: 'Deployment tool and C2R images', logo: 'office' }),
             item({ href: 'chocolatey.html', name: 'Chocolatey', version: 'choco', sub: 'One command installs your software', logo: 'chocolatey' }),
@@ -111,9 +118,9 @@
             },
             {
                 id: 'microsoft',
-                count: windows.length + windowsExtras.length + serverApps.length + office.length,
+                count: windowsGroups.reduce((total, entry) => total + entry.items.length, 0) + office.length + sources.length,
                 unit: 'entries',
-                body: group('Windows', [...windows, ...windowsExtras]) + group('Server apps', serverApps) + group('Office & post-install', office),
+                body: windowsGroups.map((entry) => group(entry.label, entry.items)).join('') + group('Office & post-install', office) + group('Sources', sources),
                 more: ['windows.html', 'Windows catalogue'],
             },
             {

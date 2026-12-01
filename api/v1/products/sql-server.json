@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T11:30:54.552Z",
+  "generated": "2026-12-01T13:03:50.710Z",
   "updated": "2026-12-01T06:55:58.769Z",
   "id": "sql-server",
   "name": "SQL Server",
@@ -8,7 +8,7 @@
   "signIn": null,
   "homepage": "https://www.microsoft.com/sql-server/sql-server-downloads",
   "page": "https://os.404x.io/iso.html?id=sql-server",
-  "summary": "Microsoft's database server. The Evaluation Center hands out a 180-day evaluation installer; the Developer edition is free for non-production use.",
+  "summary": "Microsoft's database server. The Evaluation Center hands out a 180-day evaluation installer; the Developer edition is free for non-production use. The Chinese ISO images are published as eD2k and BitTorrent links.",
   "releases": [
     {
       "id": "2025",
@@ -26,6 +26,23 @@
         {
           "label": "Developer edition",
           "url": "https://www.microsoft.com/sql-server/sql-server-downloads"
+        }
+      ],
+      "images": [
+        {
+          "label": "Enterprise Developer Edition (x64)",
+          "file": "chs_sql_server_2025_enterprise_developer_edition_x64_dvd_0970e971.iso",
+          "size": 1463648256,
+          "links": [
+            {
+              "kind": "magnet",
+              "url": "magnet:?xt=urn:btih:9f24897a70fc70005ac160fe87082d6be8170d77&dn=chs_sql_server_2025_enterprise_developer_edition_x64_dvd_0970e971.iso&xl=1463648256"
+            },
+            {
+              "kind": "ed2k",
+              "url": "ed2k://|file|chs_sql_server_2025_enterprise_developer_edition_x64_dvd_0970e971.iso|1463648256|8D12C4D41F7E7C15D5ACC1288E09D2B3|/"
+            }
+          ]
         }
       ]
     },
@@ -51,6 +68,19 @@
           "label": "Developer edition",
           "url": "https://www.microsoft.com/sql-server/sql-server-downloads"
         }
+      ],
+      "images": [
+        {
+          "label": "Developer Edition (x64)",
+          "file": "chs_sql_server_2022_developer_edition_x64_dvd_9f1ac8d4.iso",
+          "size": 1361758208,
+          "links": [
+            {
+              "kind": "magnet",
+              "url": "magnet:?xt=urn:btih:ccc16b0f1383d5f16cb9b89d01b73cc1606215c3&dn=chs_sql_server_2022_developer_edition_x64_dvd_9f1ac8d4.iso&xl=1361758208"
+            }
+          ]
+        }
       ]
     },
     {
@@ -70,6 +100,30 @@
         {
           "label": "Evaluation Center",
           "url": "https://www.microsoft.com/en-us/evalcenter/download-sql-server-2019"
+        }
+      ],
+      "images": [
+        {
+          "label": "Enterprise (x64)",
+          "file": "cn_sql_server_2019_enterprise_x64_dvd_2bfe815a.iso",
+          "size": 1632086016,
+          "links": [
+            {
+              "kind": "ed2k",
+              "url": "ed2k://|file|cn_sql_server_2019_enterprise_x64_dvd_2bfe815a.iso|1632086016|58C258FF0F1D006DD3C1F5F17AF3EAFD|/"
+            }
+          ]
+        },
+        {
+          "label": "Standard (x64)",
+          "file": "cn_sql_server_2019_standard_x64_dvd_2bfe815a.iso",
+          "size": 1632086016,
+          "links": [
+            {
+              "kind": "ed2k",
+              "url": "ed2k://|file|cn_sql_server_2019_standard_x64_dvd_2bfe815a.iso|1632086016|893DBEF7DDA20592405163E69E12DF40|/"
+            }
+          ]
         }
       ]
     }

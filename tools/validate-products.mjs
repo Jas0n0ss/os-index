@@ -26,6 +26,8 @@ function check(condition, message) {
 }
 
 const data = JSON.parse(await readFile(DATA_PATH, 'utf8'));
+const config = JSON.parse(await readFile(CONFIG_PATH, 'utf8'));
+const LOCALES = new Set(config.locales ?? ['zh-CN', 'en-US']);
 
 /* ------------------------------------------------------------- top level */
 
@@ -46,7 +48,7 @@ for (const family of data.families ?? []) {
 
 const ids = new Set();
 const seenNames = new Set();
-const sourceValues = new Set(['connector', 'evalcenter']);
+const sourceValues = new Set(['connector', 'evalcenter', 'archive']);
 
 for (const product of data.products ?? []) {
     const label = product?.name ?? product?.id ?? '<unknown>';
@@ -60,7 +62,7 @@ for (const product of data.products ?? []) {
 
     check(sourceValues.has(product.source), `${label}: unknown source "${product.source}"`);
     check(product.arch == null || ['x64', 'arm64'].includes(product.arch), `${label}: unexpected arch "${product.arch}"`);
-    check(product.build == null || /^\d{5}(\.\d+)?$/.test(product.build), `${label}: unexpected build "${product.build}"`);
+    check(product.build == null || /^\d{4,5}(\.\d+)?$/.test(product.build), `${label}: unexpected build "${product.build}"`);
 
     if (product.source === 'connector') {
         check(/^\d+$/.test(product.id), `${label}: connector ids must be numeric`);
@@ -74,12 +76,48 @@ for (const product of data.products ?? []) {
                 typeof link.url === 'string' && link.url.startsWith('https://go.microsoft.com/fwlink/'),
                 `${label}: link must point at a Microsoft fwlink`,
             );
+            check(LOCALES.has(link.locale), `${label}: language "${link.locale}" is not one of ${[...LOCALES].join(', ')}`);
+        }
+
+        // Optional magnet links for retail ISO images (currently the Chinese ISOs).
+        for (const torrent of product.torrents ?? []) {
+            check(typeof torrent.label === 'string' && torrent.label.trim().length > 0, `${label}: torrent without label`);
+            const magnet = typeof torrent.magnet === 'string' ? torrent.magnet : '';
+            check(/^magnet:\?/i.test(magnet), `${label}: torrent must be a magnet: URI`);
+
+            const params = new URLSearchParams(magnet.slice(magnet.indexOf('?') + 1));
+            check(
+                /^urn:btih:[0-9a-f]{40}$/i.test(params.get('xt') ?? ''),
+                `${label}: torrent magnet needs a 40-character btih hash`,
+            );
+            check(
+                typeof torrent.file === 'string' && /\.iso$/i.test(torrent.file),
+                `${label}: torrent needs an .iso file name`,
+            );
+            check(
+                torrent.size == null || (Number.isInteger(torrent.size) && torrent.size > 0),
+                `${label}: torrent size must be a positive integer`,
+            );
+
+            if ((params.get('dn') ?? torrent.file ?? '') !== (torrent.file ?? '')) {
+                warnings.push(`${label}: torrent file name does not match the magnet's dn`);
+            }
+            if (Number(params.get('xl')) !== torrent.size) {
+                warnings.push(`${label}: torrent size does not match the magnet's xl`);
+            }
         }
     }
 
-    const nameKey = `${product.family}|${product.name?.toLowerCase()}|${product.arch ?? ''}`;
-    check(!seenNames.has(nameKey), `${label}: duplicate entry for this family/arch`);
-    seenNames.add(nameKey);
+    if (product.source === 'archive') {
+        check(Array.isArray(product.links) && product.links.length > 0, `${label}: archive products need download links`);
+        for (const link of product.links ?? []) {
+            check(typeof link.locale === 'string' && link.locale.length > 0, `${label}: archive link without locale`);
+            check(LOCALES.has(link.locale), `${label}: archive language "${link.locale}" is not one of ${[...LOCALES].join(', ')}`);
+            check(typeof link.url === 'string' && /^https:\/\//.test(link.url), `${label}: archive links must be https`);
+            check(typeof link.file === 'string' && /\.iso$/i.test(link.file), `${label}: archive link without an .iso file name`);
+            check(link.arch == null || ['x64', 'x86', 'arm64'].includes(link.arch), `${label}: archive link with unexpected arch "${link.arch}"`);
+        }
+    }
 
     if (/windows\s*8/i.test(product.name ?? '')) {
         fail(`${label}: Windows 8.x is intentionally excluded from this catalog`);
@@ -89,7 +127,11 @@ for (const product of data.products ?? []) {
         fail(`${label}: Windows 7 has been removed from this catalog`);
     }
 
-    if (!product.build && product.id !== 'windows-server-2022') {
+    const nameKey = `${product.family}|${product.name?.toLowerCase()}|${product.arch ?? ''}`;
+    check(!seenNames.has(nameKey), `${label}: duplicate entry for this family/arch`);
+    seenNames.add(nameKey);
+
+    if (!product.build && product.source !== 'archive' && product.id !== 'windows-server-2022') {
         warnings.push(`${label}: no build number`);
     }
 }
@@ -107,7 +149,6 @@ for (const required of ['windows-11', 'windows-10', 'windows-server']) {
 
 /* ------------------------------------------------------- curation policy */
 
-const config = JSON.parse(await readFile(CONFIG_PATH, 'utf8'));
 const configFamilyIds = new Set((config.families ?? []).map((family) => family.id));
 
 for (const familyId of familyIds) {

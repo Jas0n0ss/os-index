@@ -48,6 +48,7 @@ window.isoLogoFor = (() => {
         'windows-11': 'windows',
         'windows-10': 'windows',
         'windows-server': 'windows',
+        'windows-archive': 'windows',
         activation: 'windows',
     };
     /** An <img> for an id, or '' when there is no logo (the caller shows a monogram). */

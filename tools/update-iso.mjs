@@ -908,6 +908,70 @@ async function withSupportDates(product, versions, keep) {
     });
 }
 
+/* ----------------------------------------------------------- image links */
+
+/**
+ * Hand-written Chinese ISO editions (SQL Server) sit in the config as eD2k or
+ * magnet links. Each image is published once with its file name and size, so
+ * the page never parses a link and two links for the same ISO stay one entry.
+ */
+function parseImageLink(value) {
+    const url = String(value ?? '').trim();
+
+    if (/^ed2k:\/\/\|file\|/i.test(url)) {
+        const [, , encodedName, rawSize, hash] = url.split('|');
+        const file = decodeURIComponent(encodedName ?? '');
+        if (!file || !/^\d+$/.test(rawSize ?? '') || !/^[0-9a-f]{32}$/i.test(hash ?? '')) {
+            throw new Error(`malformed eD2k link: ${url}`);
+        }
+        return { kind: 'ed2k', url, file, size: Number(rawSize) };
+    }
+
+    if (/^magnet:\?/i.test(url)) {
+        const params = new URLSearchParams(url.slice(url.indexOf('?') + 1));
+        if (!/^urn:btih:[0-9a-f]{40}$/i.test(params.get('xt') ?? '')) {
+            throw new Error(`magnet link without a 40-character btih: ${url}`);
+        }
+        const size = Number(params.get('xl'));
+        return {
+            kind: 'magnet',
+            url,
+            file: params.get('dn') ?? null,
+            size: Number.isFinite(size) && size > 0 ? size : null,
+        };
+    }
+
+    throw new Error(`unsupported image link: ${url}`);
+}
+
+/** Replaces `images` with the parsed form, checking that its links agree. */
+function normalizeImages(version) {
+    const source = version.images ?? [];
+    if (source.length === 0) return version;
+
+    const images = source.map((image) => {
+        const links = (image.links ?? []).map(parseImageLink);
+        if (links.length === 0) throw new Error(`image "${image.label ?? '(no label)'}" has no links`);
+
+        const file = links.find((link) => link.file)?.file ?? null;
+        const size = links.find((link) => link.size)?.size ?? null;
+        for (const link of links) {
+            if (file && link.file && link.file !== file) throw new Error(`image ${file}: links disagree on the file name`);
+            if (size && link.size && link.size !== size) throw new Error(`image ${file}: links disagree on the size`);
+        }
+
+        const label = String(image.label ?? '').replace(/\s+/g, ' ').trim();
+        return {
+            label: label || file,
+            file,
+            size,
+            links: links.map(({ kind, url }) => ({ kind, url })),
+        };
+    });
+
+    return { ...version, images };
+}
+
 /* -------------------------------------------------------- mirror health */
 
 /** Whether each mirror answers at all, and how fast from the CI runner (informational). */
@@ -941,7 +1005,7 @@ async function main() {
 
     for (const product of config.products) {
         if (!product.scraper) {
-            const versions = await withSupportDates(product, product.versions.slice(0, keep), keep);
+            const versions = await withSupportDates(product, product.versions.slice(0, keep).map(normalizeImages), keep);
             products.push({ ...publicProduct(product), versions });
             continue;
         }

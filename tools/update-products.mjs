@@ -6,7 +6,9 @@
  *   1. The Microsoft software download connector (through the public MSDL API),
  *      which serves the retail Windows 10 / 11 products.
  *   2. The Microsoft Evaluation Center, which serves the stable Windows Server
- *      evaluation ISOs (the connector only carries Server preview builds).
+ *      evaluation ISOs (the connector only carries Server preview builds). The
+ *      hand-written `torrents` in catalog.config.json are carried through here
+ *      as well, so the page can offer the Chinese retail ISO as a magnet link.
  *
  * Usage
  *   node tools/update-products.mjs             # update data/products.json
@@ -23,6 +25,7 @@ import path from 'node:path';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const CONFIG_PATH = path.join(ROOT, 'data', 'catalog.config.json');
 const DATA_PATH = path.join(ROOT, 'data', 'products.json');
+const ARCHIVE_PATH = path.join(ROOT, 'data', 'archive.config.json');
 
 const args = new Set(process.argv.slice(2));
 const DRY_RUN = args.has('--dry-run');
@@ -304,6 +307,48 @@ function parseEvalLinks(html) {
     return [...links].map(([locale, url]) => ({ locale, url }));
 }
 
+/* ---------------------------------------------------------- magnet links */
+
+/**
+ * Hand-written torrent entries live in catalog.config.json under each eval page.
+ * The magnet URI already carries the file name (`dn`) and byte size (`xl`), so
+ * the page gets them pre-parsed instead of parsing magnet links in the browser.
+ */
+function parseTorrents(page) {
+    const torrents = [];
+
+    for (const entry of page.torrents ?? []) {
+        const magnet = clean(entry.magnet);
+        if (!/^magnet:\?/i.test(magnet)) {
+            throw new Error(`${page.name}: torrent magnet must start with "magnet:?"`);
+        }
+
+        const params = new URLSearchParams(magnet.slice('magnet:?'.length));
+        const hash = params.get('xt')?.match(/^urn:btih:([0-9a-f]{40})$/i)?.[1];
+        if (!hash) {
+            throw new Error(`${page.name}: torrent magnet needs a 40-character btih hash`);
+        }
+
+        const file = clean(params.get('dn')) || null;
+        const size = Number(params.get('xl'));
+
+        torrents.push({
+            label: clean(entry.label) || file || hash.toLowerCase(),
+            magnet,
+            file,
+            size: Number.isFinite(size) && size > 0 ? size : null,
+        });
+    }
+
+    return torrents;
+}
+
+/** Replaces a product's torrent list, dropping the field entirely when empty. */
+function withTorrents(product, torrents) {
+    const { torrents: _previous, ...rest } = product;
+    return torrents.length > 0 ? { ...rest, torrents } : rest;
+}
+
 async function resolveBuild(url) {
     try {
         const response = await request(url, { method: 'HEAD' });
@@ -316,16 +361,19 @@ async function resolveBuild(url) {
 
 async function collectEvalCenter(config, current) {
     const products = [];
+    const allowed = new Set(config.locales ?? ['zh-CN', 'en-US']);
 
     for (const page of config.evalPages ?? []) {
         const family = config.families.find((entry) => entry.id === 'windows-server');
         if (!family) continue;
 
+        const torrents = parseTorrents(page);
+
         let links = [];
         try {
             const response = await request(page.url, { headers: { accept: 'text/html' } });
             if (!response.ok) throw new Error(`HTTP ${response.status}`);
-            links = parseEvalLinks(await response.text());
+            links = parseEvalLinks(await response.text()).filter((link) => allowed.has(link.locale));
         } catch (error) {
             warn(`${page.name}: ${error.message}`);
         }
@@ -335,7 +383,7 @@ async function collectEvalCenter(config, current) {
         if (links.length === 0) {
             if (previous) {
                 warn(`${page.name}: no ISO links found this run — keeping the previous entry`);
-                products.push(previous);
+                products.push(withTorrents(previous, torrents));
             } else {
                 warn(`${page.name}: no ISO links found — skipping`);
             }
@@ -346,23 +394,52 @@ async function collectEvalCenter(config, current) {
         const build = (await resolveBuild(preferred.url)) ?? previous?.build ?? null;
         const version = page.name.match(/(20\d{2})/)?.[1] ?? versionOf(page.name, build, config);
 
-        products.push({
-            id: page.id,
-            family: family.id,
-            name: page.name,
-            version,
-            build,
-            arch: 'x64',
-            channel: 'evaluation',
-            source: 'evalcenter',
-            skus: links.length,
-            links,
-            pinned: true,
-        });
+        products.push(
+            withTorrents(
+                {
+                    id: page.id,
+                    family: family.id,
+                    name: page.name,
+                    version,
+                    build,
+                    arch: 'x64',
+                    channel: 'evaluation',
+                    source: 'evalcenter',
+                    skus: links.length,
+                    links,
+                    pinned: true,
+                },
+                torrents,
+            ),
+        );
         log(`${page.name}: ${links.length} language(s), build ${build ?? 'unknown'}`);
     }
 
     return products;
+}
+
+/* ---------------------------------------------------------------- archive */
+
+/**
+ * Windows releases Microsoft no longer serves through the connector (7, 8.1 and
+ * the LTSC lines) are maintained by hand in data/archive.config.json with the
+ * HTTP mirrors massgrave.dev publishes. They ride along in products.json so the
+ * Windows page, its search and the JSON API stay a single feed.
+ */
+function collectArchive(archive) {
+    return (archive.products ?? []).map((product) => ({
+        id: product.id,
+        family: 'windows-archive',
+        name: product.name,
+        version: product.version,
+        build: product.build ?? null,
+        arch: product.arch ?? 'x64',
+        channel: 'archive',
+        source: 'archive',
+        skus: (product.links ?? []).length,
+        links: product.links ?? [],
+        pinned: true,
+    }));
 }
 
 /* -------------------------------------------------------------- assembly */
@@ -425,10 +502,19 @@ async function main() {
         log('no existing data/products.json — starting from scratch');
     }
 
+    let archive = { products: [] };
+    try {
+        archive = JSON.parse(await readFile(ARCHIVE_PATH, 'utf8'));
+    } catch {
+        log('no data/archive.config.json — publishing without archive releases');
+    }
+
     const connector = await collectConnector(config, current);
     const evalCenter = await collectEvalCenter(config, current);
+    const archived = collectArchive(archive);
+    if (archived.length > 0) log(`archive: ${archived.length} hand-kept release(s)`);
 
-    const products = sortProducts(prune([...connector, ...evalCenter], config), config);
+    const products = sortProducts(prune([...connector, ...evalCenter, ...archived], config), config);
     const families = config.families
         .filter((family) => products.some((product) => product.family === family.id))
         .map((family) => ({ id: family.id, label: family.label }));

@@ -1,0 +1,99 @@
+{
+  "$comment": "Hand-maintained Windows releases Microsoft no longer serves through its download connector. Every link is an HTTP mirror published by massgrave.dev (genuine Microsoft media); magnet and HTTP links only, never eD2k. Only zh-CN and en-US files are listed. tools/update-products.mjs copies these into data/products.json unchanged, tools/validate-products.mjs checks their shape and tools/check-links.mjs probes them daily. Refresh a link by replacing its url/file here.",
+  "products": [
+    {
+      "id": "windows-11-ltsc-2024",
+      "name": "Windows 11 LTSC 2024",
+      "version": "2024",
+      "build": "26100.1742",
+      "arch": "x64",
+      "links": [
+        {
+          "locale": "zh-CN",
+          "arch": "x64",
+          "file": "zh-cn_windows_11_enterprise_ltsc_2024_x64_dvd_cff9cd2d.iso",
+          "url": "https://buzzheavier.com/k2laem70enbn"
+        },
+        {
+          "locale": "en-US",
+          "arch": "x64",
+          "file": "en-us_windows_11_enterprise_ltsc_2024_x64_dvd_965cfb00.iso",
+          "url": "https://buzzheavier.com/ewj0dt4zu94c"
+        }
+      ]
+    },
+    {
+      "id": "windows-10-ltsc-2021",
+      "name": "Windows 10 LTSC 2021",
+      "version": "2021",
+      "build": "19044.1288",
+      "arch": "x64",
+      "links": [
+        {
+          "locale": "zh-CN",
+          "arch": "x64",
+          "file": "zh-cn_windows_10_enterprise_ltsc_2021_x64_dvd_033b7312.iso",
+          "url": "https://buzzheavier.com/h1yn52aj10ft"
+        },
+        {
+          "locale": "zh-CN",
+          "arch": "x86",
+          "file": "zh-cn_windows_10_enterprise_ltsc_2021_x86_dvd_30600d9c.iso",
+          "url": "https://buzzheavier.com/qiwl1ddy721v"
+        },
+        {
+          "locale": "en-US",
+          "arch": "x64",
+          "file": "en-us_windows_10_enterprise_ltsc_2021_x64_dvd_d289cf96.iso",
+          "url": "https://buzzheavier.com/pj97mvcpou4e"
+        },
+        {
+          "locale": "en-US",
+          "arch": "x86",
+          "file": "en-us_windows_10_enterprise_ltsc_2021_x86_dvd_9f4aa95f.iso",
+          "url": "https://buzzheavier.com/2e3lg19or5as"
+        }
+      ]
+    },
+    {
+      "id": "windows-10-ltsc-2019",
+      "name": "Windows 10 LTSC 2019",
+      "version": "2019",
+      "arch": "x64",
+      "links": [
+        {
+          "locale": "en-US",
+          "arch": "x64",
+          "file": "en_windows_10_enterprise_ltsc_2019_x64_dvd_5795bb03.iso",
+          "url": "https://buzzheavier.com/kmr0i1zoz8g8"
+        },
+        {
+          "locale": "en-US",
+          "arch": "x86",
+          "file": "en_windows_10_enterprise_ltsc_2019_x86_dvd_892869c9.iso",
+          "url": "https://buzzheavier.com/9es30p2w8fsb"
+        }
+      ]
+    },
+    {
+      "id": "windows-10-ltsb-2016",
+      "name": "Windows 10 LTSB 2016",
+      "version": "2016",
+      "arch": "x64",
+      "links": [
+        {
+          "locale": "en-US",
+          "arch": "x64",
+          "file": "en_windows_10_enterprise_2016_ltsb_x64_dvd_9059483.iso",
+          "url": "https://buzzheavier.com/ae46jbvqybiz"
+        },
+        {
+          "locale": "en-US",
+          "arch": "x86",
+          "file": "en_windows_10_enterprise_2016_ltsb_x86_dvd_9060010.iso",
+          "url": "https://buzzheavier.com/kym06wh8mo3o"
+        }
+      ]
+    }
+  ]
+}

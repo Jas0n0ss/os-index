@@ -44,7 +44,14 @@ for (const product of windows.products) {
         if (link.url) targets.push({ what: `${product.name} — ${link.label ?? link.language ?? 'download'}`, url: link.url, portal: true });
     }
 }
-const unique = [...new Map(targets.map((target) => [target.url, target])).values()];
+// Magnet and eD2k links are not HTTP resources — there is nothing to probe.
+const unique = [
+    ...new Map(
+        targets
+            .filter((target) => !/^(magnet|ed2k):/i.test(target.url))
+            .map((target) => [target.url, target]),
+    ).values(),
+];
 
 async function probe(url) {
     for (const method of ['HEAD', 'GET']) {

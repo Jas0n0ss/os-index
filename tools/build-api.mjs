@@ -50,6 +50,7 @@ for (const product of iso.products) {
                 .map((id) => ({ id, label: registry.get(id)?.label, region: registry.get(id)?.region, url: `${product.sources[id][file.tree]}${file.path}` })),
         })),
         links: version.links ?? [],
+        ...(version.images?.length ? { images: version.images } : {}),
     }));
     const entry = {
         id: product.id,
@@ -73,6 +74,8 @@ for (const product of windows.products ?? []) {
         version: product.version,
         build: product.build ?? null,
         arch: product.arch ?? null,
+        ...(product.torrents?.length ? { torrents: product.torrents } : {}),
+        ...(product.links?.length ? { links: product.links } : {}),
         page: `${site.origin}/windows.html#${encodeURIComponent(product.id)}`,
     });
 }
@@ -93,7 +96,7 @@ for (const family of families.values()) {
         id: family.id,
         name: family.label,
         platform: 'windows',
-        note: 'Microsoft generates download links per request; open the page to get one.',
+        note: 'Microsoft generates download links per request; open the page to get one. A release with torrents also carries the magnet link for its retail Chinese ISO.',
         releases: family.releases,
     }));
 }

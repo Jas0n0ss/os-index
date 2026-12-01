@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-11T05:58:38.505Z",
+  "updated": "2026-12-01T13:00:58.329Z",
   "generator": "tools/update-products.mjs",
   "families": [
     {
@@ -13,6 +13,10 @@
     {
       "id": "windows-server",
       "label": "Windows Server"
+    },
+    {
+      "id": "windows-archive",
+      "label": "Archive"
     }
   ],
   "products": [
@@ -113,7 +117,7 @@
       "arch": "x64",
       "channel": "evaluation",
       "source": "evalcenter",
-      "skus": 8,
+      "skus": 2,
       "links": [
         {
           "locale": "en-US",
@@ -122,33 +126,17 @@
         {
           "locale": "zh-CN",
           "url": "https://go.microsoft.com/fwlink/?linkid=2345732&clcid=0x409&culture=en-us&country=us"
-        },
-        {
-          "locale": "fr-FR",
-          "url": "https://go.microsoft.com/fwlink/?linkid=2345733&clcid=0x409&culture=en-us&country=us"
-        },
-        {
-          "locale": "de-DE",
-          "url": "https://go.microsoft.com/fwlink/?linkid=2345827&clcid=0x409&culture=en-us&country=us"
-        },
-        {
-          "locale": "it-IT",
-          "url": "https://go.microsoft.com/fwlink/?linkid=2345927&clcid=0x409&culture=en-us&country=us"
-        },
-        {
-          "locale": "ja-JP",
-          "url": "https://go.microsoft.com/fwlink/?linkid=2345828&clcid=0x409&culture=en-us&country=us"
-        },
-        {
-          "locale": "ru-RU",
-          "url": "https://go.microsoft.com/fwlink/?linkid=2345829&clcid=0x409&culture=en-us&country=us"
-        },
-        {
-          "locale": "es-ES",
-          "url": "https://go.microsoft.com/fwlink/?linkid=2345734&clcid=0x409&culture=en-us&country=us"
         }
       ],
-      "pinned": true
+      "pinned": true,
+      "torrents": [
+        {
+          "label": "Simplified Chinese · November 2026",
+          "magnet": "magnet:?xt=urn:btih:0893124e95b71bd28aa99856bd88ed1a7ac723da&dn=zh-cn_windows_server_2025_updated_nov_2026_x64_dvd_a2a54929.iso&xl=8855566336",
+          "file": "zh-cn_windows_server_2025_updated_nov_2026_x64_dvd_a2a54929.iso",
+          "size": 8855566336
+        }
+      ]
     },
     {
       "id": "windows-server-2022",
@@ -159,7 +147,7 @@
       "arch": "x64",
       "channel": "evaluation",
       "source": "evalcenter",
-      "skus": 8,
+      "skus": 2,
       "links": [
         {
           "locale": "en-US",
@@ -168,33 +156,17 @@
         {
           "locale": "zh-CN",
           "url": "https://go.microsoft.com/fwlink/p/?LinkID=2195280&clcid=0x804&culture=zh-cn&country=CN"
-        },
-        {
-          "locale": "fr-FR",
-          "url": "https://go.microsoft.com/fwlink/p/?LinkID=2195280&clcid=0x40c&culture=fr-fr&country=FR"
-        },
-        {
-          "locale": "de-DE",
-          "url": "https://go.microsoft.com/fwlink/p/?LinkID=2195280&clcid=0x407&culture=de-de&country=DE"
-        },
-        {
-          "locale": "it-IT",
-          "url": "https://go.microsoft.com/fwlink/p/?LinkID=2195280&clcid=0x410&culture=it-it&country=IT"
-        },
-        {
-          "locale": "ja-JP",
-          "url": "https://go.microsoft.com/fwlink/p/?LinkID=2195280&clcid=0x411&culture=ja-jp&country=JP"
-        },
-        {
-          "locale": "ko-KR",
-          "url": "https://go.microsoft.com/fwlink/p/?LinkID=2195280&clcid=0x419&culture=ru-ru&country=RU"
-        },
-        {
-          "locale": "es-ES",
-          "url": "https://go.microsoft.com/fwlink/p/?LinkID=2195280&clcid=0x40a&culture=es-es&country=ES"
         }
       ],
-      "pinned": true
+      "pinned": true,
+      "torrents": [
+        {
+          "label": "Simplified Chinese · September 2024",
+          "magnet": "magnet:?xt=urn:btih:40810feeda21cb5fbcfa2f4eebf2fd9356378412&dn=zh-cn_windows_server_2022_updated_sep_2024_x64_dvd_cab4e960.iso&xl=6155229184",
+          "file": "zh-cn_windows_server_2022_updated_sep_2024_x64_dvd_cab4e960.iso",
+          "size": 6155229184
+        }
+      ]
     },
     {
       "id": "windows-server-2019",
@@ -205,7 +177,7 @@
       "arch": "x64",
       "channel": "evaluation",
       "source": "evalcenter",
-      "skus": 8,
+      "skus": 2,
       "links": [
         {
           "locale": "en-US",
@@ -214,30 +186,130 @@
         {
           "locale": "zh-CN",
           "url": "https://go.microsoft.com/fwlink/p/?LinkID=2195167&clcid=0x804&culture=zh-cn&country=CN"
+        }
+      ],
+      "pinned": true,
+      "torrents": [
+        {
+          "label": "Simplified Chinese · July 2020",
+          "magnet": "magnet:?xt=urn:btih:22A410DEA1B0886354A34D19E995BECBB7EBA15E&dn=cn_windows_server_2019_updated_july_2020_x64_dvd_2c9b67da.iso&xl=5675251712",
+          "file": "cn_windows_server_2019_updated_july_2020_x64_dvd_2c9b67da.iso",
+          "size": 5675251712
+        }
+      ]
+    },
+    {
+      "id": "windows-11-ltsc-2024",
+      "family": "windows-archive",
+      "name": "Windows 11 LTSC 2024",
+      "version": "2024",
+      "build": "26100.1742",
+      "arch": "x64",
+      "channel": "archive",
+      "source": "archive",
+      "skus": 2,
+      "links": [
+        {
+          "locale": "zh-CN",
+          "arch": "x64",
+          "file": "zh-cn_windows_11_enterprise_ltsc_2024_x64_dvd_cff9cd2d.iso",
+          "url": "https://buzzheavier.com/k2laem70enbn"
         },
         {
-          "locale": "fr-FR",
-          "url": "https://go.microsoft.com/fwlink/p/?LinkID=2195167&clcid=0x40c&culture=fr-fr&country=FR"
+          "locale": "en-US",
+          "arch": "x64",
+          "file": "en-us_windows_11_enterprise_ltsc_2024_x64_dvd_965cfb00.iso",
+          "url": "https://buzzheavier.com/ewj0dt4zu94c"
+        }
+      ],
+      "pinned": true
+    },
+    {
+      "id": "windows-10-ltsc-2021",
+      "family": "windows-archive",
+      "name": "Windows 10 LTSC 2021",
+      "version": "2021",
+      "build": "19044.1288",
+      "arch": "x64",
+      "channel": "archive",
+      "source": "archive",
+      "skus": 4,
+      "links": [
+        {
+          "locale": "zh-CN",
+          "arch": "x64",
+          "file": "zh-cn_windows_10_enterprise_ltsc_2021_x64_dvd_033b7312.iso",
+          "url": "https://buzzheavier.com/h1yn52aj10ft"
         },
         {
-          "locale": "de-DE",
-          "url": "https://go.microsoft.com/fwlink/p/?LinkID=2195167&clcid=0x407&culture=de-de&country=DE"
+          "locale": "zh-CN",
+          "arch": "x86",
+          "file": "zh-cn_windows_10_enterprise_ltsc_2021_x86_dvd_30600d9c.iso",
+          "url": "https://buzzheavier.com/qiwl1ddy721v"
         },
         {
-          "locale": "it-IT",
-          "url": "https://go.microsoft.com/fwlink/p/?LinkID=2195167&clcid=0x410&culture=it-it&country=IT"
+          "locale": "en-US",
+          "arch": "x64",
+          "file": "en-us_windows_10_enterprise_ltsc_2021_x64_dvd_d289cf96.iso",
+          "url": "https://buzzheavier.com/pj97mvcpou4e"
         },
         {
-          "locale": "ja-JP",
-          "url": "https://go.microsoft.com/fwlink/p/?LinkID=2195167&clcid=0x411&culture=ja-jp&country=JP"
+          "locale": "en-US",
+          "arch": "x86",
+          "file": "en-us_windows_10_enterprise_ltsc_2021_x86_dvd_9f4aa95f.iso",
+          "url": "https://buzzheavier.com/2e3lg19or5as"
+        }
+      ],
+      "pinned": true
+    },
+    {
+      "id": "windows-10-ltsc-2019",
+      "family": "windows-archive",
+      "name": "Windows 10 LTSC 2019",
+      "version": "2019",
+      "build": null,
+      "arch": "x64",
+      "channel": "archive",
+      "source": "archive",
+      "skus": 2,
+      "links": [
+        {
+          "locale": "en-US",
+          "arch": "x64",
+          "file": "en_windows_10_enterprise_ltsc_2019_x64_dvd_5795bb03.iso",
+          "url": "https://buzzheavier.com/kmr0i1zoz8g8"
         },
         {
-          "locale": "ru-RU",
-          "url": "https://go.microsoft.com/fwlink/p/?LinkID=2195167&clcid=0x419&culture=ru-ru&country=RU"
+          "locale": "en-US",
+          "arch": "x86",
+          "file": "en_windows_10_enterprise_ltsc_2019_x86_dvd_892869c9.iso",
+          "url": "https://buzzheavier.com/9es30p2w8fsb"
+        }
+      ],
+      "pinned": true
+    },
+    {
+      "id": "windows-10-ltsb-2016",
+      "family": "windows-archive",
+      "name": "Windows 10 LTSB 2016",
+      "version": "2016",
+      "build": null,
+      "arch": "x64",
+      "channel": "archive",
+      "source": "archive",
+      "skus": 2,
+      "links": [
+        {
+          "locale": "en-US",
+          "arch": "x64",
+          "file": "en_windows_10_enterprise_2016_ltsb_x64_dvd_9059483.iso",
+          "url": "https://buzzheavier.com/ae46jbvqybiz"
         },
         {
-          "locale": "es-ES",
-          "url": "https://go.microsoft.com/fwlink/p/?LinkID=2195167&clcid=0x40a&culture=es-es&country=ES"
+          "locale": "en-US",
+          "arch": "x86",
+          "file": "en_windows_10_enterprise_2016_ltsb_x86_dvd_9060010.iso",
+          "url": "https://buzzheavier.com/kym06wh8mo3o"
         }
       ],
       "pinned": true

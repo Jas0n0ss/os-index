@@ -57,6 +57,7 @@
         }
         list.push(
             { group: 'Microsoft', logo: 'office', title: 'Office', hint: 'LTSC 2024', href: 'office.html', keys: 'office word excel microsoft' },
+            { group: 'Microsoft', title: 'Build a Windows ISO (UUP dump)', hint: 'guide', href: 'uup.html', keys: 'uup dump build iso create image' },
             { group: 'Microsoft', logo: 'chocolatey', title: 'Chocolatey', hint: 'post-install', href: 'chocolatey.html', keys: 'chocolatey choco packages software' },
             { group: 'Microsoft', logo: 'activation', title: 'Activation', hint: 'MAS', href: 'activation.html', keys: 'activation activate mas kms hwid' },
             { group: 'Actions', title: 'Open the terminal', hint: '$', href: 'index.html#console', keys: 'terminal console shell cli' },

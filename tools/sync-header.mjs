@@ -44,6 +44,7 @@ const PAGES = {
     'iso.html': DEFAULT_NOTE,
     'chocolatey.html': `Packages come from the Chocolatey community feed; ${site.name} is not affiliated with Chocolatey.`,
     'office.html': 'Installer catalogue links point at massgrave.dev; the installers themselves are Microsoft’s.',
+    'uup.html': 'Build commands for Microsoft’s own packages; UUP dump is not affiliated with Microsoft.',
     'tools.html': `Tools run in your browser; files you check and keys you enter never leave this page. ${site.name} is not affiliated with Microsoft.`,
     'activation.html': 'Activation explained in our own words, based on the guides at massgrave.dev. Not affiliated with Microsoft.',
 };

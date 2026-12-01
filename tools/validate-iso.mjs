@@ -46,6 +46,23 @@ for (const product of data.products ?? []) {
 
     for (const version of product.versions ?? []) {
         const where = `${label} ${version.label}`;
+
+        for (const image of version.images ?? []) {
+            check(typeof image.label === 'string' && image.label.length > 0, `${where}: an image has no label`);
+            check(typeof image.file === 'string' && /\.iso$/i.test(image.file), `${where}: image "${image.label}" needs an .iso file name`);
+            check(image.size == null || (Number.isInteger(image.size) && image.size > 0), `${where}: image "${image.label}" has a bad size`);
+            check(Array.isArray(image.links) && image.links.length > 0, `${where}: image "${image.label}" has no links`);
+            for (const link of image.links ?? []) {
+                const ok =
+                    link.kind === 'ed2k'
+                        ? /^ed2k:\/\/\|file\|[^|]+\|\d+\|[0-9a-f]{32}\|\/$/i.test(link.url ?? '')
+                        : link.kind === 'magnet'
+                            ? /^magnet:\?xt=urn:btih:[0-9a-f]{40}(&|$)/i.test(link.url ?? '')
+                            : false;
+                check(ok, `${where}: image "${image.label}" has a malformed ${link.kind ?? 'unknown'} link`);
+            }
+        }
+
         if (product.gated || !product.sources) {
             check(Array.isArray(version.links) && version.links.length > 0, `${where}: a sign-in product needs download links`);
             for (const link of version.links ?? []) check(isHttps(link.url), `${where}: link "${link.label}" must be https`);

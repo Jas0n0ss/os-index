@@ -16,6 +16,9 @@
     const escapeHtml = (value) =>
         String(value ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
     const safeUrl = (value) => (/^https:\/\//i.test(String(value ?? '')) ? String(value) : '#');
+    /** Download addresses that leave HTTP: eD2k and BitTorrent magnets. */
+    const protocolUrl = (value) =>
+        /^(https:\/\/|magnet:\?xt=urn:btih:[0-9a-f]{40}(&|$)|ed2k:\/\/\|file\|)/i.test(String(value ?? '')) ? String(value) : '#';
     const hostOf = (url) => {
         try {
             return new URL(url).host;
@@ -355,6 +358,7 @@
                     ${relatedProducts(product)}
                 </aside>
                 <section class="iso-pane" aria-live="polite">${product.gated || !release.files?.length ? gatedPane(product, release) : filesPane(product, release)}
+                    ${imagesPane(release)}
                     ${alternativesPane(product, release)}
                     ${timeline(product.versions.map((entry) => ({ name: entry.label, released: entry.released, eol: entry.eol })), { caption: 'Support timeline' })}
                 </section>
@@ -459,6 +463,42 @@
             </div>
             ${product.directLink === 'redhat-api' ? redHatTokenPane(release) : ''}
             <p class="iso-links"><a href="${escapeHtml(safeUrl(product.homepage))}" target="_blank" rel="noreferrer noopener">${escapeHtml(tr('Product page'))}</a></p>`;
+    }
+
+    /**
+     * SQL Server's Chinese ISO editions, which Microsoft only publishes over
+     * eD2k and BitTorrent. One row per link, so two links to the same ISO stay
+     * two ways of getting one file.
+     */
+    function imagesPane(release) {
+        const images = (release.images ?? []).flatMap((image) =>
+            (image.links ?? []).map((link) => ({ ...image, kind: link.kind, url: link.url })),
+        );
+        if (images.length === 0) return '';
+
+        return `
+            <section class="iso-images" aria-labelledby="images-title">
+                <h2 class="iso-label" id="images-title">${escapeHtml(tr('Chinese ISO images'))}</h2>
+                <p class="iso-mirror-note">${escapeHtml(tr('Microsoft’s Simplified Chinese images, shared over eD2k and BitTorrent. The button hands the link to your download client; copy it if the client asks for one.'))}</p>
+                <div class="iso-files" style="margin-top:14px">
+                    ${images
+                        .map(
+                            (image) => `
+                        <div class="iso-image">
+                            <div>
+                                <h3>${escapeHtml(tr(image.label))} <small class="iso-image-kind">${escapeHtml(image.kind === 'magnet' ? 'BitTorrent' : 'eD2k')}</small></h3>
+                                <div class="iso-meta">
+                                    ${image.file ? `<span class="name">${escapeHtml(image.file)}</span>` : ''}
+                                    ${image.size ? `<span>${escapeHtml(formatSize(image.size))}</span>` : ''}
+                                </div>
+                            </div>
+                            <a class="button" href="${escapeHtml(protocolUrl(image.url))}">${ICON_DOWNLOAD} ${escapeHtml(tr('Download'))}</a>
+                            <button class="link-button" type="button" data-copy="${escapeHtml(image.url)}">${escapeHtml(tr('Copy link'))}</button>
+                        </div>`,
+                        )
+                        .join('')}
+                </div>
+            </section>`;
     }
 
     /**

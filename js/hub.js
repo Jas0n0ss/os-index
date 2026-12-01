@@ -70,6 +70,7 @@
         { id: 'office', name: 'Office', version: 'LTSC 2024', href: 'office.html', platform: 'windows', keys: 'office word excel' },
         { id: 'chocolatey', name: 'Chocolatey', version: 'choco', href: 'chocolatey.html', platform: 'windows', keys: 'chocolatey choco packages' },
         { id: 'activation', name: 'Activation', version: 'guide', href: 'activation.html', platform: 'windows', keys: 'activation activate' },
+        { id: 'uup', name: 'UUP dump', version: 'build an ISO', href: 'uup.html', platform: 'windows', keys: 'uup dump build iso' },
     ];
     const POPULAR = ['windows-11', 'ubuntu', 'debian', 'fedora', 'rocky', 'linuxmint', 'proxmox', 'ventoy'];
     const mark = (id) => window.isoLogoFor?.(id, 'mega-logo') || '<span class="mega-logo mega-logo-empty" aria-hidden="true"></span>';

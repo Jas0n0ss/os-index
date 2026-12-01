@@ -1,5 +1,5 @@
 {
-  "$comment": "Curation policy for tools/update-products.mjs. Edit this file to change which Microsoft products are published, then let CI regenerate data/products.json.",
+  "$comment": "Curation policy for tools/update-products.mjs. Edit this file to change which Microsoft products are published, then let CI regenerate data/products.json. `locales` limits the download languages Microsoft products list (Chinese Simplified and English only); Windows 7 and 8.x stay excluded.",
   "apiBase": "https://api.gravesoft.dev/msdl",
   "discoveryWindow": 300,
   "families": [
@@ -23,7 +23,17 @@
       "source": "evalcenter",
       "match": "^Windows Server\\b",
       "retain": 3
+    },
+    {
+      "id": "windows-archive",
+      "label": "Archive",
+      "source": "archive",
+      "retain": 6
     }
+  ],
+  "locales": [
+    "zh-CN",
+    "en-US"
   ],
   "exclude": [
     "Windows 7",
@@ -77,17 +87,35 @@
     {
       "id": "windows-server-2025",
       "name": "Windows Server 2025",
-      "url": "https://www.microsoft.com/en-us/evalcenter/download-windows-server-2025"
+      "url": "https://www.microsoft.com/en-us/evalcenter/download-windows-server-2025",
+      "torrents": [
+        {
+          "label": "Simplified Chinese · November 2026",
+          "magnet": "magnet:?xt=urn:btih:0893124e95b71bd28aa99856bd88ed1a7ac723da&dn=zh-cn_windows_server_2025_updated_nov_2026_x64_dvd_a2a54929.iso&xl=8855566336"
+        }
+      ]
     },
     {
       "id": "windows-server-2022",
       "name": "Windows Server 2022",
-      "url": "https://www.microsoft.com/en-us/evalcenter/download-windows-server-2022"
+      "url": "https://www.microsoft.com/en-us/evalcenter/download-windows-server-2022",
+      "torrents": [
+        {
+          "label": "Simplified Chinese · September 2024",
+          "magnet": "magnet:?xt=urn:btih:40810feeda21cb5fbcfa2f4eebf2fd9356378412&dn=zh-cn_windows_server_2022_updated_sep_2024_x64_dvd_cab4e960.iso&xl=6155229184"
+        }
+      ]
     },
     {
       "id": "windows-server-2019",
       "name": "Windows Server 2019",
-      "url": "https://www.microsoft.com/en-us/evalcenter/download-windows-server-2019"
+      "url": "https://www.microsoft.com/en-us/evalcenter/download-windows-server-2019",
+      "torrents": [
+        {
+          "label": "Simplified Chinese · July 2020",
+          "magnet": "magnet:?xt=urn:btih:22A410DEA1B0886354A34D19E995BECBB7EBA15E&dn=cn_windows_server_2019_updated_july_2020_x64_dvd_2c9b67da.iso&xl=5675251712"
+        }
+      ]
     }
   ]
 }
