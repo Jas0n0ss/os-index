@@ -317,6 +317,31 @@ const scrapers = {
     },
 
     /** VirtIO drivers for Windows guests: the virtio-win ISO and guest tools, newest builds first. */
+    /** OpenCloudOS: ISOs per release and build; the mirrors publish no checksum files. */
+    async opencloudos(product, keep) {
+        const base = product.official.main;
+        const versions = newestFirst((await listDirs(base)).filter((name) => /^\d+(\.\d+)?$/.test(name))).slice(0, keep);
+        const releases = [];
+
+        for (const version of versions) {
+            const files = [];
+            let build = null;
+            for (const arch of ['x86_64', 'aarch64']) {
+                const dir = `${version}/isos/${arch}/`;
+                const builds = newestFirst((await listDirs(`${base}${dir}`)).filter((name) => /^\d{8}\.\d+$/.test(name)));
+                if (builds.length === 0) continue;
+                const stamp = builds[0];
+                build = build ?? stamp;
+                for (const name of (await listFiles(`${base}${dir}${stamp}/`)).filter((name) => name.endsWith('.iso'))) {
+                    const edition = name.match(/-(boot|everything|minimal)\.iso$/)?.[1] ?? 'iso';
+                    files.push({ edition, arch, name, tree: 'main', path: `${dir}${stamp}/${name}` });
+                }
+            }
+            if (files.length > 0) releases.push({ id: version, label: version, build, files });
+        }
+        return releases;
+    },
+
     /** TencentOS Server: per-release ISO trees with a SHA256 CHECKSUM file. */
     async tencentos(product, keep) {
         const base = product.official.main;

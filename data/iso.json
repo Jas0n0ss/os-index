@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T16:55:23.429Z",
+  "updated": "2026-12-01T16:59:29.610Z",
   "keep": 3,
   "platforms": [
     {
@@ -110,8 +110,8 @@
       "base": "https://mirrors.tuna.tsinghua.edu.cn/",
       "health": {
         "ok": true,
-        "ms": 537,
-        "checked": "2026-12-01T16:55:21.791Z"
+        "ms": 820,
+        "checked": "2026-12-01T16:59:27.746Z"
       }
     },
     {
@@ -122,8 +122,8 @@
       "base": "https://mirrors.ustc.edu.cn/",
       "health": {
         "ok": true,
-        "ms": 1226,
-        "checked": "2026-12-01T16:55:21.791Z"
+        "ms": 1133,
+        "checked": "2026-12-01T16:59:27.746Z"
       }
     },
     {
@@ -134,8 +134,8 @@
       "base": "https://mirrors.aliyun.com/",
       "health": {
         "ok": true,
-        "ms": 1399,
-        "checked": "2026-12-01T16:55:21.791Z"
+        "ms": 1309,
+        "checked": "2026-12-01T16:59:27.746Z"
       }
     },
     {
@@ -146,8 +146,8 @@
       "base": "https://mirror.xtom.com.hk/",
       "health": {
         "ok": true,
-        "ms": 408,
-        "checked": "2026-12-01T16:55:21.791Z"
+        "ms": 454,
+        "checked": "2026-12-01T16:59:27.746Z"
       }
     },
     {
@@ -158,8 +158,8 @@
       "base": "https://mirrors.xtom.jp/",
       "health": {
         "ok": true,
-        "ms": 530,
-        "checked": "2026-12-01T16:55:21.791Z"
+        "ms": 621,
+        "checked": "2026-12-01T16:59:27.746Z"
       }
     },
     {
@@ -170,8 +170,8 @@
       "base": "https://ftp.jaist.ac.jp/pub/Linux/",
       "health": {
         "ok": true,
-        "ms": 704,
-        "checked": "2026-12-01T16:55:21.791Z"
+        "ms": 795,
+        "checked": "2026-12-01T16:59:27.746Z"
       }
     },
     {
@@ -182,8 +182,8 @@
       "base": "https://mirror.freedif.org/",
       "health": {
         "ok": true,
-        "ms": 354,
-        "checked": "2026-12-01T16:55:21.791Z"
+        "ms": 355,
+        "checked": "2026-12-01T16:59:27.746Z"
       }
     },
     {
@@ -194,8 +194,8 @@
       "base": "https://mirrors.xtom.au/",
       "health": {
         "ok": true,
-        "ms": 530,
-        "checked": "2026-12-01T16:55:21.791Z"
+        "ms": 631,
+        "checked": "2026-12-01T16:59:27.746Z"
       }
     },
     {
@@ -206,8 +206,8 @@
       "base": "https://mirror.aarnet.edu.au/pub/",
       "health": {
         "ok": true,
-        "ms": 915,
-        "checked": "2026-12-01T16:55:21.791Z"
+        "ms": 856,
+        "checked": "2026-12-01T16:59:27.746Z"
       }
     },
     {
@@ -218,8 +218,8 @@
       "base": "https://mirrors.xtom.de/",
       "health": {
         "ok": true,
-        "ms": 421,
-        "checked": "2026-12-01T16:55:21.791Z"
+        "ms": 440,
+        "checked": "2026-12-01T16:59:27.746Z"
       }
     },
     {
@@ -230,8 +230,8 @@
       "base": "https://mirrors.xtom.nl/",
       "health": {
         "ok": true,
-        "ms": 414,
-        "checked": "2026-12-01T16:55:21.791Z"
+        "ms": 332,
+        "checked": "2026-12-01T16:59:27.746Z"
       }
     },
     {
@@ -242,8 +242,8 @@
       "base": "https://mirror.init7.net/",
       "health": {
         "ok": true,
-        "ms": 417,
-        "checked": "2026-12-01T16:55:21.791Z"
+        "ms": 386,
+        "checked": "2026-12-01T16:59:27.746Z"
       }
     },
     {
@@ -254,8 +254,8 @@
       "base": "https://mirrors.dotsrc.org/",
       "health": {
         "ok": true,
-        "ms": 480,
-        "checked": "2026-12-01T16:55:21.791Z"
+        "ms": 481,
+        "checked": "2026-12-01T16:59:27.746Z"
       }
     },
     {
@@ -266,8 +266,8 @@
       "base": "https://mirrors.xtom.com/",
       "health": {
         "ok": true,
-        "ms": 927,
-        "checked": "2026-12-01T16:55:21.791Z"
+        "ms": 1027,
+        "checked": "2026-12-01T16:59:27.746Z"
       }
     },
     {
@@ -278,8 +278,8 @@
       "base": "https://mirrors.edge.kernel.org/",
       "health": {
         "ok": true,
-        "ms": 406,
-        "checked": "2026-12-01T16:55:21.791Z"
+        "ms": 405,
+        "checked": "2026-12-01T16:59:27.746Z"
       }
     }
   ],
@@ -5557,6 +5557,7 @@
       "id": "opencloudos",
       "platform": "linux",
       "group": "server",
+      "checksumless": true,
       "name": "OpenCloudOS",
       "vendor": "OpenCloudOS Community",
       "summary": "Community server OS backed by Tencent, RHEL-compatible and shipped in long-term streams. Tencent's mirror carries the ISOs for every release.",
@@ -5564,46 +5565,177 @@
       "color": "#09b83e",
       "homepage": "https://www.opencloudos.org/",
       "kind": "software",
+      "sources": {
+        "official": {
+          "main": "https://mirrors.opencloudos.tech/opencloudos/"
+        }
+      },
       "versions": [
         {
           "id": "9.6",
           "label": "9.6",
-          "links": [
+          "build": "20260930.1",
+          "mirrors": [],
+          "files": [
             {
-              "label": "x86_64 ISOs",
-              "url": "https://mirrors.cloud.tencent.com/opencloudos/9.6/isos/x86_64/"
+              "edition": "everything",
+              "arch": "x86_64",
+              "name": "OpenCloudOS-9.6-20260930.1-x86_64-everything.iso",
+              "tree": "main",
+              "path": "9.6/isos/x86_64/20260930.1/OpenCloudOS-9.6-20260930.1-x86_64-everything.iso",
+              "size": 11754659840
             },
             {
-              "label": "Download page",
-              "url": "https://www.opencloudos.org/download"
+              "edition": "everything",
+              "arch": "aarch64",
+              "name": "OpenCloudOS-9.6-20260930.1-aarch64-everything.iso",
+              "tree": "main",
+              "path": "9.6/isos/aarch64/20260930.1/OpenCloudOS-9.6-20260930.1-aarch64-everything.iso",
+              "size": 11145730048
+            },
+            {
+              "edition": "Minimal",
+              "arch": "x86_64",
+              "name": "OpenCloudOS-9.6-20260930.1-x86_64-minimal.iso",
+              "tree": "main",
+              "path": "9.6/isos/x86_64/20260930.1/OpenCloudOS-9.6-20260930.1-x86_64-minimal.iso",
+              "size": 1713717248
+            },
+            {
+              "edition": "Minimal",
+              "arch": "aarch64",
+              "name": "OpenCloudOS-9.6-20260930.1-aarch64-minimal.iso",
+              "tree": "main",
+              "path": "9.6/isos/aarch64/20260930.1/OpenCloudOS-9.6-20260930.1-aarch64-minimal.iso",
+              "size": 1613852672
+            },
+            {
+              "edition": "Boot",
+              "arch": "x86_64",
+              "name": "OpenCloudOS-9.6-20260930.1-x86_64-boot.iso",
+              "tree": "main",
+              "path": "9.6/isos/x86_64/20260930.1/OpenCloudOS-9.6-20260930.1-x86_64-boot.iso",
+              "size": 1080000512
+            },
+            {
+              "edition": "Boot",
+              "arch": "aarch64",
+              "name": "OpenCloudOS-9.6-20260930.1-aarch64-boot.iso",
+              "tree": "main",
+              "path": "9.6/isos/aarch64/20260930.1/OpenCloudOS-9.6-20260930.1-aarch64-boot.iso",
+              "size": 1053720576
             }
           ]
         },
         {
           "id": "9.4",
           "label": "9.4",
-          "links": [
+          "build": "20260313.0",
+          "mirrors": [],
+          "files": [
             {
-              "label": "x86_64 ISOs",
-              "url": "https://mirrors.cloud.tencent.com/opencloudos/9.4/isos/x86_64/"
+              "edition": "everything",
+              "arch": "x86_64",
+              "name": "OpenCloudOS-9.4-20260313.0-x86_64-everything.iso",
+              "tree": "main",
+              "path": "9.4/isos/x86_64/20260313.0/OpenCloudOS-9.4-20260313.0-x86_64-everything.iso",
+              "size": 11863902208
             },
             {
-              "label": "Download page",
-              "url": "https://www.opencloudos.org/download"
+              "edition": "everything",
+              "arch": "aarch64",
+              "name": "OpenCloudOS-9.4-20260313.0-aarch64-everything.iso",
+              "tree": "main",
+              "path": "9.4/isos/aarch64/20260313.0/OpenCloudOS-9.4-20260313.0-aarch64-everything.iso",
+              "size": 11334201344
+            },
+            {
+              "edition": "Minimal",
+              "arch": "x86_64",
+              "name": "OpenCloudOS-9.4-20260313.0-x86_64-minimal.iso",
+              "tree": "main",
+              "path": "9.4/isos/x86_64/20260313.0/OpenCloudOS-9.4-20260313.0-x86_64-minimal.iso",
+              "size": 1616703488
+            },
+            {
+              "edition": "Minimal",
+              "arch": "aarch64",
+              "name": "OpenCloudOS-9.4-20260313.0-aarch64-minimal.iso",
+              "tree": "main",
+              "path": "9.4/isos/aarch64/20260313.0/OpenCloudOS-9.4-20260313.0-aarch64-minimal.iso",
+              "size": 1535909888
+            },
+            {
+              "edition": "Boot",
+              "arch": "x86_64",
+              "name": "OpenCloudOS-9.4-20260313.0-x86_64-boot.iso",
+              "tree": "main",
+              "path": "9.4/isos/x86_64/20260313.0/OpenCloudOS-9.4-20260313.0-x86_64-boot.iso",
+              "size": 1068451840
+            },
+            {
+              "edition": "Boot",
+              "arch": "aarch64",
+              "name": "OpenCloudOS-9.4-20260313.0-aarch64-boot.iso",
+              "tree": "main",
+              "path": "9.4/isos/aarch64/20260313.0/OpenCloudOS-9.4-20260313.0-aarch64-boot.iso",
+              "size": 1046208512
             }
           ]
         },
         {
           "id": "9.2",
           "label": "9.2",
-          "links": [
+          "build": "20250421.0",
+          "mirrors": [],
+          "files": [
             {
-              "label": "x86_64 ISOs",
-              "url": "https://mirrors.cloud.tencent.com/opencloudos/9.2/isos/x86_64/"
+              "edition": "everything",
+              "arch": "x86_64",
+              "name": "OpenCloudOS-9.2-20250421.0-x86_64-everything.iso",
+              "tree": "main",
+              "path": "9.2/isos/x86_64/20250421.0/OpenCloudOS-9.2-20250421.0-x86_64-everything.iso",
+              "size": 10734641152
             },
             {
-              "label": "Download page",
-              "url": "https://www.opencloudos.org/download"
+              "edition": "everything",
+              "arch": "aarch64",
+              "name": "OpenCloudOS-9.2-20250421.0-aarch64-everything.iso",
+              "tree": "main",
+              "path": "9.2/isos/aarch64/20250421.0/OpenCloudOS-9.2-20250421.0-aarch64-everything.iso",
+              "size": 10212352000
+            },
+            {
+              "edition": "Minimal",
+              "arch": "x86_64",
+              "name": "OpenCloudOS-9.2-20250421.0-x86_64-minimal.iso",
+              "tree": "main",
+              "path": "9.2/isos/x86_64/20250421.0/OpenCloudOS-9.2-20250421.0-x86_64-minimal.iso",
+              "size": 1410414592
+            },
+            {
+              "edition": "Minimal",
+              "arch": "aarch64",
+              "name": "OpenCloudOS-9.2-20250421.0-aarch64-minimal.iso",
+              "tree": "main",
+              "path": "9.2/isos/aarch64/20250421.0/OpenCloudOS-9.2-20250421.0-aarch64-minimal.iso",
+              "size": 1328211968
+            },
+            {
+              "edition": "Boot",
+              "arch": "x86_64",
+              "name": "OpenCloudOS-9.2-20250421.0-x86_64-boot.iso",
+              "tree": "main",
+              "path": "9.2/isos/x86_64/20250421.0/OpenCloudOS-9.2-20250421.0-x86_64-boot.iso",
+              "size": 822636544
+            },
+            {
+              "edition": "Boot",
+              "arch": "aarch64",
+              "name": "OpenCloudOS-9.2-20250421.0-aarch64-boot.iso",
+              "tree": "main",
+              "path": "9.2/isos/aarch64/20250421.0/OpenCloudOS-9.2-20250421.0-aarch64-boot.iso",
+              "size": 797632512
             }
           ]
         }
@@ -5626,8 +5758,12 @@
           "label": "4",
           "links": [
             {
-              "label": "Alibaba Cloud Linux 4",
-              "url": "https://mirrors.aliyun.com/alinux/4/"
+              "label": "x86-64 qcow2 (direct)",
+              "url": "https://alinux4.oss-cn-beijing.aliyuncs.com/images/aliyun_4_x64_20G_nocloud_alibase_20261119.qcow2"
+            },
+            {
+              "label": "arm64 qcow2 (direct)",
+              "url": "https://alinux4.oss-cn-beijing.aliyuncs.com/images/aliyun_4_arm64_20G_nocloud_alibase_20261119.qcow2"
             },
             {
               "label": "Documentation",
@@ -5640,8 +5776,12 @@
           "label": "3",
           "links": [
             {
-              "label": "Alibaba Cloud Linux 3 — images",
-              "url": "https://mirrors.aliyun.com/alinux/3/image/"
+              "label": "x86-64 qcow2 (direct)",
+              "url": "https://alinux3.oss-cn-hangzhou.aliyuncs.com/aliyun_3_x64_20G_nocloud_alibase_20261119.qcow2"
+            },
+            {
+              "label": "arm64 qcow2 (direct)",
+              "url": "https://alinux3.oss-cn-hangzhou.aliyuncs.com/aliyun_3_arm64_20G_nocloud_alibase_20261119.qcow2"
             },
             {
               "label": "Documentation",

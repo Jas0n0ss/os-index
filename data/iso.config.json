@@ -1576,57 +1576,18 @@
       "id": "opencloudos",
       "platform": "linux",
       "group": "server",
+      "scraper": "opencloudos",
+      "checksumless": true,
+      "official": {
+        "main": "https://mirrors.opencloudos.tech/opencloudos/"
+      },
       "name": "OpenCloudOS",
       "vendor": "OpenCloudOS Community",
       "summary": "Community server OS backed by Tencent, RHEL-compatible and shipped in long-term streams. Tencent's mirror carries the ISOs for every release.",
       "monogram": "OC",
       "color": "#09b83e",
       "homepage": "https://www.opencloudos.org/",
-      "kind": "software",
-      "versions": [
-        {
-          "id": "9.6",
-          "label": "9.6",
-          "links": [
-            {
-              "label": "x86_64 ISOs",
-              "url": "https://mirrors.cloud.tencent.com/opencloudos/9.6/isos/x86_64/"
-            },
-            {
-              "label": "Download page",
-              "url": "https://www.opencloudos.org/download"
-            }
-          ]
-        },
-        {
-          "id": "9.4",
-          "label": "9.4",
-          "links": [
-            {
-              "label": "x86_64 ISOs",
-              "url": "https://mirrors.cloud.tencent.com/opencloudos/9.4/isos/x86_64/"
-            },
-            {
-              "label": "Download page",
-              "url": "https://www.opencloudos.org/download"
-            }
-          ]
-        },
-        {
-          "id": "9.2",
-          "label": "9.2",
-          "links": [
-            {
-              "label": "x86_64 ISOs",
-              "url": "https://mirrors.cloud.tencent.com/opencloudos/9.2/isos/x86_64/"
-            },
-            {
-              "label": "Download page",
-              "url": "https://www.opencloudos.org/download"
-            }
-          ]
-        }
-      ]
+      "kind": "software"
     },
     {
       "id": "alibaba-cloud-linux",
@@ -1645,8 +1606,12 @@
           "label": "4",
           "links": [
             {
-              "label": "Alibaba Cloud Linux 4",
-              "url": "https://mirrors.aliyun.com/alinux/4/"
+              "label": "x86-64 qcow2 (direct)",
+              "url": "https://alinux4.oss-cn-beijing.aliyuncs.com/images/aliyun_4_x64_20G_nocloud_alibase_20261119.qcow2"
+            },
+            {
+              "label": "arm64 qcow2 (direct)",
+              "url": "https://alinux4.oss-cn-beijing.aliyuncs.com/images/aliyun_4_arm64_20G_nocloud_alibase_20261119.qcow2"
             },
             {
               "label": "Documentation",
@@ -1659,8 +1624,12 @@
           "label": "3",
           "links": [
             {
-              "label": "Alibaba Cloud Linux 3 — images",
-              "url": "https://mirrors.aliyun.com/alinux/3/image/"
+              "label": "x86-64 qcow2 (direct)",
+              "url": "https://alinux3.oss-cn-hangzhou.aliyuncs.com/aliyun_3_x64_20G_nocloud_alibase_20261119.qcow2"
+            },
+            {
+              "label": "arm64 qcow2 (direct)",
+              "url": "https://alinux3.oss-cn-hangzhou.aliyuncs.com/aliyun_3_arm64_20G_nocloud_alibase_20261119.qcow2"
             },
             {
               "label": "Documentation",

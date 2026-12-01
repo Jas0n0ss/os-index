@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-01T16:55:27.270Z",
-  "updated": "2026-12-01T16:55:23.429Z",
+  "generated": "2026-12-01T16:59:29.753Z",
+  "updated": "2026-12-01T16:59:29.610Z",
   "id": "alibaba-cloud-linux",
   "name": "Alibaba Cloud Linux",
   "platform": "linux",
@@ -20,8 +20,12 @@
       "files": [],
       "links": [
         {
-          "label": "Alibaba Cloud Linux 4",
-          "url": "https://mirrors.aliyun.com/alinux/4/"
+          "label": "x86-64 qcow2 (direct)",
+          "url": "https://alinux4.oss-cn-beijing.aliyuncs.com/images/aliyun_4_x64_20G_nocloud_alibase_20261119.qcow2"
+        },
+        {
+          "label": "arm64 qcow2 (direct)",
+          "url": "https://alinux4.oss-cn-beijing.aliyuncs.com/images/aliyun_4_arm64_20G_nocloud_alibase_20261119.qcow2"
         },
         {
           "label": "Documentation",
@@ -39,8 +43,12 @@
       "files": [],
       "links": [
         {
-          "label": "Alibaba Cloud Linux 3 — images",
-          "url": "https://mirrors.aliyun.com/alinux/3/image/"
+          "label": "x86-64 qcow2 (direct)",
+          "url": "https://alinux3.oss-cn-hangzhou.aliyuncs.com/aliyun_3_x64_20G_nocloud_alibase_20261119.qcow2"
+        },
+        {
+          "label": "arm64 qcow2 (direct)",
+          "url": "https://alinux3.oss-cn-hangzhou.aliyuncs.com/aliyun_3_arm64_20G_nocloud_alibase_20261119.qcow2"
         },
         {
           "label": "Documentation",

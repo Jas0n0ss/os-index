@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-01T16:55:27.270Z",
-  "updated": "2026-12-01T16:55:23.429Z",
+  "generated": "2026-12-01T16:59:29.753Z",
+  "updated": "2026-12-01T16:59:29.610Z",
   "id": "opencloudos",
   "name": "OpenCloudOS",
   "platform": "linux",
@@ -17,17 +17,75 @@
       "released": null,
       "eol": null,
       "supported": null,
-      "files": [],
-      "links": [
+      "files": [
         {
-          "label": "x86_64 ISOs",
-          "url": "https://mirrors.cloud.tencent.com/opencloudos/9.6/isos/x86_64/"
+          "name": "OpenCloudOS-9.6-20260930.1-x86_64-everything.iso",
+          "edition": "everything",
+          "arch": "x86_64",
+          "size": 11754659840,
+          "sha256": null,
+          "sha512": null,
+          "md5": null,
+          "url": "https://mirrors.opencloudos.tech/opencloudos/9.6/isos/x86_64/20260930.1/OpenCloudOS-9.6-20260930.1-x86_64-everything.iso",
+          "mirrors": []
         },
         {
-          "label": "Download page",
-          "url": "https://www.opencloudos.org/download"
+          "name": "OpenCloudOS-9.6-20260930.1-aarch64-everything.iso",
+          "edition": "everything",
+          "arch": "aarch64",
+          "size": 11145730048,
+          "sha256": null,
+          "sha512": null,
+          "md5": null,
+          "url": "https://mirrors.opencloudos.tech/opencloudos/9.6/isos/aarch64/20260930.1/OpenCloudOS-9.6-20260930.1-aarch64-everything.iso",
+          "mirrors": []
+        },
+        {
+          "name": "OpenCloudOS-9.6-20260930.1-x86_64-minimal.iso",
+          "edition": "Minimal",
+          "arch": "x86_64",
+          "size": 1713717248,
+          "sha256": null,
+          "sha512": null,
+          "md5": null,
+          "url": "https://mirrors.opencloudos.tech/opencloudos/9.6/isos/x86_64/20260930.1/OpenCloudOS-9.6-20260930.1-x86_64-minimal.iso",
+          "mirrors": []
+        },
+        {
+          "name": "OpenCloudOS-9.6-20260930.1-aarch64-minimal.iso",
+          "edition": "Minimal",
+          "arch": "aarch64",
+          "size": 1613852672,
+          "sha256": null,
+          "sha512": null,
+          "md5": null,
+          "url": "https://mirrors.opencloudos.tech/opencloudos/9.6/isos/aarch64/20260930.1/OpenCloudOS-9.6-20260930.1-aarch64-minimal.iso",
+          "mirrors": []
+        },
+        {
+          "name": "OpenCloudOS-9.6-20260930.1-x86_64-boot.iso",
+          "edition": "Boot",
+          "arch": "x86_64",
+          "size": 1080000512,
+          "sha256": null,
+          "sha512": null,
+          "md5": null,
+          "url": "https://mirrors.opencloudos.tech/opencloudos/9.6/isos/x86_64/20260930.1/OpenCloudOS-9.6-20260930.1-x86_64-boot.iso",
+          "mirrors": []
+        },
+        {
+          "name": "OpenCloudOS-9.6-20260930.1-aarch64-boot.iso",
+          "edition": "Boot",
+          "arch": "aarch64",
+          "size": 1053720576,
+          "sha256": null,
+          "sha512": null,
+          "md5": null,
+          "url": "https://mirrors.opencloudos.tech/opencloudos/9.6/isos/aarch64/20260930.1/OpenCloudOS-9.6-20260930.1-aarch64-boot.iso",
+          "mirrors": []
         }
-      ]
+      ],
+      "links": []
     },
     {
       "id": "9.4",
@@ -36,17 +94,75 @@
       "released": null,
       "eol": null,
       "supported": null,
-      "files": [],
-      "links": [
+      "files": [
         {
-          "label": "x86_64 ISOs",
-          "url": "https://mirrors.cloud.tencent.com/opencloudos/9.4/isos/x86_64/"
+          "name": "OpenCloudOS-9.4-20260313.0-x86_64-everything.iso",
+          "edition": "everything",
+          "arch": "x86_64",
+          "size": 11863902208,
+          "sha256": null,
+          "sha512": null,
+          "md5": null,
+          "url": "https://mirrors.opencloudos.tech/opencloudos/9.4/isos/x86_64/20260313.0/OpenCloudOS-9.4-20260313.0-x86_64-everything.iso",
+          "mirrors": []
         },
         {
-          "label": "Download page",
-          "url": "https://www.opencloudos.org/download"
+          "name": "OpenCloudOS-9.4-20260313.0-aarch64-everything.iso",
+          "edition": "everything",
+          "arch": "aarch64",
+          "size": 11334201344,
+          "sha256": null,
+          "sha512": null,
+          "md5": null,
+          "url": "https://mirrors.opencloudos.tech/opencloudos/9.4/isos/aarch64/20260313.0/OpenCloudOS-9.4-20260313.0-aarch64-everything.iso",
+          "mirrors": []
+        },
+        {
+          "name": "OpenCloudOS-9.4-20260313.0-x86_64-minimal.iso",
+          "edition": "Minimal",
+          "arch": "x86_64",
+          "size": 1616703488,
+          "sha256": null,
+          "sha512": null,
+          "md5": null,
+          "url": "https://mirrors.opencloudos.tech/opencloudos/9.4/isos/x86_64/20260313.0/OpenCloudOS-9.4-20260313.0-x86_64-minimal.iso",
+          "mirrors": []
+        },
+        {
+          "name": "OpenCloudOS-9.4-20260313.0-aarch64-minimal.iso",
+          "edition": "Minimal",
+          "arch": "aarch64",
+          "size": 1535909888,
+          "sha256": null,
+          "sha512": null,
+          "md5": null,
+          "url": "https://mirrors.opencloudos.tech/opencloudos/9.4/isos/aarch64/20260313.0/OpenCloudOS-9.4-20260313.0-aarch64-minimal.iso",
+          "mirrors": []
+        },
+        {
+          "name": "OpenCloudOS-9.4-20260313.0-x86_64-boot.iso",
+          "edition": "Boot",
+          "arch": "x86_64",
+          "size": 1068451840,
+          "sha256": null,
+          "sha512": null,
+          "md5": null,
+          "url": "https://mirrors.opencloudos.tech/opencloudos/9.4/isos/x86_64/20260313.0/OpenCloudOS-9.4-20260313.0-x86_64-boot.iso",
+          "mirrors": []
+        },
+        {
+          "name": "OpenCloudOS-9.4-20260313.0-aarch64-boot.iso",
+          "edition": "Boot",
+          "arch": "aarch64",
+          "size": 1046208512,
+          "sha256": null,
+          "sha512": null,
+          "md5": null,
+          "url": "https://mirrors.opencloudos.tech/opencloudos/9.4/isos/aarch64/20260313.0/OpenCloudOS-9.4-20260313.0-aarch64-boot.iso",
+          "mirrors": []
         }
-      ]
+      ],
+      "links": []
     },
     {
       "id": "9.2",
@@ -55,17 +171,75 @@
       "released": null,
       "eol": null,
       "supported": null,
-      "files": [],
-      "links": [
+      "files": [
         {
-          "label": "x86_64 ISOs",
-          "url": "https://mirrors.cloud.tencent.com/opencloudos/9.2/isos/x86_64/"
+          "name": "OpenCloudOS-9.2-20250421.0-x86_64-everything.iso",
+          "edition": "everything",
+          "arch": "x86_64",
+          "size": 10734641152,
+          "sha256": null,
+          "sha512": null,
+          "md5": null,
+          "url": "https://mirrors.opencloudos.tech/opencloudos/9.2/isos/x86_64/20250421.0/OpenCloudOS-9.2-20250421.0-x86_64-everything.iso",
+          "mirrors": []
         },
         {
-          "label": "Download page",
-          "url": "https://www.opencloudos.org/download"
+          "name": "OpenCloudOS-9.2-20250421.0-aarch64-everything.iso",
+          "edition": "everything",
+          "arch": "aarch64",
+          "size": 10212352000,
+          "sha256": null,
+          "sha512": null,
+          "md5": null,
+          "url": "https://mirrors.opencloudos.tech/opencloudos/9.2/isos/aarch64/20250421.0/OpenCloudOS-9.2-20250421.0-aarch64-everything.iso",
+          "mirrors": []
+        },
+        {
+          "name": "OpenCloudOS-9.2-20250421.0-x86_64-minimal.iso",
+          "edition": "Minimal",
+          "arch": "x86_64",
+          "size": 1410414592,
+          "sha256": null,
+          "sha512": null,
+          "md5": null,
+          "url": "https://mirrors.opencloudos.tech/opencloudos/9.2/isos/x86_64/20250421.0/OpenCloudOS-9.2-20250421.0-x86_64-minimal.iso",
+          "mirrors": []
+        },
+        {
+          "name": "OpenCloudOS-9.2-20250421.0-aarch64-minimal.iso",
+          "edition": "Minimal",
+          "arch": "aarch64",
+          "size": 1328211968,
+          "sha256": null,
+          "sha512": null,
+          "md5": null,
+          "url": "https://mirrors.opencloudos.tech/opencloudos/9.2/isos/aarch64/20250421.0/OpenCloudOS-9.2-20250421.0-aarch64-minimal.iso",
+          "mirrors": []
+        },
+        {
+          "name": "OpenCloudOS-9.2-20250421.0-x86_64-boot.iso",
+          "edition": "Boot",
+          "arch": "x86_64",
+          "size": 822636544,
+          "sha256": null,
+          "sha512": null,
+          "md5": null,
+          "url": "https://mirrors.opencloudos.tech/opencloudos/9.2/isos/x86_64/20250421.0/OpenCloudOS-9.2-20250421.0-x86_64-boot.iso",
+          "mirrors": []
+        },
+        {
+          "name": "OpenCloudOS-9.2-20250421.0-aarch64-boot.iso",
+          "edition": "Boot",
+          "arch": "aarch64",
+          "size": 797632512,
+          "sha256": null,
+          "sha512": null,
+          "md5": null,
+          "url": "https://mirrors.opencloudos.tech/opencloudos/9.2/isos/aarch64/20250421.0/OpenCloudOS-9.2-20250421.0-aarch64-boot.iso",
+          "mirrors": []
         }
-      ]
+      ],
+      "links": []
     }
   ]
 }

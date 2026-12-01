@@ -580,8 +580,10 @@
                     <div class="iso-meta">
                         <span class="name">${escapeHtml(file.name)}</span>
                         ${file.size ? `<span>${escapeHtml(formatSize(file.size))}</span>` : ''}
-                        <span class="iso-hash">${file.sha256 ? 'SHA256' : file.sha512 ? 'SHA512' : 'MD5'} <span title="${escapeHtml(file.sha256 ?? file.sha512 ?? file.md5)}">${escapeHtml((file.sha256 ?? file.sha512 ?? file.md5).slice(0, 8))}…${escapeHtml((file.sha256 ?? file.sha512 ?? file.md5).slice(-4))}</span>
-                            <button class="link-button" type="button" data-copy="${escapeHtml(file.sha256 ?? file.sha512 ?? file.md5)}">${escapeHtml(tr('Copy'))}</button></span>
+                        ${file.sha256 || file.sha512 || file.md5
+                            ? `<span class="iso-hash">${file.sha256 ? 'SHA256' : file.sha512 ? 'SHA512' : 'MD5'} <span title="${escapeHtml(file.sha256 ?? file.sha512 ?? file.md5)}">${escapeHtml((file.sha256 ?? file.sha512 ?? file.md5).slice(0, 8))}…${escapeHtml((file.sha256 ?? file.sha512 ?? file.md5).slice(-4))}</span>
+                            <button class="link-button" type="button" data-copy="${escapeHtml(file.sha256 ?? file.sha512 ?? file.md5)}">${escapeHtml(tr('Copy'))}</button></span>`
+                            : `<span class="iso-hash">${escapeHtml(tr('No checksum published'))}</span>`}
                     </div>
                     <div class="iso-cmds">
                         <span>${escapeHtml(tr('Copy command'))}</span>
@@ -647,8 +649,14 @@
 
     /** Shell one-liners that download a file and verify its SHA-256. */
     function commands(url, file) {
+        const hash = file.sha256 ?? file.sha512 ?? file.md5 ?? null;
+        if (!hash) {
+            return {
+                sh: `curl -fLO '${url}'`,
+                ps: `Invoke-WebRequest '${url}' -OutFile '${file.name}'`,
+            };
+        }
         const sha = file.sha256 ? { bits: 256, algo: 'SHA256' } : file.sha512 ? { bits: 512, algo: 'SHA512' } : { bits: 128, algo: 'MD5' };
-        const hash = file.sha256 ?? file.sha512 ?? file.md5;
         const sh = sha.bits === 128
             ? `curl -fLO '${url}' && md5sum '${file.name}'`
             : `curl -fLO '${url}' && echo '${hash}  ${file.name}' | (sha${sha.bits}sum -c 2>/dev/null || shasum -a ${sha.bits} -c)`;
