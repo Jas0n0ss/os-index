@@ -839,6 +839,14 @@
         "Filter products": "筛选产品",
         "Filter by product, vendor or release": "按产品、发行方或版本筛选",
         "No products match": "没有匹配的产品",
+        "Desktop hypervisors": "桌面虚拟化",
+        "Clients": "客户端",
+        "Type-1 hypervisor for bare-metal hosts. Broadcom gates the official installer behind an account; the community keeps a build list and mirrors.": "面向物理服务器的裸金属 Type-1 虚拟化平台。官方安装包需要 Broadcom 账号，社区维护了构建列表与镜像。",
+        "The management plane for vSphere, shipped as the VCSA appliance image. Broadcom distributes it from the download portal.": "vSphere 的管理平面，以 VCSA 虚拟设备镜像发布，由 Broadcom 下载门户分发。",
+        "Desktop hypervisor for Windows and Linux. Broadcom publishes trial installers; the community list tracks the current build.": "面向 Windows 与 Linux 的桌面虚拟化软件。Broadcom 提供试用安装包，社区列表跟踪当前构建。",
+        "Desktop hypervisor for Apple silicon and Intel Macs, the macOS counterpart to Workstation.": "面向 Apple 芯片与 Intel Mac 的桌面虚拟化软件，Workstation 的 macOS 版本。",
+        "Standalone remote console for vSphere virtual machines, for hosts without the vSphere Client.": "独立的 vSphere 虚拟机远程控制台，适用于没有 vSphere Client 的机器。",
+        "Community build lists mirror the current installers; the official downloads need a Broadcom account.": "社区构建列表收录了当前的安装包；官方下载需要 Broadcom 账号。",
     };
     const DICT = { zh: ZH, en: {} };
     let lang = 'en';

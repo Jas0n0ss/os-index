@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T16:59:29.753Z",
+  "generated": "2026-12-01T22:55:10.599Z",
   "site": "https://os.404x.io",
   "products": [
     {
@@ -507,6 +507,61 @@
       "page": "https://os.404x.io/iso.html?id=talos",
       "latest": "1.14.7",
       "api": "https://os.404x.io/api/v1/products/talos.json"
+    },
+    {
+      "id": "esxi",
+      "name": "VMware ESXi",
+      "platform": "virt",
+      "vendor": "VMware by Broadcom",
+      "signIn": null,
+      "homepage": "https://support.broadcom.com/group/ecx/downloads",
+      "page": "https://os.404x.io/iso.html?id=esxi",
+      "latest": "9.0.0",
+      "api": "https://os.404x.io/api/v1/products/esxi.json"
+    },
+    {
+      "id": "vcenter",
+      "name": "VMware vCenter Server",
+      "platform": "virt",
+      "vendor": "VMware by Broadcom",
+      "signIn": null,
+      "homepage": "https://support.broadcom.com/group/ecx/downloads",
+      "page": "https://os.404x.io/iso.html?id=vcenter",
+      "latest": "9.0.0",
+      "api": "https://os.404x.io/api/v1/products/vcenter.json"
+    },
+    {
+      "id": "vmware-workstation-pro",
+      "name": "VMware Workstation Pro",
+      "platform": "virt",
+      "vendor": "VMware by Broadcom",
+      "signIn": null,
+      "homepage": "https://www.vmware.com/products/desktop-hypervisor/workstation-and-fusion",
+      "page": "https://os.404x.io/iso.html?id=vmware-workstation-pro",
+      "latest": "17.6.4",
+      "api": "https://os.404x.io/api/v1/products/vmware-workstation-pro.json"
+    },
+    {
+      "id": "vmware-fusion-pro",
+      "name": "VMware Fusion Pro",
+      "platform": "virt",
+      "vendor": "VMware by Broadcom",
+      "signIn": null,
+      "homepage": "https://www.vmware.com/products/desktop-hypervisor/workstation-and-fusion",
+      "page": "https://os.404x.io/iso.html?id=vmware-fusion-pro",
+      "latest": "13.6.4",
+      "api": "https://os.404x.io/api/v1/products/vmware-fusion-pro.json"
+    },
+    {
+      "id": "vmrc",
+      "name": "VMware Remote Console",
+      "platform": "virt",
+      "vendor": "VMware by Broadcom",
+      "signIn": null,
+      "homepage": "https://support.broadcom.com/group/ecx/downloads",
+      "page": "https://os.404x.io/iso.html?id=vmrc",
+      "latest": "13.0.0",
+      "api": "https://os.404x.io/api/v1/products/vmrc.json"
     },
     {
       "id": "windows-11",

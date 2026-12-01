@@ -1,0 +1,52 @@
+{
+  "generated": "2026-12-01T22:55:10.599Z",
+  "updated": "2026-12-01T16:59:29.610Z",
+  "id": "vmrc",
+  "name": "VMware Remote Console",
+  "platform": "virt",
+  "vendor": "VMware by Broadcom",
+  "signIn": null,
+  "homepage": "https://support.broadcom.com/group/ecx/downloads",
+  "page": "https://os.404x.io/iso.html?id=vmrc",
+  "summary": "Standalone remote console for vSphere virtual machines, for hosts without the vSphere Client.",
+  "releases": [
+    {
+      "id": "13.0.0",
+      "label": "13.0.0",
+      "lts": false,
+      "released": null,
+      "eol": null,
+      "supported": null,
+      "files": [],
+      "links": [
+        {
+          "label": "Build list",
+          "url": "https://github.com/ayebrian/vmware-downloads#vmrc"
+        },
+        {
+          "label": "Broadcom downloads",
+          "url": "https://support.broadcom.com/group/ecx/downloads"
+        }
+      ]
+    },
+    {
+      "id": "12.0.5",
+      "label": "12.0.5",
+      "lts": false,
+      "released": null,
+      "eol": null,
+      "supported": null,
+      "files": [],
+      "links": [
+        {
+          "label": "Build list",
+          "url": "https://github.com/ayebrian/vmware-downloads#vmrc"
+        },
+        {
+          "label": "Broadcom downloads",
+          "url": "https://support.broadcom.com/group/ecx/downloads"
+        }
+      ]
+    }
+  ]
+}

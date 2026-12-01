@@ -301,6 +301,7 @@ storage; Database → Open source, Commercial; Tools → Runtimes for the JDKs),
 | Anolis OS | vendor mirror | ISOs and SHA-256 read from mirrors.openanolis.cn |
 | Alibaba Cloud Linux | Alibaba OSS | no ISO: the product links the official x86-64 and arm64 cloud images (qcow2) for each release |
 | Talos Linux | Sidero Labs GitHub releases | metal ISOs with GitHub's SHA-256 digests, read every run |
+| VMware ESXi, vCenter, Workstation, Fusion, VMRC | Broadcom + community build lists | official installers need a Broadcom account; the community lists (esxi.fr, hausmer.com, the vmware-downloads repo) track builds and mirrors |
 | MySQL, MariaDB, PostgreSQL | each project's download page | direct Windows binaries (MySQL CDN, MariaDB archive, EDB) plus the project's own download page and repositories |
 | Oracle Database | Oracle download portal | full installers need an Oracle account; the free 23ai edition does not |
 | OpenJDK | Eclipse Adoptium (Temurin) | direct JDK archives through the Adoptium API, plus the release browser |

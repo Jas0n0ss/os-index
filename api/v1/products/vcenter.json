@@ -1,0 +1,71 @@
+{
+  "generated": "2026-12-01T22:55:10.599Z",
+  "updated": "2026-12-01T16:59:29.610Z",
+  "id": "vcenter",
+  "name": "VMware vCenter Server",
+  "platform": "virt",
+  "vendor": "VMware by Broadcom",
+  "signIn": null,
+  "homepage": "https://support.broadcom.com/group/ecx/downloads",
+  "page": "https://os.404x.io/iso.html?id=vcenter",
+  "summary": "The management plane for vSphere, shipped as the VCSA appliance image. Broadcom distributes it from the download portal.",
+  "releases": [
+    {
+      "id": "9.0.0",
+      "label": "9.0.0",
+      "lts": false,
+      "released": null,
+      "eol": null,
+      "supported": null,
+      "files": [],
+      "links": [
+        {
+          "label": "VCSA build list",
+          "url": "https://github.com/ayebrian/vmware-downloads#9x"
+        },
+        {
+          "label": "Broadcom downloads",
+          "url": "https://support.broadcom.com/group/ecx/downloads"
+        }
+      ]
+    },
+    {
+      "id": "8.0.3",
+      "label": "8.0.3",
+      "lts": false,
+      "released": null,
+      "eol": null,
+      "supported": null,
+      "files": [],
+      "links": [
+        {
+          "label": "VCSA build list",
+          "url": "https://github.com/ayebrian/vmware-downloads#8x"
+        },
+        {
+          "label": "Broadcom downloads",
+          "url": "https://support.broadcom.com/group/ecx/downloads"
+        }
+      ]
+    },
+    {
+      "id": "7.0.3",
+      "label": "7.0.3",
+      "lts": false,
+      "released": null,
+      "eol": null,
+      "supported": null,
+      "files": [],
+      "links": [
+        {
+          "label": "VCSA build list",
+          "url": "https://github.com/ayebrian/vmware-downloads#7x"
+        },
+        {
+          "label": "Broadcom downloads",
+          "url": "https://support.broadcom.com/group/ecx/downloads"
+        }
+      ]
+    }
+  ]
+}

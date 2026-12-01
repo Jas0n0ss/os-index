@@ -460,7 +460,9 @@
                     : `<a class="button${index ? ' button-secondary' : ''}" href="${escapeHtml(safeUrl(link.url))}" target="_blank" rel="noreferrer noopener">${escapeHtml(tr(link.label))} ${ICON_EXTERNAL}</a>`)
             .join('');
         const signInLinks = product.gated && (release.links ?? []).some((link) => link.direct);
-        const intro = signInLinks
+        const intro = product.linkNote
+            ? tr(product.linkNote)
+            : signInLinks
             ? tr('Each button opens the vendor’s sign-in with your own {account}, then downloads that file.').replace('{account}', tr(product.gated))
             : product.gated
             ? tr('This vendor only hands out its downloads after you sign in with a {account}. Pick a release here, then download it from the vendor’s portal.').replace('{account}', tr(product.gated))

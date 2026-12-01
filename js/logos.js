@@ -21,6 +21,7 @@ window.isoLogos = {
     anolis: 'anolis.png',
     'alibaba-cloud-linux': 'alibabacloud.svg',
     talos: 'talos.svg',
+    esxi: 'vmware.svg',
     'oracle-database': 'oracle.png',
     'oracle-jdk': 'oracle.png',
     office: 'office.svg',

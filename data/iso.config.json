@@ -69,6 +69,14 @@
           "label": "Server hypervisors"
         },
         {
+          "id": "desktop",
+          "label": "Desktop hypervisors"
+        },
+        {
+          "id": "clients",
+          "label": "Clients"
+        },
+        {
           "id": "drivers",
           "label": "Guest drivers"
         }
@@ -1698,6 +1706,241 @@
       "color": "#ff7300",
       "homepage": "https://www.talos.dev/",
       "kind": "software"
+    },
+    {
+      "id": "esxi",
+      "platform": "virt",
+      "group": "hypervisor",
+      "name": "VMware ESXi",
+      "vendor": "VMware by Broadcom",
+      "summary": "Type-1 hypervisor for bare-metal hosts. Broadcom gates the official installer behind an account; the community keeps a build list and mirrors.",
+      "linkNote": "Community build lists mirror the current installers; the official downloads need a Broadcom account.",
+      "monogram": "ESXi",
+      "color": "#607078",
+      "homepage": "https://support.broadcom.com/group/ecx/downloads",
+      "kind": "software",
+      "versions": [
+        {
+          "id": "9.0.0",
+          "label": "9.0.0",
+          "links": [
+            {
+              "label": "Build list and mirrors",
+              "url": "https://github.com/ayebrian/vmware-downloads#9x"
+            },
+            {
+              "label": "esxi.fr tracker",
+              "url": "https://esxi.fr/"
+            },
+            {
+              "label": "Broadcom downloads",
+              "url": "https://support.broadcom.com/group/ecx/downloads"
+            }
+          ]
+        },
+        {
+          "id": "8.0U3g",
+          "label": "8.0U3g",
+          "links": [
+            {
+              "label": "Build list and mirrors",
+              "url": "https://github.com/ayebrian/vmware-downloads#8x"
+            },
+            {
+              "label": "esxi.fr tracker",
+              "url": "https://esxi.fr/"
+            },
+            {
+              "label": "Broadcom downloads",
+              "url": "https://support.broadcom.com/group/ecx/downloads"
+            }
+          ]
+        },
+        {
+          "id": "7.0U3n",
+          "label": "7.0U3n",
+          "links": [
+            {
+              "label": "Build list and mirrors",
+              "url": "https://github.com/ayebrian/vmware-downloads#7x"
+            },
+            {
+              "label": "esxi.fr tracker",
+              "url": "https://esxi.fr/"
+            },
+            {
+              "label": "Broadcom downloads",
+              "url": "https://support.broadcom.com/group/ecx/downloads"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vcenter",
+      "platform": "virt",
+      "group": "hypervisor",
+      "name": "VMware vCenter Server",
+      "vendor": "VMware by Broadcom",
+      "summary": "The management plane for vSphere, shipped as the VCSA appliance image. Broadcom distributes it from the download portal.",
+      "linkNote": "Community build lists mirror the current installers; the official downloads need a Broadcom account.",
+      "monogram": "vC",
+      "color": "#1f4e79",
+      "homepage": "https://support.broadcom.com/group/ecx/downloads",
+      "kind": "software",
+      "versions": [
+        {
+          "id": "9.0.0",
+          "label": "9.0.0",
+          "links": [
+            {
+              "label": "VCSA build list",
+              "url": "https://github.com/ayebrian/vmware-downloads#9x"
+            },
+            {
+              "label": "Broadcom downloads",
+              "url": "https://support.broadcom.com/group/ecx/downloads"
+            }
+          ]
+        },
+        {
+          "id": "8.0.3",
+          "label": "8.0.3",
+          "links": [
+            {
+              "label": "VCSA build list",
+              "url": "https://github.com/ayebrian/vmware-downloads#8x"
+            },
+            {
+              "label": "Broadcom downloads",
+              "url": "https://support.broadcom.com/group/ecx/downloads"
+            }
+          ]
+        },
+        {
+          "id": "7.0.3",
+          "label": "7.0.3",
+          "links": [
+            {
+              "label": "VCSA build list",
+              "url": "https://github.com/ayebrian/vmware-downloads#7x"
+            },
+            {
+              "label": "Broadcom downloads",
+              "url": "https://support.broadcom.com/group/ecx/downloads"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vmware-workstation-pro",
+      "platform": "virt",
+      "group": "desktop",
+      "name": "VMware Workstation Pro",
+      "vendor": "VMware by Broadcom",
+      "summary": "Desktop hypervisor for Windows and Linux. Broadcom publishes trial installers; the community list tracks the current build.",
+      "linkNote": "Community build lists mirror the current installers; the official downloads need a Broadcom account.",
+      "monogram": "WS",
+      "color": "#607078",
+      "homepage": "https://www.vmware.com/products/desktop-hypervisor/workstation-and-fusion",
+      "kind": "software",
+      "versions": [
+        {
+          "id": "17.6.4",
+          "label": "17.6.4",
+          "links": [
+            {
+              "label": "Windows and Linux installers",
+              "url": "https://github.com/ayebrian/vmware-downloads#workstation--fusion"
+            },
+            {
+              "label": "Broadcom downloads",
+              "url": "https://support.broadcom.com/group/ecx/downloads"
+            },
+            {
+              "label": "Product page",
+              "url": "https://www.vmware.com/products/desktop-hypervisor/workstation-and-fusion"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vmware-fusion-pro",
+      "platform": "virt",
+      "group": "desktop",
+      "name": "VMware Fusion Pro",
+      "vendor": "VMware by Broadcom",
+      "summary": "Desktop hypervisor for Apple silicon and Intel Macs, the macOS counterpart to Workstation.",
+      "linkNote": "Community build lists mirror the current installers; the official downloads need a Broadcom account.",
+      "monogram": "F",
+      "color": "#607078",
+      "homepage": "https://www.vmware.com/products/desktop-hypervisor/workstation-and-fusion",
+      "kind": "software",
+      "versions": [
+        {
+          "id": "13.6.4",
+          "label": "13.6.4",
+          "links": [
+            {
+              "label": "macOS installer",
+              "url": "https://github.com/ayebrian/vmware-downloads#workstation--fusion"
+            },
+            {
+              "label": "Broadcom downloads",
+              "url": "https://support.broadcom.com/group/ecx/downloads"
+            },
+            {
+              "label": "Product page",
+              "url": "https://www.vmware.com/products/desktop-hypervisor/workstation-and-fusion"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vmrc",
+      "platform": "virt",
+      "group": "clients",
+      "name": "VMware Remote Console",
+      "vendor": "VMware by Broadcom",
+      "summary": "Standalone remote console for vSphere virtual machines, for hosts without the vSphere Client.",
+      "linkNote": "Community build lists mirror the current installers; the official downloads need a Broadcom account.",
+      "monogram": "RC",
+      "color": "#607078",
+      "homepage": "https://support.broadcom.com/group/ecx/downloads",
+      "kind": "software",
+      "versions": [
+        {
+          "id": "13.0.0",
+          "label": "13.0.0",
+          "links": [
+            {
+              "label": "Build list",
+              "url": "https://github.com/ayebrian/vmware-downloads#vmrc"
+            },
+            {
+              "label": "Broadcom downloads",
+              "url": "https://support.broadcom.com/group/ecx/downloads"
+            }
+          ]
+        },
+        {
+          "id": "12.0.5",
+          "label": "12.0.5",
+          "links": [
+            {
+              "label": "Build list",
+              "url": "https://github.com/ayebrian/vmware-downloads#vmrc"
+            },
+            {
+              "label": "Broadcom downloads",
+              "url": "https://support.broadcom.com/group/ecx/downloads"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

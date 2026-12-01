@@ -1,0 +1,83 @@
+{
+  "generated": "2026-12-01T22:55:10.599Z",
+  "updated": "2026-12-01T16:59:29.610Z",
+  "id": "esxi",
+  "name": "VMware ESXi",
+  "platform": "virt",
+  "vendor": "VMware by Broadcom",
+  "signIn": null,
+  "homepage": "https://support.broadcom.com/group/ecx/downloads",
+  "page": "https://os.404x.io/iso.html?id=esxi",
+  "summary": "Type-1 hypervisor for bare-metal hosts. Broadcom gates the official installer behind an account; the community keeps a build list and mirrors.",
+  "releases": [
+    {
+      "id": "9.0.0",
+      "label": "9.0.0",
+      "lts": false,
+      "released": null,
+      "eol": null,
+      "supported": null,
+      "files": [],
+      "links": [
+        {
+          "label": "Build list and mirrors",
+          "url": "https://github.com/ayebrian/vmware-downloads#9x"
+        },
+        {
+          "label": "esxi.fr tracker",
+          "url": "https://esxi.fr/"
+        },
+        {
+          "label": "Broadcom downloads",
+          "url": "https://support.broadcom.com/group/ecx/downloads"
+        }
+      ]
+    },
+    {
+      "id": "8.0U3g",
+      "label": "8.0U3g",
+      "lts": false,
+      "released": null,
+      "eol": null,
+      "supported": null,
+      "files": [],
+      "links": [
+        {
+          "label": "Build list and mirrors",
+          "url": "https://github.com/ayebrian/vmware-downloads#8x"
+        },
+        {
+          "label": "esxi.fr tracker",
+          "url": "https://esxi.fr/"
+        },
+        {
+          "label": "Broadcom downloads",
+          "url": "https://support.broadcom.com/group/ecx/downloads"
+        }
+      ]
+    },
+    {
+      "id": "7.0U3n",
+      "label": "7.0U3n",
+      "lts": false,
+      "released": null,
+      "eol": null,
+      "supported": null,
+      "files": [],
+      "links": [
+        {
+          "label": "Build list and mirrors",
+          "url": "https://github.com/ayebrian/vmware-downloads#7x"
+        },
+        {
+          "label": "esxi.fr tracker",
+          "url": "https://esxi.fr/"
+        },
+        {
+          "label": "Broadcom downloads",
+          "url": "https://support.broadcom.com/group/ecx/downloads"
+        }
+      ]
+    }
+  ]
+}
