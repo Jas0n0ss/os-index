@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-01T16:46:52.064Z",
-  "updated": "2026-12-01T06:55:58.769Z",
+  "generated": "2026-12-01T16:55:27.270Z",
+  "updated": "2026-12-01T16:55:23.429Z",
   "id": "linuxmint",
   "name": "Linux Mint",
   "platform": "linux",
@@ -25,6 +25,7 @@
           "size": 3091660800,
           "sha256": "a081ab202cfda17f6924128dbd2de8b63518ac0531bcfe3f1a1b88097c459bd4",
           "sha512": null,
+          "md5": null,
           "url": "https://pub.linuxmint.io/stable/22.3/linuxmint-22.3-cinnamon-64bit.iso",
           "mirrors": [
             {
@@ -66,6 +67,7 @@
           "size": 3134275584,
           "sha256": "7609294da613b75eea89bb918292125e9f06418a368136fb190466e15bf8c373",
           "sha512": null,
+          "md5": null,
           "url": "https://pub.linuxmint.io/stable/22.3/linuxmint-22.3-mate-64bit.iso",
           "mirrors": [
             {
@@ -107,6 +109,7 @@
           "size": 3033710592,
           "sha256": "45a835b5dddaf40e84d776549e0b19b3fbd49673b6cc6434ebddbfcd217df776",
           "sha512": null,
+          "md5": null,
           "url": "https://pub.linuxmint.io/stable/22.3/linuxmint-22.3-xfce-64bit.iso",
           "mirrors": [
             {
@@ -159,6 +162,7 @@
           "size": 3055239168,
           "sha256": "759c9b5a2ad26eb9844b24f7da1696c705ff5fe07924a749f385f435176c2306",
           "sha512": null,
+          "md5": null,
           "url": "https://pub.linuxmint.io/stable/22.2/linuxmint-22.2-cinnamon-64bit.iso",
           "mirrors": [
             {
@@ -200,6 +204,7 @@
           "size": 3117514752,
           "sha256": "21f5a5f7be652c60b20ba7996328098b14e979b1ef8bf7f6c9d4a2a579504a65",
           "sha512": null,
+          "md5": null,
           "url": "https://pub.linuxmint.io/stable/22.2/linuxmint-22.2-mate-64bit.iso",
           "mirrors": [
             {
@@ -241,6 +246,7 @@
           "size": 3019898880,
           "sha256": "dea13e523dca28e3aa48d90167a6368c63e1b3251492115417fdbf648551558f",
           "sha512": null,
+          "md5": null,
           "url": "https://pub.linuxmint.io/stable/22.2/linuxmint-22.2-xfce-64bit.iso",
           "mirrors": [
             {
@@ -293,6 +299,7 @@
           "size": 2980511744,
           "sha256": "ccf482436df954c0ad6d41123a49fde79352ca71f7a684a97d5e0a0c39d7f39f",
           "sha512": null,
+          "md5": null,
           "url": "https://pub.linuxmint.io/stable/22.1/linuxmint-22.1-cinnamon-64bit.iso",
           "mirrors": [
             {
@@ -334,6 +341,7 @@
           "size": 2983428096,
           "sha256": "d286306d0f40bd7268f08c523ece5fba87c0369a27a72465a19447e3606c5fa0",
           "sha512": null,
+          "md5": null,
           "url": "https://pub.linuxmint.io/stable/22.1/linuxmint-22.1-mate-64bit.iso",
           "mirrors": [
             {
@@ -375,6 +383,7 @@
           "size": 2885681152,
           "sha256": "6451496af35e6855ffe1454f061993ea9cb884d2b4bc8bf17e7d5925ae2ae86d",
           "sha512": null,
+          "md5": null,
           "url": "https://pub.linuxmint.io/stable/22.1/linuxmint-22.1-xfce-64bit.iso",
           "mirrors": [
             {

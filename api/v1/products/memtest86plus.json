@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-01T16:46:52.064Z",
-  "updated": "2026-12-01T06:55:58.769Z",
+  "generated": "2026-12-01T16:55:27.270Z",
+  "updated": "2026-12-01T16:55:23.429Z",
   "id": "memtest86plus",
   "name": "Memtest86+",
   "platform": "tools",
@@ -25,6 +25,7 @@
           "size": 182273,
           "sha256": "8e4f27c2f9b1db9222de40b03c625bf3c9c4b006dabefc3a9c710c36c32b34a6",
           "sha512": null,
+          "md5": null,
           "url": "https://memtest.org/download/v9.00/mt86plus_9.00_arm64.iso.zip",
           "mirrors": []
         },
@@ -35,6 +36,7 @@
           "size": 311796,
           "sha256": "55d378c0d7d2e1a99edb6a1ff4bd5c78c179801b1f7cfe5893786c397bc19702",
           "sha512": null,
+          "md5": null,
           "url": "https://memtest.org/download/v9.00/mt86plus_9.00_x86_64.iso.zip",
           "mirrors": []
         },
@@ -45,6 +47,7 @@
           "size": 528924,
           "sha256": "2d955d634c9701502d3a1dadd3f1a7112b91be1feb616b5575c5e7586575538b",
           "sha512": null,
+          "md5": null,
           "url": "https://memtest.org/download/v9.00/mt86plus_9.00_USB_Installer.exe",
           "mirrors": []
         }

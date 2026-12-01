@@ -44,6 +44,7 @@ for (const product of iso.products) {
             size: file.size,
             sha256: file.sha256 ?? null,
             sha512: file.sha512 ?? null,
+            md5: file.md5 ?? null,
             url: `${product.sources.official[file.tree]}${file.path}`,
             mirrors: (version.mirrors ?? [])
                 .filter((id) => product.sources?.[id]?.[file.tree])

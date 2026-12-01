@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-01T16:46:52.064Z",
-  "updated": "2026-12-01T06:55:58.769Z",
+  "generated": "2026-12-01T16:55:27.270Z",
+  "updated": "2026-12-01T16:55:23.429Z",
   "id": "atlas",
   "name": "Atlas OS",
   "platform": "windows",
@@ -25,6 +25,7 @@
           "size": 44418357,
           "sha256": "a843b01b5900652d85884edd04bf2b951a179d2c3b173bfeee4673580c3ad3c8",
           "sha512": null,
+          "md5": null,
           "url": "https://github.com/Atlas-OS/Atlas/releases/download/0.6.2/Atlas-v0.6.2.atlaspkg",
           "mirrors": []
         },
@@ -35,6 +36,7 @@
           "size": 28520448,
           "sha256": "26c1152dafaa5e500fbfc27f0e4305c4ad94c46ab0d847dfb6cb72b9fef35d81",
           "sha512": null,
+          "md5": null,
           "url": "https://github.com/Atlas-OS/Atlas/releases/download/0.6.2/AtlasManager.exe",
           "mirrors": []
         }
@@ -56,6 +58,7 @@
           "size": 44348410,
           "sha256": "22a86abcc69eeec49576da2dfbd8752abb56d6a358b8c24024cbed05cacbc764",
           "sha512": null,
+          "md5": null,
           "url": "https://github.com/Atlas-OS/Atlas/releases/download/0.6.1/Atlas-v0.6.1.atlaspkg",
           "mirrors": []
         },
@@ -66,6 +69,7 @@
           "size": 24067584,
           "sha256": "578ce1628fe311b4d953f10837586c7f98d7046a75b19d30959a0692af1cf94f",
           "sha512": null,
+          "md5": null,
           "url": "https://github.com/Atlas-OS/Atlas/releases/download/0.6.1/AtlasManager.exe",
           "mirrors": []
         }
@@ -87,6 +91,7 @@
           "size": 44346621,
           "sha256": "9beed1d76560d0aaea9ebfb1750212204f7d3f2dd6b4687125dcf43a9a1d137d",
           "sha512": null,
+          "md5": null,
           "url": "https://github.com/Atlas-OS/Atlas/releases/download/0.6.0/Atlas-v0.6.0.atlaspkg",
           "mirrors": []
         },
@@ -97,6 +102,7 @@
           "size": 24059904,
           "sha256": "c3f5512c299940fa2f8c6a7f48ab95c9f374389613a70de6af8deadc37bb14bc",
           "sha512": null,
+          "md5": null,
           "url": "https://github.com/Atlas-OS/Atlas/releases/download/0.6.0/AtlasManager.exe",
           "mirrors": []
         }

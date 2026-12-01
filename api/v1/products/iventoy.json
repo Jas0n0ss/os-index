@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-01T16:46:52.064Z",
-  "updated": "2026-12-01T06:55:58.769Z",
+  "generated": "2026-12-01T16:55:27.270Z",
+  "updated": "2026-12-01T16:55:23.429Z",
   "id": "iventoy",
   "name": "iVentoy",
   "platform": "tools",
@@ -25,6 +25,7 @@
           "size": 24840674,
           "sha256": "4228f1ba5ee8bfae9b214fd296d154d255f62ae537433974a784b5efbf817f41",
           "sha512": null,
+          "md5": null,
           "url": "https://github.com/ventoy/PXE/releases/download/v1.0.51/iventoy-1.0.51-win64-free.zip",
           "mirrors": []
         },
@@ -35,6 +36,7 @@
           "size": 27942602,
           "sha256": "3968c26f944166c2e0101a73183fe46a6ba7803043586da27f3b59413491fa17",
           "sha512": null,
+          "md5": null,
           "url": "https://github.com/ventoy/PXE/releases/download/v1.0.51/iventoy-1.0.51-linux-x86_64-free.tar.gz",
           "mirrors": []
         }
@@ -56,6 +58,7 @@
           "size": 22449588,
           "sha256": "fd90bd32df22fc643945ce5626439685351a3b4f16f4c19c6c97b4633da047ae",
           "sha512": null,
+          "md5": null,
           "url": "https://github.com/ventoy/PXE/releases/download/v1.0.50/iventoy-1.0.50-win64-free.zip",
           "mirrors": []
         },
@@ -66,6 +69,7 @@
           "size": 25286800,
           "sha256": "07ad1ce9c81c3b1697471cedeb9483a7c92485eff016d140d5759c96c5eac0d0",
           "sha512": null,
+          "md5": null,
           "url": "https://github.com/ventoy/PXE/releases/download/v1.0.50/iventoy-1.0.50-linux-x86_64-free.tar.gz",
           "mirrors": []
         }
@@ -87,6 +91,7 @@
           "size": 21945241,
           "sha256": "e25f01d7948e345b6b1a82f2d1c4e8eb6ca17cc4c3d3efb010256967d04885cf",
           "sha512": null,
+          "md5": null,
           "url": "https://github.com/ventoy/PXE/releases/download/v1.0.49/iventoy-1.0.49-win64-free.zip",
           "mirrors": []
         },
@@ -97,6 +102,7 @@
           "size": 24774458,
           "sha256": "5f7983b9c8139c55812ad5a75e9f5b72dda53fd201546cbbc6455b9df0a0f342",
           "sha512": null,
+          "md5": null,
           "url": "https://github.com/ventoy/PXE/releases/download/v1.0.49/iventoy-1.0.49-linux-x86_64-free.tar.gz",
           "mirrors": []
         }

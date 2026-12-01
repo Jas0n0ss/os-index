@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-01T16:46:52.064Z",
-  "updated": "2026-12-01T06:55:58.769Z",
+  "generated": "2026-12-01T16:55:27.270Z",
+  "updated": "2026-12-01T16:55:23.429Z",
   "id": "kali",
   "name": "Kali Linux",
   "platform": "linux",
@@ -25,6 +25,7 @@
           "size": 5047031808,
           "sha256": "db9cbed33edb45727d16911813c2434fcd1419585007884153be22a03b30ec2f",
           "sha512": null,
+          "md5": null,
           "url": "https://cdimage.kali.org/kali-2026.3/kali-linux-2026.3-installer-amd64.iso",
           "mirrors": [
             {
@@ -102,6 +103,7 @@
           "size": 4051513344,
           "sha256": "c4a7f9bf3a0ff07c8263fe9e9b0edba0cc3d9b408f1d8f06c066df0afce23072",
           "sha512": null,
+          "md5": null,
           "url": "https://cdimage.kali.org/kali-2026.3/kali-linux-2026.3-installer-arm64.iso",
           "mirrors": [
             {
@@ -190,6 +192,7 @@
           "size": 4802531328,
           "sha256": "6dbefacc95e3b556c19c48e8bae39b8b505e2d3a1aba0bfb7ab62b036c3d2ba3",
           "sha512": null,
+          "md5": null,
           "url": "https://cdimage.kali.org/kali-2026.2/kali-linux-2026.2-installer-amd64.iso",
           "mirrors": [
             {
@@ -267,6 +270,7 @@
           "size": 3972624384,
           "sha256": "b9a08050ee522fbee7cac703b1bc48178f79eb974c962d4ed9dc1ccfdfa77fb6",
           "sha512": null,
+          "md5": null,
           "url": "https://cdimage.kali.org/kali-2026.2/kali-linux-2026.2-installer-arm64.iso",
           "mirrors": [
             {
@@ -355,6 +359,7 @@
           "size": null,
           "sha256": "271477ad6ea2676c7346576971b9acc2d32fabd9c2bbaf0e6302397626149306",
           "sha512": null,
+          "md5": null,
           "url": "https://old.kali.org/kali-images/kali-2026.1/kali-linux-2026.1-installer-amd64.iso",
           "mirrors": []
         },
@@ -365,6 +370,7 @@
           "size": 3967463424,
           "sha256": "c92c79d7267c93245962cf696c9da8105bf40855744513fbaaec41db17d307e1",
           "sha512": null,
+          "md5": null,
           "url": "https://old.kali.org/kali-images/kali-2026.1/kali-linux-2026.1-installer-arm64.iso",
           "mirrors": []
         }

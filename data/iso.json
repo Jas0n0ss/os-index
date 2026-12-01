@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T06:55:58.769Z",
+  "updated": "2026-12-01T16:55:23.429Z",
   "keep": 3,
   "platforms": [
     {
@@ -109,9 +109,9 @@
       "region": "cn",
       "base": "https://mirrors.tuna.tsinghua.edu.cn/",
       "health": {
-        "ok": false,
-        "ms": null,
-        "checked": "2026-12-01T06:55:56.332Z"
+        "ok": true,
+        "ms": 537,
+        "checked": "2026-12-01T16:55:21.791Z"
       }
     },
     {
@@ -122,8 +122,8 @@
       "base": "https://mirrors.ustc.edu.cn/",
       "health": {
         "ok": true,
-        "ms": 829,
-        "checked": "2026-12-01T06:55:56.332Z"
+        "ms": 1226,
+        "checked": "2026-12-01T16:55:21.791Z"
       }
     },
     {
@@ -134,8 +134,8 @@
       "base": "https://mirrors.aliyun.com/",
       "health": {
         "ok": true,
-        "ms": 2435,
-        "checked": "2026-12-01T06:55:56.332Z"
+        "ms": 1399,
+        "checked": "2026-12-01T16:55:21.791Z"
       }
     },
     {
@@ -146,8 +146,8 @@
       "base": "https://mirror.xtom.com.hk/",
       "health": {
         "ok": true,
-        "ms": 531,
-        "checked": "2026-12-01T06:55:56.332Z"
+        "ms": 408,
+        "checked": "2026-12-01T16:55:21.791Z"
       }
     },
     {
@@ -158,8 +158,8 @@
       "base": "https://mirrors.xtom.jp/",
       "health": {
         "ok": true,
-        "ms": 426,
-        "checked": "2026-12-01T06:55:56.332Z"
+        "ms": 530,
+        "checked": "2026-12-01T16:55:21.791Z"
       }
     },
     {
@@ -170,8 +170,8 @@
       "base": "https://ftp.jaist.ac.jp/pub/Linux/",
       "health": {
         "ok": true,
-        "ms": 574,
-        "checked": "2026-12-01T06:55:56.332Z"
+        "ms": 704,
+        "checked": "2026-12-01T16:55:21.791Z"
       }
     },
     {
@@ -182,8 +182,8 @@
       "base": "https://mirror.freedif.org/",
       "health": {
         "ok": true,
-        "ms": 598,
-        "checked": "2026-12-01T06:55:56.332Z"
+        "ms": 354,
+        "checked": "2026-12-01T16:55:21.791Z"
       }
     },
     {
@@ -194,8 +194,8 @@
       "base": "https://mirrors.xtom.au/",
       "health": {
         "ok": true,
-        "ms": 527,
-        "checked": "2026-12-01T06:55:56.332Z"
+        "ms": 530,
+        "checked": "2026-12-01T16:55:21.791Z"
       }
     },
     {
@@ -206,8 +206,8 @@
       "base": "https://mirror.aarnet.edu.au/pub/",
       "health": {
         "ok": true,
-        "ms": 540,
-        "checked": "2026-12-01T06:55:56.332Z"
+        "ms": 915,
+        "checked": "2026-12-01T16:55:21.791Z"
       }
     },
     {
@@ -218,8 +218,8 @@
       "base": "https://mirrors.xtom.de/",
       "health": {
         "ok": true,
-        "ms": 348,
-        "checked": "2026-12-01T06:55:56.332Z"
+        "ms": 421,
+        "checked": "2026-12-01T16:55:21.791Z"
       }
     },
     {
@@ -230,8 +230,8 @@
       "base": "https://mirrors.xtom.nl/",
       "health": {
         "ok": true,
-        "ms": 358,
-        "checked": "2026-12-01T06:55:56.332Z"
+        "ms": 414,
+        "checked": "2026-12-01T16:55:21.791Z"
       }
     },
     {
@@ -242,8 +242,8 @@
       "base": "https://mirror.init7.net/",
       "health": {
         "ok": true,
-        "ms": 357,
-        "checked": "2026-12-01T06:55:56.332Z"
+        "ms": 417,
+        "checked": "2026-12-01T16:55:21.791Z"
       }
     },
     {
@@ -254,8 +254,8 @@
       "base": "https://mirrors.dotsrc.org/",
       "health": {
         "ok": true,
-        "ms": 394,
-        "checked": "2026-12-01T06:55:56.332Z"
+        "ms": 480,
+        "checked": "2026-12-01T16:55:21.791Z"
       }
     },
     {
@@ -266,8 +266,8 @@
       "base": "https://mirrors.xtom.com/",
       "health": {
         "ok": true,
-        "ms": 124,
-        "checked": "2026-12-01T06:55:56.332Z"
+        "ms": 927,
+        "checked": "2026-12-01T16:55:21.791Z"
       }
     },
     {
@@ -278,8 +278,8 @@
       "base": "https://mirrors.edge.kernel.org/",
       "health": {
         "ok": true,
-        "ms": 280,
-        "checked": "2026-12-01T06:55:56.332Z"
+        "ms": 406,
+        "checked": "2026-12-01T16:55:21.791Z"
       }
     }
   ],
@@ -5359,46 +5359,195 @@
       "color": "#0052d9",
       "homepage": "https://mirrors.tencent.com/tlinux/",
       "kind": "software",
+      "sources": {
+        "official": {
+          "main": "https://mirrors.tencent.com/tlinux/"
+        }
+      },
       "versions": [
         {
           "id": "4.6",
           "label": "4.6",
-          "links": [
+          "build": "20261102.0",
+          "mirrors": [],
+          "files": [
             {
-              "label": "x86_64 ISOs",
-              "url": "https://mirrors.tencent.com/tlinux/4.6/isos/x86_64/"
+              "edition": "everything",
+              "arch": "x86_64",
+              "name": "TencentOS-Server-4.6-20261102.0-x86_64-everything.iso",
+              "tree": "main",
+              "path": "4.6/isos/x86_64/20261102.0/TencentOS-Server-4.6-20261102.0-x86_64-everything.iso",
+              "size": 12296628224,
+              "sha256": "c2bcccf1731d771247ae18d51be81b0529978cb0c0fd5bd0ecad2e02d0d2f445"
             },
             {
-              "label": "All versions",
-              "url": "https://mirrors.tencent.com/tlinux/"
+              "edition": "everything",
+              "arch": "aarch64",
+              "name": "TencentOS-Server-4.6-20261102.0-aarch64-everything.iso",
+              "tree": "main",
+              "path": "4.6/isos/aarch64/20261102.0/TencentOS-Server-4.6-20261102.0-aarch64-everything.iso",
+              "size": 11652929536,
+              "sha256": "38e5bbb18776c437e59231a1e82c2a6a6dcab4bff3cb4ad7dc32bb0276db8b4b"
+            },
+            {
+              "edition": "Minimal",
+              "arch": "x86_64",
+              "name": "TencentOS-Server-4.6-20261102.0-x86_64-minimal.iso",
+              "tree": "main",
+              "path": "4.6/isos/x86_64/20261102.0/TencentOS-Server-4.6-20261102.0-x86_64-minimal.iso",
+              "size": 1756762112,
+              "sha256": "bc8f40b63b0c66340002c2f6eb83ae0057eecd0d11193f5a7a3e27f24a87f4ff"
+            },
+            {
+              "edition": "Minimal",
+              "arch": "aarch64",
+              "name": "TencentOS-Server-4.6-20261102.0-aarch64-minimal.iso",
+              "tree": "main",
+              "path": "4.6/isos/aarch64/20261102.0/TencentOS-Server-4.6-20261102.0-aarch64-minimal.iso",
+              "size": 1648021504,
+              "sha256": "3641f108b6015d3bdb53d1761f3e369a3516536fa043360bbbfed97372c6c4b4"
+            },
+            {
+              "edition": "Boot",
+              "arch": "x86_64",
+              "name": "TencentOS-Server-4.6-20261102.0-x86_64-boot.iso",
+              "tree": "main",
+              "path": "4.6/isos/x86_64/20261102.0/TencentOS-Server-4.6-20261102.0-x86_64-boot.iso",
+              "size": 1078210560,
+              "sha256": "06959bee08152641b59c50df3b2a1db1bc2f199263555c1d9b6a2e83be8c8066"
+            },
+            {
+              "edition": "Boot",
+              "arch": "aarch64",
+              "name": "TencentOS-Server-4.6-20261102.0-aarch64-boot.iso",
+              "tree": "main",
+              "path": "4.6/isos/aarch64/20261102.0/TencentOS-Server-4.6-20261102.0-aarch64-boot.iso",
+              "size": 1050624000,
+              "sha256": "d12cdc5ae4d392c0006f8c0f526149f8e7afe0ad907fb44b4cd249cceb098ec4"
             }
           ]
         },
         {
           "id": "4.4",
           "label": "4.4",
-          "links": [
+          "build": "20260625.4",
+          "mirrors": [],
+          "files": [
             {
-              "label": "x86_64 ISOs",
-              "url": "https://mirrors.tencent.com/tlinux/4.4/isos/x86_64/"
+              "edition": "everything",
+              "arch": "x86_64",
+              "name": "TencentOS-Server-4.4-20260625.4-x86_64-everything.iso",
+              "tree": "main",
+              "path": "4.4/isos/x86_64/20260625.4/TencentOS-Server-4.4-20260625.4-x86_64-everything.iso",
+              "size": 12258398208,
+              "sha256": "8d4635e334c164e6f8e12c93b38b0565d44c4f94dd98b388b5380adaa1ef0041"
             },
             {
-              "label": "All versions",
-              "url": "https://mirrors.tencent.com/tlinux/"
+              "edition": "everything",
+              "arch": "aarch64",
+              "name": "TencentOS-Server-4.4-20260625.4-aarch64-everything.iso",
+              "tree": "main",
+              "path": "4.4/isos/aarch64/20260625.4/TencentOS-Server-4.4-20260625.4-aarch64-everything.iso",
+              "size": 11699197952,
+              "sha256": "521929c501e4c78606e88c6b61616b3cd60f8d9e46c5be6e380f7c10dcb18f99"
+            },
+            {
+              "edition": "Minimal",
+              "arch": "x86_64",
+              "name": "TencentOS-Server-4.4-20260625.4-x86_64-minimal.iso",
+              "tree": "main",
+              "path": "4.4/isos/x86_64/20260625.4/TencentOS-Server-4.4-20260625.4-x86_64-minimal.iso",
+              "size": 1695186944,
+              "sha256": "813c4130b03c857f7a078ed6cd5e12eca10515b96c999f270a60b79af7e4dd43"
+            },
+            {
+              "edition": "Minimal",
+              "arch": "aarch64",
+              "name": "TencentOS-Server-4.4-20260625.4-aarch64-minimal.iso",
+              "tree": "main",
+              "path": "4.4/isos/aarch64/20260625.4/TencentOS-Server-4.4-20260625.4-aarch64-minimal.iso",
+              "size": 1603700736,
+              "sha256": "f9e056ac798ccec567ee200e70211998a9a6a003c2435ed55c29d4cdc60cc47f"
+            },
+            {
+              "edition": "Boot",
+              "arch": "x86_64",
+              "name": "TencentOS-Server-4.4-20260625.4-x86_64-boot.iso",
+              "tree": "main",
+              "path": "4.4/isos/x86_64/20260625.4/TencentOS-Server-4.4-20260625.4-x86_64-boot.iso",
+              "size": 1074964480,
+              "sha256": "b7a369658292660aad46aa680022456c27a86beb9994b75b5f95121664e8b14b"
+            },
+            {
+              "edition": "Boot",
+              "arch": "aarch64",
+              "name": "TencentOS-Server-4.4-20260625.4-aarch64-boot.iso",
+              "tree": "main",
+              "path": "4.4/isos/aarch64/20260625.4/TencentOS-Server-4.4-20260625.4-aarch64-boot.iso",
+              "size": 1051060224,
+              "sha256": "14e16077b80cc2ce437c5ede6db8dc2a85c5a17b4d659c2ef837051af35781a4"
             }
           ]
         },
         {
           "id": "4.2",
           "label": "4.2",
-          "links": [
+          "build": "20250227.0",
+          "mirrors": [],
+          "files": [
             {
-              "label": "x86_64 ISOs",
-              "url": "https://mirrors.tencent.com/tlinux/4.2/isos/x86_64/"
+              "edition": "everything",
+              "arch": "x86_64",
+              "name": "TencentOS-Server-4.2-20250227.0-x86_64-everything.iso",
+              "tree": "main",
+              "path": "4.2/isos/x86_64/20250227.0/TencentOS-Server-4.2-20250227.0-x86_64-everything.iso",
+              "size": 11391156224,
+              "sha256": "102ca68727e55bfade4ea62d913d4c2e50a752de5428b19ca89807084411add6"
             },
             {
-              "label": "All versions",
-              "url": "https://mirrors.tencent.com/tlinux/"
+              "edition": "everything",
+              "arch": "aarch64",
+              "name": "TencentOS-Server-4.2-20250227.0-aarch64-everything.iso",
+              "tree": "main",
+              "path": "4.2/isos/aarch64/20250227.0/TencentOS-Server-4.2-20250227.0-aarch64-everything.iso",
+              "size": 10652723200,
+              "sha256": "05ba9ec5e1347f917a8385505e26bbb627a023cf814c272c7b656e49b5c4d37d"
+            },
+            {
+              "edition": "Minimal",
+              "arch": "x86_64",
+              "name": "TencentOS-Server-4.2-20250227.0-x86_64-minimal.iso",
+              "tree": "main",
+              "path": "4.2/isos/x86_64/20250227.0/TencentOS-Server-4.2-20250227.0-x86_64-minimal.iso",
+              "size": 1394653184,
+              "sha256": "81c00104c86470bd0dec49082983ffc747ebf88da3af5153dc0bc1b0c85b52bc"
+            },
+            {
+              "edition": "Minimal",
+              "arch": "aarch64",
+              "name": "TencentOS-Server-4.2-20250227.0-aarch64-minimal.iso",
+              "tree": "main",
+              "path": "4.2/isos/aarch64/20250227.0/TencentOS-Server-4.2-20250227.0-aarch64-minimal.iso",
+              "size": 1319055360,
+              "sha256": "eb81c5f68d0599e4783c0d5104cafc25641ccb31d377c491ace7ab7bad4e4aaa"
+            },
+            {
+              "edition": "Boot",
+              "arch": "x86_64",
+              "name": "TencentOS-Server-4.2-20250227.0-x86_64-boot.iso",
+              "tree": "main",
+              "path": "4.2/isos/x86_64/20250227.0/TencentOS-Server-4.2-20250227.0-x86_64-boot.iso",
+              "size": 813955072,
+              "sha256": "a3e41750d8132e77292517b57a091fbc32f95d4b4324c49a99c2e251b50aa4ef"
+            },
+            {
+              "edition": "Boot",
+              "arch": "aarch64",
+              "name": "TencentOS-Server-4.2-20250227.0-aarch64-boot.iso",
+              "tree": "main",
+              "path": "4.2/isos/aarch64/20250227.0/TencentOS-Server-4.2-20250227.0-aarch64-boot.iso",
+              "size": 792942592,
+              "sha256": "1819403715514cb85bce0dbc70954c65d641d7276a6e1bae08028bab236005b9"
             }
           ]
         }
@@ -5527,46 +5676,138 @@
       "color": "#3a9d3a",
       "homepage": "https://openanolis.cn/",
       "kind": "software",
+      "sources": {
+        "official": {
+          "main": "https://mirrors.openanolis.cn/anolis/"
+        }
+      },
       "versions": [
         {
-          "id": "23",
-          "label": "23",
-          "links": [
+          "id": "23.5",
+          "label": "23.5",
+          "mirrors": [],
+          "files": [
             {
-              "label": "ISOs",
-              "url": "https://mirrors.openanolis.cn/anolis/23/isos/"
+              "edition": "DVD",
+              "arch": "x86_64",
+              "name": "AnolisOS-23.5-x86_64-dvd.iso",
+              "tree": "main",
+              "path": "23.5/isos/GA/x86_64/AnolisOS-23.5-x86_64-dvd.iso",
+              "size": 19207815168,
+              "sha256": "b2e536450a7d471c3720d07eda22f24c9c3b6ec8c1601fe9359b22994448dfff"
             },
             {
-              "label": "Download page",
-              "url": "https://openanolis.cn/download"
+              "edition": "DVD",
+              "arch": "aarch64",
+              "name": "AnolisOS-23.5-aarch64-dvd.iso",
+              "tree": "main",
+              "path": "23.5/isos/GA/aarch64/AnolisOS-23.5-aarch64-dvd.iso",
+              "size": 18475319296,
+              "sha256": "ee69dca048b52a652ce28b8d0c6cb198f2765152cd68d722df5d6173dcdbd257"
+            },
+            {
+              "edition": "Boot",
+              "arch": "x86_64",
+              "name": "AnolisOS-23.5-x86_64-boot.iso",
+              "tree": "main",
+              "path": "23.5/isos/GA/x86_64/AnolisOS-23.5-x86_64-boot.iso",
+              "size": 1320222720,
+              "sha256": "db58453cc7bb0743c8496732dd58db1450a081531ee1a4d03bbc4b807a14a453"
+            },
+            {
+              "edition": "Boot",
+              "arch": "aarch64",
+              "name": "AnolisOS-23.5-aarch64-boot.iso",
+              "tree": "main",
+              "path": "23.5/isos/GA/aarch64/AnolisOS-23.5-aarch64-boot.iso",
+              "size": 1269166080,
+              "sha256": "0039330d2f64742d9e84cec691ada08616c7af0606090f7df01a3c268f2fcf2b"
             }
           ]
         },
         {
-          "id": "8.10",
-          "label": "8.10",
-          "links": [
+          "id": "23.4",
+          "label": "23.4",
+          "mirrors": [],
+          "files": [
             {
-              "label": "x86_64 ISOs",
-              "url": "https://mirrors.openanolis.cn/anolis/8.10/isos/GA/x86_64/"
+              "edition": "DVD",
+              "arch": "x86_64",
+              "name": "AnolisOS-23.4-x86_64-dvd.iso",
+              "tree": "main",
+              "path": "23.4/isos/GA/x86_64/AnolisOS-23.4-x86_64-dvd.iso",
+              "size": 16100884480,
+              "sha256": "ef599cf4e87f6be2929eef3242b4429df0f95d7b5f44a460e290b6aa2292d8be"
             },
             {
-              "label": "Download page",
-              "url": "https://openanolis.cn/download"
+              "edition": "DVD",
+              "arch": "aarch64",
+              "name": "AnolisOS-23.4-aarch64-dvd.iso",
+              "tree": "main",
+              "path": "23.4/isos/GA/aarch64/AnolisOS-23.4-aarch64-dvd.iso",
+              "size": 15518783488,
+              "sha256": "741baa0236f3cc0de4c71cf6f3ec4348427904de7358acfad30902aa6e2ed211"
+            },
+            {
+              "edition": "Boot",
+              "arch": "x86_64",
+              "name": "AnolisOS-23.4-x86_64-boot.iso",
+              "tree": "main",
+              "path": "23.4/isos/GA/x86_64/AnolisOS-23.4-x86_64-boot.iso",
+              "size": 1093238784,
+              "sha256": "99a5b71765c5378a4be9431c29b74c23522f1f6b7cec04eed5481eaa492a2526"
+            },
+            {
+              "edition": "Boot",
+              "arch": "aarch64",
+              "name": "AnolisOS-23.4-aarch64-boot.iso",
+              "tree": "main",
+              "path": "23.4/isos/GA/aarch64/AnolisOS-23.4-aarch64-boot.iso",
+              "size": 1044381696,
+              "sha256": "ceb9617aa66248330d221a474b37a0473b6eaee4cfce42a999e1105957aa9e04"
             }
           ]
         },
         {
-          "id": "8.9",
-          "label": "8.9",
-          "links": [
+          "id": "23.3",
+          "label": "23.3",
+          "mirrors": [],
+          "files": [
             {
-              "label": "ISOs",
-              "url": "https://mirrors.openanolis.cn/anolis/8.9/isos/"
+              "edition": "DVD",
+              "arch": "x86_64",
+              "name": "AnolisOS-23.3-x86_64-dvd.iso",
+              "tree": "main",
+              "path": "23.3/isos/GA/x86_64/AnolisOS-23.3-x86_64-dvd.iso",
+              "size": 15704522752,
+              "sha256": "15d74b756c665ed7536284f1f72a7f57d96ddefc5b09caec99b4c7474fac54b6"
             },
             {
-              "label": "Download page",
-              "url": "https://openanolis.cn/download"
+              "edition": "DVD",
+              "arch": "aarch64",
+              "name": "AnolisOS-23.3-aarch64-dvd.iso",
+              "tree": "main",
+              "path": "23.3/isos/GA/aarch64/AnolisOS-23.3-aarch64-dvd.iso",
+              "size": 15163959296,
+              "sha256": "11f6d7b1561675875d68b8a48cc4e0cc597177d410622b3acb248460d8c0ba4b"
+            },
+            {
+              "edition": "Boot",
+              "arch": "x86_64",
+              "name": "AnolisOS-23.3-x86_64-boot.iso",
+              "tree": "main",
+              "path": "23.3/isos/GA/x86_64/AnolisOS-23.3-x86_64-boot.iso",
+              "size": 1092157440,
+              "sha256": "bdb38dba07a4ff86cbaf7c8b3a4c36a2757c0fcb24b23fd22e7e7bc5ac9ae3cc"
+            },
+            {
+              "edition": "Boot",
+              "arch": "aarch64",
+              "name": "AnolisOS-23.3-aarch64-boot.iso",
+              "tree": "main",
+              "path": "23.3/isos/GA/aarch64/AnolisOS-23.3-aarch64-boot.iso",
+              "size": 1043243008,
+              "sha256": "16e765fd87cd52e724c8b1dc09b43b2c0fd931bec76fb067b6768c9972d28c59"
             }
           ]
         }
@@ -5576,6 +5817,19 @@
       "id": "talos",
       "platform": "linux",
       "group": "server",
+      "repo": "siderolabs/talos",
+      "assets": [
+        {
+          "match": "^metal-amd64\\.iso$",
+          "edition": "metal",
+          "arch": "x64"
+        },
+        {
+          "match": "^metal-arm64\\.iso$",
+          "edition": "metal",
+          "arch": "arm64"
+        }
+      ],
       "name": "Talos Linux",
       "vendor": "Sidero Labs",
       "summary": "An immutable, API-driven Linux for Kubernetes: no SSH, no shell, every change goes through the machine API. Sidero Labs ships metal images, ISOs and cloud images with every release.",
@@ -5583,46 +5837,87 @@
       "color": "#ff7300",
       "homepage": "https://www.talos.dev/",
       "kind": "software",
+      "sources": {
+        "official": {
+          "main": "https://github.com/siderolabs/talos/releases/download/"
+        }
+      },
       "versions": [
         {
-          "id": "1.14.7",
+          "id": "v1.14.7",
           "label": "1.14.7",
-          "links": [
+          "released": "2026-11-24",
+          "mirrors": [],
+          "files": [
             {
-              "label": "GitHub release",
-              "url": "https://github.com/siderolabs/talos/releases/tag/v1.14.7"
+              "edition": "metal",
+              "arch": "x64",
+              "name": "metal-amd64.iso",
+              "tree": "main",
+              "path": "v1.14.7/metal-amd64.iso",
+              "size": 365244416,
+              "sha256": "8f426aa9fca789a434b24bb64714cb53e8aa5b08d70e9c645554cac24972db4f"
             },
             {
-              "label": "Download guide",
-              "url": "https://www.talos.dev/latest/introduction/downloading-talos/"
+              "edition": "metal",
+              "arch": "arm64",
+              "name": "metal-arm64.iso",
+              "tree": "main",
+              "path": "v1.14.7/metal-arm64.iso",
+              "size": 227848192,
+              "sha256": "55113c8746acd4a30a17e4eafe4c9517dee1d3e9e9d6eef29af7da88fecb97e5"
             }
           ]
         },
         {
-          "id": "1.14.6",
+          "id": "v1.14.6",
           "label": "1.14.6",
-          "links": [
+          "released": "2026-11-11",
+          "mirrors": [],
+          "files": [
             {
-              "label": "GitHub release",
-              "url": "https://github.com/siderolabs/talos/releases/tag/v1.14.6"
+              "edition": "metal",
+              "arch": "x64",
+              "name": "metal-amd64.iso",
+              "tree": "main",
+              "path": "v1.14.6/metal-amd64.iso",
+              "size": 365244416,
+              "sha256": "c2264437db0ea7949771ce941940a95e049ce4e84f7b1860be067834137b8f23"
             },
             {
-              "label": "Download guide",
-              "url": "https://www.talos.dev/latest/introduction/downloading-talos/"
+              "edition": "metal",
+              "arch": "arm64",
+              "name": "metal-arm64.iso",
+              "tree": "main",
+              "path": "v1.14.6/metal-arm64.iso",
+              "size": 227848192,
+              "sha256": "40f54686eda7d208164d8eb6c65961bee3542a4820cb52084cfc5eea1c3b193a"
             }
           ]
         },
         {
-          "id": "1.14.5",
+          "id": "v1.14.5",
           "label": "1.14.5",
-          "links": [
+          "released": "2026-10-26",
+          "mirrors": [],
+          "files": [
             {
-              "label": "GitHub release",
-              "url": "https://github.com/siderolabs/talos/releases/tag/v1.14.5"
+              "edition": "metal",
+              "arch": "x64",
+              "name": "metal-amd64.iso",
+              "tree": "main",
+              "path": "v1.14.5/metal-amd64.iso",
+              "size": 364195840,
+              "sha256": "1505108d78e6260e2a586ced144b928478d70e2424b45f890f5f18a82d30f754"
             },
             {
-              "label": "Download guide",
-              "url": "https://www.talos.dev/latest/introduction/downloading-talos/"
+              "edition": "metal",
+              "arch": "arm64",
+              "name": "metal-arm64.iso",
+              "tree": "main",
+              "path": "v1.14.5/metal-arm64.iso",
+              "size": 226799616,
+              "sha256": "1b1d3b3d49d326da941cab967ffb92e927fa11c2893f5e5da8224dff255306cc"
             }
           ]
         }

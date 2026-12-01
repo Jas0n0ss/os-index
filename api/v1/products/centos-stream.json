@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-01T16:46:52.064Z",
-  "updated": "2026-12-01T06:55:58.769Z",
+  "generated": "2026-12-01T16:55:27.270Z",
+  "updated": "2026-12-01T16:55:23.429Z",
   "id": "centos-stream",
   "name": "CentOS Stream",
   "platform": "linux",
@@ -25,6 +25,7 @@
           "size": 10969153536,
           "sha256": "de83f1cd4a1b14df20cc649b08356091c40d15815f3f30276ca0f3b320a28a7d",
           "sha512": null,
+          "md5": null,
           "url": "https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261130.0-x86_64-dvd1.iso",
           "mirrors": [
             {
@@ -90,6 +91,7 @@
           "size": 10351542272,
           "sha256": "8e659b5bbaad57ff30a3c31c66a0bd68ddda16e260aa85b611399c3c94aa92fc",
           "sha512": null,
+          "md5": null,
           "url": "https://mirror.stream.centos.org/10-stream/BaseOS/aarch64/iso/CentOS-Stream-10-20261130.0-aarch64-dvd1.iso",
           "mirrors": [
             {
@@ -155,6 +157,7 @@
           "size": 988053504,
           "sha256": "fe2723173be54a30dbae1158645490638a962bafa396d6d206657c0f6d1c91ee",
           "sha512": null,
+          "md5": null,
           "url": "https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261130.0-x86_64-boot.iso",
           "mirrors": [
             {
@@ -220,6 +223,7 @@
           "size": 1061701632,
           "sha256": "9c4fe49d32cbf4054f0f5e40510b744281b3d84b16f7d69c635e119cffcf8a6d",
           "sha512": null,
+          "md5": null,
           "url": "https://mirror.stream.centos.org/10-stream/BaseOS/aarch64/iso/CentOS-Stream-10-20261130.0-aarch64-boot.iso",
           "mirrors": [
             {
@@ -296,6 +300,7 @@
           "size": 15993208832,
           "sha256": "4a3c0b0c6da386907cac3ab0a5d334a9d954aa24177101fafa21d5f5e8a50269",
           "sha512": null,
+          "md5": null,
           "url": "https://mirror.stream.centos.org/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261130.0-x86_64-dvd1.iso",
           "mirrors": [
             {
@@ -367,6 +372,7 @@
           "size": 13826785280,
           "sha256": "3a2ad45f816193538459f1a5fabcf6a041347ffb43d3df27677eb1297bec62b0",
           "sha512": null,
+          "md5": null,
           "url": "https://mirror.stream.centos.org/9-stream/BaseOS/aarch64/iso/CentOS-Stream-9-20261130.0-aarch64-dvd1.iso",
           "mirrors": [
             {
@@ -438,6 +444,7 @@
           "size": 1607467008,
           "sha256": "a59d3e5f6c8ceb1fb077e7deb7b5daf1965d3981100ba47e9ab622a6bd36f8cc",
           "sha512": null,
+          "md5": null,
           "url": "https://mirror.stream.centos.org/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261130.0-x86_64-boot.iso",
           "mirrors": [
             {
@@ -509,6 +516,7 @@
           "size": 1539661824,
           "sha256": "5fc4dde5a0013e8c9d7e6eec8b92601437f3374aad8adf36f6d8f4af3ff2594d",
           "sha512": null,
+          "md5": null,
           "url": "https://mirror.stream.centos.org/9-stream/BaseOS/aarch64/iso/CentOS-Stream-9-20261130.0-aarch64-boot.iso",
           "mirrors": [
             {

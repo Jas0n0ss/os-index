@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-01T16:46:52.064Z",
-  "updated": "2026-12-01T06:55:58.769Z",
+  "generated": "2026-12-01T16:55:27.270Z",
+  "updated": "2026-12-01T16:55:23.429Z",
   "id": "netbootxyz",
   "name": "netboot.xyz",
   "platform": "tools",
@@ -25,6 +25,7 @@
           "size": 2007040,
           "sha256": "78bdf716c48a667ce6535082532347f4e2283cf5bcbf806f2bf12542b57b2496",
           "sha512": null,
+          "md5": null,
           "url": "https://github.com/netbootxyz/netboot.xyz/releases/download/3.0.3/netboot.xyz-arm64.iso",
           "mirrors": []
         },
@@ -35,6 +36,7 @@
           "size": 1185280,
           "sha256": "56bb21e9f6d79eadb947e7031a088c9afcc48aa1eb99b2502d161f0b1c586a82",
           "sha512": null,
+          "md5": null,
           "url": "https://github.com/netbootxyz/netboot.xyz/releases/download/3.0.3/netboot.xyz.efi",
           "mirrors": []
         },
@@ -45,6 +47,7 @@
           "size": 2097152,
           "sha256": "bcb1f30942a2d5f2a81326fd6c585a0687578a49c33d3713dff951c777c27885",
           "sha512": null,
+          "md5": null,
           "url": "https://github.com/netbootxyz/netboot.xyz/releases/download/3.0.3/netboot.xyz.img",
           "mirrors": []
         },
@@ -55,6 +58,7 @@
           "size": 2428928,
           "sha256": "2206b05c1c7a8ec7a7a4356dd5f811e19c8081d7d5e2bc856f1f3f4059c5fed1",
           "sha512": null,
+          "md5": null,
           "url": "https://github.com/netbootxyz/netboot.xyz/releases/download/3.0.3/netboot.xyz.iso",
           "mirrors": []
         },
@@ -65,6 +69,7 @@
           "size": 413908,
           "sha256": "a1aba898b89a29d165089470ee15a742ebc39529236a06608464d5cb6c892d93",
           "sha512": null,
+          "md5": null,
           "url": "https://github.com/netbootxyz/netboot.xyz/releases/download/3.0.3/netboot.xyz.kpxe",
           "mirrors": []
         }
@@ -86,6 +91,7 @@
           "size": 2007040,
           "sha256": "52155435f750040c6bb25663c8c49b6f45d1d46ef992495badf19e52fcdff925",
           "sha512": null,
+          "md5": null,
           "url": "https://github.com/netbootxyz/netboot.xyz/releases/download/3.0.2/netboot.xyz-arm64.iso",
           "mirrors": []
         },
@@ -96,6 +102,7 @@
           "size": 1177088,
           "sha256": "e0f6c1c593e1da0ad083f9d7a0e3a3580851f6026a360479de8ae2014aefd22f",
           "sha512": null,
+          "md5": null,
           "url": "https://github.com/netbootxyz/netboot.xyz/releases/download/3.0.2/netboot.xyz.efi",
           "mirrors": []
         },
@@ -106,6 +113,7 @@
           "size": 2097152,
           "sha256": "2bda3f30158c6c0357a18ee662510b21288827155bac4d8ef4f18ad7e90937a7",
           "sha512": null,
+          "md5": null,
           "url": "https://github.com/netbootxyz/netboot.xyz/releases/download/3.0.2/netboot.xyz.img",
           "mirrors": []
         },
@@ -116,6 +124,7 @@
           "size": 2424832,
           "sha256": "e1b14fc231ff19fe72af87d93a360c6026c0d1d1d1481e651b19ccc0e1195039",
           "sha512": null,
+          "md5": null,
           "url": "https://github.com/netbootxyz/netboot.xyz/releases/download/3.0.2/netboot.xyz.iso",
           "mirrors": []
         },
@@ -126,6 +135,7 @@
           "size": 410421,
           "sha256": "cc2cf2f57b648ec6a142cac8eb144ad909232dadaa5bdd6cb552f8e5a5790dac",
           "sha512": null,
+          "md5": null,
           "url": "https://github.com/netbootxyz/netboot.xyz/releases/download/3.0.2/netboot.xyz.kpxe",
           "mirrors": []
         }
@@ -147,6 +157,7 @@
           "size": 2007040,
           "sha256": "73493cc550814b0e3b79e808b5e5f0d52bc02ab4715d1e7b2ee222b13827d480",
           "sha512": null,
+          "md5": null,
           "url": "https://github.com/netbootxyz/netboot.xyz/releases/download/3.0.1/netboot.xyz-arm64.iso",
           "mirrors": []
         },
@@ -157,6 +168,7 @@
           "size": 1176576,
           "sha256": "fcc3a80292108d78e84206f4434ef990fe88c5bb83bb368797a135e1eee7cd83",
           "sha512": null,
+          "md5": null,
           "url": "https://github.com/netbootxyz/netboot.xyz/releases/download/3.0.1/netboot.xyz.efi",
           "mirrors": []
         },
@@ -167,6 +179,7 @@
           "size": 2097152,
           "sha256": "6981e46ea0cb14eeb11414d9a812bd741aed64a3d3f5882e7cff857ab72521e0",
           "sha512": null,
+          "md5": null,
           "url": "https://github.com/netbootxyz/netboot.xyz/releases/download/3.0.1/netboot.xyz.img",
           "mirrors": []
         },
@@ -177,6 +190,7 @@
           "size": 2424832,
           "sha256": "1416191c96e55b0ee0ca1899349928a4cf7d56040865abc7a18f75818ce63a37",
           "sha512": null,
+          "md5": null,
           "url": "https://github.com/netbootxyz/netboot.xyz/releases/download/3.0.1/netboot.xyz.iso",
           "mirrors": []
         },
@@ -187,6 +201,7 @@
           "size": 410450,
           "sha256": "6c90d3297ea8316bffdb9f9aa566b9f30f156107961cc03cbbc6be44be3e9a33",
           "sha512": null,
+          "md5": null,
           "url": "https://github.com/netbootxyz/netboot.xyz/releases/download/3.0.1/netboot.xyz.kpxe",
           "mirrors": []
         }

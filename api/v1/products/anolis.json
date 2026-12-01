@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-01T16:46:52.064Z",
-  "updated": "2026-12-01T06:55:58.769Z",
+  "generated": "2026-12-01T16:55:27.270Z",
+  "updated": "2026-12-01T16:55:23.429Z",
   "id": "anolis",
   "name": "Anolis OS",
   "platform": "linux",
@@ -11,61 +11,169 @@
   "summary": "OpenAnolis community distribution, RHEL-compatible with its own ANCK kernel. The 23 stream targets cloud and AI workloads, next to the 8.x LTS line.",
   "releases": [
     {
-      "id": "23",
-      "label": "23",
+      "id": "23.5",
+      "label": "23.5",
       "lts": false,
       "released": null,
       "eol": null,
       "supported": null,
-      "files": [],
-      "links": [
+      "files": [
         {
-          "label": "ISOs",
-          "url": "https://mirrors.openanolis.cn/anolis/23/isos/"
+          "name": "AnolisOS-23.5-x86_64-dvd.iso",
+          "edition": "DVD",
+          "arch": "x86_64",
+          "size": 19207815168,
+          "sha256": "b2e536450a7d471c3720d07eda22f24c9c3b6ec8c1601fe9359b22994448dfff",
+          "sha512": null,
+          "md5": null,
+          "url": "https://mirrors.openanolis.cn/anolis/23.5/isos/GA/x86_64/AnolisOS-23.5-x86_64-dvd.iso",
+          "mirrors": []
         },
         {
-          "label": "Download page",
-          "url": "https://openanolis.cn/download"
+          "name": "AnolisOS-23.5-aarch64-dvd.iso",
+          "edition": "DVD",
+          "arch": "aarch64",
+          "size": 18475319296,
+          "sha256": "ee69dca048b52a652ce28b8d0c6cb198f2765152cd68d722df5d6173dcdbd257",
+          "sha512": null,
+          "md5": null,
+          "url": "https://mirrors.openanolis.cn/anolis/23.5/isos/GA/aarch64/AnolisOS-23.5-aarch64-dvd.iso",
+          "mirrors": []
+        },
+        {
+          "name": "AnolisOS-23.5-x86_64-boot.iso",
+          "edition": "Boot",
+          "arch": "x86_64",
+          "size": 1320222720,
+          "sha256": "db58453cc7bb0743c8496732dd58db1450a081531ee1a4d03bbc4b807a14a453",
+          "sha512": null,
+          "md5": null,
+          "url": "https://mirrors.openanolis.cn/anolis/23.5/isos/GA/x86_64/AnolisOS-23.5-x86_64-boot.iso",
+          "mirrors": []
+        },
+        {
+          "name": "AnolisOS-23.5-aarch64-boot.iso",
+          "edition": "Boot",
+          "arch": "aarch64",
+          "size": 1269166080,
+          "sha256": "0039330d2f64742d9e84cec691ada08616c7af0606090f7df01a3c268f2fcf2b",
+          "sha512": null,
+          "md5": null,
+          "url": "https://mirrors.openanolis.cn/anolis/23.5/isos/GA/aarch64/AnolisOS-23.5-aarch64-boot.iso",
+          "mirrors": []
         }
-      ]
+      ],
+      "links": []
     },
     {
-      "id": "8.10",
-      "label": "8.10",
+      "id": "23.4",
+      "label": "23.4",
       "lts": false,
       "released": null,
       "eol": null,
       "supported": null,
-      "files": [],
-      "links": [
+      "files": [
         {
-          "label": "x86_64 ISOs",
-          "url": "https://mirrors.openanolis.cn/anolis/8.10/isos/GA/x86_64/"
+          "name": "AnolisOS-23.4-x86_64-dvd.iso",
+          "edition": "DVD",
+          "arch": "x86_64",
+          "size": 16100884480,
+          "sha256": "ef599cf4e87f6be2929eef3242b4429df0f95d7b5f44a460e290b6aa2292d8be",
+          "sha512": null,
+          "md5": null,
+          "url": "https://mirrors.openanolis.cn/anolis/23.4/isos/GA/x86_64/AnolisOS-23.4-x86_64-dvd.iso",
+          "mirrors": []
         },
         {
-          "label": "Download page",
-          "url": "https://openanolis.cn/download"
+          "name": "AnolisOS-23.4-aarch64-dvd.iso",
+          "edition": "DVD",
+          "arch": "aarch64",
+          "size": 15518783488,
+          "sha256": "741baa0236f3cc0de4c71cf6f3ec4348427904de7358acfad30902aa6e2ed211",
+          "sha512": null,
+          "md5": null,
+          "url": "https://mirrors.openanolis.cn/anolis/23.4/isos/GA/aarch64/AnolisOS-23.4-aarch64-dvd.iso",
+          "mirrors": []
+        },
+        {
+          "name": "AnolisOS-23.4-x86_64-boot.iso",
+          "edition": "Boot",
+          "arch": "x86_64",
+          "size": 1093238784,
+          "sha256": "99a5b71765c5378a4be9431c29b74c23522f1f6b7cec04eed5481eaa492a2526",
+          "sha512": null,
+          "md5": null,
+          "url": "https://mirrors.openanolis.cn/anolis/23.4/isos/GA/x86_64/AnolisOS-23.4-x86_64-boot.iso",
+          "mirrors": []
+        },
+        {
+          "name": "AnolisOS-23.4-aarch64-boot.iso",
+          "edition": "Boot",
+          "arch": "aarch64",
+          "size": 1044381696,
+          "sha256": "ceb9617aa66248330d221a474b37a0473b6eaee4cfce42a999e1105957aa9e04",
+          "sha512": null,
+          "md5": null,
+          "url": "https://mirrors.openanolis.cn/anolis/23.4/isos/GA/aarch64/AnolisOS-23.4-aarch64-boot.iso",
+          "mirrors": []
         }
-      ]
+      ],
+      "links": []
     },
     {
-      "id": "8.9",
-      "label": "8.9",
+      "id": "23.3",
+      "label": "23.3",
       "lts": false,
       "released": null,
       "eol": null,
       "supported": null,
-      "files": [],
-      "links": [
+      "files": [
         {
-          "label": "ISOs",
-          "url": "https://mirrors.openanolis.cn/anolis/8.9/isos/"
+          "name": "AnolisOS-23.3-x86_64-dvd.iso",
+          "edition": "DVD",
+          "arch": "x86_64",
+          "size": 15704522752,
+          "sha256": "15d74b756c665ed7536284f1f72a7f57d96ddefc5b09caec99b4c7474fac54b6",
+          "sha512": null,
+          "md5": null,
+          "url": "https://mirrors.openanolis.cn/anolis/23.3/isos/GA/x86_64/AnolisOS-23.3-x86_64-dvd.iso",
+          "mirrors": []
         },
         {
-          "label": "Download page",
-          "url": "https://openanolis.cn/download"
+          "name": "AnolisOS-23.3-aarch64-dvd.iso",
+          "edition": "DVD",
+          "arch": "aarch64",
+          "size": 15163959296,
+          "sha256": "11f6d7b1561675875d68b8a48cc4e0cc597177d410622b3acb248460d8c0ba4b",
+          "sha512": null,
+          "md5": null,
+          "url": "https://mirrors.openanolis.cn/anolis/23.3/isos/GA/aarch64/AnolisOS-23.3-aarch64-dvd.iso",
+          "mirrors": []
+        },
+        {
+          "name": "AnolisOS-23.3-x86_64-boot.iso",
+          "edition": "Boot",
+          "arch": "x86_64",
+          "size": 1092157440,
+          "sha256": "bdb38dba07a4ff86cbaf7c8b3a4c36a2757c0fcb24b23fd22e7e7bc5ac9ae3cc",
+          "sha512": null,
+          "md5": null,
+          "url": "https://mirrors.openanolis.cn/anolis/23.3/isos/GA/x86_64/AnolisOS-23.3-x86_64-boot.iso",
+          "mirrors": []
+        },
+        {
+          "name": "AnolisOS-23.3-aarch64-boot.iso",
+          "edition": "Boot",
+          "arch": "aarch64",
+          "size": 1043243008,
+          "sha256": "16e765fd87cd52e724c8b1dc09b43b2c0fd931bec76fb067b6768c9972d28c59",
+          "sha512": null,
+          "md5": null,
+          "url": "https://mirrors.openanolis.cn/anolis/23.3/isos/GA/aarch64/AnolisOS-23.3-aarch64-boot.iso",
+          "mirrors": []
         }
-      ]
+      ],
+      "links": []
     }
   ]
 }

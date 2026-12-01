@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-01T16:46:52.064Z",
-  "updated": "2026-12-01T06:55:58.769Z",
+  "generated": "2026-12-01T16:55:27.270Z",
+  "updated": "2026-12-01T16:55:23.429Z",
   "id": "tencentos-server",
   "name": "TencentOS Server",
   "platform": "linux",
@@ -17,17 +17,75 @@
       "released": null,
       "eol": null,
       "supported": null,
-      "files": [],
-      "links": [
+      "files": [
         {
-          "label": "x86_64 ISOs",
-          "url": "https://mirrors.tencent.com/tlinux/4.6/isos/x86_64/"
+          "name": "TencentOS-Server-4.6-20261102.0-x86_64-everything.iso",
+          "edition": "everything",
+          "arch": "x86_64",
+          "size": 12296628224,
+          "sha256": "c2bcccf1731d771247ae18d51be81b0529978cb0c0fd5bd0ecad2e02d0d2f445",
+          "sha512": null,
+          "md5": null,
+          "url": "https://mirrors.tencent.com/tlinux/4.6/isos/x86_64/20261102.0/TencentOS-Server-4.6-20261102.0-x86_64-everything.iso",
+          "mirrors": []
         },
         {
-          "label": "All versions",
-          "url": "https://mirrors.tencent.com/tlinux/"
+          "name": "TencentOS-Server-4.6-20261102.0-aarch64-everything.iso",
+          "edition": "everything",
+          "arch": "aarch64",
+          "size": 11652929536,
+          "sha256": "38e5bbb18776c437e59231a1e82c2a6a6dcab4bff3cb4ad7dc32bb0276db8b4b",
+          "sha512": null,
+          "md5": null,
+          "url": "https://mirrors.tencent.com/tlinux/4.6/isos/aarch64/20261102.0/TencentOS-Server-4.6-20261102.0-aarch64-everything.iso",
+          "mirrors": []
+        },
+        {
+          "name": "TencentOS-Server-4.6-20261102.0-x86_64-minimal.iso",
+          "edition": "Minimal",
+          "arch": "x86_64",
+          "size": 1756762112,
+          "sha256": "bc8f40b63b0c66340002c2f6eb83ae0057eecd0d11193f5a7a3e27f24a87f4ff",
+          "sha512": null,
+          "md5": null,
+          "url": "https://mirrors.tencent.com/tlinux/4.6/isos/x86_64/20261102.0/TencentOS-Server-4.6-20261102.0-x86_64-minimal.iso",
+          "mirrors": []
+        },
+        {
+          "name": "TencentOS-Server-4.6-20261102.0-aarch64-minimal.iso",
+          "edition": "Minimal",
+          "arch": "aarch64",
+          "size": 1648021504,
+          "sha256": "3641f108b6015d3bdb53d1761f3e369a3516536fa043360bbbfed97372c6c4b4",
+          "sha512": null,
+          "md5": null,
+          "url": "https://mirrors.tencent.com/tlinux/4.6/isos/aarch64/20261102.0/TencentOS-Server-4.6-20261102.0-aarch64-minimal.iso",
+          "mirrors": []
+        },
+        {
+          "name": "TencentOS-Server-4.6-20261102.0-x86_64-boot.iso",
+          "edition": "Boot",
+          "arch": "x86_64",
+          "size": 1078210560,
+          "sha256": "06959bee08152641b59c50df3b2a1db1bc2f199263555c1d9b6a2e83be8c8066",
+          "sha512": null,
+          "md5": null,
+          "url": "https://mirrors.tencent.com/tlinux/4.6/isos/x86_64/20261102.0/TencentOS-Server-4.6-20261102.0-x86_64-boot.iso",
+          "mirrors": []
+        },
+        {
+          "name": "TencentOS-Server-4.6-20261102.0-aarch64-boot.iso",
+          "edition": "Boot",
+          "arch": "aarch64",
+          "size": 1050624000,
+          "sha256": "d12cdc5ae4d392c0006f8c0f526149f8e7afe0ad907fb44b4cd249cceb098ec4",
+          "sha512": null,
+          "md5": null,
+          "url": "https://mirrors.tencent.com/tlinux/4.6/isos/aarch64/20261102.0/TencentOS-Server-4.6-20261102.0-aarch64-boot.iso",
+          "mirrors": []
         }
-      ]
+      ],
+      "links": []
     },
     {
       "id": "4.4",
@@ -36,17 +94,75 @@
       "released": null,
       "eol": null,
       "supported": null,
-      "files": [],
-      "links": [
+      "files": [
         {
-          "label": "x86_64 ISOs",
-          "url": "https://mirrors.tencent.com/tlinux/4.4/isos/x86_64/"
+          "name": "TencentOS-Server-4.4-20260625.4-x86_64-everything.iso",
+          "edition": "everything",
+          "arch": "x86_64",
+          "size": 12258398208,
+          "sha256": "8d4635e334c164e6f8e12c93b38b0565d44c4f94dd98b388b5380adaa1ef0041",
+          "sha512": null,
+          "md5": null,
+          "url": "https://mirrors.tencent.com/tlinux/4.4/isos/x86_64/20260625.4/TencentOS-Server-4.4-20260625.4-x86_64-everything.iso",
+          "mirrors": []
         },
         {
-          "label": "All versions",
-          "url": "https://mirrors.tencent.com/tlinux/"
+          "name": "TencentOS-Server-4.4-20260625.4-aarch64-everything.iso",
+          "edition": "everything",
+          "arch": "aarch64",
+          "size": 11699197952,
+          "sha256": "521929c501e4c78606e88c6b61616b3cd60f8d9e46c5be6e380f7c10dcb18f99",
+          "sha512": null,
+          "md5": null,
+          "url": "https://mirrors.tencent.com/tlinux/4.4/isos/aarch64/20260625.4/TencentOS-Server-4.4-20260625.4-aarch64-everything.iso",
+          "mirrors": []
+        },
+        {
+          "name": "TencentOS-Server-4.4-20260625.4-x86_64-minimal.iso",
+          "edition": "Minimal",
+          "arch": "x86_64",
+          "size": 1695186944,
+          "sha256": "813c4130b03c857f7a078ed6cd5e12eca10515b96c999f270a60b79af7e4dd43",
+          "sha512": null,
+          "md5": null,
+          "url": "https://mirrors.tencent.com/tlinux/4.4/isos/x86_64/20260625.4/TencentOS-Server-4.4-20260625.4-x86_64-minimal.iso",
+          "mirrors": []
+        },
+        {
+          "name": "TencentOS-Server-4.4-20260625.4-aarch64-minimal.iso",
+          "edition": "Minimal",
+          "arch": "aarch64",
+          "size": 1603700736,
+          "sha256": "f9e056ac798ccec567ee200e70211998a9a6a003c2435ed55c29d4cdc60cc47f",
+          "sha512": null,
+          "md5": null,
+          "url": "https://mirrors.tencent.com/tlinux/4.4/isos/aarch64/20260625.4/TencentOS-Server-4.4-20260625.4-aarch64-minimal.iso",
+          "mirrors": []
+        },
+        {
+          "name": "TencentOS-Server-4.4-20260625.4-x86_64-boot.iso",
+          "edition": "Boot",
+          "arch": "x86_64",
+          "size": 1074964480,
+          "sha256": "b7a369658292660aad46aa680022456c27a86beb9994b75b5f95121664e8b14b",
+          "sha512": null,
+          "md5": null,
+          "url": "https://mirrors.tencent.com/tlinux/4.4/isos/x86_64/20260625.4/TencentOS-Server-4.4-20260625.4-x86_64-boot.iso",
+          "mirrors": []
+        },
+        {
+          "name": "TencentOS-Server-4.4-20260625.4-aarch64-boot.iso",
+          "edition": "Boot",
+          "arch": "aarch64",
+          "size": 1051060224,
+          "sha256": "14e16077b80cc2ce437c5ede6db8dc2a85c5a17b4d659c2ef837051af35781a4",
+          "sha512": null,
+          "md5": null,
+          "url": "https://mirrors.tencent.com/tlinux/4.4/isos/aarch64/20260625.4/TencentOS-Server-4.4-20260625.4-aarch64-boot.iso",
+          "mirrors": []
         }
-      ]
+      ],
+      "links": []
     },
     {
       "id": "4.2",
@@ -55,17 +171,75 @@
       "released": null,
       "eol": null,
       "supported": null,
-      "files": [],
-      "links": [
+      "files": [
         {
-          "label": "x86_64 ISOs",
-          "url": "https://mirrors.tencent.com/tlinux/4.2/isos/x86_64/"
+          "name": "TencentOS-Server-4.2-20250227.0-x86_64-everything.iso",
+          "edition": "everything",
+          "arch": "x86_64",
+          "size": 11391156224,
+          "sha256": "102ca68727e55bfade4ea62d913d4c2e50a752de5428b19ca89807084411add6",
+          "sha512": null,
+          "md5": null,
+          "url": "https://mirrors.tencent.com/tlinux/4.2/isos/x86_64/20250227.0/TencentOS-Server-4.2-20250227.0-x86_64-everything.iso",
+          "mirrors": []
         },
         {
-          "label": "All versions",
-          "url": "https://mirrors.tencent.com/tlinux/"
+          "name": "TencentOS-Server-4.2-20250227.0-aarch64-everything.iso",
+          "edition": "everything",
+          "arch": "aarch64",
+          "size": 10652723200,
+          "sha256": "05ba9ec5e1347f917a8385505e26bbb627a023cf814c272c7b656e49b5c4d37d",
+          "sha512": null,
+          "md5": null,
+          "url": "https://mirrors.tencent.com/tlinux/4.2/isos/aarch64/20250227.0/TencentOS-Server-4.2-20250227.0-aarch64-everything.iso",
+          "mirrors": []
+        },
+        {
+          "name": "TencentOS-Server-4.2-20250227.0-x86_64-minimal.iso",
+          "edition": "Minimal",
+          "arch": "x86_64",
+          "size": 1394653184,
+          "sha256": "81c00104c86470bd0dec49082983ffc747ebf88da3af5153dc0bc1b0c85b52bc",
+          "sha512": null,
+          "md5": null,
+          "url": "https://mirrors.tencent.com/tlinux/4.2/isos/x86_64/20250227.0/TencentOS-Server-4.2-20250227.0-x86_64-minimal.iso",
+          "mirrors": []
+        },
+        {
+          "name": "TencentOS-Server-4.2-20250227.0-aarch64-minimal.iso",
+          "edition": "Minimal",
+          "arch": "aarch64",
+          "size": 1319055360,
+          "sha256": "eb81c5f68d0599e4783c0d5104cafc25641ccb31d377c491ace7ab7bad4e4aaa",
+          "sha512": null,
+          "md5": null,
+          "url": "https://mirrors.tencent.com/tlinux/4.2/isos/aarch64/20250227.0/TencentOS-Server-4.2-20250227.0-aarch64-minimal.iso",
+          "mirrors": []
+        },
+        {
+          "name": "TencentOS-Server-4.2-20250227.0-x86_64-boot.iso",
+          "edition": "Boot",
+          "arch": "x86_64",
+          "size": 813955072,
+          "sha256": "a3e41750d8132e77292517b57a091fbc32f95d4b4324c49a99c2e251b50aa4ef",
+          "sha512": null,
+          "md5": null,
+          "url": "https://mirrors.tencent.com/tlinux/4.2/isos/x86_64/20250227.0/TencentOS-Server-4.2-20250227.0-x86_64-boot.iso",
+          "mirrors": []
+        },
+        {
+          "name": "TencentOS-Server-4.2-20250227.0-aarch64-boot.iso",
+          "edition": "Boot",
+          "arch": "aarch64",
+          "size": 792942592,
+          "sha256": "1819403715514cb85bce0dbc70954c65d641d7276a6e1bae08028bab236005b9",
+          "sha512": null,
+          "md5": null,
+          "url": "https://mirrors.tencent.com/tlinux/4.2/isos/aarch64/20250227.0/TencentOS-Server-4.2-20250227.0-aarch64-boot.iso",
+          "mirrors": []
         }
-      ]
+      ],
+      "links": []
     }
   ]
 }

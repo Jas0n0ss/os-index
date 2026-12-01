@@ -209,10 +209,12 @@ Linux, virtualisation, tools and SQL Server
 ```bash
 node tools/update-iso.mjs            # refresh data/iso.json
 node tools/update-iso.mjs --dry-run  # print instead of writing
+node tools/update-iso.mjs --only=anolis,talos  # re-read just these products, keep the rest
 node tools/validate-iso.mjs          # structural check (runs in CI)
 ```
 
-- Products with a `scraper` (Ubuntu, CentOS Stream, Rocky, Deepin, openEuler, Kali) are read from
+- Products with a `scraper` (Ubuntu, CentOS Stream, Rocky, Deepin, openEuler, Kali, TencentOS Server,
+  Anolis OS, Talos) are read from
   the vendor's own download tree: the directory listing gives the releases, the vendor's
   checksum file gives each ISO's SHA-256, and the checksum file or a HEAD request gives its size.
   Images the server no longer hosts are dropped.
@@ -294,9 +296,9 @@ storage; Database → Open source, Commercial; Tools → Runtimes for the JDKs),
 | UUP dump | Microsoft's Windows Update servers | `uup.html` documents building any current or Insider ISO; ready-made mirrors are on massgrave.dev |
 | RHEL | Red Hat Customer Portal API | optional `RH_OFFLINE_TOKEN` secret: the daily job reads point releases and SHA-256 (metadata only); downloads stay on Red Hat's portal with each visitor's own login, plus a bring-your-own-token script |
 | UOS server | vendor portal | sign-in or registration required; no official public route |
-| TencentOS Server, OpenCloudOS | Tencent mirrors | x86-64 ISOs per release under mirrors.tencent.com |
-| Alibaba Cloud Linux, Anolis OS | vendor mirrors | images and ISOs under mirrors.aliyun.com and mirrors.openanolis.cn |
-| Talos Linux | Sidero Labs | immutable Kubernetes OS; images and ISOs on the GitHub release page |
+| TencentOS Server | Tencent mirror | ISOs and SHA-256 read from mirrors.tencent.com every run (OpenCloudOS stays hand-kept: the mirror publishes no checksums) |
+| Anolis OS | vendor mirror | ISOs and SHA-256 read from mirrors.openanolis.cn (Alibaba Cloud Linux stays hand-kept: it publishes cloud images, not ISOs) |
+| Talos Linux | Sidero Labs GitHub releases | metal ISOs with GitHub's SHA-256 digests, read every run |
 | MySQL, MariaDB, PostgreSQL | each project's download page | direct Windows binaries (MySQL CDN, MariaDB archive, EDB) plus the project's own download page and repositories |
 | Oracle Database | Oracle download portal | full installers need an Oracle account; the free 23ai edition does not |
 | OpenJDK | Eclipse Adoptium (Temurin) | direct JDK archives through the Adoptium API, plus the release browser |

@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-01T16:46:52.064Z",
-  "updated": "2026-12-01T06:55:58.769Z",
+  "generated": "2026-12-01T16:55:27.270Z",
+  "updated": "2026-12-01T16:55:23.429Z",
   "id": "rufus",
   "name": "Rufus",
   "platform": "tools",
@@ -25,6 +25,7 @@
           "size": 1985016,
           "sha256": "8351a56c134aa6dd26a930d702cc3fd57f11ef90b17e55a8de960d5a73d46cfc",
           "sha512": null,
+          "md5": null,
           "url": "https://github.com/pbatard/rufus/releases/download/v4.16/rufus-4.16p.exe",
           "mirrors": []
         },
@@ -35,6 +36,7 @@
           "size": 1985016,
           "sha256": "8351a56c134aa6dd26a930d702cc3fd57f11ef90b17e55a8de960d5a73d46cfc",
           "sha512": null,
+          "md5": null,
           "url": "https://github.com/pbatard/rufus/releases/download/v4.16/rufus-4.16.exe",
           "mirrors": []
         },
@@ -45,6 +47,7 @@
           "size": 5490168,
           "sha256": "301e7bfe41d7fa15bf75da189302eb797986a77629ea4e41b172431beef2744c",
           "sha512": null,
+          "md5": null,
           "url": "https://github.com/pbatard/rufus/releases/download/v4.16/rufus-4.16_arm64.exe",
           "mirrors": []
         }
@@ -66,6 +69,7 @@
           "size": 1989992,
           "sha256": "84c8a437f8af89257524478489e5c85f1edf25f761d299e2bcde46ac0afbe106",
           "sha512": null,
+          "md5": null,
           "url": "https://github.com/pbatard/rufus/releases/download/v4.15/rufus-4.15p.exe",
           "mirrors": []
         },
@@ -76,6 +80,7 @@
           "size": 1989992,
           "sha256": "84c8a437f8af89257524478489e5c85f1edf25f761d299e2bcde46ac0afbe106",
           "sha512": null,
+          "md5": null,
           "url": "https://github.com/pbatard/rufus/releases/download/v4.15/rufus-4.15.exe",
           "mirrors": []
         },
@@ -86,6 +91,7 @@
           "size": 5491048,
           "sha256": "af01a2136db7391eb8a52de7001fd231f0731cd27e042318dc2743d87fa35c1c",
           "sha512": null,
+          "md5": null,
           "url": "https://github.com/pbatard/rufus/releases/download/v4.15/rufus-4.15_arm64.exe",
           "mirrors": []
         }
@@ -107,6 +113,7 @@
           "size": 2002280,
           "sha256": "9fcad316c82ba3d0c3130c9f43fb0fe147e9eb62e1bf830716a0bbb6c58d24ee",
           "sha512": null,
+          "md5": null,
           "url": "https://github.com/pbatard/rufus/releases/download/v4.14/rufus-4.14p.exe",
           "mirrors": []
         },
@@ -117,6 +124,7 @@
           "size": 2002280,
           "sha256": "9fcad316c82ba3d0c3130c9f43fb0fe147e9eb62e1bf830716a0bbb6c58d24ee",
           "sha512": null,
+          "md5": null,
           "url": "https://github.com/pbatard/rufus/releases/download/v4.14/rufus-4.14.exe",
           "mirrors": []
         },
@@ -127,6 +135,7 @@
           "size": 5353832,
           "sha256": "65461a08dd88f0f2d7bb08fe0e8feae33ebc75bc68f25f8dd7803b8f42bc5267",
           "sha512": null,
+          "md5": null,
           "url": "https://github.com/pbatard/rufus/releases/download/v4.14/rufus-4.14_arm64.exe",
           "mirrors": []
         }

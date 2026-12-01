@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-01T16:46:52.064Z",
-  "updated": "2026-12-01T06:55:58.769Z",
+  "generated": "2026-12-01T16:55:27.270Z",
+  "updated": "2026-12-01T16:55:23.429Z",
   "id": "ubuntu",
   "name": "Ubuntu",
   "platform": "linux",
@@ -25,6 +25,7 @@
           "size": 6615449600,
           "sha256": "19efc38dde60055b192526bfbba075ac1da23992f1b006ddd41cbd30db0d9b0c",
           "sha512": null,
+          "md5": null,
           "url": "https://releases.ubuntu.com/26.10/ubuntu-26.10-desktop-amd64.iso",
           "mirrors": [
             {
@@ -114,6 +115,7 @@
           "size": 4601491456,
           "sha256": "9242a38c47eb53a5beb153c249d4843e4366f8955e9b972663e4ab7989311e9f",
           "sha512": null,
+          "md5": null,
           "url": "https://cdimage.ubuntu.com/releases/26.10/release/ubuntu-26.10-desktop-arm64.iso",
           "mirrors": []
         },
@@ -124,6 +126,7 @@
           "size": 2897321984,
           "sha256": "c8e9d797f718404bdb1e282f8466fe6f5f2e9f03c814bdf11b31326d45200929",
           "sha512": null,
+          "md5": null,
           "url": "https://releases.ubuntu.com/26.10/ubuntu-26.10-live-server-amd64.iso",
           "mirrors": [
             {
@@ -213,6 +216,7 @@
           "size": 3075813376,
           "sha256": "45fec674fbce001b46447747a6d36964de3d2da2a5fbe2ece111b72dd769b4de",
           "sha512": null,
+          "md5": null,
           "url": "https://cdimage.ubuntu.com/releases/26.10/release/ubuntu-26.10-live-server-arm64.iso",
           "mirrors": []
         }
@@ -234,6 +238,7 @@
           "size": 6482409472,
           "sha256": "601e30fbf5d97759367c632e2c33630665039b7e2158fd068403da3ccf1bda1f",
           "sha512": null,
+          "md5": null,
           "url": "https://releases.ubuntu.com/26.04/ubuntu-26.04.1-desktop-amd64.iso",
           "mirrors": [
             {
@@ -323,6 +328,7 @@
           "size": 4154798080,
           "sha256": "c54d196489d3c867975fb3bbb72ca52ec2e137456e305481f81096304e4d2517",
           "sha512": null,
+          "md5": null,
           "url": "https://cdimage.ubuntu.com/releases/26.04/release/ubuntu-26.04.1-desktop-arm64.iso",
           "mirrors": []
         },
@@ -333,6 +339,7 @@
           "size": 2927861760,
           "sha256": "cc8a95cde20f6ced61a322420de00f10cc3c90ced545daa46cb9c1a117f1d927",
           "sha512": null,
+          "md5": null,
           "url": "https://releases.ubuntu.com/26.04/ubuntu-26.04.1-live-server-amd64.iso",
           "mirrors": [
             {
@@ -422,6 +429,7 @@
           "size": 3076861952,
           "sha256": "af78753c94b924c85c4964c670692a853f7c80299a4064e317edad95462e3168",
           "sha512": null,
+          "md5": null,
           "url": "https://cdimage.ubuntu.com/releases/26.04/release/ubuntu-26.04.1-live-server-arm64.iso",
           "mirrors": []
         }
@@ -443,6 +451,7 @@
           "size": 5702520832,
           "sha256": "32e30d72ae4798c633323a2684d94a11582bb03a6ab38d2b0d5ae5eabc5e577b",
           "sha512": null,
+          "md5": null,
           "url": "https://releases.ubuntu.com/25.10/ubuntu-25.10-desktop-amd64.iso",
           "mirrors": [
             {
@@ -532,6 +541,7 @@
           "size": 4981665792,
           "sha256": "9d383dd57220dec520fdec3be05da258d27d435c02fe6e296c5d0a505741a787",
           "sha512": null,
+          "md5": null,
           "url": "https://cdimage.ubuntu.com/releases/25.10/release/ubuntu-25.10-desktop-arm64.iso",
           "mirrors": []
         },
@@ -542,6 +552,7 @@
           "size": 2283360256,
           "sha256": "dc54870e5261c0abad19f74b8146659d10e625971792bd42d7ecde820b60a1d0",
           "sha512": null,
+          "md5": null,
           "url": "https://releases.ubuntu.com/25.10/ubuntu-25.10-live-server-amd64.iso",
           "mirrors": [
             {
@@ -631,6 +642,7 @@
           "size": 2394763264,
           "sha256": "ecf579664c0be9e4a68ae7b617399ce943c2dee49eb1fcc6702a5671a4f88320",
           "sha512": null,
+          "md5": null,
           "url": "https://cdimage.ubuntu.com/releases/25.10/release/ubuntu-25.10-live-server-arm64.iso",
           "mirrors": []
         }

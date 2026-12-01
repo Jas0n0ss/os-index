@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T16:46:52.064Z",
+  "generated": "2026-12-01T16:55:27.270Z",
   "site": "https://os.404x.io",
   "products": [
     {
@@ -494,7 +494,7 @@
       "signIn": null,
       "homepage": "https://openanolis.cn/",
       "page": "https://os.404x.io/iso.html?id=anolis",
-      "latest": "23",
+      "latest": "23.5",
       "api": "https://os.404x.io/api/v1/products/anolis.json"
     },
     {

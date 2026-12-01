@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-01T16:46:52.064Z",
-  "updated": "2026-12-01T06:55:58.769Z",
+  "generated": "2026-12-01T16:55:27.270Z",
+  "updated": "2026-12-01T16:55:23.429Z",
   "id": "arch",
   "name": "Arch Linux",
   "platform": "linux",
@@ -25,6 +25,7 @@
           "size": 1317568512,
           "sha256": "01bcdcf01af2f7d58f2794899c834770d25c9bfc945bd092b32bb66672a4a216",
           "sha512": null,
+          "md5": null,
           "url": "https://geo.mirror.pkgbuild.com/iso/2026.11.01/archlinux-2026.11.01-x86_64.iso",
           "mirrors": [
             {
@@ -125,6 +126,7 @@
           "size": 1640497152,
           "sha256": "684ded26c63240ff4a41e8c25ee84ea6da233f557364821f13d12c2b0a9059a5",
           "sha512": null,
+          "md5": null,
           "url": "https://geo.mirror.pkgbuild.com/iso/2026.10.01/archlinux-2026.10.01-x86_64.iso",
           "mirrors": [
             {
@@ -225,6 +227,7 @@
           "size": 1608286208,
           "sha256": "be8458032f8105e60ee2a3067f950b6e3c007ee51b38dac50e8b48e765561c91",
           "sha512": null,
+          "md5": null,
           "url": "https://geo.mirror.pkgbuild.com/iso/2026.09.01/archlinux-2026.09.01-x86_64.iso",
           "mirrors": [
             {

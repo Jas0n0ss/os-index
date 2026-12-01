@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-01T16:46:52.064Z",
-  "updated": "2026-12-01T06:55:58.769Z",
+  "generated": "2026-12-01T16:55:27.270Z",
+  "updated": "2026-12-01T16:55:23.429Z",
   "id": "manjaro",
   "name": "Manjaro",
   "platform": "linux",
@@ -25,6 +25,7 @@
           "size": 5534201856,
           "sha256": "711b64362abe0b45348dc33bd4a2c654641e069b50ae9ae37c01771da880aa99",
           "sha512": null,
+          "md5": null,
           "url": "https://download.manjaro.org/kde/26.1.0/manjaro-kde-26.1.0-260812-linux71.iso",
           "mirrors": []
         },
@@ -35,6 +36,7 @@
           "size": 5299992576,
           "sha256": "b4c94d45c0da1992dfa9c7f3fbfd1bd5ebbdebaaa61f994660e0304357eb029f",
           "sha512": null,
+          "md5": null,
           "url": "https://download.manjaro.org/gnome/26.1.0/manjaro-gnome-26.1.0-260812-linux71.iso",
           "mirrors": []
         },
@@ -45,6 +47,7 @@
           "size": 5142491136,
           "sha256": "eb8e3d3f455475c06b508f0115e2247e8764562e36176203a2315552c84afc98",
           "sha512": null,
+          "md5": null,
           "url": "https://download.manjaro.org/xfce/26.1.0/manjaro-xfce-26.1.0-260812-linux71.iso",
           "mirrors": []
         }

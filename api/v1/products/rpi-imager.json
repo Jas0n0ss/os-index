@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-01T16:46:52.064Z",
-  "updated": "2026-12-01T06:55:58.769Z",
+  "generated": "2026-12-01T16:55:27.270Z",
+  "updated": "2026-12-01T16:55:23.429Z",
   "id": "rpi-imager",
   "name": "Raspberry Pi Imager",
   "platform": "tools",
@@ -25,6 +25,7 @@
           "size": 35154424,
           "sha256": "9589b1619b12008de8d2ed9e928d8d58901c1013f3305091c5cc238a5c9691e5",
           "sha512": null,
+          "md5": null,
           "url": "https://github.com/raspberrypi/rpi-imager/releases/download/v2.0.12/Raspberry_Pi_Imager-v2.0.12-desktop-x86_64.AppImage",
           "mirrors": []
         },
@@ -35,6 +36,7 @@
           "size": 36609779,
           "sha256": "15b1a94c712c0032750855653c2bf129dceb401329fbce0a83d7cf05dc58a421",
           "sha512": null,
+          "md5": null,
           "url": "https://github.com/raspberrypi/rpi-imager/releases/download/v2.0.12/rpi-imager-v2.0.12.dmg",
           "mirrors": []
         },
@@ -45,6 +47,7 @@
           "size": 22315568,
           "sha256": "98bff90afe23339d0768915f6f68d35ac254740ec1eac2082ebeaa9ba41bc8e3",
           "sha512": null,
+          "md5": null,
           "url": "https://github.com/raspberrypi/rpi-imager/releases/download/v2.0.12/imager-v2.0.12.exe",
           "mirrors": []
         }
@@ -66,6 +69,7 @@
           "size": 51904566,
           "sha256": "2b4c5324c5ff04aa3bfb216795ae9e01cb54400752727353e13fb21e66c528a9",
           "sha512": null,
+          "md5": null,
           "url": "https://github.com/raspberrypi/rpi-imager/releases/download/v2.0.11.1/rpi-imager-v2.0.11.1.dmg",
           "mirrors": []
         },
@@ -76,6 +80,7 @@
           "size": 22498400,
           "sha256": "94ffded522f3e2a38bdb9505440229e1411b80992a616ba16b2d7e73bd794130",
           "sha512": null,
+          "md5": null,
           "url": "https://github.com/raspberrypi/rpi-imager/releases/download/v2.0.11.1/imager-v2.0.11.1.exe",
           "mirrors": []
         }
@@ -97,6 +102,7 @@
           "size": 34023928,
           "sha256": "d7338d88440c04f8114d2a5cb526e5ba604250b78b267c3bb2f58b1df04cbda7",
           "sha512": null,
+          "md5": null,
           "url": "https://github.com/raspberrypi/rpi-imager/releases/download/v2.0.11/Raspberry_Pi_Imager-v2.0.11-desktop-x86_64.AppImage",
           "mirrors": []
         },
@@ -107,6 +113,7 @@
           "size": 51896529,
           "sha256": "7af0c2c3038c69d1bbc565daf4bfb8830bbf8413a1634ac31b89f90700a7add7",
           "sha512": null,
+          "md5": null,
           "url": "https://github.com/raspberrypi/rpi-imager/releases/download/v2.0.11/rpi-imager-v2.0.11.dmg",
           "mirrors": []
         },
@@ -117,6 +124,7 @@
           "size": 22485216,
           "sha256": "1b24af0818973a91f2f6998c6fd6c2fd1d3ccdf3884928c498a84591bb8b9518",
           "sha512": null,
+          "md5": null,
           "url": "https://github.com/raspberrypi/rpi-imager/releases/download/v2.0.11/imager-v2.0.11.exe",
           "mirrors": []
         }

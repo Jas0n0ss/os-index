@@ -76,7 +76,7 @@ for (const product of data.products ?? []) {
             check(Boolean(product.sources?.[id]), `${where}: mirror "${id}" has no source entry`);
         }
         for (const file of version.files ?? []) {
-            check(/^[0-9a-f]{64}$/.test(file.sha256 ?? '') || /^[0-9a-f]{128}$/.test(file.sha512 ?? ''), `${where}: ${file.name} has no SHA-256 or SHA-512`);
+            check(/^[0-9a-f]{64}$/.test(file.sha256 ?? '') || /^[0-9a-f]{128}$/.test(file.sha512 ?? '') || /^[0-9a-f]{32}$/.test(file.md5 ?? ''), `${where}: ${file.name} has no checksum`);
             check(product.kind === 'playbook' || product.kind === 'tool' ? /\.(atlaspkg|apbx|exe|zip|tar\.gz|iso|img|usb|efi|kpxe|dmg|AppImage)$/.test(file.name ?? '') : /\.iso$/.test(file.name ?? ''), `${where}: ${file.name} is not an ISO`);
             check(Boolean(product.sources.official[file.tree]), `${where}: ${file.name} uses unknown tree "${file.tree}"`);
             check(typeof file.path === 'string' && !file.path.startsWith('/') && !file.path.includes('..'), `${where}: ${file.name} has a bad path`);

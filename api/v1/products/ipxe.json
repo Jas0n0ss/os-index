@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-01T16:46:52.064Z",
-  "updated": "2026-12-01T06:55:58.769Z",
+  "generated": "2026-12-01T16:55:27.270Z",
+  "updated": "2026-12-01T16:55:23.429Z",
   "id": "ipxe",
   "name": "iPXE",
   "platform": "tools",
@@ -25,6 +25,7 @@
           "size": 4194304,
           "sha256": "8ae8d7d9822f9431e32a66691306030534f78c6b4522b6444544c31cf7e65526",
           "sha512": null,
+          "md5": null,
           "url": "https://github.com/ipxe/ipxe/releases/download/v2.0.0/ipxe-arm64-sb.iso",
           "mirrors": []
         },
@@ -35,6 +36,7 @@
           "size": 4194304,
           "sha256": "23d56089da9879ce8cc7d1ace1b7e917a23d13b1ae352f72e5136f7b7c7c234d",
           "sha512": null,
+          "md5": null,
           "url": "https://github.com/ipxe/ipxe/releases/download/v2.0.0/ipxe-x86_64-sb.iso",
           "mirrors": []
         },
@@ -45,6 +47,7 @@
           "size": 9437184,
           "sha256": "c5320fdb63d05b63aa9b42f7ff3184f2dccb7c9ed2545fbf3f1a2f2ba130a563",
           "sha512": null,
+          "md5": null,
           "url": "https://github.com/ipxe/ipxe/releases/download/v2.0.0/ipxe.iso",
           "mirrors": []
         },
@@ -55,6 +58,7 @@
           "size": 8773632,
           "sha256": "deaa45f496bbdafd6c9ce7c0c4e8382f07bbcd18a7a11c6f2e718d089f4d2b17",
           "sha512": null,
+          "md5": null,
           "url": "https://github.com/ipxe/ipxe/releases/download/v2.0.0/ipxe.usb",
           "mirrors": []
         }

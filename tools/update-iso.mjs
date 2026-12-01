@@ -25,6 +25,7 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const CONFIG_PATH = path.join(ROOT, 'data', 'iso.config.json');
 const OUTPUT_PATH = path.join(ROOT, 'data', 'iso.json');
 const DRY_RUN = process.argv.includes('--dry-run');
+const ONLY = new Set((process.argv.find((arg) => arg.startsWith('--only=')) ?? '').slice('--only='.length).split(',').filter(Boolean));
 const USER_AGENT = site.userAgent('catalog-updater');
 const TIMEOUT_MS = 25_000;
 
@@ -131,6 +132,17 @@ async function listDirs(url) {
     return [...names];
 }
 
+async function listFiles(url) {
+    const html = await text(url);
+    if (!html) return [];
+    const names = new Set();
+    for (const match of html.matchAll(/href="([^"?#/][^"?#]*)"/g)) {
+        const name = decodeURIComponent(match[1]).split('/').pop();
+        if (name && name !== '..' && !/^https?:/.test(name)) names.add(name);
+    }
+    return [...names];
+}
+
 async function pool(items, limit, worker) {
     const results = new Array(items.length);
     let next = 0;
@@ -192,7 +204,12 @@ const scrapers = {
     async github(product, keep) {
         const body = await text(`https://api.github.com/repos/${product.repo}/releases?per_page=15`);
         const releases = JSON.parse(body ?? '[]').filter((release) => !release.draft && !release.prerelease);
-        return releases.slice(0, keep + 2).map((release) => ({
+        // GitHub returns releases by date; some projects ship a patch for an older line after a
+        // newer one, so allow the catalogue to sort by tag instead.
+        const ordered = product.versionSort
+            ? [...releases].sort((a, b) => compareVersions(b.tag_name, a.tag_name))
+            : releases;
+        return ordered.slice(0, keep + 2).map((release) => ({
             id: release.tag_name,
             // `labelMatch` pulls a readable version out of an awkward tag (ShredOS: 2025.11_32_x86-64_0.43.1 → 0.43.1).
             label: (product.labelMatch && release.tag_name.match(new RegExp(product.labelMatch))?.[1]) || release.tag_name.replace(/^v/, ''),
@@ -300,6 +317,67 @@ const scrapers = {
     },
 
     /** VirtIO drivers for Windows guests: the virtio-win ISO and guest tools, newest builds first. */
+    /** TencentOS Server: per-release ISO trees with a SHA256 CHECKSUM file. */
+    async tencentos(product, keep) {
+        const base = product.official.main;
+        const versions = newestFirst((await listDirs(base)).filter((name) => /^\d+(\.\d+)?$/.test(name))).slice(0, keep);
+        const releases = [];
+
+        for (const version of versions) {
+            const files = [];
+            let build = null;
+            for (const arch of ['x86_64', 'aarch64']) {
+                const dir = `${version}/isos/${arch}/`;
+                const builds = newestFirst((await listDirs(`${base}${dir}`)).filter((name) => /^\d{8}\.\d+$/.test(name)));
+                if (builds.length === 0) continue;
+                const stamp = builds[0];
+                build = build ?? stamp;
+                const { sums, sizes } = parseBsdSums(await text(`${base}${dir}${stamp}/CHECKSUM`));
+                for (const [name, sha256] of sums) {
+                    const match = name.match(new RegExp(`^TencentOS-Server-${version.replace(/\./g, '\\.')}-\\d{8}\\.\\d+-${arch}-(boot|everything|minimal)\\.iso$`));
+                    if (!match) continue;
+                    files.push({ edition: match[1], arch, name, tree: 'main', path: `${dir}${stamp}/${name}`, sha256, size: sizes.get(name) ?? null });
+                }
+            }
+            if (files.length > 0) releases.push({ id: version, label: version, build, files });
+        }
+        return releases;
+    },
+
+    /** Anolis OS: ISOs under isos/GA/<arch>, with a .sha256sum (23) or .md5sum (8.x) each. */
+    async anolis(product, keep) {
+        const base = product.official.main;
+        const versions = newestFirst((await listDirs(base)).filter((name) => /^\d+(\.\d+)?$/.test(name))).slice(0, keep);
+        const releases = [];
+
+        for (const version of versions) {
+            const files = [];
+            let label = version;
+            for (const arch of ['x86_64', 'aarch64']) {
+                const dir = `${version}/isos/GA/${arch}/`;
+                const names = (await listFiles(`${base}${dir}`)).filter((name) => name.endsWith('.iso'));
+                for (const name of names) {
+                    const point = name.match(/^AnolisOS-([\d.]+)-/)?.[1];
+                    if (point) label = label === version ? point : label;
+                    const shaText = (await text(`${base}${dir}${name}.sha256sum`)) ?? '';
+                    const sha256 = shaText.trim().split(/\s+/)[0];
+                    const md5Text = /^[0-9a-f]{64}$/i.test(sha256) ? '' : ((await text(`${base}${dir}${name}.md5sum`)) ?? '');
+                    const md5 = md5Text.trim().split(/\s+/)[0];
+                    const hash = /^[0-9a-f]{64}$/i.test(sha256)
+                        ? { sha256: sha256.toLowerCase() }
+                        : /^[0-9a-f]{32}$/i.test(md5)
+                            ? { md5: md5.toLowerCase() }
+                            : null;
+                    if (!hash) continue;
+                    const edition = name.match(/-(boot|dvd|minimal|everything)\.iso$/)?.[1] ?? 'iso';
+                    files.push({ edition, arch, name, tree: 'main', path: `${dir}${name}`, ...hash });
+                }
+            }
+            if (files.length > 0) releases.push({ id: version, label, files });
+        }
+        return releases;
+    },
+
     async virtio(product, keep) {
         const base = product.official.main;
         const html = (await text(base)) ?? '';
@@ -843,13 +921,14 @@ async function finishRelease(sources, release) {
             size: file.size ?? null,
             ...(file.sha256 ? { sha256: file.sha256 } : {}),
             ...(file.sha512 ? { sha512: file.sha512 } : {}),
+            ...(file.md5 ? { md5: file.md5 } : {}),
         })),
     };
 }
 
 function publicProduct(product) {
     // Scraper inputs stay out of the published catalogue.
-    const { scraper, official, mirrorPaths, versions, eol, releases, linkApi, listing, armPage, labelMatch, ...rest } = product;
+    const { scraper, official, mirrorPaths, versions, eol, releases, linkApi, listing, armPage, labelMatch, versionSort, ...rest } = product;
     return rest;
 }
 
@@ -1004,6 +1083,12 @@ async function main() {
     const products = [];
 
     for (const product of config.products) {
+        if (ONLY.size > 0 && !ONLY.has(product.id)) {
+            const kept = previousById.get(product.id);
+            if (kept) products.push(kept);
+            continue;
+        }
+
         if (!product.scraper) {
             const versions = await withSupportDates(product, product.versions.slice(0, keep).map(normalizeImages), keep);
             products.push({ ...publicProduct(product), versions });

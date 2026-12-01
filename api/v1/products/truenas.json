@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-01T16:46:52.064Z",
-  "updated": "2026-12-01T06:55:58.769Z",
+  "generated": "2026-12-01T16:55:27.270Z",
+  "updated": "2026-12-01T16:55:23.429Z",
   "id": "truenas",
   "name": "TrueNAS Community Edition",
   "platform": "linux",
@@ -25,6 +25,7 @@
           "size": 2340974592,
           "sha256": "af5c8cea73d6258429aa0cad4b1a30732bd85db36b1ce9ce14a55be8f419d7bc",
           "sha512": null,
+          "md5": null,
           "url": "https://download.truenas.com/TrueNAS-SCALE-Goldeye/25.10.8/TrueNAS-SCALE-25.10.8.iso",
           "mirrors": []
         }
@@ -46,6 +47,7 @@
           "size": 1989947392,
           "sha256": "c766aed47ec6cd872a7c9159929280245c4f5a26a0358f5522e3245f04be54cc",
           "sha512": null,
+          "md5": null,
           "url": "https://download.truenas.com/TrueNAS-SCALE-Fangtooth/25.04.2.6/TrueNAS-SCALE-25.04.2.6.iso",
           "mirrors": []
         }
@@ -67,6 +69,7 @@
           "size": 1874327552,
           "sha256": "9aa926f3fe72e012bd01d6870e9c2e4475a43be0d38ad61b31a607ce29c38a31",
           "sha512": null,
+          "md5": null,
           "url": "https://download.truenas.com/TrueNAS-SCALE-ElectricEel/24.10.2.4/TrueNAS-SCALE-24.10.2.4.iso",
           "mirrors": []
         }

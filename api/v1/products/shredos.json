@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-01T16:46:52.064Z",
-  "updated": "2026-12-01T06:55:58.769Z",
+  "generated": "2026-12-01T16:55:27.270Z",
+  "updated": "2026-12-01T16:55:23.429Z",
   "id": "shredos",
   "name": "ShredOS",
   "platform": "tools",
@@ -25,6 +25,7 @@
           "size": 372612864,
           "sha256": "c856cfb91ebd525e23caffc284d84764e9d9b5427ee1925783773642e3d50ae4",
           "sha512": null,
+          "md5": null,
           "url": "https://github.com/PartialVolume/shredos.x86_64/releases/download/v2025.11_32_x86-64_0.43.1/shredos-2025.11_32_x86-64_v0.43.1_20261010.img",
           "mirrors": []
         },
@@ -35,6 +36,7 @@
           "size": 358612992,
           "sha256": "d0ffb8d7b346289db93094dbf1d2a64692b7f7cb179cc1ca76b74fdffbac1414",
           "sha512": null,
+          "md5": null,
           "url": "https://github.com/PartialVolume/shredos.x86_64/releases/download/v2025.11_32_x86-64_0.43.1/shredos-2025.11_32_x86-64_v0.43.1_20261010.iso",
           "mirrors": []
         }
@@ -56,6 +58,7 @@
           "size": 374886144,
           "sha256": "1f76afd2f0de8c1aa7d07490ce3a7fabe5ccc8ca01d2c4ff96459f66e2b9cc64",
           "sha512": null,
+          "md5": null,
           "url": "https://github.com/PartialVolume/shredos.x86_64/releases/download/v2025.11_31_x86-64_0.42/shredos-2025.11_31_x86-64_v0.42_20260716.img",
           "mirrors": []
         },
@@ -66,6 +69,7 @@
           "size": 360710144,
           "sha256": "8b731180f9c00f488fcf65dd25f624bfb8445f0096be58d735def4d469d830a6",
           "sha512": null,
+          "md5": null,
           "url": "https://github.com/PartialVolume/shredos.x86_64/releases/download/v2025.11_31_x86-64_0.42/shredos-2025.11_31_x86-64_v0.42_20260716.iso",
           "mirrors": []
         }
@@ -87,6 +91,7 @@
           "size": 374902528,
           "sha256": "7f75443b5149c343106ddb0bf3a4bf21d1f27702091a2cd25161bc5a963ed106",
           "sha512": null,
+          "md5": null,
           "url": "https://github.com/PartialVolume/shredos.x86_64/releases/download/v2025.11_30_x86-64_0.41/shredos-2025.11_30_x86-64_v0.41_20260520.img",
           "mirrors": []
         },
@@ -97,6 +102,7 @@
           "size": 360710144,
           "sha256": "32b7538b2ddc8ea30dc3e990649a183b741299899533ceff3c2a51e161814b7f",
           "sha512": null,
+          "md5": null,
           "url": "https://github.com/PartialVolume/shredos.x86_64/releases/download/v2025.11_30_x86-64_0.41/shredos-2025.11_30_x86-64_v0.41_20260520.iso",
           "mirrors": []
         }

@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-01T16:46:52.064Z",
-  "updated": "2026-12-01T06:55:58.769Z",
+  "generated": "2026-12-01T16:55:27.270Z",
+  "updated": "2026-12-01T16:55:23.429Z",
   "id": "uos",
   "name": "UOS",
   "platform": "linux",
@@ -25,6 +25,7 @@
           "size": 7711494144,
           "sha256": "2fe7ced00ff69c16d4287768eddd853f21ec71a04ed8298d03f0cafe46e2d6ec",
           "sha512": null,
+          "md5": null,
           "url": "https://api.os.404x.io/uos/desktop-professional/2500u2/release/uos-desktop-25-professional-2500-amd64-202611.iso",
           "mirrors": []
         },
@@ -35,6 +36,7 @@
           "size": 6566252544,
           "sha256": "d61d3a77f914ce299fb7a642bc7de142b5d6ae4edd799cc9fb7e6c9ca11e796b",
           "sha512": null,
+          "md5": null,
           "url": "https://api.os.404x.io/uos/desktop-professional/2500u2/release/uos-desktop-25-professional-2500-arm64-202611.iso",
           "mirrors": []
         },
@@ -45,6 +47,7 @@
           "size": 6702501888,
           "sha256": "8f0130e59a04319045dc2d58ac39bf1a2ccd78870c31d632aa95b9db39067cf3",
           "sha512": null,
+          "md5": null,
           "url": "https://api.os.404x.io/uos/desktop-professional/2500u2/release/uos-desktop-25-professional-2500-loong64-202611.iso",
           "mirrors": []
         }
@@ -66,6 +69,7 @@
           "size": 5609060352,
           "sha256": "685a2b20269933d0cad6b9d4e845e6c3065ff9cea8854449329350b2d14ba65a",
           "sha512": null,
+          "md5": null,
           "url": "https://api.os.404x.io/uos/desktop-professional/1076/release/uos-desktop-20-professional-1070-amd64-202610-fix.iso",
           "mirrors": []
         },
@@ -76,6 +80,7 @@
           "size": 4912238592,
           "sha256": "50049a062f67144e794495248f3ce9b1b2159087f03ec6efe6f1497ea85357ed",
           "sha512": null,
+          "md5": null,
           "url": "https://api.os.404x.io/uos/desktop-professional/1076/release/uos-desktop-20-professional-1070-arm64-202610-fix.iso",
           "mirrors": []
         },
@@ -86,6 +91,7 @@
           "size": 4137699328,
           "sha256": "db4a83633eaf12c28629eeaefddcaf860c03ea1edacba79bd2595d19c1ff8df4",
           "sha512": null,
+          "md5": null,
           "url": "https://api.os.404x.io/uos/desktop-professional/1076/release/uos-desktop-20-professional-1070-loongarch64-202610-fix.iso",
           "mirrors": []
         }
@@ -107,6 +113,7 @@
           "size": 7711498240,
           "sha256": "d0f2456403be58b91d7404d828809eb2dc3411e6b92dc8ba92597c43e03e61f1",
           "sha512": null,
+          "md5": null,
           "url": "https://api.os.404x.io/uos/education/edu/2500u2/release/uos-desktop-25-e-2500-amd64-202611.iso",
           "mirrors": []
         },
@@ -117,6 +124,7 @@
           "size": 6566240256,
           "sha256": "874a9c54e7bc607841eeab7f76f518cfa666907285e86d7ed70bf93eec50bd23",
           "sha512": null,
+          "md5": null,
           "url": "https://api.os.404x.io/uos/education/edu/2500u2/release/uos-desktop-25-e-2500-arm64-202611.iso",
           "mirrors": []
         },
@@ -127,6 +135,7 @@
           "size": 6702505984,
           "sha256": "63b62420b6ed433622b12ce74c28aef5ad4341483aca23348f16a81dddd1fe7d",
           "sha512": null,
+          "md5": null,
           "url": "https://api.os.404x.io/uos/education/edu/2500u2/release/uos-desktop-25-e-2500-loong64-202611.iso",
           "mirrors": []
         }

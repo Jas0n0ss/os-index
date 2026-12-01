@@ -580,12 +580,12 @@
                     <div class="iso-meta">
                         <span class="name">${escapeHtml(file.name)}</span>
                         ${file.size ? `<span>${escapeHtml(formatSize(file.size))}</span>` : ''}
-                        <span class="iso-hash">${file.sha256 ? 'SHA256' : 'SHA512'} <span title="${escapeHtml(file.sha256 ?? file.sha512)}">${escapeHtml((file.sha256 ?? file.sha512).slice(0, 8))}…${escapeHtml((file.sha256 ?? file.sha512).slice(-4))}</span>
-                            <button class="link-button" type="button" data-copy="${escapeHtml(file.sha256 ?? file.sha512)}">${escapeHtml(tr('Copy'))}</button></span>
+                        <span class="iso-hash">${file.sha256 ? 'SHA256' : file.sha512 ? 'SHA512' : 'MD5'} <span title="${escapeHtml(file.sha256 ?? file.sha512 ?? file.md5)}">${escapeHtml((file.sha256 ?? file.sha512 ?? file.md5).slice(0, 8))}…${escapeHtml((file.sha256 ?? file.sha512 ?? file.md5).slice(-4))}</span>
+                            <button class="link-button" type="button" data-copy="${escapeHtml(file.sha256 ?? file.sha512 ?? file.md5)}">${escapeHtml(tr('Copy'))}</button></span>
                     </div>
                     <div class="iso-cmds">
                         <span>${escapeHtml(tr('Copy command'))}</span>
-                        <button class="link-button" type="button" data-copy="${escapeHtml(commands(fileUrl(product, mirrorId, file), file).sh)}" title="curl + sha256sum (Linux, macOS)">curl</button>
+                        <button class="link-button" type="button" data-copy="${escapeHtml(commands(fileUrl(product, mirrorId, file), file).sh)}" title="curl + checksum (Linux, macOS)">curl</button>
                         <button class="link-button" type="button" data-copy="${escapeHtml(commands(fileUrl(product, mirrorId, file), file).ps)}" title="PowerShell (Windows)">PowerShell</button>
                     </div>
                     <a class="button" href="${escapeHtml(safeUrl(fileUrl(product, mirrorId, file)))}" rel="noreferrer noopener">${ICON_DOWNLOAD} ${escapeHtml(tr(product.kind === 'playbook' ? 'Download' : 'Download ISO'))}</a>
@@ -647,10 +647,12 @@
 
     /** Shell one-liners that download a file and verify its SHA-256. */
     function commands(url, file) {
-        const bits = file.sha256 ? 256 : 512;
-        const hash = file.sha256 ?? file.sha512;
-        const sh = `curl -fLO '${url}' && echo '${hash}  ${file.name}' | (sha${bits}sum -c 2>/dev/null || shasum -a ${bits} -c)`;
-        const ps = `Invoke-WebRequest '${url}' -OutFile '${file.name}'; if ((Get-FileHash -Algorithm SHA${bits} '${file.name}').Hash -eq '${hash.toUpperCase()}') { 'OK: checksum matches' } else { 'MISMATCH: delete the file' }`;
+        const sha = file.sha256 ? { bits: 256, algo: 'SHA256' } : file.sha512 ? { bits: 512, algo: 'SHA512' } : { bits: 128, algo: 'MD5' };
+        const hash = file.sha256 ?? file.sha512 ?? file.md5;
+        const sh = sha.bits === 128
+            ? `curl -fLO '${url}' && md5sum '${file.name}'`
+            : `curl -fLO '${url}' && echo '${hash}  ${file.name}' | (sha${sha.bits}sum -c 2>/dev/null || shasum -a ${sha.bits} -c)`;
+        const ps = `Invoke-WebRequest '${url}' -OutFile '${file.name}'; if ((Get-FileHash -Algorithm ${sha.algo} '${file.name}').Hash -eq '${hash.toUpperCase()}') { 'OK: checksum matches' } else { 'MISMATCH: delete the file' }`;
         return { sh, ps };
     }
 

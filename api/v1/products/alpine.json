@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-01T16:46:52.064Z",
-  "updated": "2026-12-01T06:55:58.769Z",
+  "generated": "2026-12-01T16:55:27.270Z",
+  "updated": "2026-12-01T16:55:23.429Z",
   "id": "alpine",
   "name": "Alpine Linux",
   "platform": "linux",
@@ -25,6 +25,7 @@
           "size": 394264576,
           "sha256": "9740db0b2b2196568d7653d549b51159ededa60ef5404f734bd815ea66c38590",
           "sha512": null,
+          "md5": null,
           "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/x86_64/alpine-standard-3.25.0_rc1-x86_64.iso",
           "mirrors": [
             {
@@ -102,6 +103,7 @@
           "size": 431038464,
           "sha256": "751c137e6aec43de0502180156cfc11b8c7a12a81c3af753423262e68d3c9fc1",
           "sha512": null,
+          "md5": null,
           "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/aarch64/alpine-standard-3.25.0_rc1-aarch64.iso",
           "mirrors": [
             {
@@ -179,6 +181,7 @@
           "size": 1572438016,
           "sha256": "2874aaf92cff7eb74e6844279ca13fa8f5fd72d6218d79fcb34f93ad03471dd7",
           "sha512": null,
+          "md5": null,
           "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/x86_64/alpine-extended-3.25.0_rc1-x86_64.iso",
           "mirrors": [
             {
@@ -256,6 +259,7 @@
           "size": 71303168,
           "sha256": "ea69c9a4f3a3cb881eeb11a0c7076e4ef5f0cfa7689898fdfe18aff0f38523d5",
           "sha512": null,
+          "md5": null,
           "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/x86_64/alpine-virt-3.25.0_rc1-x86_64.iso",
           "mirrors": [
             {
@@ -333,6 +337,7 @@
           "size": 106651648,
           "sha256": "1d9e9c7cc389bacd22fd3d9c585e5b3bc56f371f8256cb016268f894873aa48c",
           "sha512": null,
+          "md5": null,
           "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/aarch64/alpine-virt-3.25.0_rc1-aarch64.iso",
           "mirrors": [
             {
@@ -421,6 +426,7 @@
           "size": 370147328,
           "sha256": "92e3e4e4c6b8e265a889278de2a633c0f1456ca52820952666ecb395c3d23582",
           "sha512": null,
+          "md5": null,
           "url": "https://dl-cdn.alpinelinux.org/alpine/v3.24/releases/x86_64/alpine-standard-3.24.4-x86_64.iso",
           "mirrors": [
             {
@@ -504,6 +510,7 @@
           "size": 394668032,
           "sha256": "c0e2e9a8cb2f4848c5dc56ba26f58fbe4fdabdd35780b25a6c36f217ef67359f",
           "sha512": null,
+          "md5": null,
           "url": "https://dl-cdn.alpinelinux.org/alpine/v3.24/releases/aarch64/alpine-standard-3.24.4-aarch64.iso",
           "mirrors": [
             {
@@ -587,6 +594,7 @@
           "size": 1458192384,
           "sha256": "e14670256c008398f06e985ffa5f2844f4ecc1944b4a004f9dfc1b87265586ce",
           "sha512": null,
+          "md5": null,
           "url": "https://dl-cdn.alpinelinux.org/alpine/v3.24/releases/x86_64/alpine-extended-3.24.4-x86_64.iso",
           "mirrors": [
             {
@@ -670,6 +678,7 @@
           "size": 70254592,
           "sha256": "157d353f8e54252cad2d9812a0d56bb7fa2231fc154a110e1d180d7480ef8b4f",
           "sha512": null,
+          "md5": null,
           "url": "https://dl-cdn.alpinelinux.org/alpine/v3.24/releases/x86_64/alpine-virt-3.24.4-x86_64.iso",
           "mirrors": [
             {
@@ -753,6 +762,7 @@
           "size": 93464576,
           "sha256": "cf88d8ba67389d20d9ed307366b52e487c15d7d3ee3233b62b95f709daa1d430",
           "sha512": null,
+          "md5": null,
           "url": "https://dl-cdn.alpinelinux.org/alpine/v3.24/releases/aarch64/alpine-virt-3.24.4-aarch64.iso",
           "mirrors": [
             {
@@ -847,6 +857,7 @@
           "size": 364904448,
           "sha256": "5d5b4fc2244b25170e915c05141b259fec5350499928eab21c4dd34b24e0dbe4",
           "sha512": null,
+          "md5": null,
           "url": "https://dl-cdn.alpinelinux.org/alpine/v3.23/releases/x86_64/alpine-standard-3.23.8-x86_64.iso",
           "mirrors": [
             {
@@ -930,6 +941,7 @@
           "size": 391981056,
           "sha256": "0d2e2e06b5abfa94484d67bbd898246a307cbc253835afe3fac9abd73af021ac",
           "sha512": null,
+          "md5": null,
           "url": "https://dl-cdn.alpinelinux.org/alpine/v3.23/releases/aarch64/alpine-standard-3.23.8-aarch64.iso",
           "mirrors": [
             {
@@ -1013,6 +1025,7 @@
           "size": 1419100160,
           "sha256": "38efbedcc3e8ba47f4b2dbe9642e35c2a65e39ff181948eeea5021a7e98ca81f",
           "sha512": null,
+          "md5": null,
           "url": "https://dl-cdn.alpinelinux.org/alpine/v3.23/releases/x86_64/alpine-extended-3.23.8-x86_64.iso",
           "mirrors": [
             {
@@ -1096,6 +1109,7 @@
           "size": 71303168,
           "sha256": "5e0879304cfbc433bcafd007f5ef88f6c717020bf739a7636b5d5598fd1b4671",
           "sha512": null,
+          "md5": null,
           "url": "https://dl-cdn.alpinelinux.org/alpine/v3.23/releases/x86_64/alpine-virt-3.23.8-x86_64.iso",
           "mirrors": [
             {
@@ -1179,6 +1193,7 @@
           "size": 94756864,
           "sha256": "a7a629b626a7bb9e72590b5ff37261aea99cf3fa5ddd395ca4681f15465a6f94",
           "sha512": null,
+          "md5": null,
           "url": "https://dl-cdn.alpinelinux.org/alpine/v3.23/releases/aarch64/alpine-virt-3.23.8-aarch64.iso",
           "mirrors": [
             {
