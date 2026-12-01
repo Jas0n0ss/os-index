@@ -104,95 +104,137 @@
             : `<li class="finder-empty">Nothing matches “${esc(query.trim())}”. Try a vendor name, or <a href="iso.html">browse every image</a>.</li>`;
     }
 
-    const catalogState = { platform: 'all', sort: 'default', dir: 1 };
+    const catalogState = { platform: 'all', sort: 'default', dir: 1, query: '' };
+    const PLATFORM_IDS = ['linux', 'windows', 'database', 'virt', 'tools'];
+    const SORT_KEYS = ['name', 'vendor', 'release', 'kind'];
 
-    function renderCatalog() {
-        const groupsOf = (platform) => data.platforms.find((entry) => entry.id === platform)?.groups ?? [];
-        const byId = (id) => entries.find((entry) => entry.id === id);
-        const productsOf = (platform) => {
-            const order = groupsOf(platform).map((group) => group.id);
-            return data.products
-                .filter((product) => product.platform === platform)
-                .sort((a, b) => order.indexOf(a.group) - order.indexOf(b.group))
-                .map((product) => byId(product.id))
-                .filter(Boolean);
+    const groupsOf = (platform) => data.platforms.find((entry) => entry.id === platform)?.groups ?? [];
+    const byId = (id) => entries.find((entry) => entry.id === id);
+    const productsOf = (platform) => {
+        const order = groupsOf(platform).map((group) => group.id);
+        return data.products
+            .filter((product) => product.platform === platform)
+            .sort((a, b) => order.indexOf(a.group) - order.indexOf(b.group))
+            .map((product) => byId(product.id))
+            .filter(Boolean);
+    };
+    const typeOf = (entry) => {
+        const product = data.products.find((item) => item.id === entry.id);
+        if (entry.gated) return 'Sign-in';
+        if (data.windows.some((family) => family.id === entry.id)) return 'Windows';
+        if (!product) return 'Page';
+        if (product.kind === 'software') return 'Installer';
+        return product.files > 0 ? 'ISO' : 'Download';
+    };
+    const PAGE_VENDORS = { office: 'Microsoft', chocolatey: 'Chocolatey', activation: '—', uup: 'Microsoft' };
+    const vendorOf = (entry) => {
+        const product = data.products.find((item) => item.id === entry.id);
+        if (product?.vendor) return product.vendor;
+        if (data.windows.some((family) => family.id === entry.id)) return 'Microsoft';
+        return PAGE_VENDORS[entry.id] ?? '—';
+    };
+
+    const catalogSections = () => [
+        ['linux', productsOf('linux'), 'iso.html#linux'],
+        ['windows', [
+            ...data.windows.map((family) => byId(family.id)).filter(Boolean),
+            ...productsOf('windows'),
+            ...PAGES.map((page) => byId(page.id)).filter(Boolean),
+        ], 'windows.html'],
+        ['database', productsOf('database'), 'iso.html#database'],
+        ['virt', productsOf('virt'), 'iso.html#virt'],
+        ['tools', productsOf('tools'), 'iso.html#tools'],
+    ];
+
+    const matchesQuery = (entry) => {
+        const query = catalogState.query.trim().toLowerCase();
+        if (!query) return true;
+        return `${entry.name} ${entry.version ?? ''} ${vendorOf(entry)} ${typeOf(entry)}`.toLowerCase().includes(query);
+    };
+
+    const visibleSections = () => catalogSections()
+        .filter(([platform]) => catalogState.platform === 'all' || platform === catalogState.platform)
+        .map(([platform, items, href]) => [platform, items.filter(matchesQuery), href])
+        .filter(([, items]) => items.length);
+
+    const sortValue = (entry) => {
+        switch (catalogState.sort) {
+            case 'name': return entry.name;
+            case 'vendor': return vendorOf(entry);
+            case 'release': return entry.version ?? '';
+            case 'kind': return typeOf(entry);
+            default: return '';
+        }
+    };
+    const sortRows = (items) => catalogState.sort === 'default'
+        ? items
+        : [...items].sort((a, b) => catalogState.dir * String(sortValue(a)).localeCompare(String(sortValue(b)), undefined, { numeric: true, sensitivity: 'base' }));
+
+    const catalogRow = (entry) => `
+        <tr>
+            <td class="catalog-product">
+                <a href="${esc(entry.href)}">${mark(entry.id)}<span class="catalog-name">${esc(entry.name)}</span>${gatedTag(entry)}</a>
+            </td>
+            <td class="catalog-vendor">${esc(vendorOf(entry))}</td>
+            <td class="catalog-release">${esc((window.msdlI18n?.translate(entry.version) ?? entry.version) || '—')}</td>
+            <td class="catalog-type">${esc(typeOf(entry))}</td>
+        </tr>`;
+
+    function syncCatalogUrl() {
+        const params = new URLSearchParams(location.search);
+        const put = (key, value, fallback) => {
+            if (value === fallback) params.delete(key);
+            else params.set(key, value);
         };
+        put('platform', catalogState.platform, 'all');
+        put('sort', catalogState.sort, 'default');
+        put('dir', catalogState.dir < 0 ? 'desc' : 'asc', 'asc');
+        put('q', catalogState.query.trim(), '');
+        const search = params.toString();
+        window.history.replaceState(null, '', `${window.location.pathname}${search ? `?${search}` : ''}${window.location.hash}`);
+    }
 
-        const typeOf = (entry) => {
-            const product = data.products.find((item) => item.id === entry.id);
-            if (entry.gated) return 'Sign-in';
-            if (data.windows.some((family) => family.id === entry.id)) return 'Windows';
-            if (!product) return 'Page';
-            if (product.kind === 'software') return 'Installer';
-            return product.files > 0 ? 'ISO' : 'Download';
-        };
+    function readCatalogUrl() {
+        const params = new URLSearchParams(location.search);
+        const platform = params.get('platform');
+        if (platform && PLATFORM_IDS.includes(platform)) catalogState.platform = platform;
+        const sort = params.get('sort');
+        if (sort && SORT_KEYS.includes(sort)) catalogState.sort = sort;
+        if (params.get('dir') === 'desc') catalogState.dir = -1;
+        catalogState.query = (params.get('q') ?? '').slice(0, 80);
+    }
 
-        const PAGE_VENDORS = { office: 'Microsoft', chocolatey: 'Chocolatey', activation: '—', uup: 'Microsoft' };
-        const vendorOf = (entry) => {
-            const product = data.products.find((item) => item.id === entry.id);
-            if (product?.vendor) return product.vendor;
-            if (data.windows.some((family) => family.id === entry.id)) return 'Microsoft';
-            return PAGE_VENDORS[entry.id] ?? '—';
-        };
-
-        const row = (entry) => `
-            <tr>
-                <td class="catalog-product">
-                    <a href="${esc(entry.href)}">${mark(entry.id)}<span class="catalog-name">${esc(entry.name)}</span>${gatedTag(entry)}</a>
-                </td>
-                <td class="catalog-vendor">${esc(vendorOf(entry))}</td>
-                <td class="catalog-release">${esc((window.msdlI18n?.translate(entry.version) ?? entry.version) || '—')}</td>
-                <td class="catalog-type">${esc(typeOf(entry))}</td>
-            </tr>`;
-
-        const sortValue = (entry) => {
-            switch (catalogState.sort) {
-                case 'name': return entry.name;
-                case 'vendor': return vendorOf(entry);
-                case 'release': return entry.version ?? '';
-                case 'kind': return typeOf(entry);
-                default: return '';
-            }
-        };
-        const sortRows = (items) => catalogState.sort === 'default'
-            ? items
-            : [...items].sort((a, b) => catalogState.dir * String(sortValue(a)).localeCompare(String(sortValue(b)), undefined, { numeric: true, sensitivity: 'base' }));
-
-        const sections = [
-            ['linux', productsOf('linux'), 'iso.html#linux'],
-            ['windows', [
-                ...data.windows.map((family) => byId(family.id)).filter(Boolean),
-                ...productsOf('windows'),
-                ...PAGES.map((page) => byId(page.id)).filter(Boolean),
-            ], 'windows.html'],
-            ['database', productsOf('database'), 'iso.html#database'],
-            ['virt', productsOf('virt'), 'iso.html#virt'],
-            ['tools', productsOf('tools'), 'iso.html#tools'],
-        ];
-
-        const visible = sections.filter(([platform, items]) => items.length && (catalogState.platform === 'all' || platform === catalogState.platform));
-
-        const body = visible
-            .map(([platform, items, href]) => `
+    function renderRows() {
+        const table = $('#home-catalog .catalog-table');
+        if (!table) return;
+        const sections = visibleSections();
+        table.tBodies[0].innerHTML = sections.length
+            ? sections.map(([platform, items, href]) => `
                 <tr class="catalog-group">
                     <th colspan="4"><a href="${esc(href)}">${esc(PLATFORM_NAME[platform])}</a><span>${items.length}</span></th>
                 </tr>
-                ${sortRows(items).map(row).join('')}`)
-            .join('');
+                ${sortRows(items).map(catalogRow).join('')}`).join('')
+            : `<tr><td class="catalog-empty" colspan="4">${esc(tr('No products match'))} “${esc(catalogState.query.trim())}”.</td></tr>`;
+    }
 
+    function renderCatalog() {
         const sortHead = (key, label) => {
             const active = catalogState.sort === key;
             const dir = active && catalogState.dir < 0 ? 'descending' : active ? 'ascending' : 'none';
             return `<th scope="col" aria-sort="${dir}"><button type="button" data-sort="${key}">${esc(label)}<span class="catalog-sort-mark" aria-hidden="true">${active ? (catalogState.dir < 0 ? '↓' : '↑') : '↕'}</span></button></th>`;
         };
 
-        const filters = [['all', 'All'], ...['linux', 'windows', 'database', 'virt', 'tools'].map((id) => [id, PLATFORM_NAME[id]])]
+        const filters = [['all', 'All'], ...PLATFORM_IDS.map((id) => [id, PLATFORM_NAME[id]])]
             .map(([id, label]) => `<button type="button" data-platform="${id}" aria-pressed="${catalogState.platform === id}">${esc(tr(label))}</button>`)
             .join('');
 
         $('#home-catalog').innerHTML = `
             <div class="catalog-toolbar">
                 <div class="catalog-filter" role="group" aria-label="${esc(tr('Platform'))}">${filters}</div>
+                <label class="catalog-search">
+                    <span class="visually-hidden">${esc(tr('Filter products'))}</span>
+                    <input id="catalog-search" type="search" value="${esc(catalogState.query)}" placeholder="${esc(tr('Filter by product, vendor or release'))}" autocomplete="off" spellcheck="false">
+                </label>
             </div>
             <table class="catalog-table">
                 <thead>
@@ -203,8 +245,10 @@
                         ${sortHead('kind', 'Kind')}
                     </tr>
                 </thead>
-                <tbody>${body}</tbody>
+                <tbody></tbody>
             </table>`;
+        renderRows();
+        syncCatalogUrl();
     }
 
     $('#home-catalog').addEventListener('click', (event) => {
@@ -225,6 +269,13 @@
             renderCatalog();
             $('#home-catalog [data-platform="' + chip.dataset.platform + '"]')?.focus();
         }
+    });
+
+    $('#home-catalog').addEventListener('input', (event) => {
+        if (event.target.id !== 'catalog-search') return;
+        catalogState.query = event.target.value;
+        renderRows();
+        syncCatalogUrl();
     });
 
     async function renderRecent() {
@@ -253,8 +304,13 @@
 
     function render() {
         buildEntries();
+        readCatalogUrl();
         renderFinder($('#finder-input').value);
         renderCatalog();
+        const catalogParams = new URLSearchParams(window.location.search);
+        if (!window.location.hash && ['platform', 'sort', 'q'].some((key) => catalogParams.has(key))) {
+            $('#catalog')?.scrollIntoView({ block: 'start' });
+        }
         renderRecent();
         const images = data.products.reduce((count, product) => count + product.files, 0) + data.windows.reduce((count, entry) => count + entry.versions.length, 0);
         const updated = new Date(data.updated);

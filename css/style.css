@@ -16,6 +16,14 @@
 }
 
 @font-face {
+    font-family: "Inter";
+    src: url("../fonts/inter-latin.woff2") format("woff2");
+    font-weight: 100 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
     font-family: "Space Grotesk";
     src: url("../fonts/space-grotesk-latin.woff2") format("woff2");
     font-weight: 300 700;
@@ -32,7 +40,7 @@
 :root[data-theme="dark"] {
     --font-mono: "JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
     --font-sans: var(--font-mono);
-    --font-text: "Space Grotesk", ui-sans-serif, system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+    --font-text: "Inter", ui-sans-serif, system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
     --font-display: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
 
     --bg: #09090b;

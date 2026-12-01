@@ -836,6 +836,9 @@
         "Updated": "更新于",
         "Checksums read daily from every vendor.": "校验值每天从各厂商读取。",
         "Verify commands": "校验命令",
+        "Filter products": "筛选产品",
+        "Filter by product, vendor or release": "按产品、发行方或版本筛选",
+        "No products match": "没有匹配的产品",
     };
     const DICT = { zh: ZH, en: {} };
     let lang = 'en';

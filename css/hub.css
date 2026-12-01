@@ -171,6 +171,10 @@
 }
 
 /* -------------------------------------------------------------- sections */
+#catalog {
+    scroll-margin-top: 72px;
+}
+
 .home-section {
     padding-block: 40px;
     border-top: 1px solid var(--hairline);
@@ -241,6 +245,43 @@
     border-color: var(--accent);
     background: var(--accent-soft);
     color: var(--text);
+}
+
+.catalog-search {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-left: auto;
+    padding: 0 10px;
+    border: 1px solid var(--hairline);
+    background: var(--bg-2);
+}
+
+.catalog-search:focus-within {
+    border-color: var(--accent);
+}
+
+.catalog-search input {
+    height: 34px;
+    min-width: 220px;
+    border: 0;
+    background: transparent;
+    color: var(--text);
+    font: 12px var(--font-mono);
+}
+
+.catalog-search input::placeholder {
+    color: var(--text-3);
+}
+
+.catalog-search input:focus-visible {
+    outline: none;
+}
+
+.catalog-empty {
+    padding: 20px 14px;
+    color: var(--text-2);
+    font-family: var(--font-text);
 }
 
 .catalog-table thead th button {
