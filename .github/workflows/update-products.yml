@@ -102,8 +102,9 @@ jobs:
             exit 0
           fi
 
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # Data refreshes are committed under the project owner's name, like every other commit.
+          git config user.name "Jas0n0ss"
+          git config user.email "devops@404x.io"
           git add data/products.json data/chocolatey.json data/iso.json data/releases.json feed.xml _headers img/og api
           git commit -m "chore(data): refresh product and package catalogues"
 
