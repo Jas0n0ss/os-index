@@ -600,11 +600,13 @@
                             <button class="link-button" type="button" data-copy="${escapeHtml(file.sha256 ?? file.sha512 ?? file.md5)}">${escapeHtml(tr('Copy'))}</button></span>`
                             : `<span class="iso-hash">${escapeHtml(tr('No checksum published'))}</span>`}
                     </div>
-                    <div class="iso-cmds">
-                        <span>${escapeHtml(tr('Copy command'))}</span>
-                        <button class="link-button" type="button" data-copy="${escapeHtml(commands(fileUrl(product, mirrorId, file), file).sh)}" title="curl + checksum (Linux, macOS)">curl</button>
-                        <button class="link-button" type="button" data-copy="${escapeHtml(commands(fileUrl(product, mirrorId, file), file).ps)}" title="PowerShell (Windows)">PowerShell</button>
-                    </div>
+                    <details class="iso-commands">
+                        <summary>${escapeHtml(tr('Verify commands'))}</summary>
+                        <div class="iso-cmds">
+                            <button class="link-button" type="button" data-copy="${escapeHtml(commands(fileUrl(product, mirrorId, file), file).sh)}" title="curl + checksum (Linux, macOS)">curl</button>
+                            <button class="link-button" type="button" data-copy="${escapeHtml(commands(fileUrl(product, mirrorId, file), file).ps)}" title="PowerShell (Windows)">PowerShell</button>
+                        </div>
+                    </details>
                     <a class="button button-quiet" href="${escapeHtml(safeUrl(fileUrl(product, mirrorId, file)))}" rel="noreferrer noopener">${ICON_DOWNLOAD} ${escapeHtml(tr(product.kind === 'playbook' ? 'Download' : 'Download ISO'))}</a>
                 </div>`)
             .join('');

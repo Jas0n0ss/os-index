@@ -45,7 +45,7 @@
 
     --text: #fafafa;
     --text-2: #a1a1aa;
-    --text-3: #71717a;
+    --text-3: #8b8b93;
     --text-4: #52525b;
 
     --hairline: #27272a;
@@ -4274,6 +4274,43 @@ img.mega-logo {
 
 /* ------------------------------------------- ISO page tools: commands, guide, timeline */
 
+.iso-commands {
+    grid-column: 1;
+}
+
+.iso-commands summary {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: var(--text-3);
+    font: 11px var(--font-mono);
+    letter-spacing: 0.04em;
+    cursor: pointer;
+    list-style: none;
+}
+
+.iso-commands summary::-webkit-details-marker {
+    display: none;
+}
+
+.iso-commands summary::before {
+    content: '▸';
+    color: var(--text-4);
+}
+
+.iso-commands[open] summary::before {
+    content: '▾';
+}
+
+.iso-commands summary:hover,
+.iso-commands[open] summary {
+    color: var(--text);
+}
+
+.iso-commands .iso-cmds {
+    margin-top: 6px;
+}
+
 .iso-cmds {
     display: flex;
     flex-wrap: wrap;
@@ -4397,6 +4434,8 @@ img.mega-logo {
 }
 
 .tl-row {
+    position: relative;
+    z-index: 1;
     display: grid;
     grid-template-columns: var(--tl-name, 170px) minmax(0, 1fr) var(--tl-dates, 190px);
     align-items: center;
@@ -4414,8 +4453,8 @@ img.mega-logo {
 
 .tl-track {
     position: relative;
-    height: 10px;
-    background: repeating-linear-gradient(90deg, var(--hairline) 0 1px, transparent 1px 6px);
+    height: 8px;
+    background: var(--track);
 }
 
 .tl-bar {
@@ -4423,7 +4462,6 @@ img.mega-logo {
     top: 0;
     bottom: 0;
     background: var(--accent);
-    box-shadow: 0 0 12px rgba(var(--accent-rgb), 0.35);
 }
 
 .tl-row.is-ended .tl-bar {
@@ -5410,11 +5448,13 @@ img.mega-logo {
 }
 
 .iso-tabs button:hover {
+    background: var(--accent-soft);
     color: var(--text);
 }
 
 .iso-tabs button[aria-selected="true"] {
     border-bottom-color: var(--accent);
+    background: var(--accent-soft);
     color: var(--text);
 }
 
