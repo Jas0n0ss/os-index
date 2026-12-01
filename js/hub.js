@@ -124,11 +124,20 @@
             return product.files > 0 ? 'ISO' : 'Download';
         };
 
+        const PAGE_VENDORS = { office: 'Microsoft', chocolatey: 'Chocolatey', activation: '—', uup: 'Microsoft' };
+        const vendorOf = (entry) => {
+            const product = data.products.find((item) => item.id === entry.id);
+            if (product?.vendor) return product.vendor;
+            if (data.windows.some((family) => family.id === entry.id)) return 'Microsoft';
+            return PAGE_VENDORS[entry.id] ?? '—';
+        };
+
         const row = (entry) => `
             <tr>
                 <td class="catalog-product">
                     <a href="${esc(entry.href)}">${mark(entry.id)}<span class="catalog-name">${esc(entry.name)}</span>${gatedTag(entry)}</a>
                 </td>
+                <td class="catalog-vendor">${esc(vendorOf(entry))}</td>
                 <td class="catalog-release">${esc((window.msdlI18n?.translate(entry.version) ?? entry.version) || '—')}</td>
                 <td class="catalog-type">${esc(typeOf(entry))}</td>
             </tr>`;
@@ -149,20 +158,18 @@
             .filter(([, items]) => items.length)
             .map(([platform, items, href]) => `
                 <tr class="catalog-group">
-                    <th colspan="3"><a href="${esc(href)}">${esc(PLATFORM_NAME[platform])}</a><span>${items.length}</span></th>
+                    <th colspan="4"><a href="${esc(href)}">${esc(PLATFORM_NAME[platform])}</a><span>${items.length}</span></th>
                 </tr>
                 ${items.map(row).join('')}`)
             .join('');
 
         $('#home-catalog').innerHTML = `
-            <div class="catalog-table-wrap">
-                <table class="catalog-table">
+            <table class="catalog-table">
                     <thead>
-                        <tr><th scope="col">Product</th><th scope="col">Latest release</th><th scope="col">Kind</th></tr>
+                        <tr><th scope="col">Product</th><th scope="col">Vendor</th><th scope="col">Latest release</th><th scope="col">Kind</th></tr>
                     </thead>
                     <tbody>${body}</tbody>
-                </table>
-            </div>`;
+            </table>`;
     }
 
     async function renderRecent() {

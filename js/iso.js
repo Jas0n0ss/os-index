@@ -244,7 +244,7 @@
             <a class="iso-card" href="${escapeHtml(href)}">
                 ${tile(id, color, monogram)}
                 <strong>${escapeHtml(name)}${tags}</strong>
-                <span>${escapeHtml(version)}</span>
+                <span class="iso-card-ver" title="${escapeHtml(version)}">${escapeHtml(version)}</span>
             </a>`;
 
         const productCard = (product) =>

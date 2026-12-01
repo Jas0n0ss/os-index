@@ -209,23 +209,24 @@
 /* ------------------------------------------------------------- catalogue */
 /* A single table instead of columns of chips: one row per product, grouped
    by platform, with the release and the kind of download on the right. */
-.catalog-table-wrap {
-    overflow-x: auto;
-}
-
 .catalog-table {
     width: 100%;
     border-collapse: collapse;
     font-size: 13px;
+    table-layout: fixed;
 }
 
 .catalog-table thead th {
-    padding: 0 14px 10px;
+    position: sticky;
+    top: 52px;
+    z-index: 2;
+    padding: 10px 14px;
     color: var(--text-3);
     font: 600 10.5px var(--font-mono);
     letter-spacing: 0.1em;
     text-align: left;
     text-transform: uppercase;
+    background: var(--bg);
     border-bottom: 1px solid var(--hairline-strong);
 }
 
@@ -233,6 +234,9 @@
     padding: 10px 14px;
     border-bottom: 1px solid var(--hairline);
     vertical-align: middle;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
 }
 
 .catalog-table tbody tr:hover td {
@@ -299,20 +303,67 @@
     white-space: nowrap;
 }
 
+.catalog-table th:nth-child(1),
+.catalog-table td:nth-child(1) {
+    width: 44%;
+}
+
 .catalog-table th:nth-child(2),
 .catalog-table td:nth-child(2) {
-    width: 22%;
+    width: 24%;
 }
 
 .catalog-table th:nth-child(3),
 .catalog-table td:nth-child(3) {
-    width: 14%;
+    width: 20%;
+}
+
+.catalog-table th:nth-child(4),
+.catalog-table td:nth-child(4) {
+    width: 12%;
+}
+
+.catalog-vendor {
+    color: var(--text-3);
+    font-size: 12px;
+}
+
+@media (max-width: 900px) {
+    .catalog-table th:nth-child(4),
+    .catalog-table td:nth-child(4) {
+        display: none;
+    }
+
+    .catalog-table th:nth-child(1),
+    .catalog-table td:nth-child(1) {
+        width: 56%;
+    }
+
+    .catalog-table th:nth-child(2),
+    .catalog-table td:nth-child(2) {
+        width: 24%;
+    }
+
+    .catalog-table th:nth-child(3),
+    .catalog-table td:nth-child(3) {
+        width: 20%;
+    }
 }
 
 @media (max-width: 640px) {
-    .catalog-table thead th:nth-child(3),
-    .catalog-table tbody td:nth-child(3) {
+    .catalog-table th:nth-child(2),
+    .catalog-table tbody td:nth-child(2) {
         display: none;
+    }
+
+    .catalog-table th:nth-child(1),
+    .catalog-table td:nth-child(1) {
+        width: 70%;
+    }
+
+    .catalog-table th:nth-child(3),
+    .catalog-table td:nth-child(3) {
+        width: 30%;
     }
 
     .catalog-table thead th,
