@@ -25,7 +25,7 @@ Pages
 
 | Page | What it does |
 | --- | --- |
-| `index.html` | Home hub: mirror-ring instrument, catalogue bento, and a web terminal (`help`, `ls`, `info <id>`, `mirrors`, `theme`) |
+| `index.html` | Home hub: mirror finder, new releases and a web terminal (`help`, `ls`, `info <id>`, `mirrors`, `theme`) |
 | `windows.html` | Browse and download Windows, pick a product from the picker, copy a download link (`?family=windows-11` opens one family; old `/#<id>` links are forwarded here) |
 | `iso.html` | Every ISO by platform; `iso.html?id=ubuntu` shows a product's last three releases per architecture, served from the nearest mirror |
 | `chocolatey.html` | Install Chocolatey and build a `choco install` command from 150+ packages |
