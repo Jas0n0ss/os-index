@@ -14,22 +14,9 @@
     padding-block: clamp(40px, 6vw, 88px) clamp(40px, 5vw, 64px);
 }
 
-.hub-slogan {
-    color: var(--text);
-    font: 700 clamp(2.6rem, 5.6vw, 5.2rem) / 0.92 var(--font-display);
-    letter-spacing: -0.045em;
-    text-transform: uppercase;
-}
-
-.hub-slogan .line {
-    display: block;
-    white-space: nowrap;
-}
-
-
 .hub-lede {
     max-width: 52ch;
-    margin-top: 28px;
+    margin-top: 0;
     color: var(--text-2);
     font-size: 14px;
     line-height: 1.7;
@@ -392,7 +379,6 @@
         display: contents;
     }
 
-    .hub-slogan { order: 1; }
     .finder { order: 2; max-width: 640px; margin-top: 28px; }
     .hub-lede { order: 3; }
     .hub-ctas { order: 4; }
@@ -423,7 +409,6 @@
         padding-block: 28px 36px;
     }
 
-    .hub-slogan .line { white-space: normal; }
     .hub-ctas .cmd { width: 100%; justify-content: center; }
     .finder { padding: 14px; }
     .home-row-plat { display: none; }
