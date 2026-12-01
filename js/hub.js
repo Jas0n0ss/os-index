@@ -104,25 +104,38 @@
     }
 
     function renderCatalog() {
-        const productsIn = (platform, group) => data.products.filter((product) => product.platform === platform && product.group === group)
-            .map((product) => entries.find((entry) => entry.id === product.id));
         const groupsOf = (platform) => data.platforms.find((entry) => entry.id === platform)?.groups ?? [];
-        const block = (label, items) => (items.length ? `<h4>${esc(label)}</h4><ul>${items.map((entry) => listItem(entry)).join('')}</ul>` : '');
-        const column = (platform, body, href) => `
-            <div class="home-col home-col-${platform}">
-                <h3><a href="${esc(href)}">${esc(PLATFORM_NAME[platform])}</a></h3>
-                ${body}
-            </div>`;
-        const microsoft = groupsOf('windows').map((group) => block(group.label, [
-            ...(group.id === 'windows' ? entries.filter((entry) => data.windows.some((family) => family.id === entry.id)) : []),
-            ...productsIn('windows', group.id),
-        ])).join('') + block('Office and setup', PAGES);
-        const grouped = (platform) => groupsOf(platform).map((group) => block(group.label, productsIn(platform, group.id))).join('');
-        $('#home-catalog').innerHTML =
-            column('linux', grouped('linux'), 'iso.html#linux') +
-            `<div class="home-col-stack">${column('windows', microsoft, 'windows.html')}${column('virt', grouped('virt'), 'iso.html#virt')}</div>` +
-            column('database', grouped('database'), 'iso.html#database') +
-            column('tools', grouped('tools'), 'iso.html#tools');
+        const byId = (id) => entries.find((entry) => entry.id === id);
+        const productsOf = (platform) => {
+            const order = groupsOf(platform).map((group) => group.id);
+            return data.products
+                .filter((product) => product.platform === platform)
+                .sort((a, b) => order.indexOf(a.group) - order.indexOf(b.group))
+                .map((product) => byId(product.id))
+                .filter(Boolean);
+        };
+        const chip = (entry) => `<a class="home-chip" href="${esc(entry.href)}">${mark(entry.id)}<span class="home-chip-name">${esc(entry.name)}${gatedTag(entry)}</span>${entry.version ? `<span class="home-chip-ver">${esc(window.msdlI18n?.translate(entry.version) ?? entry.version)}</span>` : ''}</a>`;
+
+        const rows = [
+            ['linux', productsOf('linux'), 'iso.html#linux'],
+            ['windows', [
+                ...data.windows.map((family) => byId(family.id)).filter(Boolean),
+                ...productsOf('windows'),
+                ...PAGES.map((page) => byId(page.id)).filter(Boolean),
+            ], 'windows.html'],
+            ['database', productsOf('database'), 'iso.html#database'],
+            ['virt', productsOf('virt'), 'iso.html#virt'],
+            ['tools', productsOf('tools'), 'iso.html#tools'],
+        ];
+
+        $('#home-catalog').innerHTML = rows
+            .filter(([, items]) => items.length)
+            .map(([platform, items, href]) => `
+                <div class="home-platform home-platform-${platform}">
+                    <h3><a href="${esc(href)}">${esc(PLATFORM_NAME[platform])}</a></h3>
+                    <div class="home-platform-items">${items.map(chip).join('')}</div>
+                </div>`)
+            .join('');
     }
 
     async function renderRecent() {
