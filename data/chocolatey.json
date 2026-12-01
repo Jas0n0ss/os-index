@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T22:40:14.377Z",
+  "updated": "2026-12-01T06:52:07.380Z",
   "source": "community.chocolatey.org",
   "installCommand": "Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://community.chocolatey.org/install.ps1'))",
   "categories": [
@@ -287,7 +287,7 @@
       "name": "PDF24 Creator",
       "summary": "A free and easy solution to many PDF problems",
       "category": "office",
-      "downloads": 4372542
+      "downloads": 4385746
     },
     {
       "id": "wps-office-free",
@@ -427,7 +427,7 @@
       "name": "PowerToys",
       "summary": "Windows system utilities to maximize productivity",
       "category": "utilities",
-      "downloads": 3989127
+      "downloads": 4004307
     },
     {
       "id": "winscp",
@@ -504,7 +504,7 @@
       "name": "HWiNFO",
       "summary": "Comprehensive Hardware Analysis, Monitoring and Reporting for Windows and DOS",
       "category": "utilities",
-      "downloads": 449891
+      "downloads": 451523
     },
     {
       "id": "gpu-z",
@@ -574,14 +574,14 @@
       "name": "Git (Install)",
       "summary": "Git for Windows offers a native set of tools that bring the full feature set of the Git SCM to Windows",
       "category": "developer",
-      "downloads": 25146970
+      "downloads": 25198846
     },
     {
       "id": "git",
       "name": "Git",
       "summary": "Git for Windows offers a native set of tools that bring the full feature set of the Git SCM to Windows",
       "category": "developer",
-      "downloads": 20149791
+      "downloads": 20185771
     },
     {
       "id": "vscode.install",
@@ -616,14 +616,14 @@
       "name": "AWS Command Line Interface v2 (Install)",
       "summary": "The AWS CLI is an open source tool built on top of the AWS SDK for Python (Boto) that provides commands for interacting with AWS services.",
       "category": "developer",
-      "downloads": 7486150
+      "downloads": 7489801
     },
     {
       "id": "nodejs",
       "name": "Node JS",
       "summary": "Node JS - Evented I/O for v8 JavaScript.",
       "category": "developer",
-      "downloads": 7153280
+      "downloads": 7184228
     },
     {
       "id": "curl",
@@ -644,7 +644,7 @@
       "name": "Vim",
       "summary": "Vim is an advanced text editor that seeks to provide the power of the de-facto Unix editor 'Vi', with a more complete feature set. It's useful whether you're already using vi or using a different editor.",
       "category": "developer",
-      "downloads": 4964205
+      "downloads": 4966457
     },
     {
       "id": "nodejs-lts",
@@ -700,7 +700,7 @@
       "name": "Postman for Windows",
       "summary": "Postman for Windows",
       "category": "developer",
-      "downloads": 2702694
+      "downloads": 2704949
     },
     {
       "id": "terraform",
@@ -784,7 +784,7 @@
       "name": "DBeaver - Community Edition",
       "summary": "Free multi-platform database tool for developers, SQL programmers, database administrators and analysts.",
       "category": "developer",
-      "downloads": 1408102
+      "downloads": 1410640
     },
     {
       "id": "gh",

@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-29T22:50:56.060Z",
-  "updated": "2026-11-29T22:50:55.369Z",
+  "generated": "2026-12-01T06:55:58.925Z",
+  "updated": "2026-12-01T06:55:58.769Z",
   "id": "linuxmint",
   "name": "Linux Mint",
   "platform": "linux",
@@ -46,12 +46,6 @@
               "url": "https://mirrors.aliyun.com/linuxmint-cd/stable/22.3/linuxmint-22.3-cinnamon-64bit.iso"
             },
             {
-              "id": "jaist",
-              "label": "JAIST",
-              "region": "asia",
-              "url": "https://ftp.jaist.ac.jp/pub/Linux/linuxmint-cd/stable/22.3/linuxmint-22.3-cinnamon-64bit.iso"
-            },
-            {
               "id": "dotsrc",
               "label": "dotsrc.org Denmark",
               "region": "europe",
@@ -93,12 +87,6 @@
               "url": "https://mirrors.aliyun.com/linuxmint-cd/stable/22.3/linuxmint-22.3-mate-64bit.iso"
             },
             {
-              "id": "jaist",
-              "label": "JAIST",
-              "region": "asia",
-              "url": "https://ftp.jaist.ac.jp/pub/Linux/linuxmint-cd/stable/22.3/linuxmint-22.3-mate-64bit.iso"
-            },
-            {
               "id": "dotsrc",
               "label": "dotsrc.org Denmark",
               "region": "europe",
@@ -138,12 +126,6 @@
               "label": "Alibaba Cloud",
               "region": "cn",
               "url": "https://mirrors.aliyun.com/linuxmint-cd/stable/22.3/linuxmint-22.3-xfce-64bit.iso"
-            },
-            {
-              "id": "jaist",
-              "label": "JAIST",
-              "region": "asia",
-              "url": "https://ftp.jaist.ac.jp/pub/Linux/linuxmint-cd/stable/22.3/linuxmint-22.3-xfce-64bit.iso"
             },
             {
               "id": "dotsrc",
@@ -198,12 +180,6 @@
               "url": "https://mirrors.aliyun.com/linuxmint-cd/stable/22.2/linuxmint-22.2-cinnamon-64bit.iso"
             },
             {
-              "id": "jaist",
-              "label": "JAIST",
-              "region": "asia",
-              "url": "https://ftp.jaist.ac.jp/pub/Linux/linuxmint-cd/stable/22.2/linuxmint-22.2-cinnamon-64bit.iso"
-            },
-            {
               "id": "dotsrc",
               "label": "dotsrc.org Denmark",
               "region": "europe",
@@ -245,12 +221,6 @@
               "url": "https://mirrors.aliyun.com/linuxmint-cd/stable/22.2/linuxmint-22.2-mate-64bit.iso"
             },
             {
-              "id": "jaist",
-              "label": "JAIST",
-              "region": "asia",
-              "url": "https://ftp.jaist.ac.jp/pub/Linux/linuxmint-cd/stable/22.2/linuxmint-22.2-mate-64bit.iso"
-            },
-            {
               "id": "dotsrc",
               "label": "dotsrc.org Denmark",
               "region": "europe",
@@ -290,12 +260,6 @@
               "label": "Alibaba Cloud",
               "region": "cn",
               "url": "https://mirrors.aliyun.com/linuxmint-cd/stable/22.2/linuxmint-22.2-xfce-64bit.iso"
-            },
-            {
-              "id": "jaist",
-              "label": "JAIST",
-              "region": "asia",
-              "url": "https://ftp.jaist.ac.jp/pub/Linux/linuxmint-cd/stable/22.2/linuxmint-22.2-xfce-64bit.iso"
             },
             {
               "id": "dotsrc",
@@ -350,12 +314,6 @@
               "url": "https://mirrors.aliyun.com/linuxmint-cd/stable/22.1/linuxmint-22.1-cinnamon-64bit.iso"
             },
             {
-              "id": "jaist",
-              "label": "JAIST",
-              "region": "asia",
-              "url": "https://ftp.jaist.ac.jp/pub/Linux/linuxmint-cd/stable/22.1/linuxmint-22.1-cinnamon-64bit.iso"
-            },
-            {
               "id": "dotsrc",
               "label": "dotsrc.org Denmark",
               "region": "europe",
@@ -397,12 +355,6 @@
               "url": "https://mirrors.aliyun.com/linuxmint-cd/stable/22.1/linuxmint-22.1-mate-64bit.iso"
             },
             {
-              "id": "jaist",
-              "label": "JAIST",
-              "region": "asia",
-              "url": "https://ftp.jaist.ac.jp/pub/Linux/linuxmint-cd/stable/22.1/linuxmint-22.1-mate-64bit.iso"
-            },
-            {
               "id": "dotsrc",
               "label": "dotsrc.org Denmark",
               "region": "europe",
@@ -442,12 +394,6 @@
               "label": "Alibaba Cloud",
               "region": "cn",
               "url": "https://mirrors.aliyun.com/linuxmint-cd/stable/22.1/linuxmint-22.1-xfce-64bit.iso"
-            },
-            {
-              "id": "jaist",
-              "label": "JAIST",
-              "region": "asia",
-              "url": "https://ftp.jaist.ac.jp/pub/Linux/linuxmint-cd/stable/22.1/linuxmint-22.1-xfce-64bit.iso"
             },
             {
               "id": "dotsrc",

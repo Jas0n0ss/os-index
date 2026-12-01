@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29T22:50:56.060Z",
+  "generated": "2026-12-01T06:55:58.925Z",
   "site": "https://os.404x.io",
   "products": [
     {
@@ -65,7 +65,7 @@
       "signIn": null,
       "homepage": "https://alpinelinux.org/downloads/",
       "page": "https://os.404x.io/iso.html?id=alpine",
-      "latest": "3.24.4",
+      "latest": "3.25.0_rc1",
       "api": "https://os.404x.io/api/v1/products/alpine.json"
     },
     {

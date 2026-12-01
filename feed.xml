@@ -5,8 +5,16 @@
   <subtitle>New Windows, Linux and virtualisation releases as they reach the index.</subtitle>
   <link rel="self" href="https://os.404x.io/feed.xml"/>
   <link rel="alternate" href="https://os.404x.io/"/>
-  <updated>2026-11-29T18:50:28.082Z</updated>
+  <updated>2026-12-01T06:55:58.888Z</updated>
   <author><name>os.404x.io</name></author>
+  <entry>
+    <id>tag:os.404x.io,2026:alpine@3.25</id>
+    <title>Alpine Linux 3.25.0_rc1 is available</title>
+    <link href="https://os.404x.io/iso.html?id=alpine&amp;v=3.25"/>
+    <updated>2026-12-01T06:55:58.888Z</updated>
+    <category term="alpine"/>
+    <summary>Released 2026-11-30. Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
   <entry>
     <id>tag:os.404x.io,2026:clonezilla@3.3.5-3</id>
     <title>Clonezilla Live 3.3.5-3 is available</title>
@@ -318,13 +326,5 @@
     <updated>2026-11-29T14:45:37.076Z</updated>
     <category term="almalinux"/>
     <summary>Released 2025-05-27. Supported until 2035-05-31. Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:os.404x.io,2026:almalinux@8</id>
-    <title>AlmaLinux 8.10 is available</title>
-    <link href="https://iso.404x.io/iso.html?id=almalinux&amp;v=8"/>
-    <updated>2026-11-29T14:45:37.076Z</updated>
-    <category term="almalinux"/>
-    <summary>Released 2021-03-30. Supported until 2029-05-31. Checksums and the nearest download mirror are on the product page.</summary>
   </entry>
 </feed>

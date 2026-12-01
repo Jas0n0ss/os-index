@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-29T22:50:56.060Z",
-  "updated": "2026-11-29T22:50:55.369Z",
+  "generated": "2026-12-01T06:55:58.925Z",
+  "updated": "2026-12-01T06:55:58.769Z",
   "id": "fedora",
   "name": "Fedora",
   "platform": "linux",
@@ -56,12 +56,6 @@
               "label": "xTom Japan",
               "region": "asia",
               "url": "https://mirrors.xtom.jp/fedora/releases/45/Workstation/x86_64/iso/Fedora-Workstation-Live-45-1.4.x86_64.iso"
-            },
-            {
-              "id": "jaist",
-              "label": "JAIST",
-              "region": "asia",
-              "url": "https://ftp.jaist.ac.jp/pub/Linux/fedora/releases/45/Workstation/x86_64/iso/Fedora-Workstation-Live-45-1.4.x86_64.iso"
             },
             {
               "id": "xtom-au",
@@ -135,12 +129,6 @@
               "url": "https://mirrors.xtom.jp/fedora/releases/45/Workstation/aarch64/iso/Fedora-Workstation-Live-45-1.4.aarch64.iso"
             },
             {
-              "id": "jaist",
-              "label": "JAIST",
-              "region": "asia",
-              "url": "https://ftp.jaist.ac.jp/pub/Linux/fedora/releases/45/Workstation/aarch64/iso/Fedora-Workstation-Live-45-1.4.aarch64.iso"
-            },
-            {
               "id": "xtom-au",
               "label": "xTom Australia",
               "region": "oceania",
@@ -210,12 +198,6 @@
               "label": "xTom Japan",
               "region": "asia",
               "url": "https://mirrors.xtom.jp/fedora/releases/45/Server/x86_64/iso/Fedora-Server-dvd-x86_64-45-1.4.iso"
-            },
-            {
-              "id": "jaist",
-              "label": "JAIST",
-              "region": "asia",
-              "url": "https://ftp.jaist.ac.jp/pub/Linux/fedora/releases/45/Server/x86_64/iso/Fedora-Server-dvd-x86_64-45-1.4.iso"
             },
             {
               "id": "xtom-au",
@@ -300,12 +282,6 @@
               "url": "https://mirrors.xtom.jp/fedora/releases/44/Workstation/x86_64/iso/Fedora-Workstation-Live-44-1.7.x86_64.iso"
             },
             {
-              "id": "jaist",
-              "label": "JAIST",
-              "region": "asia",
-              "url": "https://ftp.jaist.ac.jp/pub/Linux/fedora/releases/44/Workstation/x86_64/iso/Fedora-Workstation-Live-44-1.7.x86_64.iso"
-            },
-            {
               "id": "xtom-au",
               "label": "xTom Australia",
               "region": "oceania",
@@ -377,12 +353,6 @@
               "url": "https://mirrors.xtom.jp/fedora/releases/44/Workstation/aarch64/iso/Fedora-Workstation-Live-44-1.7.aarch64.iso"
             },
             {
-              "id": "jaist",
-              "label": "JAIST",
-              "region": "asia",
-              "url": "https://ftp.jaist.ac.jp/pub/Linux/fedora/releases/44/Workstation/aarch64/iso/Fedora-Workstation-Live-44-1.7.aarch64.iso"
-            },
-            {
               "id": "xtom-au",
               "label": "xTom Australia",
               "region": "oceania",
@@ -452,12 +422,6 @@
               "label": "xTom Japan",
               "region": "asia",
               "url": "https://mirrors.xtom.jp/fedora/releases/44/Server/x86_64/iso/Fedora-Server-dvd-x86_64-44-1.7.iso"
-            },
-            {
-              "id": "jaist",
-              "label": "JAIST",
-              "region": "asia",
-              "url": "https://ftp.jaist.ac.jp/pub/Linux/fedora/releases/44/Server/x86_64/iso/Fedora-Server-dvd-x86_64-44-1.7.iso"
             },
             {
               "id": "xtom-au",
@@ -542,12 +506,6 @@
               "url": "https://mirrors.xtom.jp/fedora/releases/43/Workstation/x86_64/iso/Fedora-Workstation-Live-43-1.6.x86_64.iso"
             },
             {
-              "id": "jaist",
-              "label": "JAIST",
-              "region": "asia",
-              "url": "https://ftp.jaist.ac.jp/pub/Linux/fedora/releases/43/Workstation/x86_64/iso/Fedora-Workstation-Live-43-1.6.x86_64.iso"
-            },
-            {
               "id": "xtom-au",
               "label": "xTom Australia",
               "region": "oceania",
@@ -619,12 +577,6 @@
               "url": "https://mirrors.xtom.jp/fedora/releases/43/Workstation/aarch64/iso/Fedora-Workstation-Live-43-1.6.aarch64.iso"
             },
             {
-              "id": "jaist",
-              "label": "JAIST",
-              "region": "asia",
-              "url": "https://ftp.jaist.ac.jp/pub/Linux/fedora/releases/43/Workstation/aarch64/iso/Fedora-Workstation-Live-43-1.6.aarch64.iso"
-            },
-            {
               "id": "xtom-au",
               "label": "xTom Australia",
               "region": "oceania",
@@ -694,12 +646,6 @@
               "label": "xTom Japan",
               "region": "asia",
               "url": "https://mirrors.xtom.jp/fedora/releases/43/Server/x86_64/iso/Fedora-Server-dvd-x86_64-43-1.6.iso"
-            },
-            {
-              "id": "jaist",
-              "label": "JAIST",
-              "region": "asia",
-              "url": "https://ftp.jaist.ac.jp/pub/Linux/fedora/releases/43/Server/x86_64/iso/Fedora-Server-dvd-x86_64-43-1.6.iso"
             },
             {
               "id": "xtom-au",

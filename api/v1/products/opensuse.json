@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-29T22:50:56.060Z",
-  "updated": "2026-11-29T22:50:55.369Z",
+  "generated": "2026-12-01T06:55:58.925Z",
+  "updated": "2026-12-01T06:55:58.769Z",
   "id": "opensuse",
   "name": "openSUSE Leap",
   "platform": "linux",
@@ -44,12 +44,6 @@
               "label": "Alibaba Cloud",
               "region": "cn",
               "url": "https://mirrors.aliyun.com/opensuse/distribution/leap/16.1/offline/Leap-16.1-offline-installer-x86_64-Build60.2.install.iso"
-            },
-            {
-              "id": "jaist",
-              "label": "JAIST",
-              "region": "asia",
-              "url": "https://ftp.jaist.ac.jp/pub/Linux/opensuse/distribution/leap/16.1/offline/Leap-16.1-offline-installer-x86_64-Build60.2.install.iso"
             },
             {
               "id": "freedif",
@@ -97,12 +91,6 @@
               "label": "Alibaba Cloud",
               "region": "cn",
               "url": "https://mirrors.aliyun.com/opensuse/distribution/leap/16.1/offline/Leap-16.1-offline-installer-aarch64-Build60.2.install.iso"
-            },
-            {
-              "id": "jaist",
-              "label": "JAIST",
-              "region": "asia",
-              "url": "https://ftp.jaist.ac.jp/pub/Linux/opensuse/distribution/leap/16.1/offline/Leap-16.1-offline-installer-aarch64-Build60.2.install.iso"
             },
             {
               "id": "freedif",
@@ -163,12 +151,6 @@
               "url": "https://mirrors.aliyun.com/opensuse/distribution/leap/16.0/offline/Leap-16.0-offline-installer-x86_64-Build178.27.install.iso"
             },
             {
-              "id": "jaist",
-              "label": "JAIST",
-              "region": "asia",
-              "url": "https://ftp.jaist.ac.jp/pub/Linux/opensuse/distribution/leap/16.0/offline/Leap-16.0-offline-installer-x86_64-Build178.27.install.iso"
-            },
-            {
               "id": "freedif",
               "label": "Freedif Singapore",
               "region": "asia",
@@ -214,12 +196,6 @@
               "label": "Alibaba Cloud",
               "region": "cn",
               "url": "https://mirrors.aliyun.com/opensuse/distribution/leap/16.0/offline/Leap-16.0-offline-installer-aarch64-Build178.27.install.iso"
-            },
-            {
-              "id": "jaist",
-              "label": "JAIST",
-              "region": "asia",
-              "url": "https://ftp.jaist.ac.jp/pub/Linux/opensuse/distribution/leap/16.0/offline/Leap-16.0-offline-installer-aarch64-Build178.27.install.iso"
             },
             {
               "id": "freedif",
@@ -280,22 +256,10 @@
               "url": "https://mirrors.aliyun.com/opensuse/distribution/leap/15.6/iso/openSUSE-Leap-15.6-DVD-x86_64-Media.iso"
             },
             {
-              "id": "jaist",
-              "label": "JAIST",
-              "region": "asia",
-              "url": "https://ftp.jaist.ac.jp/pub/Linux/opensuse/distribution/leap/15.6/iso/openSUSE-Leap-15.6-DVD-x86_64-Media.iso"
-            },
-            {
               "id": "freedif",
               "label": "Freedif Singapore",
               "region": "asia",
               "url": "https://mirror.freedif.org/opensuse/distribution/leap/15.6/iso/openSUSE-Leap-15.6-DVD-x86_64-Media.iso"
-            },
-            {
-              "id": "aarnet",
-              "label": "AARNet",
-              "region": "oceania",
-              "url": "https://mirror.aarnet.edu.au/pub/opensuse/distribution/leap/15.6/iso/openSUSE-Leap-15.6-DVD-x86_64-Media.iso"
             },
             {
               "id": "dotsrc",

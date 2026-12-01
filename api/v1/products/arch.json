@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-29T22:50:56.060Z",
-  "updated": "2026-11-29T22:50:55.369Z",
+  "generated": "2026-12-01T06:55:58.925Z",
+  "updated": "2026-12-01T06:55:58.769Z",
   "id": "arch",
   "name": "Arch Linux",
   "platform": "linux",
@@ -56,12 +56,6 @@
               "label": "xTom Japan",
               "region": "asia",
               "url": "https://mirrors.xtom.jp/archlinux/iso/2026.11.01/archlinux-2026.11.01-x86_64.iso"
-            },
-            {
-              "id": "jaist",
-              "label": "JAIST",
-              "region": "asia",
-              "url": "https://ftp.jaist.ac.jp/pub/Linux/archlinux/iso/2026.11.01/archlinux-2026.11.01-x86_64.iso"
             },
             {
               "id": "freedif",
@@ -164,12 +158,6 @@
               "url": "https://mirrors.xtom.jp/archlinux/iso/2026.10.01/archlinux-2026.10.01-x86_64.iso"
             },
             {
-              "id": "jaist",
-              "label": "JAIST",
-              "region": "asia",
-              "url": "https://ftp.jaist.ac.jp/pub/Linux/archlinux/iso/2026.10.01/archlinux-2026.10.01-x86_64.iso"
-            },
-            {
               "id": "freedif",
               "label": "Freedif Singapore",
               "region": "asia",
@@ -268,12 +256,6 @@
               "label": "xTom Japan",
               "region": "asia",
               "url": "https://mirrors.xtom.jp/archlinux/iso/2026.09.01/archlinux-2026.09.01-x86_64.iso"
-            },
-            {
-              "id": "jaist",
-              "label": "JAIST",
-              "region": "asia",
-              "url": "https://ftp.jaist.ac.jp/pub/Linux/archlinux/iso/2026.09.01/archlinux-2026.09.01-x86_64.iso"
             },
             {
               "id": "freedif",
