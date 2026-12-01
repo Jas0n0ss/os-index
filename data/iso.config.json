@@ -2100,6 +2100,25 @@
               "url": "https://openwrt.org/toh/friendlyarm/nanopi_r2s"
             }
           ]
+        },
+        {
+          "id": "istoreos-25.12.6",
+          "label": "iStoreOS 25.12.6",
+          "links": [
+            {
+              "label": "iStoreOS 25.12.6 (img.gz)",
+              "url": "https://fw.koolcenter.com/iStoreOS/r2s/istoreos-25.12.6-2026112721-r2s-squashfs.img.gz",
+              "direct": true
+            },
+            {
+              "label": "All iStoreOS builds",
+              "url": "https://fw.koolcenter.com/iStoreOS/r2s/"
+            },
+            {
+              "label": "iStoreOS site",
+              "url": "https://www.istoreos.com/"
+            }
+          ]
         }
       ]
     },
@@ -2133,6 +2152,25 @@
             {
               "label": "Device page",
               "url": "https://openwrt.org/toh/raspberry_pi_foundation/raspberry_pi"
+            }
+          ]
+        },
+        {
+          "id": "istoreos-25.12.6",
+          "label": "iStoreOS 25.12.6",
+          "links": [
+            {
+              "label": "iStoreOS 25.12.6 (img.gz)",
+              "url": "https://fw.koolcenter.com/iStoreOS/rpi4/istoreos-25.12.6-2026112721-raspberrypi-rpi4-squashfs.img.gz",
+              "direct": true
+            },
+            {
+              "label": "All iStoreOS builds",
+              "url": "https://fw.koolcenter.com/iStoreOS/rpi4/"
+            },
+            {
+              "label": "iStoreOS site",
+              "url": "https://www.istoreos.com/"
             }
           ]
         }
@@ -2170,6 +2208,25 @@
               "url": "https://downloads.openwrt.org/releases/25.12.6/targets/x86/64/"
             }
           ]
+        },
+        {
+          "id": "istoreos-25.12.6",
+          "label": "iStoreOS 25.12.6",
+          "links": [
+            {
+              "label": "iStoreOS 25.12.6 (img.gz)",
+              "url": "https://fw.koolcenter.com/iStoreOS/x86_64/istoreos-25.12.6-2026112721-x86-64-squashfs-combined.img.gz",
+              "direct": true
+            },
+            {
+              "label": "All iStoreOS builds",
+              "url": "https://fw.koolcenter.com/iStoreOS/x86_64/"
+            },
+            {
+              "label": "iStoreOS site",
+              "url": "https://www.istoreos.com/"
+            }
+          ]
         }
       ]
     },
@@ -2179,24 +2236,29 @@
       "group": "sbc",
       "name": "Beeconmini AC1",
       "vendor": "Beeconmini",
-      "summary": "Small MediaTek-based router with an OpenWrt port.",
+      "summary": "Small MediaTek-based router; iStoreOS is the firmware provided for it.",
       "linkNote": "Community firmware and vendor source; direct files where the project publishes them, otherwise its download page.",
       "monogram": "AC1",
       "color": "#6d4c41",
-      "homepage": "https://openwrt.org/toh/beeconmini/ac1",
+      "homepage": "https://www.istoreos.com/",
       "kind": "installer",
       "versions": [
         {
-          "id": "openwrt-25.12.6",
-          "label": "OpenWrt 25.12.6",
+          "id": "istoreos-25.12.6",
+          "label": "iStoreOS 25.12.6",
           "links": [
             {
-              "label": "Device page",
-              "url": "https://openwrt.org/toh/beeconmini/ac1"
+              "label": "iStoreOS 25.12.6 (sysupgrade bin)",
+              "url": "https://fw.koolcenter.com/iStoreOS/seed-ac1/istoreos-25.12.6-2026111216-seed-ac1-squashfs-sysupgrade.bin",
+              "direct": true
             },
             {
-              "label": "Firmware selector",
-              "url": "https://firmware-selector.openwrt.org/"
+              "label": "All iStoreOS builds",
+              "url": "https://fw.koolcenter.com/iStoreOS/seed-ac1/"
+            },
+            {
+              "label": "iStoreOS site",
+              "url": "https://www.istoreos.com/"
             }
           ]
         }

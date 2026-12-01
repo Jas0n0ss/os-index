@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T23:41:34.834Z",
+  "generated": "2026-12-01T23:47:34.164Z",
   "site": "https://os.404x.io",
   "products": [
     {
@@ -624,9 +624,9 @@
       "platform": "router",
       "vendor": "Beeconmini",
       "signIn": null,
-      "homepage": "https://openwrt.org/toh/beeconmini/ac1",
+      "homepage": "https://www.istoreos.com/",
       "page": "https://os.404x.io/iso.html?id=beeconmini-ac1",
-      "latest": "OpenWrt 25.12.6",
+      "latest": "iStoreOS 25.12.6",
       "api": "https://os.404x.io/api/v1/products/beeconmini-ac1.json"
     },
     {

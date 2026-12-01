@@ -877,6 +877,8 @@
         "Firmware selector": "固件选择器",
         "Community firmware and vendor source; direct files where the project publishes them, otherwise its download page.": "社区固件与厂商源码；项目提供直链时直接下载，否则打开其下载页。",
         "All SWRT builds": "全部 SWRT 版本",
+        "All iStoreOS builds": "全部 iStoreOS 版本",
+        "Small MediaTek-based router; iStoreOS is the firmware provided for it.": "基于联发科芯片的小型路由器，官方为它提供 iStoreOS 固件。",
     };
     const DICT = { zh: ZH, en: {} };
     let lang = 'en';

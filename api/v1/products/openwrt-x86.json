@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T23:41:34.834Z",
+  "generated": "2026-12-01T23:47:34.164Z",
   "updated": "2026-12-01T23:15:31.403Z",
   "id": "openwrt-x86",
   "name": "x86 soft router",
@@ -32,6 +32,30 @@
         {
           "label": "Downloads directory",
           "url": "https://downloads.openwrt.org/releases/25.12.6/targets/x86/64/"
+        }
+      ]
+    },
+    {
+      "id": "istoreos-25.12.6",
+      "label": "iStoreOS 25.12.6",
+      "lts": false,
+      "released": null,
+      "eol": null,
+      "supported": null,
+      "files": [],
+      "links": [
+        {
+          "label": "iStoreOS 25.12.6 (img.gz)",
+          "url": "https://fw.koolcenter.com/iStoreOS/x86_64/istoreos-25.12.6-2026112721-x86-64-squashfs-combined.img.gz",
+          "direct": true
+        },
+        {
+          "label": "All iStoreOS builds",
+          "url": "https://fw.koolcenter.com/iStoreOS/x86_64/"
+        },
+        {
+          "label": "iStoreOS site",
+          "url": "https://www.istoreos.com/"
         }
       ]
     }

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T23:41:34.834Z",
+  "generated": "2026-12-01T23:47:34.164Z",
   "updated": "2026-12-01T23:15:31.403Z",
   "id": "nanopi-r2s",
   "name": "NanoPi R2S",
@@ -31,6 +31,30 @@
         {
           "label": "Device page",
           "url": "https://openwrt.org/toh/friendlyarm/nanopi_r2s"
+        }
+      ]
+    },
+    {
+      "id": "istoreos-25.12.6",
+      "label": "iStoreOS 25.12.6",
+      "lts": false,
+      "released": null,
+      "eol": null,
+      "supported": null,
+      "files": [],
+      "links": [
+        {
+          "label": "iStoreOS 25.12.6 (img.gz)",
+          "url": "https://fw.koolcenter.com/iStoreOS/r2s/istoreos-25.12.6-2026112721-r2s-squashfs.img.gz",
+          "direct": true
+        },
+        {
+          "label": "All iStoreOS builds",
+          "url": "https://fw.koolcenter.com/iStoreOS/r2s/"
+        },
+        {
+          "label": "iStoreOS site",
+          "url": "https://www.istoreos.com/"
         }
       ]
     }
