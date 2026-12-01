@@ -114,9 +114,26 @@
                 .map((product) => byId(product.id))
                 .filter(Boolean);
         };
-        const chip = (entry) => `<a class="home-chip" href="${esc(entry.href)}">${mark(entry.id)}<span class="home-chip-name">${esc(entry.name)}${gatedTag(entry)}</span>${entry.version ? `<span class="home-chip-ver">${esc(window.msdlI18n?.translate(entry.version) ?? entry.version)}</span>` : ''}</a>`;
 
-        const rows = [
+        const typeOf = (entry) => {
+            const product = data.products.find((item) => item.id === entry.id);
+            if (entry.gated) return 'Sign-in';
+            if (data.windows.some((family) => family.id === entry.id)) return 'Windows';
+            if (!product) return 'Page';
+            if (product.kind === 'software') return 'Installer';
+            return product.files > 0 ? 'ISO' : 'Download';
+        };
+
+        const row = (entry) => `
+            <tr>
+                <td class="catalog-product">
+                    <a href="${esc(entry.href)}">${mark(entry.id)}<span class="catalog-name">${esc(entry.name)}</span>${gatedTag(entry)}</a>
+                </td>
+                <td class="catalog-release">${esc((window.msdlI18n?.translate(entry.version) ?? entry.version) || '—')}</td>
+                <td class="catalog-type">${esc(typeOf(entry))}</td>
+            </tr>`;
+
+        const sections = [
             ['linux', productsOf('linux'), 'iso.html#linux'],
             ['windows', [
                 ...data.windows.map((family) => byId(family.id)).filter(Boolean),
@@ -128,14 +145,24 @@
             ['tools', productsOf('tools'), 'iso.html#tools'],
         ];
 
-        $('#home-catalog').innerHTML = rows
+        const body = sections
             .filter(([, items]) => items.length)
             .map(([platform, items, href]) => `
-                <div class="home-platform home-platform-${platform}">
-                    <h3><a href="${esc(href)}">${esc(PLATFORM_NAME[platform])}</a></h3>
-                    <div class="home-platform-items">${items.map(chip).join('')}</div>
-                </div>`)
+                <tr class="catalog-group">
+                    <th colspan="3"><a href="${esc(href)}">${esc(PLATFORM_NAME[platform])}</a><span>${items.length}</span></th>
+                </tr>
+                ${items.map(row).join('')}`)
             .join('');
+
+        $('#home-catalog').innerHTML = `
+            <div class="catalog-table-wrap">
+                <table class="catalog-table">
+                    <thead>
+                        <tr><th scope="col">Product</th><th scope="col">Latest release</th><th scope="col">Kind</th></tr>
+                    </thead>
+                    <tbody>${body}</tbody>
+                </table>
+            </div>`;
     }
 
     async function renderRecent() {

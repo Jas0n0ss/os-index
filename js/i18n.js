@@ -821,6 +821,12 @@
         "Alibaba Cloud Linux's in-house server OS, package-compatible with CentOS/RHEL. Alibaba publishes cloud images and installers on its public mirror.": "阿里云自研的服务器操作系统，与 CentOS/RHEL 软件包兼容；阿里云在公共镜像站发布云镜像与安装介质。",
         "OpenAnolis community distribution, RHEL-compatible with its own ANCK kernel. The 23 stream targets cloud and AI workloads, next to the 8.x LTS line.": "OpenAnolis 社区发行版，兼容 RHEL，自带 ANCK 内核；23 版本面向云与 AI 负载，8.x 为长期支持线。",
         "An immutable, API-driven Linux for Kubernetes: no SSH, no shell, every change goes through the machine API. Sidero Labs ships metal images, ISOs and cloud images with every release.": "面向 Kubernetes 的不可变、API 驱动 Linux：没有 SSH，也没有 shell，所有变更都通过机器 API 完成；Sidero Labs 每个版本都提供物理机镜像、ISO 与云镜像。",
+        "Latest release": "最新版本",
+        "Kind": "类型",
+        "Page": "页面",
+        "Installer": "安装包",
+        "Download": "下载",
+        "Sign-in": "需登录",
     };
     const DICT = { zh: ZH, en: {} };
     let lang = 'en';
