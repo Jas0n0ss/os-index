@@ -1,0 +1,71 @@
+{
+  "generated": "2026-12-01T14:37:48.358Z",
+  "updated": "2026-12-01T06:55:58.769Z",
+  "id": "openjdk",
+  "name": "OpenJDK",
+  "platform": "tools",
+  "vendor": "Eclipse Adoptium",
+  "signIn": null,
+  "homepage": "https://adoptium.net/",
+  "page": "https://os.404x.io/iso.html?id=openjdk",
+  "summary": "OpenJDK builds from Eclipse Temurin, the community distribution of the reference implementation. Adoptium publishes archives for every OS and architecture, plus the API that generates them.",
+  "releases": [
+    {
+      "id": "25",
+      "label": "25 LTS",
+      "lts": false,
+      "released": null,
+      "eol": null,
+      "supported": null,
+      "files": [],
+      "links": [
+        {
+          "label": "Temurin downloads",
+          "url": "https://adoptium.net/temurin/releases/"
+        },
+        {
+          "label": "Adoptium API",
+          "url": "https://api.adoptium.net/"
+        }
+      ]
+    },
+    {
+      "id": "21",
+      "label": "21 LTS",
+      "lts": false,
+      "released": null,
+      "eol": null,
+      "supported": null,
+      "files": [],
+      "links": [
+        {
+          "label": "Temurin downloads",
+          "url": "https://adoptium.net/temurin/releases/"
+        },
+        {
+          "label": "Adoptium API",
+          "url": "https://api.adoptium.net/"
+        }
+      ]
+    },
+    {
+      "id": "17",
+      "label": "17 LTS",
+      "lts": false,
+      "released": null,
+      "eol": null,
+      "supported": null,
+      "files": [],
+      "links": [
+        {
+          "label": "Temurin downloads",
+          "url": "https://adoptium.net/temurin/releases/"
+        },
+        {
+          "label": "Adoptium API",
+          "url": "https://api.adoptium.net/"
+        }
+      ]
+    }
+  ]
+}

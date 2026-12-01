@@ -6,7 +6,7 @@
 (() => {
     'use strict';
 
-    const MENUS = ['linux', 'microsoft', 'virt', 'tools'];
+    const MENUS = ['linux', 'microsoft', 'database', 'virt', 'tools'];
     const panels = Object.fromEntries(MENUS.map((id) => [id, document.getElementById(`menu-${id}`)]));
     const sheet = document.getElementById('menu-all');
     if (!sheet && !panels.linux) return;
@@ -21,10 +21,11 @@
     const ICONS = {
         microsoft: '<svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M1 2.3 6.7 1.5v5.4H1zm6.4-.9L15 .3v6.6H7.4zM1 7.6h5.7V13L1 12.2zm6.4 0H15v6.6l-7.6-1.1z"/></svg>',
         linux: '<svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 1c-1.7 0-2.6 1.4-2.6 3.2 0 1-.2 1.6-.8 2.5C3.7 8 2.8 9.6 3 11.3c-.6.3-1 .9-.8 1.4.3.8 1.6.6 2.5 1.2.9.6 2 .6 2.5-.2h1.6c.5.8 1.6.8 2.5.2.9-.6 2.2-.4 2.5-1.2.2-.5-.2-1.1-.8-1.4.2-1.7-.7-3.3-1.6-4.6-.6-.9-.8-1.5-.8-2.5C10.6 2.4 9.7 1 8 1Z"/></svg>',
+        database: '<svg viewBox="0 0 16 16" aria-hidden="true"><ellipse cx="8" cy="3.6" rx="5.2" ry="2.1" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M2.8 3.6v8.8c0 1.2 2.3 2.1 5.2 2.1s5.2-.9 5.2-2.1V3.6M2.8 8c0 1.2 2.3 2.1 5.2 2.1s5.2-.9 5.2-2.1" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>',
         virt: '<svg viewBox="0 0 16 16" aria-hidden="true"><rect x="1.5" y="3" width="13" height="8.5" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M5 14h6" stroke="currentColor" stroke-width="1.5"/></svg>',
     };
     ICONS.tools = '<svg viewBox="0 0 16 16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" d="M10.2 2.2a3.3 3.3 0 0 0-3.9 4.4L2 10.9a1.4 1.4 0 0 0 2 2l4.4-4.3a3.3 3.3 0 0 0 4.4-3.9l-2 2-1.7-.4-.4-1.7z"/></svg>';
-    const LABELS = { linux: 'Linux', microsoft: 'Microsoft', virt: 'Virtualisation', tools: 'Tools' };
+    const LABELS = { linux: 'Linux', microsoft: 'Microsoft', database: 'Database', virt: 'Virtualisation', tools: 'Tools' };
 
     const isCurrent = (href) => {
         const target = new URL(href, here);
@@ -99,6 +100,7 @@
             item({ href: 'activation.html', name: 'Activation', version: 'MAS', sub: 'Windows and Office, step by step', logo: 'activation' }),
         ];
         const linux = of('linux');
+        const database = of('database');
         const virt = of('virt');
         // The toolbox page's own utilities, which run in the browser.
         const browserTools = [
@@ -122,6 +124,13 @@
                 unit: 'entries',
                 body: windowsGroups.map((entry) => group(entry.label, entry.items)).join('') + group('Office & post-install', office) + group('Sources', sources),
                 more: ['windows.html', 'Windows catalogue'],
+            },
+            {
+                id: 'database',
+                count: database.length,
+                unit: 'products',
+                body: grouped('database'),
+                more: ['iso.html#database', 'All database downloads'],
             },
             {
                 id: 'virt',
@@ -164,7 +173,8 @@
             const currentPlatform = isoData?.products?.find((product) => product.id === currentId)?.platform;
             const openId = ['windows', 'office', 'chocolatey', 'activation'].includes(page) || currentPlatform === 'windows'
                 ? 'microsoft'
-                : currentPlatform === 'virt' ? 'virt'
+                : currentPlatform === 'database' ? 'database'
+                    : currentPlatform === 'virt' ? 'virt'
                     : page === 'tools' || currentPlatform === 'tools' ? 'tools' : 'linux';
             sheet.innerHTML = list.map((section) => `
                 <section class="mega-col" aria-labelledby="sheet-${section.id}">

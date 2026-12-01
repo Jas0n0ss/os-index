@@ -222,7 +222,7 @@
         "Location unknown, so the vendor’s own server is used.": "无法判断你的位置，使用厂商官方服务器。",
         "No mirror near {where} carries this release, so the vendor’s own server is used.": "{where}附近的镜像站没有这个版本，使用厂商官方服务器。",
         "Nearest mirror for visitors in {where}.": "按你所在的{where}选择了最近的镜像站。",
-        "This vendor only hands out its images after you sign in with a {account}. Pick a release here, then download it from the vendor’s portal.": "该厂商只在你登录{account}后提供镜像。先在这里选好版本，再到厂商门户下载。",
+        "This vendor only hands out its downloads after you sign in with a {account}. Pick a release here, then download it from the vendor’s portal.": "该厂商只在你登录{account}后提供下载。先在这里选好版本，再到厂商门户下载。",
         "Microsoft hands these installers out from its own pages. Pick a release here, then download it from Microsoft.": "这些安装程序由微软官网提供。先在这里选好版本，再到微软下载。",
         "Red Hat account": "Red Hat 账号",
         "UOS account": "UOS 账号",
@@ -391,7 +391,7 @@
         "Red Hat’s official API turns a free Developer account into a direct link for RHEL {version}. Run this on your own computer (needs curl and jq); your token never touches this site.": "Red Hat 官方 API 可以用免费的开发者账号生成 RHEL {version} 的下载直链。请在你自己的电脑上运行（需要 curl 和 jq），令牌不会经过本站。",
         "Developer edition — direct installer": "Developer 版 —— 直接下载安装程序",
         "Direct downloads from {vendor}’s own servers.": "直接从 {vendor} 官方服务器下载。",
-        "{vendor} only serves this image from its own download page. Pick a release here, then download it there.": "{vendor} 只在自家下载页提供该镜像。在这里选好版本后，到官方下载页下载。",
+        "{vendor} only serves this download from its own page. Pick a release here, then download it there.": "{vendor} 只在自家下载页提供下载。在这里选好版本后，到官方下载页下载。",
         // full-coverage pass: every string the zh audit found
         "ISO download": "ISO 下载",
         "download": "下载",
@@ -801,6 +801,20 @@
         "UUP dump guide": "UUP dump 指南",
         "Build a Windows ISO (UUP dump)": "自己合成 Windows ISO（UUP dump）",
         "build an ISO": "合成 ISO",
+        "Open source": "开源",
+        "Commercial": "商业",
+        "Runtimes": "运行时",
+        "All database downloads": "全部数据库下载",
+        "Oracle's MySQL Community Server: the GPL edition, with the Workbench, connectors and versioned tarballs, RPM/DEB packages and Windows MSI installers.": "Oracle 的 MySQL 社区版（GPL），配套 Workbench、连接器，提供按版本区分的压缩包、RPM/DEB 包和 Windows MSI 安装程序。",
+        "Community fork of MySQL, kept compatible at the wire protocol and SQL level. The download page carries the LTS lines, tarballs and the distribution packages.": "MySQL 的社区分支，在通信协议和 SQL 层面保持兼容。下载页提供 LTS 系列、压缩包和各发行版的软件包。",
+        "The PostgreSQL project's own releases: source tarballs on postgresql.org, Windows installers from EDB, and packages in every mainstream distribution.": "PostgreSQL 项目自己的发布：postgresql.org 上的源码包、EDB 的 Windows 安装程序，以及各大发行版里的软件包。",
+        "A single-file SQL engine with no server process. sqlite.org publishes the amalgamation source, command-line tools and precompiled binaries for every platform.": "单文件、无需服务进程的 SQL 引擎。sqlite.org 提供 amalgamation 源码、命令行工具和各平台的预编译二进制。",
+        "Oracle's commercial database, including the free 23ai edition. The full installers sit behind an Oracle account; the Free edition downloads without one.": "Oracle 的商业数据库，包含免费的 23ai 版本。完整安装包需要 Oracle 账号，Free 版可以直接下载。",
+        "OpenJDK builds from Eclipse Temurin, the community distribution of the reference implementation. Adoptium publishes archives for every OS and architecture, plus the API that generates them.": "Eclipse Temurin 提供的 OpenJDK 构建，是参考实现的社区发行版。Adoptium 为每个操作系统和架构发布压缩包，并提供生成这些包的 API。",
+        "Oracle's own JDK build, with commercial support and the same release train as OpenJDK. Downloads need an Oracle account; the licence differs from the open builds.": "Oracle 自家的 JDK 构建，提供商业支持，与 OpenJDK 同一发布节奏。下载需要 Oracle 账号，许可证与开源构建不同。",
+        "Official OS images, in one index.": "官方镜像与安装包，一个索引。",
+        "Windows, Linux and virtualisation installers with the latest three releases of each. Checksums are read from every vendor daily, and downloads come from the mirror nearest you.": "Windows、Linux、虚拟化、数据库与 Java 下载，每个产品提供最新三个版本。校验值每天从各厂商读取，Linux 镜像自动走离你最近的镜像站。",
+        "Official installers for Windows, Linux, virtualisation, databases and Java. Each product keeps its latest three releases; Linux images carry the vendor’s checksum and download from the mirror nearest you.": "Windows、Linux、虚拟化、数据库与 Java 的官方安装包。每个产品保留最新三个版本；Linux 镜像附带厂商校验值，并从离你最近的镜像站下载。",
     };
     const DICT = { zh: ZH, en: {} };
     let lang = 'en';

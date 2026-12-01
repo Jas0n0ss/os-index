@@ -49,7 +49,7 @@
         'Atlas Manager': 'Applies the package; run it on Windows',
     };
 
-    const PLATFORM_LABELS = { windows: 'Microsoft', linux: 'Linux', virt: 'Virtualisation', tools: 'Tools' };
+    const PLATFORM_LABELS = { windows: 'Microsoft', linux: 'Linux', database: 'Database', virt: 'Virtualisation', tools: 'Tools' };
 
     /* ------------------------------------------------------------ location */
 
@@ -277,8 +277,8 @@
 
         main.innerHTML = `
             <section class="iso-hero" aria-labelledby="iso-title">
-                <h1 id="iso-title">Official OS images, in one index.</h1>
-                <p>Windows, Linux and virtualisation installers with the latest three releases of each. Checksums are read from every vendor daily, and downloads come from the mirror nearest you.</p>
+                <h1 id="iso-title">Official images and installers, in one index.</h1>
+                <p>Windows, Linux, virtualisation, database and Java downloads with the latest three releases of each. Checksums are read from every vendor daily, and Linux images come from the mirror nearest you.</p>
             </section>
             ${section('linux', platformGroups('linux'))}
             <div class="iso-platform-row">
@@ -293,6 +293,7 @@
             })())}
             ${section('virt', platformGroups('virt'))}
             </div>
+            ${section('database', platformGroups('database'))}
             ${section('tools', platformGroups('tools'))}
             <section class="iso-platform" id="support" aria-labelledby="platform-support">
                 <header><h2 id="platform-support">${escapeHtml(tr('Support timeline'))}</h2></header>
@@ -321,7 +322,7 @@
         const { product } = state;
         const release = product.versions.find((entry) => entry.id === state.version) ?? product.versions[0];
         state.version = release.id;
-        document.title = `${tr(product.name)} ${tr((['playbook', 'tool'].includes(product.kind)) ? 'download' : 'ISO download')} — ${window.isoSite?.name ?? location.host}`;
+        document.title = `${tr(product.name)} ${tr((['playbook', 'tool', 'software'].includes(product.kind)) ? 'download' : 'ISO download')} — ${window.isoSite?.name ?? location.host}`;
 
         const versions = product.versions
             .map((entry, index) => `
@@ -449,12 +450,12 @@
         const intro = signInLinks
             ? tr('Each button opens the vendor’s sign-in with your own {account}, then downloads that file.').replace('{account}', tr(product.gated))
             : product.gated
-            ? tr('This vendor only hands out its images after you sign in with a {account}. Pick a release here, then download it from the vendor’s portal.').replace('{account}', tr(product.gated))
+            ? tr('This vendor only hands out its downloads after you sign in with a {account}. Pick a release here, then download it from the vendor’s portal.').replace('{account}', tr(product.gated))
             : product.vendor === 'Microsoft'
                 ? tr('Microsoft hands these installers out from its own pages. Pick a release here, then download it from Microsoft.')
                 : (release.links ?? []).some((link) => link.direct)
                     ? tr('Direct downloads from {vendor}’s own servers.').replace('{vendor}', product.vendor)
-                    : tr('{vendor} only serves this image from its own download page. Pick a release here, then download it there.').replace('{vendor}', product.vendor);
+                    : tr('{vendor} only serves this download from its own page. Pick a release here, then download it there.').replace('{vendor}', product.vendor);
         return `
             <div class="iso-gated">
                 <h2 class="iso-label">${escapeHtml(product.name)} ${escapeHtml(release.label)}</h2>

@@ -5,10 +5,12 @@ os.404x.io
 official operating system images:
 
 - **Windows** — every release Microsoft still serves (retail, Arm64, Server), the archived
-  LTSC releases, plus Office and SQL Server;
+  LTSC releases, plus Office;
 - **Linux** — Ubuntu, CentOS Stream, Rocky Linux, Red Hat Enterprise Linux, Deepin, UOS,
   openEuler and Kali;
-- **Virtualisation** — Proxmox VE and VirtIO drivers.
+- **Databases** — MySQL, MariaDB, PostgreSQL, SQLite, Oracle Database and SQL Server;
+- **Virtualisation** — Proxmox VE and VirtIO drivers;
+- **Tools** — USB writers, disk tools, PXE, rescue images and the JDK builds (OpenJDK, Oracle JDK).
 
 Every product lists its **latest three releases**. Linux downloads come from the mirror nearest
 the visitor, worldwide, with the vendor's SHA-256 next to every file. There is also a Chocolatey
@@ -270,10 +272,10 @@ Debian, Fedora, Rocky, AlmaLinux, Kali, Arch).
 Catalogue sources
 -----------------
 
-The top menus are **Linux**, **Microsoft**, **Virtualisation** and **Tools**. Each product's menu and
-overview group comes from `platforms[].groups` in `data/iso.config.json` (for example Linux →
-General purpose, Enterprise (RHEL family), Desktop & security, China, NAS & storage; Microsoft →
-Windows, Database), and
+The top menus are **Linux**, **Microsoft**, **Database**, **Virtualisation** and **Tools**. Each
+product's menu and overview group comes from `platforms[].groups` in `data/iso.config.json` (for
+example Linux → General purpose, Enterprise (RHEL family), Desktop & security, China, NAS &
+storage; Database → Open source, Commercial; Tools → Runtimes for the JDKs), and
 `tools/validate-iso.mjs` fails if a product names a group its platform does not define.
 
 | Product | Source | Notes |
@@ -292,6 +294,10 @@ Windows, Database), and
 | UUP dump | Microsoft's Windows Update servers | `uup.html` documents building any current or Insider ISO; ready-made mirrors are on massgrave.dev |
 | RHEL | Red Hat Customer Portal API | optional `RH_OFFLINE_TOKEN` secret: the daily job reads point releases and SHA-256 (metadata only); downloads stay on Red Hat's portal with each visitor's own login, plus a bring-your-own-token script |
 | UOS server | vendor portal | sign-in or registration required; no official public route |
+| MySQL, MariaDB, PostgreSQL, SQLite | each project's download page | database installers and archives; links go to the project (MySQL's APT/YUM repos, EDB's Windows installers for PostgreSQL) |
+| Oracle Database | Oracle download portal | full installers need an Oracle account; the free 23ai edition does not |
+| OpenJDK | Eclipse Adoptium (Temurin) | per-OS archives for the LTS lines, plus the Adoptium API |
+| Oracle JDK | Oracle download portal | needs an Oracle account; different licence from the open builds |
 
 Download tools
 --------------

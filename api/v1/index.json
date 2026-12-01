@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T13:03:50.710Z",
+  "generated": "2026-12-01T14:37:48.358Z",
   "site": "https://os.404x.io",
   "products": [
     {
@@ -214,7 +214,7 @@
     {
       "id": "sql-server",
       "name": "SQL Server",
-      "platform": "windows",
+      "platform": "database",
       "vendor": "Microsoft",
       "signIn": null,
       "homepage": "https://www.microsoft.com/sql-server/sql-server-downloads",
@@ -386,6 +386,83 @@
       "page": "https://os.404x.io/iso.html?id=memtest86plus",
       "latest": "9.00",
       "api": "https://os.404x.io/api/v1/products/memtest86plus.json"
+    },
+    {
+      "id": "mysql",
+      "name": "MySQL",
+      "platform": "database",
+      "vendor": "Oracle",
+      "signIn": null,
+      "homepage": "https://www.mysql.com/",
+      "page": "https://os.404x.io/iso.html?id=mysql",
+      "latest": "8.4 LTS",
+      "api": "https://os.404x.io/api/v1/products/mysql.json"
+    },
+    {
+      "id": "mariadb",
+      "name": "MariaDB",
+      "platform": "database",
+      "vendor": "MariaDB Foundation",
+      "signIn": null,
+      "homepage": "https://mariadb.org/",
+      "page": "https://os.404x.io/iso.html?id=mariadb",
+      "latest": "11.4 LTS",
+      "api": "https://os.404x.io/api/v1/products/mariadb.json"
+    },
+    {
+      "id": "postgresql",
+      "name": "PostgreSQL",
+      "platform": "database",
+      "vendor": "PostgreSQL Global Development Group",
+      "signIn": null,
+      "homepage": "https://www.postgresql.org/",
+      "page": "https://os.404x.io/iso.html?id=postgresql",
+      "latest": "18",
+      "api": "https://os.404x.io/api/v1/products/postgresql.json"
+    },
+    {
+      "id": "sqlite",
+      "name": "SQLite",
+      "platform": "database",
+      "vendor": "SQLite Consortium",
+      "signIn": null,
+      "homepage": "https://sqlite.org/",
+      "page": "https://os.404x.io/iso.html?id=sqlite",
+      "latest": "3.x",
+      "api": "https://os.404x.io/api/v1/products/sqlite.json"
+    },
+    {
+      "id": "oracle-database",
+      "name": "Oracle Database",
+      "platform": "database",
+      "vendor": "Oracle",
+      "signIn": "Oracle account",
+      "homepage": "https://www.oracle.com/database/",
+      "page": "https://os.404x.io/iso.html?id=oracle-database",
+      "latest": "23ai",
+      "api": "https://os.404x.io/api/v1/products/oracle-database.json"
+    },
+    {
+      "id": "openjdk",
+      "name": "OpenJDK",
+      "platform": "tools",
+      "vendor": "Eclipse Adoptium",
+      "signIn": null,
+      "homepage": "https://adoptium.net/",
+      "page": "https://os.404x.io/iso.html?id=openjdk",
+      "latest": "25 LTS",
+      "api": "https://os.404x.io/api/v1/products/openjdk.json"
+    },
+    {
+      "id": "oracle-jdk",
+      "name": "Oracle JDK",
+      "platform": "tools",
+      "vendor": "Oracle",
+      "signIn": "Oracle account",
+      "homepage": "https://www.oracle.com/java/",
+      "page": "https://os.404x.io/iso.html?id=oracle-jdk",
+      "latest": "25 LTS",
+      "api": "https://os.404x.io/api/v1/products/oracle-jdk.json"
     },
     {
       "id": "windows-11",

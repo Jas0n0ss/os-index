@@ -43,6 +43,20 @@
       ]
     },
     {
+      "id": "database",
+      "label": "Database",
+      "groups": [
+        {
+          "id": "opensource",
+          "label": "Open source"
+        },
+        {
+          "id": "commercial",
+          "label": "Commercial"
+        }
+      ]
+    },
+    {
       "id": "virt",
       "label": "Virtualisation",
       "groups": [
@@ -75,6 +89,10 @@
         {
           "id": "rescue",
           "label": "Rescue & diagnostics"
+        },
+        {
+          "id": "runtimes",
+          "label": "Runtimes"
         }
       ]
     }
@@ -3363,14 +3381,15 @@
     },
     {
       "id": "sql-server",
-      "platform": "windows",
-      "group": "database",
+      "platform": "database",
+      "group": "commercial",
       "name": "SQL Server",
       "vendor": "Microsoft",
       "summary": "Microsoft's database server. The Evaluation Center hands out a 180-day evaluation installer; the Developer edition is free for non-production use. The Chinese ISO images are published as eD2k and BitTorrent links.",
       "monogram": "S",
       "color": "#a91d22",
       "homepage": "https://www.microsoft.com/sql-server/sql-server-downloads",
+      "kind": "software",
       "versions": [
         {
           "id": "2025",
@@ -4968,6 +4987,304 @@
               "path": "v9.00/mt86plus_9.00_USB_Installer.exe",
               "size": 528924,
               "sha256": "2d955d634c9701502d3a1dadd3f1a7112b91be1feb616b5575c5e7586575538b"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mysql",
+      "platform": "database",
+      "group": "opensource",
+      "name": "MySQL",
+      "vendor": "Oracle",
+      "summary": "Oracle's MySQL Community Server: the GPL edition, with the Workbench, connectors and versioned tarballs, RPM/DEB packages and Windows MSI installers.",
+      "monogram": "My",
+      "color": "#00758f",
+      "homepage": "https://www.mysql.com/",
+      "kind": "software",
+      "versions": [
+        {
+          "id": "8.4",
+          "label": "8.4 LTS",
+          "links": [
+            {
+              "label": "MySQL Community downloads",
+              "url": "https://dev.mysql.com/downloads/mysql/"
+            },
+            {
+              "label": "APT and YUM repositories",
+              "url": "https://dev.mysql.com/downloads/repo/apt/"
+            }
+          ]
+        },
+        {
+          "id": "8.0",
+          "label": "8.0",
+          "links": [
+            {
+              "label": "MySQL Community downloads",
+              "url": "https://dev.mysql.com/downloads/mysql/"
+            },
+            {
+              "label": "Release notes",
+              "url": "https://dev.mysql.com/doc/relnotes/mysql/8.0/en/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mariadb",
+      "platform": "database",
+      "group": "opensource",
+      "name": "MariaDB",
+      "vendor": "MariaDB Foundation",
+      "summary": "Community fork of MySQL, kept compatible at the wire protocol and SQL level. The download page carries the LTS lines, tarballs and the distribution packages.",
+      "monogram": "Ma",
+      "color": "#003545",
+      "homepage": "https://mariadb.org/",
+      "kind": "software",
+      "versions": [
+        {
+          "id": "11.4",
+          "label": "11.4 LTS",
+          "links": [
+            {
+              "label": "MariaDB downloads",
+              "url": "https://mariadb.org/download/"
+            },
+            {
+              "label": "Archive",
+              "url": "https://archive.mariadb.org/"
+            }
+          ]
+        },
+        {
+          "id": "10.11",
+          "label": "10.11 LTS",
+          "links": [
+            {
+              "label": "MariaDB downloads",
+              "url": "https://mariadb.org/download/"
+            },
+            {
+              "label": "Archive",
+              "url": "https://archive.mariadb.org/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "postgresql",
+      "platform": "database",
+      "group": "opensource",
+      "name": "PostgreSQL",
+      "vendor": "PostgreSQL Global Development Group",
+      "summary": "The PostgreSQL project's own releases: source tarballs on postgresql.org, Windows installers from EDB, and packages in every mainstream distribution.",
+      "monogram": "Pg",
+      "color": "#336791",
+      "homepage": "https://www.postgresql.org/",
+      "kind": "software",
+      "versions": [
+        {
+          "id": "18",
+          "label": "18",
+          "links": [
+            {
+              "label": "PostgreSQL downloads",
+              "url": "https://www.postgresql.org/download/"
+            },
+            {
+              "label": "Windows installers (EDB)",
+              "url": "https://www.enterprisedb.com/downloads/postgres-postgresql-downloads"
+            }
+          ]
+        },
+        {
+          "id": "17",
+          "label": "17",
+          "links": [
+            {
+              "label": "PostgreSQL downloads",
+              "url": "https://www.postgresql.org/download/"
+            },
+            {
+              "label": "Windows installers (EDB)",
+              "url": "https://www.enterprisedb.com/downloads/postgres-postgresql-downloads"
+            }
+          ]
+        },
+        {
+          "id": "16",
+          "label": "16",
+          "links": [
+            {
+              "label": "PostgreSQL downloads",
+              "url": "https://www.postgresql.org/download/"
+            },
+            {
+              "label": "Windows installers (EDB)",
+              "url": "https://www.enterprisedb.com/downloads/postgres-postgresql-downloads"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sqlite",
+      "platform": "database",
+      "group": "opensource",
+      "name": "SQLite",
+      "vendor": "SQLite Consortium",
+      "summary": "A single-file SQL engine with no server process. sqlite.org publishes the amalgamation source, command-line tools and precompiled binaries for every platform.",
+      "monogram": "SQ",
+      "color": "#003b57",
+      "homepage": "https://sqlite.org/",
+      "kind": "software",
+      "versions": [
+        {
+          "id": "3",
+          "label": "3.x",
+          "links": [
+            {
+              "label": "SQLite downloads",
+              "url": "https://sqlite.org/download.html"
+            },
+            {
+              "label": "Precompiled binaries",
+              "url": "https://sqlite.org/download.html#win32"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oracle-database",
+      "platform": "database",
+      "group": "commercial",
+      "name": "Oracle Database",
+      "vendor": "Oracle",
+      "summary": "Oracle's commercial database, including the free 23ai edition. The full installers sit behind an Oracle account; the Free edition downloads without one.",
+      "monogram": "O",
+      "color": "#c74634",
+      "homepage": "https://www.oracle.com/database/",
+      "kind": "software",
+      "gated": "Oracle account",
+      "versions": [
+        {
+          "id": "23",
+          "label": "23ai",
+          "links": [
+            {
+              "label": "Oracle Database downloads",
+              "url": "https://www.oracle.com/database/technologies/oracle-database-software-downloads.html"
+            },
+            {
+              "label": "Free 23ai",
+              "url": "https://www.oracle.com/database/free/"
+            }
+          ]
+        },
+        {
+          "id": "19",
+          "label": "19c",
+          "links": [
+            {
+              "label": "Oracle Database downloads",
+              "url": "https://www.oracle.com/database/technologies/oracle-database-software-downloads.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "openjdk",
+      "platform": "tools",
+      "group": "runtimes",
+      "name": "OpenJDK",
+      "vendor": "Eclipse Adoptium",
+      "summary": "OpenJDK builds from Eclipse Temurin, the community distribution of the reference implementation. Adoptium publishes archives for every OS and architecture, plus the API that generates them.",
+      "monogram": "J",
+      "color": "#f89820",
+      "homepage": "https://adoptium.net/",
+      "kind": "software",
+      "versions": [
+        {
+          "id": "25",
+          "label": "25 LTS",
+          "links": [
+            {
+              "label": "Temurin downloads",
+              "url": "https://adoptium.net/temurin/releases/"
+            },
+            {
+              "label": "Adoptium API",
+              "url": "https://api.adoptium.net/"
+            }
+          ]
+        },
+        {
+          "id": "21",
+          "label": "21 LTS",
+          "links": [
+            {
+              "label": "Temurin downloads",
+              "url": "https://adoptium.net/temurin/releases/"
+            },
+            {
+              "label": "Adoptium API",
+              "url": "https://api.adoptium.net/"
+            }
+          ]
+        },
+        {
+          "id": "17",
+          "label": "17 LTS",
+          "links": [
+            {
+              "label": "Temurin downloads",
+              "url": "https://adoptium.net/temurin/releases/"
+            },
+            {
+              "label": "Adoptium API",
+              "url": "https://api.adoptium.net/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oracle-jdk",
+      "platform": "tools",
+      "group": "runtimes",
+      "name": "Oracle JDK",
+      "vendor": "Oracle",
+      "summary": "Oracle's own JDK build, with commercial support and the same release train as OpenJDK. Downloads need an Oracle account; the licence differs from the open builds.",
+      "monogram": "O",
+      "color": "#c74634",
+      "homepage": "https://www.oracle.com/java/",
+      "kind": "software",
+      "gated": "Oracle account",
+      "versions": [
+        {
+          "id": "25",
+          "label": "25 LTS",
+          "links": [
+            {
+              "label": "Oracle JDK downloads",
+              "url": "https://www.oracle.com/java/technologies/downloads/"
+            }
+          ]
+        },
+        {
+          "id": "21",
+          "label": "21 LTS",
+          "links": [
+            {
+              "label": "Oracle JDK downloads",
+              "url": "https://www.oracle.com/java/technologies/downloads/"
             }
           ]
         }

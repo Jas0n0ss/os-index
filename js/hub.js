@@ -65,7 +65,7 @@
 
     /* --------------------------------------------------------------- render */
 
-    const PLATFORM_NAME = { linux: 'Linux', windows: 'Microsoft', virt: 'Virtualisation', tools: 'Tools' };
+    const PLATFORM_NAME = { linux: 'Linux', windows: 'Microsoft', database: 'Database', virt: 'Virtualisation', tools: 'Tools' };
     const PAGES = [
         { id: 'office', name: 'Office', version: 'LTSC 2024', href: 'office.html', platform: 'windows', keys: 'office word excel' },
         { id: 'chocolatey', name: 'Chocolatey', version: 'choco', href: 'chocolatey.html', platform: 'windows', keys: 'chocolatey choco packages' },
@@ -121,6 +121,7 @@
         $('#home-catalog').innerHTML =
             column('linux', grouped('linux'), 'iso.html#linux') +
             `<div class="home-col-stack">${column('windows', microsoft, 'windows.html')}${column('virt', grouped('virt'), 'iso.html#virt')}</div>` +
+            column('database', grouped('database'), 'iso.html#database') +
             column('tools', grouped('tools'), 'iso.html#tools');
     }
 
@@ -205,7 +206,7 @@
     };
     const pad = (text, size) => String(text).padEnd(size, ' ');
     const ids = () => [...data.products.map((product) => product.id), ...data.windows.map((entry) => entry.id), 'office', 'chocolatey', 'activation'];
-    const PLATFORMS = ['linux', 'microsoft', 'virt', 'tools'];
+    const PLATFORMS = ['linux', 'microsoft', 'database', 'virt', 'tools'];
     const PLATFORM_ALIASES = { windows: 'microsoft', vmware: 'virt', virtualisation: 'virt', virtualization: 'virt' };
     const TOOLS = { office: ['Office', 'office.html'], chocolatey: ['Chocolatey', 'chocolatey.html'], activation: ['Activation guide', 'activation.html'] };
 

@@ -1,0 +1,71 @@
+{
+  "generated": "2026-12-01T14:37:48.358Z",
+  "updated": "2026-12-01T06:55:58.769Z",
+  "id": "postgresql",
+  "name": "PostgreSQL",
+  "platform": "database",
+  "vendor": "PostgreSQL Global Development Group",
+  "signIn": null,
+  "homepage": "https://www.postgresql.org/",
+  "page": "https://os.404x.io/iso.html?id=postgresql",
+  "summary": "The PostgreSQL project's own releases: source tarballs on postgresql.org, Windows installers from EDB, and packages in every mainstream distribution.",
+  "releases": [
+    {
+      "id": "18",
+      "label": "18",
+      "lts": false,
+      "released": null,
+      "eol": null,
+      "supported": null,
+      "files": [],
+      "links": [
+        {
+          "label": "PostgreSQL downloads",
+          "url": "https://www.postgresql.org/download/"
+        },
+        {
+          "label": "Windows installers (EDB)",
+          "url": "https://www.enterprisedb.com/downloads/postgres-postgresql-downloads"
+        }
+      ]
+    },
+    {
+      "id": "17",
+      "label": "17",
+      "lts": false,
+      "released": null,
+      "eol": null,
+      "supported": null,
+      "files": [],
+      "links": [
+        {
+          "label": "PostgreSQL downloads",
+          "url": "https://www.postgresql.org/download/"
+        },
+        {
+          "label": "Windows installers (EDB)",
+          "url": "https://www.enterprisedb.com/downloads/postgres-postgresql-downloads"
+        }
+      ]
+    },
+    {
+      "id": "16",
+      "label": "16",
+      "lts": false,
+      "released": null,
+      "eol": null,
+      "supported": null,
+      "files": [],
+      "links": [
+        {
+          "label": "PostgreSQL downloads",
+          "url": "https://www.postgresql.org/download/"
+        },
+        {
+          "label": "Windows installers (EDB)",
+          "url": "https://www.enterprisedb.com/downloads/postgres-postgresql-downloads"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "generated": "2026-12-01T14:37:48.358Z",
+  "updated": "2026-12-01T06:55:58.769Z",
+  "id": "mariadb",
+  "name": "MariaDB",
+  "platform": "database",
+  "vendor": "MariaDB Foundation",
+  "signIn": null,
+  "homepage": "https://mariadb.org/",
+  "page": "https://os.404x.io/iso.html?id=mariadb",
+  "summary": "Community fork of MySQL, kept compatible at the wire protocol and SQL level. The download page carries the LTS lines, tarballs and the distribution packages.",
+  "releases": [
+    {
+      "id": "11.4",
+      "label": "11.4 LTS",
+      "lts": false,
+      "released": null,
+      "eol": null,
+      "supported": null,
+      "files": [],
+      "links": [
+        {
+          "label": "MariaDB downloads",
+          "url": "https://mariadb.org/download/"
+        },
+        {
+          "label": "Archive",
+          "url": "https://archive.mariadb.org/"
+        }
+      ]
+    },
+    {
+      "id": "10.11",
+      "label": "10.11 LTS",
+      "lts": false,
+      "released": null,
+      "eol": null,
+      "supported": null,
+      "files": [],
+      "links": [
+        {
+          "label": "MariaDB downloads",
+          "url": "https://mariadb.org/download/"
+        },
+        {
+          "label": "Archive",
+          "url": "https://archive.mariadb.org/"
+        }
+      ]
+    }
+  ]
+}

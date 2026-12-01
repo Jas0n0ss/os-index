@@ -1,0 +1,44 @@
+{
+  "generated": "2026-12-01T14:37:48.358Z",
+  "updated": "2026-12-01T06:55:58.769Z",
+  "id": "oracle-jdk",
+  "name": "Oracle JDK",
+  "platform": "tools",
+  "vendor": "Oracle",
+  "signIn": "Oracle account",
+  "homepage": "https://www.oracle.com/java/",
+  "page": "https://os.404x.io/iso.html?id=oracle-jdk",
+  "summary": "Oracle's own JDK build, with commercial support and the same release train as OpenJDK. Downloads need an Oracle account; the licence differs from the open builds.",
+  "releases": [
+    {
+      "id": "25",
+      "label": "25 LTS",
+      "lts": false,
+      "released": null,
+      "eol": null,
+      "supported": null,
+      "files": [],
+      "links": [
+        {
+          "label": "Oracle JDK downloads",
+          "url": "https://www.oracle.com/java/technologies/downloads/"
+        }
+      ]
+    },
+    {
+      "id": "21",
+      "label": "21 LTS",
+      "lts": false,
+      "released": null,
+      "eol": null,
+      "supported": null,
+      "files": [],
+      "links": [
+        {
+          "label": "Oracle JDK downloads",
+          "url": "https://www.oracle.com/java/technologies/downloads/"
+        }
+      ]
+    }
+  ]
+}

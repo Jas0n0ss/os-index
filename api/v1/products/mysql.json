@@ -1,0 +1,52 @@
+{
+  "generated": "2026-12-01T14:37:48.358Z",
+  "updated": "2026-12-01T06:55:58.769Z",
+  "id": "mysql",
+  "name": "MySQL",
+  "platform": "database",
+  "vendor": "Oracle",
+  "signIn": null,
+  "homepage": "https://www.mysql.com/",
+  "page": "https://os.404x.io/iso.html?id=mysql",
+  "summary": "Oracle's MySQL Community Server: the GPL edition, with the Workbench, connectors and versioned tarballs, RPM/DEB packages and Windows MSI installers.",
+  "releases": [
+    {
+      "id": "8.4",
+      "label": "8.4 LTS",
+      "lts": false,
+      "released": null,
+      "eol": null,
+      "supported": null,
+      "files": [],
+      "links": [
+        {
+          "label": "MySQL Community downloads",
+          "url": "https://dev.mysql.com/downloads/mysql/"
+        },
+        {
+          "label": "APT and YUM repositories",
+          "url": "https://dev.mysql.com/downloads/repo/apt/"
+        }
+      ]
+    },
+    {
+      "id": "8.0",
+      "label": "8.0",
+      "lts": false,
+      "released": null,
+      "eol": null,
+      "supported": null,
+      "files": [],
+      "links": [
+        {
+          "label": "MySQL Community downloads",
+          "url": "https://dev.mysql.com/downloads/mysql/"
+        },
+        {
+          "label": "Release notes",
+          "url": "https://dev.mysql.com/doc/relnotes/mysql/8.0/en/"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "generated": "2026-12-01T14:37:48.358Z",
+  "updated": "2026-12-01T06:55:58.769Z",
+  "id": "oracle-database",
+  "name": "Oracle Database",
+  "platform": "database",
+  "vendor": "Oracle",
+  "signIn": "Oracle account",
+  "homepage": "https://www.oracle.com/database/",
+  "page": "https://os.404x.io/iso.html?id=oracle-database",
+  "summary": "Oracle's commercial database, including the free 23ai edition. The full installers sit behind an Oracle account; the Free edition downloads without one.",
+  "releases": [
+    {
+      "id": "23",
+      "label": "23ai",
+      "lts": false,
+      "released": null,
+      "eol": null,
+      "supported": null,
+      "files": [],
+      "links": [
+        {
+          "label": "Oracle Database downloads",
+          "url": "https://www.oracle.com/database/technologies/oracle-database-software-downloads.html"
+        },
+        {
+          "label": "Free 23ai",
+          "url": "https://www.oracle.com/database/free/"
+        }
+      ]
+    },
+    {
+      "id": "19",
+      "label": "19c",
+      "lts": false,
+      "released": null,
+      "eol": null,
+      "supported": null,
+      "files": [],
+      "links": [
+        {
+          "label": "Oracle Database downloads",
+          "url": "https://www.oracle.com/database/technologies/oracle-database-software-downloads.html"
+        }
+      ]
+    }
+  ]
+}

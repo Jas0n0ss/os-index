@@ -13,6 +13,11 @@ window.isoLogos = {
     windows: 'windows.svg',
     atlas: 'atlas.svg',
     'sql-server': 'sql-server-logo.svg',
+    mysql: 'mysql.svg',
+    mariadb: 'mariadb.png',
+    postgresql: 'postgresql.svg',
+    sqlite: 'sqlite.svg',
+    openjdk: 'openjdk.svg',
     office: 'office.svg',
     chocolatey: 'chocolatey.svg',
     almalinux: 'almalinux.png',
@@ -40,7 +45,7 @@ window.isoLogos = {
 };
 
 /** Marks drawn in black that need inverting on the dark theme. */
-window.isoLogosDarkInk = new Set(['kali']);
+window.isoLogosDarkInk = new Set(['kali', 'openjdk']);
 
 /** Which mark each product, family or page uses. */
 window.isoLogoFor = (() => {

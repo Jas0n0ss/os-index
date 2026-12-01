@@ -19,7 +19,7 @@
         const load = (url) => fetch(url, { cache: 'no-cache' }).then((response) => (response.ok ? response.json() : null)).catch(() => null);
         const [iso, windows] = await Promise.all([load('data/iso.json'), load('data/products.json')]);
         const list = [];
-        const platformLabel = { linux: 'Linux', windows: 'Microsoft', virt: 'Virtualisation', tools: 'Tools' };
+        const platformLabel = { linux: 'Linux', windows: 'Microsoft', database: 'Database', virt: 'Virtualisation', tools: 'Tools' };
 
         for (const product of iso?.products ?? []) {
             const latest = product.versions[0];
