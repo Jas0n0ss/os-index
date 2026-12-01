@@ -6478,7 +6478,7 @@
       "name": "ASUS RT-BE88U",
       "vendor": "ASUS",
       "summary": "Wi-Fi 7 router. Community firmware lines (Merlin, Reaper, SWRT, fancyss) and ASUS's GPL source all cover it.",
-      "linkNote": "Community firmware and vendor source; each button opens the project's own download page.",
+      "linkNote": "Community firmware and vendor source; direct files where the project publishes them, otherwise its download page.",
       "monogram": "BE",
       "color": "#00539b",
       "homepage": "https://www.asus.com/networking-iot-servers/wifi-routers/asus-wifi-routers/rt-be88u/",
@@ -6490,12 +6490,13 @@
           "label": "Merlin 3006.102.9",
           "links": [
             {
-              "label": "Asuswrt-Merlin repo",
-              "url": "https://github.com/RMerl/asuswrt-merlin.ng"
+              "label": "RT-BE88U 3006.102.9 (zip)",
+              "url": "https://sourceforge.net/projects/asuswrt-merlin/files/RT-BE88U/Release/RT-BE88U_3006_102.9_0.zip/download",
+              "direct": true
             },
             {
               "label": "All releases",
-              "url": "https://github.com/RMerl/asuswrt-merlin.ng/releases"
+              "url": "https://sourceforge.net/projects/asuswrt-merlin/files/RT-BE88U/Release/"
             },
             {
               "label": "Merlin site",
@@ -6504,16 +6505,23 @@
           ]
         },
         {
-          "id": "reaper-3.8.3",
-          "label": "Reaper v3.8.3",
+          "id": "reaper-3.8.8-beta",
+          "label": "Reaper v3.8.8 beta",
           "links": [
             {
-              "label": "AM-Reaper repo",
-              "url": "https://github.com/TheUnboundDeveloper/AM-Reaper"
+              "label": "nand squashfs (pkgtb)",
+              "url": "https://github.com/TheUnboundDeveloper/AM-Reaper/releases/download/v3.8.8-beta-RT-BE88U/RT-BE88U_3006_102.10_Reaper_v3.8.8_BETA_nand_squashfs.pkgtb",
+              "direct": true
             },
             {
-              "label": "All releases",
-              "url": "https://github.com/TheUnboundDeveloper/AM-Reaper/releases"
+              "label": "nand squashfs, no MCP (pkgtb)",
+              "url": "https://github.com/TheUnboundDeveloper/AM-Reaper/releases/download/v3.8.8-beta-RT-BE88U/RT-BE88U_3006_102.10_Reaper_v3.8.8_BETA_noMCP_nand_squashfs.pkgtb",
+              "direct": true
+            },
+            {
+              "label": "SHA256SUMS",
+              "url": "https://github.com/TheUnboundDeveloper/AM-Reaper/releases/download/v3.8.8-beta-RT-BE88U/SHA256SUMS-RT-BE88U-Reaper_v3.8.8.txt",
+              "direct": true
             }
           ]
         },
@@ -6554,7 +6562,7 @@
               "url": "https://github.com/hq450/fancyss"
             },
             {
-              "label": "All releases",
+              "label": "Releases",
               "url": "https://github.com/hq450/fancyss/releases"
             }
           ]
@@ -6568,7 +6576,7 @@
       "name": "Xiaomi CR660x",
       "vendor": "Xiaomi",
       "summary": "Carrier CR6606 / CR6608 / CR6609 routers. OpenWrt has a device port; SWRT and Merlin-based builds are the community alternatives.",
-      "linkNote": "Community firmware and vendor source; each button opens the project's own download page.",
+      "linkNote": "Community firmware and vendor source; direct files where the project publishes them, otherwise its download page.",
       "monogram": "CR",
       "color": "#ff6900",
       "homepage": "https://openwrt.org/toh/xiaomi/cr660x",
@@ -6579,16 +6587,23 @@
           "label": "OpenWrt 25.12.6",
           "links": [
             {
+              "label": "CR6606 sysupgrade (bin)",
+              "url": "https://downloads.openwrt.org/releases/25.12.6/targets/ramips/mt7621/openwrt-25.12.6-ramips-mt7621-xiaomi_mi-router-cr6606-squashfs-sysupgrade.bin",
+              "direct": true
+            },
+            {
+              "label": "CR6608 sysupgrade (bin)",
+              "url": "https://downloads.openwrt.org/releases/25.12.6/targets/ramips/mt7621/openwrt-25.12.6-ramips-mt7621-xiaomi_mi-router-cr6608-squashfs-sysupgrade.bin",
+              "direct": true
+            },
+            {
+              "label": "CR6609 sysupgrade (bin)",
+              "url": "https://downloads.openwrt.org/releases/25.12.6/targets/ramips/mt7621/openwrt-25.12.6-ramips-mt7621-xiaomi_mi-router-cr6609-squashfs-sysupgrade.bin",
+              "direct": true
+            },
+            {
               "label": "Device page",
               "url": "https://openwrt.org/toh/xiaomi/cr660x"
-            },
-            {
-              "label": "Downloads (ramips/mt7621)",
-              "url": "https://downloads.openwrt.org/releases/25.12.6/targets/ramips/mt7621/"
-            },
-            {
-              "label": "Firmware selector",
-              "url": "https://firmware-selector.openwrt.org/"
             }
           ]
         },
@@ -6629,7 +6644,7 @@
       "name": "NanoPi R2S",
       "vendor": "FriendlyElec",
       "summary": "Two-port Rockchip SBC that makes a quiet wired router; OpenWrt ships a dedicated image.",
-      "linkNote": "Community firmware and vendor source; each button opens the project's own download page.",
+      "linkNote": "Community firmware and vendor source; direct files where the project publishes them, otherwise its download page.",
       "monogram": "R2S",
       "color": "#0b7285",
       "homepage": "https://www.friendlyelec.com/",
@@ -6640,12 +6655,17 @@
           "label": "OpenWrt 25.12.6",
           "links": [
             {
-              "label": "Device page",
-              "url": "https://openwrt.org/toh/friendlyarm/nanopi_r2s"
+              "label": "SquashFS sysupgrade (img.gz)",
+              "url": "https://downloads.openwrt.org/releases/25.12.6/targets/rockchip/armv8/openwrt-25.12.6-rockchip-armv8-friendlyarm_nanopi-r2s-squashfs-sysupgrade.img.gz",
+              "direct": true
             },
             {
-              "label": "Downloads (rockchip/armv8)",
+              "label": "Downloads directory",
               "url": "https://downloads.openwrt.org/releases/25.12.6/targets/rockchip/armv8/"
+            },
+            {
+              "label": "Device page",
+              "url": "https://openwrt.org/toh/friendlyarm/nanopi_r2s"
             }
           ]
         }
@@ -6658,7 +6678,7 @@
       "name": "Raspberry Pi 4B",
       "vendor": "Raspberry Pi",
       "summary": "The Pi 4 doubles as a router with a USB Ethernet adapter; OpenWrt images exist for 2 GB and up.",
-      "linkNote": "Community firmware and vendor source; each button opens the project's own download page.",
+      "linkNote": "Community firmware and vendor source; direct files where the project publishes them, otherwise its download page.",
       "monogram": "Pi",
       "color": "#a22846",
       "homepage": "https://www.raspberrypi.com/products/raspberry-pi-4-model-b/",
@@ -6669,12 +6689,18 @@
           "label": "OpenWrt 25.12.6",
           "links": [
             {
-              "label": "Device page",
-              "url": "https://openwrt.org/toh/raspberry_pi_foundation/raspberry_pi"
+              "label": "SquashFS factory (img.gz)",
+              "url": "https://downloads.openwrt.org/releases/25.12.6/targets/bcm27xx/bcm2711/openwrt-25.12.6-bcm27xx-bcm2711-rpi-4-squashfs-factory.img.gz",
+              "direct": true
             },
             {
-              "label": "Downloads (bcm27xx/bcm2711)",
-              "url": "https://downloads.openwrt.org/releases/25.12.6/targets/bcm27xx/bcm2711/"
+              "label": "SquashFS sysupgrade (img.gz)",
+              "url": "https://downloads.openwrt.org/releases/25.12.6/targets/bcm27xx/bcm2711/openwrt-25.12.6-bcm27xx-bcm2711-rpi-4-squashfs-sysupgrade.img.gz",
+              "direct": true
+            },
+            {
+              "label": "Device page",
+              "url": "https://openwrt.org/toh/raspberry_pi_foundation/raspberry_pi"
             }
           ]
         }
@@ -6687,7 +6713,7 @@
       "name": "x86 soft router",
       "vendor": "OpenWrt project",
       "summary": "Any mini PC or old desktop can run OpenWrt's x86_64 image from a USB stick or disk.",
-      "linkNote": "Community firmware and vendor source; each button opens the project's own download page.",
+      "linkNote": "Community firmware and vendor source; direct files where the project publishes them, otherwise its download page.",
       "monogram": "x86",
       "color": "#1f4e79",
       "homepage": "https://openwrt.org/",
@@ -6698,12 +6724,18 @@
           "label": "OpenWrt 25.12.6",
           "links": [
             {
-              "label": "Downloads (x86/64)",
-              "url": "https://downloads.openwrt.org/releases/25.12.6/targets/x86/64/"
+              "label": "SquashFS combined EFI (img.gz)",
+              "url": "https://downloads.openwrt.org/releases/25.12.6/targets/x86/64/openwrt-25.12.6-x86-64-generic-squashfs-combined-efi.img.gz",
+              "direct": true
             },
             {
-              "label": "Firmware selector",
-              "url": "https://firmware-selector.openwrt.org/"
+              "label": "ext4 combined EFI (img.gz)",
+              "url": "https://downloads.openwrt.org/releases/25.12.6/targets/x86/64/openwrt-25.12.6-x86-64-generic-ext4-combined-efi.img.gz",
+              "direct": true
+            },
+            {
+              "label": "Downloads directory",
+              "url": "https://downloads.openwrt.org/releases/25.12.6/targets/x86/64/"
             }
           ]
         }
@@ -6716,7 +6748,7 @@
       "name": "Beeconmini AC1",
       "vendor": "Beeconmini",
       "summary": "Small MediaTek-based router with an OpenWrt port.",
-      "linkNote": "Community firmware and vendor source; each button opens the project's own download page.",
+      "linkNote": "Community firmware and vendor source; direct files where the project publishes them, otherwise its download page.",
       "monogram": "AC1",
       "color": "#6d4c41",
       "homepage": "https://openwrt.org/toh/beeconmini/ac1",

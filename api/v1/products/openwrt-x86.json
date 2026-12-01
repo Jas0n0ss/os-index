@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T23:32:40.946Z",
+  "generated": "2026-12-01T23:37:44.207Z",
   "updated": "2026-12-01T23:15:31.403Z",
   "id": "openwrt-x86",
   "name": "x86 soft router",
@@ -20,12 +20,18 @@
       "files": [],
       "links": [
         {
-          "label": "Downloads (x86/64)",
-          "url": "https://downloads.openwrt.org/releases/25.12.6/targets/x86/64/"
+          "label": "SquashFS combined EFI (img.gz)",
+          "url": "https://downloads.openwrt.org/releases/25.12.6/targets/x86/64/openwrt-25.12.6-x86-64-generic-squashfs-combined-efi.img.gz",
+          "direct": true
         },
         {
-          "label": "Firmware selector",
-          "url": "https://firmware-selector.openwrt.org/"
+          "label": "ext4 combined EFI (img.gz)",
+          "url": "https://downloads.openwrt.org/releases/25.12.6/targets/x86/64/openwrt-25.12.6-x86-64-generic-ext4-combined-efi.img.gz",
+          "direct": true
+        },
+        {
+          "label": "Downloads directory",
+          "url": "https://downloads.openwrt.org/releases/25.12.6/targets/x86/64/"
         }
       ]
     }

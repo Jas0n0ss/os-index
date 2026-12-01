@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T23:32:40.946Z",
+  "generated": "2026-12-01T23:37:44.207Z",
   "updated": "2026-12-01T23:15:31.403Z",
   "id": "raspberry-pi-4b",
   "name": "Raspberry Pi 4B",
@@ -20,12 +20,18 @@
       "files": [],
       "links": [
         {
-          "label": "Device page",
-          "url": "https://openwrt.org/toh/raspberry_pi_foundation/raspberry_pi"
+          "label": "SquashFS factory (img.gz)",
+          "url": "https://downloads.openwrt.org/releases/25.12.6/targets/bcm27xx/bcm2711/openwrt-25.12.6-bcm27xx-bcm2711-rpi-4-squashfs-factory.img.gz",
+          "direct": true
         },
         {
-          "label": "Downloads (bcm27xx/bcm2711)",
-          "url": "https://downloads.openwrt.org/releases/25.12.6/targets/bcm27xx/bcm2711/"
+          "label": "SquashFS sysupgrade (img.gz)",
+          "url": "https://downloads.openwrt.org/releases/25.12.6/targets/bcm27xx/bcm2711/openwrt-25.12.6-bcm27xx-bcm2711-rpi-4-squashfs-sysupgrade.img.gz",
+          "direct": true
+        },
+        {
+          "label": "Device page",
+          "url": "https://openwrt.org/toh/raspberry_pi_foundation/raspberry_pi"
         }
       ]
     }

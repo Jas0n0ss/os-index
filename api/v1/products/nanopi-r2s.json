@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T23:32:40.946Z",
+  "generated": "2026-12-01T23:37:44.207Z",
   "updated": "2026-12-01T23:15:31.403Z",
   "id": "nanopi-r2s",
   "name": "NanoPi R2S",
@@ -20,12 +20,17 @@
       "files": [],
       "links": [
         {
-          "label": "Device page",
-          "url": "https://openwrt.org/toh/friendlyarm/nanopi_r2s"
+          "label": "SquashFS sysupgrade (img.gz)",
+          "url": "https://downloads.openwrt.org/releases/25.12.6/targets/rockchip/armv8/openwrt-25.12.6-rockchip-armv8-friendlyarm_nanopi-r2s-squashfs-sysupgrade.img.gz",
+          "direct": true
         },
         {
-          "label": "Downloads (rockchip/armv8)",
+          "label": "Downloads directory",
           "url": "https://downloads.openwrt.org/releases/25.12.6/targets/rockchip/armv8/"
+        },
+        {
+          "label": "Device page",
+          "url": "https://openwrt.org/toh/friendlyarm/nanopi_r2s"
         }
       ]
     }

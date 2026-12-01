@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T23:32:40.946Z",
+  "generated": "2026-12-01T23:37:44.207Z",
   "updated": "2026-12-01T23:15:31.403Z",
   "id": "xiaomi-cr660x",
   "name": "Xiaomi CR660x",
@@ -20,16 +20,23 @@
       "files": [],
       "links": [
         {
+          "label": "CR6606 sysupgrade (bin)",
+          "url": "https://downloads.openwrt.org/releases/25.12.6/targets/ramips/mt7621/openwrt-25.12.6-ramips-mt7621-xiaomi_mi-router-cr6606-squashfs-sysupgrade.bin",
+          "direct": true
+        },
+        {
+          "label": "CR6608 sysupgrade (bin)",
+          "url": "https://downloads.openwrt.org/releases/25.12.6/targets/ramips/mt7621/openwrt-25.12.6-ramips-mt7621-xiaomi_mi-router-cr6608-squashfs-sysupgrade.bin",
+          "direct": true
+        },
+        {
+          "label": "CR6609 sysupgrade (bin)",
+          "url": "https://downloads.openwrt.org/releases/25.12.6/targets/ramips/mt7621/openwrt-25.12.6-ramips-mt7621-xiaomi_mi-router-cr6609-squashfs-sysupgrade.bin",
+          "direct": true
+        },
+        {
           "label": "Device page",
           "url": "https://openwrt.org/toh/xiaomi/cr660x"
-        },
-        {
-          "label": "Downloads (ramips/mt7621)",
-          "url": "https://downloads.openwrt.org/releases/25.12.6/targets/ramips/mt7621/"
-        },
-        {
-          "label": "Firmware selector",
-          "url": "https://firmware-selector.openwrt.org/"
         }
       ]
     },

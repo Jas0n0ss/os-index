@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T23:32:40.946Z",
+  "generated": "2026-12-01T23:37:44.207Z",
   "updated": "2026-12-01T23:15:31.403Z",
   "id": "asus-rt-be88u",
   "name": "ASUS RT-BE88U",
@@ -20,12 +20,13 @@
       "files": [],
       "links": [
         {
-          "label": "Asuswrt-Merlin repo",
-          "url": "https://github.com/RMerl/asuswrt-merlin.ng"
+          "label": "RT-BE88U 3006.102.9 (zip)",
+          "url": "https://sourceforge.net/projects/asuswrt-merlin/files/RT-BE88U/Release/RT-BE88U_3006_102.9_0.zip/download",
+          "direct": true
         },
         {
-          "label": "Releases",
-          "url": "https://github.com/RMerl/asuswrt-merlin.ng/releases"
+          "label": "All releases",
+          "url": "https://sourceforge.net/projects/asuswrt-merlin/files/RT-BE88U/Release/"
         },
         {
           "label": "Merlin site",
@@ -34,8 +35,8 @@
       ]
     },
     {
-      "id": "reaper-3.8.3",
-      "label": "Reaper v3.8.3",
+      "id": "reaper-3.8.8-beta",
+      "label": "Reaper v3.8.8 beta",
       "lts": false,
       "released": null,
       "eol": null,
@@ -43,12 +44,19 @@
       "files": [],
       "links": [
         {
-          "label": "AM-Reaper repo",
-          "url": "https://github.com/TheUnboundDeveloper/AM-Reaper"
+          "label": "nand squashfs (pkgtb)",
+          "url": "https://github.com/TheUnboundDeveloper/AM-Reaper/releases/download/v3.8.8-beta-RT-BE88U/RT-BE88U_3006_102.10_Reaper_v3.8.8_BETA_nand_squashfs.pkgtb",
+          "direct": true
         },
         {
-          "label": "Releases",
-          "url": "https://github.com/TheUnboundDeveloper/AM-Reaper/releases"
+          "label": "nand squashfs, no MCP (pkgtb)",
+          "url": "https://github.com/TheUnboundDeveloper/AM-Reaper/releases/download/v3.8.8-beta-RT-BE88U/RT-BE88U_3006_102.10_Reaper_v3.8.8_BETA_noMCP_nand_squashfs.pkgtb",
+          "direct": true
+        },
+        {
+          "label": "SHA256SUMS",
+          "url": "https://github.com/TheUnboundDeveloper/AM-Reaper/releases/download/v3.8.8-beta-RT-BE88U/SHA256SUMS-RT-BE88U-Reaper_v3.8.8.txt",
+          "direct": true
         }
       ]
     },
