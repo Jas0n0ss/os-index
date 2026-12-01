@@ -44,7 +44,7 @@ Products listed
 | --- | --- | --- |
 | Windows 11 | Software Download connector | x64 and Arm64, retail channel |
 | Windows 10 | Software Download connector | The editions Microsoft still publishes |
-| Windows Server | Microsoft Evaluation Center | 180-day evaluation ISOs, linked per language |
+| Windows Server | Microsoft Evaluation Center | 180-day evaluation ISOs, linked per language; the Chinese retail ISO is offered as a magnet link |
 
 **Windows 8 / 8.1 is deliberately excluded.** The curation policy in
 `data/catalog.config.json` drops it, and `tools/validate-products.mjs` fails the build if a
@@ -89,13 +89,39 @@ node tools/check-assets.mjs                # every local href/src/font resolves
 Pinned products (`"pinned": true`) survive automatic pruning — that is how the Windows 10
 entries stay listed.
 
+### Chinese Windows Server ISOs
+
+Each `evalPages` entry in `data/catalog.config.json` may also carry a `torrents` list: the
+retail Simplified Chinese ISO, written as a magnet link plus a label.
+
+```json
+{
+  "id": "windows-server-2025",
+  "name": "Windows Server 2025",
+  "url": "https://www.microsoft.com/en-us/evalcenter/download-windows-server-2025",
+  "torrents": [
+    {
+      "label": "Simplified Chinese · November 2026",
+      "magnet": "magnet:?xt=urn:btih:…&dn=zh-cn_windows_server_2025_….iso&xl=8855566336"
+    }
+  ]
+}
+```
+
+The updater copies the list into `data/products.json` and derives the file name and byte size
+from the magnet's `dn` and `xl` parameters, so nothing is written twice. `windows.html` shows
+the magnet links above the evaluation language list, `tools/validate-products.mjs` rejects a
+malformed magnet, `tools/check-links.mjs` skips them (they are not HTTP resources), and the
+JSON API exposes them under each release.
+
 ### How the catalogues stay current
 
 `.github/workflows/update-products.yml` runs every day at **04:17 UTC** and on demand. Each run:
 
 1. re-reads every published product so renamed releases and new builds are picked up,
 2. scans the next 300 product IDs for newly published releases,
-3. refreshes the Windows Server evaluation links and their build numbers,
+3. refreshes the Windows Server evaluation links and their build numbers, and carries the
+   Chinese ISO magnet links from the policy file,
 4. refreshes the Chocolatey package list,
 5. validates both files and commits them when anything changed.
 
@@ -213,6 +239,8 @@ Download tools
   Every mirror origin must be in the CSP `connect-src` (`validate-iso.mjs` enforces it).
 - **Copy command** — every ISO has `curl` and PowerShell one-liners that download it and
   verify its SHA-256.
+- **Chinese Windows Server ISO** — every Server page carries the retail zh-CN image as a
+  magnet link, next to Microsoft's evaluation ISOs.
 - **Bootable USB** — Rufus/Ventoy, macOS and Linux `dd` steps on every product page.
 - **Support timeline** — release and end-of-support dates from
   [endoflife.date](https://endoflife.date) (Ubuntu, CentOS Stream, Rocky, RHEL, SQL Server,
@@ -276,10 +304,8 @@ The site is static, so Pages serves the repository root as-is.
 
 1. Cloudflare dashboard → **Workers & Pages → Create → Pages → Connect to Git** and pick
    `Jas0n0ss/os-index`. Framework preset: *None*, build command: empty, output directory: `/`.
-2. **Custom domains → Set up a custom domain** → `os.404x.io`, or run the *Set up custom domain*
-   workflow, which also adds a 301 redirect rule from each old host in `redirectFrom` (`msdl.404x.io`, `iso.404x.io`) (token needs
-   Zone → Single Redirect → Edit). The Pages project is called `os-index`
-   (`cloudflare.pagesProject` in `site.config.json`).
+2. **Custom domains → Set up a custom domain** → `os.404x.io` in the Cloudflare dashboard.
+   The Pages project is called `os-index` (`cloudflare.pagesProject` in `site.config.json`).
 3. `.github/workflows/deploy-cloudflare.yml` deploys on every push once two repository secrets
    exist: `CLOUDFLARE_API_TOKEN` (Pages:Edit) and `CLOUDFLARE_ACCOUNT_ID`. If you use Pages' own
    Git integration instead, delete that workflow — running both deploys twice.
@@ -309,12 +335,10 @@ writes them into every page (titles, Open Graph tags, `<meta name="site-name">`)
 in `_headers`, the web app manifest and both `wrangler.toml` files, and CI reads the same
 file. The Pages Function and the scripts use the request's own origin.
 
-1. Edit `site.config.json` (`name`, `origin`, `api`, `cloudflare.*`; put the old host in
-   `redirectFrom` to keep old links working).
+1. Edit `site.config.json` (`name`, `origin`, `api`, `cloudflare.*`).
 2. `node tools/sync-header.mjs`, then commit. CI fails if a page was not synced.
 3. Push: Pages and the API Worker deploy under the configured names.
-4. Run the *Set up custom domain* workflow: DNS record, Pages custom domain, 301s from
-   `redirectFrom`.
+4. In the Cloudflare dashboard, add the new domain to the Pages project (Custom domains).
 
 To run elsewhere than Cloudflare, serve the repository root with any static host; only
 the share-preview function (`functions/`), `_headers` and `_redirects` are Pages-specific.
