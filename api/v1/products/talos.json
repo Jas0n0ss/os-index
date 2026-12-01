@@ -1,0 +1,71 @@
+{
+  "generated": "2026-12-01T16:46:52.064Z",
+  "updated": "2026-12-01T06:55:58.769Z",
+  "id": "talos",
+  "name": "Talos Linux",
+  "platform": "linux",
+  "vendor": "Sidero Labs",
+  "signIn": null,
+  "homepage": "https://www.talos.dev/",
+  "page": "https://os.404x.io/iso.html?id=talos",
+  "summary": "An immutable, API-driven Linux for Kubernetes: no SSH, no shell, every change goes through the machine API. Sidero Labs ships metal images, ISOs and cloud images with every release.",
+  "releases": [
+    {
+      "id": "1.14.7",
+      "label": "1.14.7",
+      "lts": false,
+      "released": null,
+      "eol": null,
+      "supported": null,
+      "files": [],
+      "links": [
+        {
+          "label": "GitHub release",
+          "url": "https://github.com/siderolabs/talos/releases/tag/v1.14.7"
+        },
+        {
+          "label": "Download guide",
+          "url": "https://www.talos.dev/latest/introduction/downloading-talos/"
+        }
+      ]
+    },
+    {
+      "id": "1.14.6",
+      "label": "1.14.6",
+      "lts": false,
+      "released": null,
+      "eol": null,
+      "supported": null,
+      "files": [],
+      "links": [
+        {
+          "label": "GitHub release",
+          "url": "https://github.com/siderolabs/talos/releases/tag/v1.14.6"
+        },
+        {
+          "label": "Download guide",
+          "url": "https://www.talos.dev/latest/introduction/downloading-talos/"
+        }
+      ]
+    },
+    {
+      "id": "1.14.5",
+      "label": "1.14.5",
+      "lts": false,
+      "released": null,
+      "eol": null,
+      "supported": null,
+      "files": [],
+      "links": [
+        {
+          "label": "GitHub release",
+          "url": "https://github.com/siderolabs/talos/releases/tag/v1.14.5"
+        },
+        {
+          "label": "Download guide",
+          "url": "https://www.talos.dev/latest/introduction/downloading-talos/"
+        }
+      ]
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T14:54:14.686Z",
+  "generated": "2026-12-01T16:46:52.064Z",
   "site": "https://os.404x.io",
   "products": [
     {
@@ -452,6 +452,61 @@
       "page": "https://os.404x.io/iso.html?id=oracle-jdk",
       "latest": "25 LTS",
       "api": "https://os.404x.io/api/v1/products/oracle-jdk.json"
+    },
+    {
+      "id": "tencentos-server",
+      "name": "TencentOS Server",
+      "platform": "linux",
+      "vendor": "Tencent",
+      "signIn": null,
+      "homepage": "https://mirrors.tencent.com/tlinux/",
+      "page": "https://os.404x.io/iso.html?id=tencentos-server",
+      "latest": "4.6",
+      "api": "https://os.404x.io/api/v1/products/tencentos-server.json"
+    },
+    {
+      "id": "opencloudos",
+      "name": "OpenCloudOS",
+      "platform": "linux",
+      "vendor": "OpenCloudOS Community",
+      "signIn": null,
+      "homepage": "https://www.opencloudos.org/",
+      "page": "https://os.404x.io/iso.html?id=opencloudos",
+      "latest": "9.6",
+      "api": "https://os.404x.io/api/v1/products/opencloudos.json"
+    },
+    {
+      "id": "alibaba-cloud-linux",
+      "name": "Alibaba Cloud Linux",
+      "platform": "linux",
+      "vendor": "Alibaba Cloud",
+      "signIn": null,
+      "homepage": "https://mirrors.aliyun.com/alinux/",
+      "page": "https://os.404x.io/iso.html?id=alibaba-cloud-linux",
+      "latest": "4",
+      "api": "https://os.404x.io/api/v1/products/alibaba-cloud-linux.json"
+    },
+    {
+      "id": "anolis",
+      "name": "Anolis OS",
+      "platform": "linux",
+      "vendor": "OpenAnolis",
+      "signIn": null,
+      "homepage": "https://openanolis.cn/",
+      "page": "https://os.404x.io/iso.html?id=anolis",
+      "latest": "23",
+      "api": "https://os.404x.io/api/v1/products/anolis.json"
+    },
+    {
+      "id": "talos",
+      "name": "Talos Linux",
+      "platform": "linux",
+      "vendor": "Sidero Labs",
+      "signIn": null,
+      "homepage": "https://www.talos.dev/",
+      "page": "https://os.404x.io/iso.html?id=talos",
+      "latest": "1.14.7",
+      "api": "https://os.404x.io/api/v1/products/talos.json"
     },
     {
       "id": "windows-11",

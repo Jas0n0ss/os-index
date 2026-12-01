@@ -1,0 +1,71 @@
+{
+  "generated": "2026-12-01T16:46:52.064Z",
+  "updated": "2026-12-01T06:55:58.769Z",
+  "id": "alibaba-cloud-linux",
+  "name": "Alibaba Cloud Linux",
+  "platform": "linux",
+  "vendor": "Alibaba Cloud",
+  "signIn": null,
+  "homepage": "https://mirrors.aliyun.com/alinux/",
+  "page": "https://os.404x.io/iso.html?id=alibaba-cloud-linux",
+  "summary": "Alibaba Cloud's in-house server OS, package-compatible with CentOS/RHEL. Alibaba publishes cloud images and installers on its public mirror.",
+  "releases": [
+    {
+      "id": "4",
+      "label": "4",
+      "lts": false,
+      "released": null,
+      "eol": null,
+      "supported": null,
+      "files": [],
+      "links": [
+        {
+          "label": "Alibaba Cloud Linux 4",
+          "url": "https://mirrors.aliyun.com/alinux/4/"
+        },
+        {
+          "label": "Documentation",
+          "url": "https://www.alibabacloud.com/help/en/alinux"
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "label": "3",
+      "lts": false,
+      "released": null,
+      "eol": null,
+      "supported": null,
+      "files": [],
+      "links": [
+        {
+          "label": "Alibaba Cloud Linux 3 — images",
+          "url": "https://mirrors.aliyun.com/alinux/3/image/"
+        },
+        {
+          "label": "Documentation",
+          "url": "https://www.alibabacloud.com/help/en/alinux"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "label": "2",
+      "lts": false,
+      "released": null,
+      "eol": null,
+      "supported": null,
+      "files": [],
+      "links": [
+        {
+          "label": "Alibaba Cloud Linux 2",
+          "url": "https://mirrors.aliyun.com/alinux/2/"
+        },
+        {
+          "label": "Documentation",
+          "url": "https://www.alibabacloud.com/help/en/alinux"
+        }
+      ]
+    }
+  ]
+}

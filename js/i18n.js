@@ -815,6 +815,12 @@
         "Windows, Linux and virtualisation installers with the latest three releases of each. Checksums are read from every vendor daily, and downloads come from the mirror nearest you.": "Windows、Linux、虚拟化、数据库与 Java 下载，每个产品提供最新三个版本。校验值每天从各厂商读取，Linux 镜像自动走离你最近的镜像站。",
         "Official installers for Windows, Linux, virtualisation, databases and Java. Each product keeps its latest three releases; Linux images carry the vendor’s checksum and download from the mirror nearest you.": "Windows、Linux、虚拟化、数据库与 Java 的官方安装包。每个产品保留最新三个版本；Linux 镜像附带厂商校验值，并从离你最近的镜像站下载。",
         "Downloads": "下载",
+        "Server & cloud": "服务器与云",
+        "Tencent's enterprise server distribution, built on the CentOS/RHEL line with Tencent's kernel tuning and cloud tooling. The ISOs live on Tencent's public mirror.": "腾讯的企业级服务器发行版，基于 CentOS/RHEL 路线，带有腾讯的内核调优与云工具；ISO 发布在腾讯公共镜像站。",
+        "Alibaba Cloud's in-house server OS, package-compatible with CentOS/RHEL. Alibaba publishes cloud images and installers on its public mirror.": "阿里云自研的服务器操作系统，与 CentOS/RHEL 软件包兼容；阿里云在公共镜像站发布云镜像与安装介质。",
+        "Alibaba Cloud Linux's in-house server OS, package-compatible with CentOS/RHEL. Alibaba publishes cloud images and installers on its public mirror.": "阿里云自研的服务器操作系统，与 CentOS/RHEL 软件包兼容；阿里云在公共镜像站发布云镜像与安装介质。",
+        "OpenAnolis community distribution, RHEL-compatible with its own ANCK kernel. The 23 stream targets cloud and AI workloads, next to the 8.x LTS line.": "OpenAnolis 社区发行版，兼容 RHEL，自带 ANCK 内核；23 版本面向云与 AI 负载，8.x 为长期支持线。",
+        "An immutable, API-driven Linux for Kubernetes: no SSH, no shell, every change goes through the machine API. Sidero Labs ships metal images, ISOs and cloud images with every release.": "面向 Kubernetes 的不可变、API 驱动 Linux：没有 SSH，也没有 shell，所有变更都通过机器 API 完成；Sidero Labs 每个版本都提供物理机镜像、ISO 与云镜像。",
     };
     const DICT = { zh: ZH, en: {} };
     let lang = 'en';

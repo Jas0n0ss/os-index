@@ -22,6 +22,10 @@ to the symbol.
 | mariadb.png | https://mariadb.org/ (site icon) |
 | postgresql.svg | https://simpleicons.org — PostgreSQL elephant in the brand blue |
 | openjdk.svg | https://simpleicons.org — OpenJDK glyph (inverted in the dark theme) |
+| opencloudos.png | https://github.com/opencloudos — project avatar |
+| anolis.png | https://github.com/openanolis — project avatar |
+| alibabacloud.svg | https://simpleicons.org — Alibaba Cloud mark |
+| talos.svg | https://simpleicons.org — Talos mark |
 | oracle.png | https://www.oracle.com/apple-touch-icon.png — Oracle's own square mark |
 | sql-server-logo.svg | https://iconlogovector.com/logo/microsoft-sql-server — Microsoft SQL Server wordmark and emblem (vector from Wikimedia Commons `Microsoft_SQL_Server_Logo.svg`), set on a white tile so it reads on the dark background |
 | office.svg | https://learn.microsoft.com/en-us/media/logos/logo_office.svg |

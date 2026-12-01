@@ -1,0 +1,71 @@
+{
+  "generated": "2026-12-01T16:46:52.064Z",
+  "updated": "2026-12-01T06:55:58.769Z",
+  "id": "opencloudos",
+  "name": "OpenCloudOS",
+  "platform": "linux",
+  "vendor": "OpenCloudOS Community",
+  "signIn": null,
+  "homepage": "https://www.opencloudos.org/",
+  "page": "https://os.404x.io/iso.html?id=opencloudos",
+  "summary": "Community server OS backed by Tencent, RHEL-compatible and shipped in long-term streams. Tencent's mirror carries the ISOs for every release.",
+  "releases": [
+    {
+      "id": "9.6",
+      "label": "9.6",
+      "lts": false,
+      "released": null,
+      "eol": null,
+      "supported": null,
+      "files": [],
+      "links": [
+        {
+          "label": "x86_64 ISOs",
+          "url": "https://mirrors.cloud.tencent.com/opencloudos/9.6/isos/x86_64/"
+        },
+        {
+          "label": "Download page",
+          "url": "https://www.opencloudos.org/download"
+        }
+      ]
+    },
+    {
+      "id": "9.4",
+      "label": "9.4",
+      "lts": false,
+      "released": null,
+      "eol": null,
+      "supported": null,
+      "files": [],
+      "links": [
+        {
+          "label": "x86_64 ISOs",
+          "url": "https://mirrors.cloud.tencent.com/opencloudos/9.4/isos/x86_64/"
+        },
+        {
+          "label": "Download page",
+          "url": "https://www.opencloudos.org/download"
+        }
+      ]
+    },
+    {
+      "id": "9.2",
+      "label": "9.2",
+      "lts": false,
+      "released": null,
+      "eol": null,
+      "supported": null,
+      "files": [],
+      "links": [
+        {
+          "label": "x86_64 ISOs",
+          "url": "https://mirrors.cloud.tencent.com/opencloudos/9.2/isos/x86_64/"
+        },
+        {
+          "label": "Download page",
+          "url": "https://www.opencloudos.org/download"
+        }
+      ]
+    }
+  ]
+}

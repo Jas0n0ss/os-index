@@ -1,0 +1,71 @@
+{
+  "generated": "2026-12-01T16:46:52.064Z",
+  "updated": "2026-12-01T06:55:58.769Z",
+  "id": "anolis",
+  "name": "Anolis OS",
+  "platform": "linux",
+  "vendor": "OpenAnolis",
+  "signIn": null,
+  "homepage": "https://openanolis.cn/",
+  "page": "https://os.404x.io/iso.html?id=anolis",
+  "summary": "OpenAnolis community distribution, RHEL-compatible with its own ANCK kernel. The 23 stream targets cloud and AI workloads, next to the 8.x LTS line.",
+  "releases": [
+    {
+      "id": "23",
+      "label": "23",
+      "lts": false,
+      "released": null,
+      "eol": null,
+      "supported": null,
+      "files": [],
+      "links": [
+        {
+          "label": "ISOs",
+          "url": "https://mirrors.openanolis.cn/anolis/23/isos/"
+        },
+        {
+          "label": "Download page",
+          "url": "https://openanolis.cn/download"
+        }
+      ]
+    },
+    {
+      "id": "8.10",
+      "label": "8.10",
+      "lts": false,
+      "released": null,
+      "eol": null,
+      "supported": null,
+      "files": [],
+      "links": [
+        {
+          "label": "x86_64 ISOs",
+          "url": "https://mirrors.openanolis.cn/anolis/8.10/isos/GA/x86_64/"
+        },
+        {
+          "label": "Download page",
+          "url": "https://openanolis.cn/download"
+        }
+      ]
+    },
+    {
+      "id": "8.9",
+      "label": "8.9",
+      "lts": false,
+      "released": null,
+      "eol": null,
+      "supported": null,
+      "files": [],
+      "links": [
+        {
+          "label": "ISOs",
+          "url": "https://mirrors.openanolis.cn/anolis/8.9/isos/"
+        },
+        {
+          "label": "Download page",
+          "url": "https://openanolis.cn/download"
+        }
+      ]
+    }
+  ]
+}
