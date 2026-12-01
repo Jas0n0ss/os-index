@@ -289,12 +289,12 @@ ${component('Microsoft-Windows-Shell-Setup', `${account}        <OOBE>
     /* ------------------------------------------- post-install command builder */
 
     const WINGET = [
-        ['Browsers', [['Google.Chrome', 'Chrome'], ['Mozilla.Firefox', 'Firefox'], ['Brave.Brave', 'Brave']]],
-        ['Essentials', [['7zip.7zip', '7-Zip'], ['voidtools.Everything', 'Everything'], ['Microsoft.PowerToys', 'PowerToys'], ['Notepad++.Notepad++', 'Notepad++'], ['ShareX.ShareX', 'ShareX'], ['Adobe.Acrobat.Reader.64-bit', 'Acrobat Reader']]],
-        ['Development', [['Microsoft.VisualStudioCode', 'VS Code'], ['Git.Git', 'Git'], ['Microsoft.WindowsTerminal', 'Windows Terminal'], ['Python.Python.3.12', 'Python 3.12'], ['OpenJS.NodeJS.LTS', 'Node.js LTS'], ['Docker.DockerDesktop', 'Docker Desktop'], ['PuTTY.PuTTY', 'PuTTY'], ['WinSCP.WinSCP', 'WinSCP']]],
-        ['Communication', [['Discord.Discord', 'Discord'], ['Telegram.TelegramDesktop', 'Telegram'], ['Tencent.WeChat', 'WeChat'], ['Zoom.Zoom', 'Zoom'], ['SlackTechnologies.Slack', 'Slack']]],
-        ['Media', [['VideoLAN.VLC', 'VLC'], ['OBSProject.OBSStudio', 'OBS Studio'], ['Spotify.Spotify', 'Spotify'], ['GIMP.GIMP', 'GIMP'], ['HandBrake.HandBrake', 'HandBrake'], ['Audacity.Audacity', 'Audacity']]],
-        ['System', [['CPUID.CPU-Z', 'CPU-Z'], ['CrystalDewWorld.CrystalDiskInfo', 'CrystalDiskInfo'], ['Rufus.Rufus', 'Rufus'], ['Ventoy.Ventoy', 'Ventoy'], ['KeePassXC.KeePassXC', 'KeePassXC'], ['Bitwarden.Bitwarden', 'Bitwarden'], ['Valve.Steam', 'Steam']]],
+        ['Browsers', [['Google.Chrome', 'Chrome'], ['Mozilla.Firefox', 'Firefox'], ['Brave.Brave', 'Brave'], ['Microsoft.Edge', 'Edge']]],
+        ['Essentials', [['7zip.7zip', '7-Zip'], ['RARLab.WinRAR', 'WinRAR'], ['M2Team.NanaZip', 'NanaZip'], ['voidtools.Everything', 'Everything'], ['Microsoft.PowerToys', 'PowerToys'], ['FilesCommunity.Files', 'Files app'], ['QL-Win.QuickLook', 'QuickLook'], ['Notepad++.Notepad++', 'Notepad++'], ['ShareX.ShareX', 'ShareX'], ['Adobe.Acrobat.Reader.64-bit', 'Acrobat Reader']]],
+        ['Development', [['Microsoft.VisualStudioCode', 'VS Code'], ['Git.Git', 'Git'], ['Microsoft.WindowsTerminal', 'Windows Terminal'], ['Microsoft.PowerShell', 'PowerShell 7'], ['Python.Python.3.12', 'Python 3.12'], ['OpenJS.NodeJS.LTS', 'Node.js LTS'], ['GoLang.Go', 'Go'], ['Rustlang.Rustup', 'Rust'], ['Docker.DockerDesktop', 'Docker Desktop'], ['JetBrains.Toolbox', 'JetBrains Toolbox'], ['WiresharkFoundation.Wireshark', 'Wireshark'], ['Postman.Postman', 'Postman'], ['dbeaver.dbeaver', 'DBeaver'], ['PuTTY.PuTTY', 'PuTTY'], ['WinSCP.WinSCP', 'WinSCP']]],
+        ['Communication', [['Discord.Discord', 'Discord'], ['Telegram.TelegramDesktop', 'Telegram'], ['OpenWhisperSystems.Signal', 'Signal'], ['Microsoft.Teams', 'Teams'], ['Tencent.WeChat', 'WeChat'], ['Zoom.Zoom', 'Zoom'], ['SlackTechnologies.Slack', 'Slack']]],
+        ['Media', [['VideoLAN.VLC', 'VLC'], ['OBSProject.OBSStudio', 'OBS Studio'], ['Spotify.Spotify', 'Spotify'], ['GIMP.GIMP', 'GIMP'], ['KDE.Krita', 'Krita'], ['BlenderFoundation.Blender', 'Blender'], ['HandBrake.HandBrake', 'HandBrake'], ['Audacity.Audacity', 'Audacity']]],
+        ['System', [['CPUID.CPU-Z', 'CPU-Z'], ['REALiX.HWiNFO', 'HWiNFO'], ['CrystalDewWorld.CrystalDiskInfo', 'CrystalDiskInfo'], ['Microsoft.Sysinternals.ProcessExplorer', 'Process Explorer'], ['WinMerge.WinMerge', 'WinMerge'], ['Rufus.Rufus', 'Rufus'], ['Ventoy.Ventoy', 'Ventoy'], ['KeePassXC.KeePassXC', 'KeePassXC'], ['Bitwarden.Bitwarden', 'Bitwarden'], ['Valve.Steam', 'Steam']]],
     ];
 
     // name, apt (Debian/Ubuntu/Kali/deepin), dnf (Fedora/RHEL/Rocky/CentOS/openEuler), pacman (Arch), zypper (openSUSE)
@@ -313,6 +313,18 @@ ${component('Microsoft-Windows-Shell-Setup', `${account}        <OOBE>
         ['ffmpeg', 'ffmpeg', 'ffmpeg-free', 'ffmpeg', 'ffmpeg-7'],
         ['Firefox', 'firefox-esr', 'firefox', 'firefox', 'MozillaFirefox'],
         ['Network tools', 'net-tools dnsutils', 'net-tools bind-utils', 'net-tools bind', 'net-tools-deprecated bind-utils'],
+        ['neovim', 'neovim', 'neovim', 'neovim', 'neovim'],
+        ['ripgrep', 'ripgrep', 'ripgrep', 'ripgrep', 'ripgrep'],
+        ['fzf', 'fzf', 'fzf', 'fzf', 'fzf'],
+        ['Go', 'golang', 'golang', 'go', 'go'],
+        ['Rust', 'rustc cargo', 'rust cargo', 'rust', 'rust cargo'],
+        ['Node.js', 'nodejs npm', 'nodejs npm', 'nodejs npm', 'nodejs npm'],
+        ['7-Zip', 'p7zip-full', 'p7zip', 'p7zip', 'p7zip'],
+        ['VLC', 'vlc', 'vlc', 'vlc', 'vlc'],
+        ['GIMP', 'gimp', 'gimp', 'gimp', 'gimp'],
+        ['LibreOffice', 'libreoffice', 'libreoffice', 'libreoffice-fresh', 'libreoffice'],
+        ['Thunderbird', 'thunderbird', 'thunderbird', 'thunderbird', 'MozillaThunderbird'],
+        ['Wireshark', 'wireshark', 'wireshark', 'wireshark-qt', 'wireshark'],
     ];
     const MANAGERS = {
         apt: { label: 'Debian / Ubuntu / Kali / deepin', update: 'sudo apt update && sudo apt full-upgrade -y', install: 'sudo apt install -y', column: 1 },
