@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T23:37:44.207Z",
+  "generated": "2026-12-01T23:41:34.834Z",
   "updated": "2026-12-01T23:15:31.403Z",
   "id": "xiaomi-cr660x",
   "name": "Xiaomi CR660x",
@@ -42,7 +42,7 @@
     },
     {
       "id": "swrt",
-      "label": "SWRT",
+      "label": "SWRT B5.2.9",
       "lts": false,
       "released": null,
       "eol": null,
@@ -50,8 +50,13 @@
       "files": [],
       "links": [
         {
-          "label": "Supported devices",
-          "url": "https://github.com/SWRT-dev/Supported_Devices"
+          "label": "SWRT B5.2.9 (trx)",
+          "url": "https://sourceforge.net/projects/swrt/files/XIAOMI/XM-CR660X/4.0.0.4_XMCR660X_B5.2.9_50464-ga944aa8.trx/download",
+          "direct": true
+        },
+        {
+          "label": "All SWRT builds",
+          "url": "https://sourceforge.net/projects/swrt/files/XIAOMI/XM-CR660X/"
         },
         {
           "label": "SWRT site",

@@ -6527,11 +6527,16 @@
         },
         {
           "id": "swrt",
-          "label": "SWRT",
+          "label": "SWRT R5.2.9",
           "links": [
             {
-              "label": "Supported devices",
-              "url": "https://github.com/SWRT-dev/Supported_Devices"
+              "label": "SWRT R5.2.9 (pkgtb)",
+              "url": "https://sourceforge.net/projects/swrt/files/ASUS/RT-BE88U/3.0.0.6_RTBE88U_R5.2.9_30034-gfddc9ca_nand_squashfs.pkgtb/download",
+              "direct": true
+            },
+            {
+              "label": "All SWRT builds",
+              "url": "https://sourceforge.net/projects/swrt/files/ASUS/RT-BE88U/"
             },
             {
               "label": "SWRT site",
@@ -6609,11 +6614,16 @@
         },
         {
           "id": "swrt",
-          "label": "SWRT",
+          "label": "SWRT B5.2.9",
           "links": [
             {
-              "label": "Supported devices",
-              "url": "https://github.com/SWRT-dev/Supported_Devices"
+              "label": "SWRT B5.2.9 (trx)",
+              "url": "https://sourceforge.net/projects/swrt/files/XIAOMI/XM-CR660X/4.0.0.4_XMCR660X_B5.2.9_50464-ga944aa8.trx/download",
+              "direct": true
+            },
+            {
+              "label": "All SWRT builds",
+              "url": "https://sourceforge.net/projects/swrt/files/XIAOMI/XM-CR660X/"
             },
             {
               "label": "SWRT site",

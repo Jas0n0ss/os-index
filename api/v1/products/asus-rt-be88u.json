@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T23:37:44.207Z",
+  "generated": "2026-12-01T23:41:34.834Z",
   "updated": "2026-12-01T23:15:31.403Z",
   "id": "asus-rt-be88u",
   "name": "ASUS RT-BE88U",
@@ -62,7 +62,7 @@
     },
     {
       "id": "swrt",
-      "label": "SWRT",
+      "label": "SWRT R5.2.9",
       "lts": false,
       "released": null,
       "eol": null,
@@ -70,8 +70,13 @@
       "files": [],
       "links": [
         {
-          "label": "Supported devices",
-          "url": "https://github.com/SWRT-dev/Supported_Devices"
+          "label": "SWRT R5.2.9 (pkgtb)",
+          "url": "https://sourceforge.net/projects/swrt/files/ASUS/RT-BE88U/3.0.0.6_RTBE88U_R5.2.9_30034-gfddc9ca_nand_squashfs.pkgtb/download",
+          "direct": true
+        },
+        {
+          "label": "All SWRT builds",
+          "url": "https://sourceforge.net/projects/swrt/files/ASUS/RT-BE88U/"
         },
         {
           "label": "SWRT site",
