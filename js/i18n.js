@@ -828,6 +828,13 @@
         "Download": "下载",
         "Sign-in": "需登录",
         "No checksum published": "未发布校验值",
+        "Official images and installers": "官方镜像与安装包",
+        "Index": "索引",
+        "Index status": "索引状态",
+        "Products": "产品",
+        "Platforms": "平台",
+        "Updated": "更新于",
+        "Checksums read daily from every vendor.": "校验值每天从各厂商读取。",
     };
     const DICT = { zh: ZH, en: {} };
     let lang = 'en';

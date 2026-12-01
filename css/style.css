@@ -2984,7 +2984,15 @@ button.nav-link:hover {
 
 /* Overview */
 .iso-hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(230px, 290px);
+    gap: clamp(24px, 4vw, 56px);
+    align-items: start;
     padding-top: clamp(40px, 6vw, 72px);
+}
+
+.iso-manifest .manifest-cell dd {
+    font-size: 14px;
 }
 
 .iso-hero h1 {
@@ -5198,6 +5206,12 @@ img.mega-logo {
     gap: 2px 10px;
 }
 
+@media (max-width: 900px) {
+    .iso-hero {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
 @media (max-width: 860px) {
     .iso-group {
         grid-template-columns: minmax(0, 1fr);
@@ -5486,4 +5500,26 @@ body::before {
 .button:hover {
     transform: translateY(-1px);
     box-shadow: none;
+}
+
+/* Quiet action: the file row is the affordance, so its download button stops
+   shouting. Sits after the terminal layer so it wins the cascade. */
+.button.button-quiet {
+    border-color: var(--hairline-strong);
+    background: transparent;
+    color: var(--text);
+    box-shadow: none;
+}
+
+.button.button-quiet:hover,
+.button.button-quiet:focus-visible {
+    border-color: var(--accent);
+    background: var(--accent-soft);
+    color: var(--text);
+    transform: none;
+    box-shadow: none;
+}
+
+.button.button-quiet .icon {
+    color: var(--accent);
 }

@@ -275,10 +275,25 @@
             cards: [...(extra[entry.id] ?? []), ...products.filter((product) => product.platform === platform && product.group === entry.id).map(productCard)],
         }));
 
+        const fileCount = products.reduce((count, product) => count + product.versions.reduce((sum, version) => sum + (version.files?.length ?? 0), 0), 0);
+        const indexChecked = state.data.updated ? new Date(state.data.updated).toISOString().slice(0, 10) : '—';
+
         main.innerHTML = `
             <section class="iso-hero" aria-labelledby="iso-title">
-                <h1 id="iso-title">Official images and installers, in one index.</h1>
-                <p>Windows, Linux, virtualisation, database and Java downloads with the latest three releases of each. Checksums are read from every vendor daily, and Linux images come from the mirror nearest you.</p>
+                <div class="iso-hero-copy">
+                    <h1 id="iso-title">Official images and installers, in one index.</h1>
+                    <p>Windows, Linux, virtualisation, database and Java downloads with the latest three releases of each. Checksums are read from every vendor daily, and Linux images come from the mirror nearest you.</p>
+                </div>
+                <aside class="manifest iso-manifest" aria-label="${escapeHtml(tr('Index status'))}">
+                    <div class="manifest-head"><span class="pulse" aria-hidden="true"></span><p class="manifest-title">${escapeHtml(tr('Index'))}</p></div>
+                    <dl class="manifest-grid">
+                        <div class="manifest-cell"><dt>${escapeHtml(tr('Products'))}</dt><dd>${products.length}</dd></div>
+                        <div class="manifest-cell"><dt>${escapeHtml(tr('Platforms'))}</dt><dd>${(state.data.platforms ?? []).length}</dd></div>
+                        <div class="manifest-cell"><dt>${escapeHtml(tr('Files'))}</dt><dd>${fileCount}</dd></div>
+                        <div class="manifest-cell"><dt>${escapeHtml(tr('Updated'))}</dt><dd>${escapeHtml(indexChecked)}</dd></div>
+                    </dl>
+                    <p class="manifest-foot">${escapeHtml(tr('Checksums read daily from every vendor.'))}</p>
+                </aside>
             </section>
             ${section('linux', platformGroups('linux'))}
             ${section('windows', (() => {
@@ -590,7 +605,7 @@
                         <button class="link-button" type="button" data-copy="${escapeHtml(commands(fileUrl(product, mirrorId, file), file).sh)}" title="curl + checksum (Linux, macOS)">curl</button>
                         <button class="link-button" type="button" data-copy="${escapeHtml(commands(fileUrl(product, mirrorId, file), file).ps)}" title="PowerShell (Windows)">PowerShell</button>
                     </div>
-                    <a class="button" href="${escapeHtml(safeUrl(fileUrl(product, mirrorId, file)))}" rel="noreferrer noopener">${ICON_DOWNLOAD} ${escapeHtml(tr(product.kind === 'playbook' ? 'Download' : 'Download ISO'))}</a>
+                    <a class="button button-quiet" href="${escapeHtml(safeUrl(fileUrl(product, mirrorId, file)))}" rel="noreferrer noopener">${ICON_DOWNLOAD} ${escapeHtml(tr(product.kind === 'playbook' ? 'Download' : 'Download ISO'))}</a>
                 </div>`)
             .join('');
 
