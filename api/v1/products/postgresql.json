@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T14:47:14.584Z",
+  "generated": "2026-12-01T14:54:14.686Z",
   "updated": "2026-12-01T06:55:58.769Z",
   "id": "postgresql",
   "name": "PostgreSQL",
@@ -24,6 +24,14 @@
           "url": "https://get.enterprisedb.com/postgresql/postgresql-19.0-2-windows-x64-binaries.zip"
         },
         {
+          "label": "Linux — source tarball",
+          "url": "https://ftp.postgresql.org/pub/source/v19.0/postgresql-19.0.tar.gz"
+        },
+        {
+          "label": "Linux packages (PGDG)",
+          "url": "https://www.postgresql.org/download/linux/"
+        },
+        {
           "label": "PostgreSQL downloads",
           "url": "https://www.postgresql.org/download/"
         }
@@ -43,6 +51,14 @@
           "url": "https://get.enterprisedb.com/postgresql/postgresql-18.7-2-windows-x64-binaries.zip"
         },
         {
+          "label": "Linux — source tarball",
+          "url": "https://ftp.postgresql.org/pub/source/v18.7/postgresql-18.7.tar.gz"
+        },
+        {
+          "label": "Linux packages (PGDG)",
+          "url": "https://www.postgresql.org/download/linux/"
+        },
+        {
           "label": "PostgreSQL downloads",
           "url": "https://www.postgresql.org/download/"
         }
@@ -60,6 +76,14 @@
         {
           "label": "Windows x64 — direct ZIP",
           "url": "https://get.enterprisedb.com/postgresql/postgresql-17.12-2-windows-x64-binaries.zip"
+        },
+        {
+          "label": "Linux — source tarball",
+          "url": "https://ftp.postgresql.org/pub/source/v17.12/postgresql-17.12.tar.gz"
+        },
+        {
+          "label": "Linux packages (PGDG)",
+          "url": "https://www.postgresql.org/download/linux/"
         },
         {
           "label": "PostgreSQL downloads",

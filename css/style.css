@@ -2395,6 +2395,7 @@ button.nav-link:hover {
 
 .plat-windows { background: #0078d4; }
 .plat-linux { background: #f2b51b; color: #1d1d1f; }
+.plat-database { background: #0b7285; }
 .plat-virt { background: #607078; }
 .plat-tools { background: #8a5a2b; }
 
@@ -3404,10 +3405,12 @@ button.nav-link:hover,
     [popovertarget="menu-microsoft"] { anchor-name: --menu-microsoft; }
     [popovertarget="menu-virt"] { anchor-name: --menu-virt; }
     [popovertarget="menu-tools"] { anchor-name: --menu-tools; }
+    [popovertarget="menu-database"] { anchor-name: --menu-database; }
     #menu-linux { position-anchor: --menu-linux; }
     #menu-microsoft { position-anchor: --menu-microsoft; }
     #menu-virt { position-anchor: --menu-virt; }
     #menu-tools { position-anchor: --menu-tools; }
+    #menu-database { position-anchor: --menu-database; }
 }
 
 .drop:is(:popover-open, .\:popover-open) {
@@ -3443,11 +3446,13 @@ button.nav-link:hover,
 /* Linux and Tools have the longest lists: two columns where there is room. */
 @media (min-width: 760px) {
     #menu-linux,
+    #menu-database,
     #menu-tools {
         width: min(680px, calc(100dvw - 32px));
     }
 
     #menu-linux .drop-body ul,
+    #menu-database .drop-body ul,
     #menu-tools .drop-body ul {
         display: grid;
         grid-template-columns: 1fr 1fr;

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T14:47:14.584Z",
+  "generated": "2026-12-01T14:54:14.686Z",
   "updated": "2026-12-01T06:55:58.769Z",
   "id": "mariadb",
   "name": "MariaDB",
@@ -24,6 +24,10 @@
           "url": "https://archive.mariadb.org/mariadb-11.8.2/winx64-packages/mariadb-11.8.2-winx64.msi"
         },
         {
+          "label": "Linux x86-64 — direct tarball",
+          "url": "https://archive.mariadb.org/mariadb-11.8.2/bintar-linux-systemd-x86_64/mariadb-11.8.2-linux-systemd-x86_64.tar.gz"
+        },
+        {
           "label": "MariaDB downloads",
           "url": "https://mariadb.org/download/"
         }
@@ -43,6 +47,10 @@
           "url": "https://archive.mariadb.org/mariadb-11.4.9/winx64-packages/mariadb-11.4.9-winx64.msi"
         },
         {
+          "label": "Linux x86-64 — direct tarball",
+          "url": "https://archive.mariadb.org/mariadb-11.4.9/bintar-linux-systemd-x86_64/mariadb-11.4.9-linux-systemd-x86_64.tar.gz"
+        },
+        {
           "label": "MariaDB downloads",
           "url": "https://mariadb.org/download/"
         }
@@ -60,6 +68,10 @@
         {
           "label": "Windows x64 — direct MSI",
           "url": "https://archive.mariadb.org/mariadb-10.11.14/winx64-packages/mariadb-10.11.14-winx64.msi"
+        },
+        {
+          "label": "Linux x86-64 — direct tarball",
+          "url": "https://archive.mariadb.org/mariadb-10.11.14/bintar-linux-systemd-x86_64/mariadb-10.11.14-linux-systemd-x86_64.tar.gz"
         },
         {
           "label": "MariaDB downloads",

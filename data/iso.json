@@ -5013,12 +5013,12 @@
               "url": "https://cdn.mysql.com/Downloads/MySQL-8.4/mysql-8.4.9-winx64.msi"
             },
             {
-              "label": "MySQL Community downloads",
-              "url": "https://dev.mysql.com/downloads/mysql/"
+              "label": "Linux — APT and YUM repositories",
+              "url": "https://dev.mysql.com/downloads/repo/apt/"
             },
             {
-              "label": "APT and YUM repositories",
-              "url": "https://dev.mysql.com/downloads/repo/apt/"
+              "label": "MySQL Community downloads",
+              "url": "https://dev.mysql.com/downloads/mysql/"
             }
           ]
         },
@@ -5031,12 +5031,12 @@
               "url": "https://cdn.mysql.com/Downloads/MySQL-8.0/mysql-8.0.46-winx64.msi"
             },
             {
-              "label": "MySQL Community downloads",
-              "url": "https://dev.mysql.com/downloads/mysql/"
+              "label": "Linux — APT and YUM repositories",
+              "url": "https://dev.mysql.com/downloads/repo/yum/"
             },
             {
-              "label": "Release notes",
-              "url": "https://dev.mysql.com/doc/relnotes/mysql/8.0/en/"
+              "label": "MySQL Community downloads",
+              "url": "https://dev.mysql.com/downloads/mysql/"
             }
           ]
         }
@@ -5063,6 +5063,10 @@
               "url": "https://archive.mariadb.org/mariadb-11.8.2/winx64-packages/mariadb-11.8.2-winx64.msi"
             },
             {
+              "label": "Linux x86-64 — direct tarball",
+              "url": "https://archive.mariadb.org/mariadb-11.8.2/bintar-linux-systemd-x86_64/mariadb-11.8.2-linux-systemd-x86_64.tar.gz"
+            },
+            {
               "label": "MariaDB downloads",
               "url": "https://mariadb.org/download/"
             }
@@ -5077,6 +5081,10 @@
               "url": "https://archive.mariadb.org/mariadb-11.4.9/winx64-packages/mariadb-11.4.9-winx64.msi"
             },
             {
+              "label": "Linux x86-64 — direct tarball",
+              "url": "https://archive.mariadb.org/mariadb-11.4.9/bintar-linux-systemd-x86_64/mariadb-11.4.9-linux-systemd-x86_64.tar.gz"
+            },
+            {
               "label": "MariaDB downloads",
               "url": "https://mariadb.org/download/"
             }
@@ -5089,6 +5097,10 @@
             {
               "label": "Windows x64 — direct MSI",
               "url": "https://archive.mariadb.org/mariadb-10.11.14/winx64-packages/mariadb-10.11.14-winx64.msi"
+            },
+            {
+              "label": "Linux x86-64 — direct tarball",
+              "url": "https://archive.mariadb.org/mariadb-10.11.14/bintar-linux-systemd-x86_64/mariadb-10.11.14-linux-systemd-x86_64.tar.gz"
             },
             {
               "label": "MariaDB downloads",
@@ -5119,6 +5131,14 @@
               "url": "https://get.enterprisedb.com/postgresql/postgresql-19.0-2-windows-x64-binaries.zip"
             },
             {
+              "label": "Linux — source tarball",
+              "url": "https://ftp.postgresql.org/pub/source/v19.0/postgresql-19.0.tar.gz"
+            },
+            {
+              "label": "Linux packages (PGDG)",
+              "url": "https://www.postgresql.org/download/linux/"
+            },
+            {
               "label": "PostgreSQL downloads",
               "url": "https://www.postgresql.org/download/"
             }
@@ -5133,6 +5153,14 @@
               "url": "https://get.enterprisedb.com/postgresql/postgresql-18.7-2-windows-x64-binaries.zip"
             },
             {
+              "label": "Linux — source tarball",
+              "url": "https://ftp.postgresql.org/pub/source/v18.7/postgresql-18.7.tar.gz"
+            },
+            {
+              "label": "Linux packages (PGDG)",
+              "url": "https://www.postgresql.org/download/linux/"
+            },
+            {
               "label": "PostgreSQL downloads",
               "url": "https://www.postgresql.org/download/"
             }
@@ -5145,6 +5173,14 @@
             {
               "label": "Windows x64 — direct ZIP",
               "url": "https://get.enterprisedb.com/postgresql/postgresql-17.12-2-windows-x64-binaries.zip"
+            },
+            {
+              "label": "Linux — source tarball",
+              "url": "https://ftp.postgresql.org/pub/source/v17.12/postgresql-17.12.tar.gz"
+            },
+            {
+              "label": "Linux packages (PGDG)",
+              "url": "https://www.postgresql.org/download/linux/"
             },
             {
               "label": "PostgreSQL downloads",
@@ -5214,6 +5250,10 @@
               "url": "https://api.adoptium.net/v3/binary/latest/25/ga/windows/x64/jdk/hotspot/normal/eclipse"
             },
             {
+              "label": "Linux x64 — direct JDK",
+              "url": "https://api.adoptium.net/v3/binary/latest/25/ga/linux/x64/jdk/hotspot/normal/eclipse"
+            },
+            {
               "label": "Temurin downloads",
               "url": "https://adoptium.net/temurin/releases/"
             },
@@ -5232,6 +5272,10 @@
               "url": "https://api.adoptium.net/v3/binary/latest/21/ga/windows/x64/jdk/hotspot/normal/eclipse"
             },
             {
+              "label": "Linux x64 — direct JDK",
+              "url": "https://api.adoptium.net/v3/binary/latest/21/ga/linux/x64/jdk/hotspot/normal/eclipse"
+            },
+            {
               "label": "Temurin downloads",
               "url": "https://adoptium.net/temurin/releases/"
             },
@@ -5248,6 +5292,10 @@
             {
               "label": "Windows x64 — direct JDK",
               "url": "https://api.adoptium.net/v3/binary/latest/17/ga/windows/x64/jdk/hotspot/normal/eclipse"
+            },
+            {
+              "label": "Linux x64 — direct JDK",
+              "url": "https://api.adoptium.net/v3/binary/latest/17/ga/linux/x64/jdk/hotspot/normal/eclipse"
             },
             {
               "label": "Temurin downloads",

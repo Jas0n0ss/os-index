@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T14:47:14.584Z",
+  "generated": "2026-12-01T14:54:14.686Z",
   "updated": "2026-12-01T06:55:58.769Z",
   "id": "mysql",
   "name": "MySQL",
@@ -24,12 +24,12 @@
           "url": "https://cdn.mysql.com/Downloads/MySQL-8.4/mysql-8.4.9-winx64.msi"
         },
         {
-          "label": "MySQL Community downloads",
-          "url": "https://dev.mysql.com/downloads/mysql/"
+          "label": "Linux — APT and YUM repositories",
+          "url": "https://dev.mysql.com/downloads/repo/apt/"
         },
         {
-          "label": "APT and YUM repositories",
-          "url": "https://dev.mysql.com/downloads/repo/apt/"
+          "label": "MySQL Community downloads",
+          "url": "https://dev.mysql.com/downloads/mysql/"
         }
       ]
     },
@@ -47,12 +47,12 @@
           "url": "https://cdn.mysql.com/Downloads/MySQL-8.0/mysql-8.0.46-winx64.msi"
         },
         {
-          "label": "MySQL Community downloads",
-          "url": "https://dev.mysql.com/downloads/mysql/"
+          "label": "Linux — APT and YUM repositories",
+          "url": "https://dev.mysql.com/downloads/repo/yum/"
         },
         {
-          "label": "Release notes",
-          "url": "https://dev.mysql.com/doc/relnotes/mysql/8.0/en/"
+          "label": "MySQL Community downloads",
+          "url": "https://dev.mysql.com/downloads/mysql/"
         }
       ]
     }
