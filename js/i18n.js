@@ -827,6 +827,7 @@
         "Installer": "安装包",
         "Download": "下载",
         "Sign-in": "需登录",
+        "No checksum published": "未发布校验值",
     };
     const DICT = { zh: ZH, en: {} };
     let lang = 'en';
