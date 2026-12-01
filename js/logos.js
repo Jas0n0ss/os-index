@@ -12,7 +12,7 @@ window.isoLogos = {
     kali: 'kali.png',
     windows: 'windows.svg',
     atlas: 'atlas.svg',
-    'sql-server': 'sql-server.svg',
+    'sql-server': 'sql-server-icon.svg',
     office: 'office.svg',
     chocolatey: 'chocolatey.svg',
     almalinux: 'almalinux.png',

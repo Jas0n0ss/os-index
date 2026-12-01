@@ -18,7 +18,7 @@ to the symbol.
 | openeuler.svg | https://www.openeuler.org/assets/logo.XeUCiAZu.svg (cropped to the symbol) |
 | kali.png | https://www.kali.org/images/favicon.png |
 | windows.svg | https://learn.microsoft.com/en-us/media/logos/logo_windows.svg |
-| sql-server.svg | https://learn.microsoft.com/en-us/media/logos/logo_sql.svg |
+| sql-server-icon.svg | https://learn.microsoft.com/en-us/azure/architecture/icons/ — `Azure_Public_Service_Icons_V25.zip`, `Icons/databases/10132-icon-service-SQL-Server.svg` |
 | office.svg | https://learn.microsoft.com/en-us/media/logos/logo_office.svg |
 | chocolatey.svg | https://img.chocolatey.org/logos/chocolatey-icon.svg |
 | atlas.svg | https://atlasos.net/favicon.svg |
