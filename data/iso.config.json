@@ -1217,6 +1217,10 @@
           "label": "8.4 LTS",
           "links": [
             {
+              "label": "Windows x64 — direct MSI",
+              "url": "https://cdn.mysql.com/Downloads/MySQL-8.4/mysql-8.4.9-winx64.msi"
+            },
+            {
               "label": "MySQL Community downloads",
               "url": "https://dev.mysql.com/downloads/mysql/"
             },
@@ -1230,6 +1234,10 @@
           "id": "8.0",
           "label": "8.0",
           "links": [
+            {
+              "label": "Windows x64 — direct MSI",
+              "url": "https://cdn.mysql.com/Downloads/MySQL-8.0/mysql-8.0.46-winx64.msi"
+            },
             {
               "label": "MySQL Community downloads",
               "url": "https://dev.mysql.com/downloads/mysql/"
@@ -1255,16 +1263,30 @@
       "kind": "software",
       "versions": [
         {
+          "id": "11.8",
+          "label": "11.8 LTS",
+          "links": [
+            {
+              "label": "Windows x64 — direct MSI",
+              "url": "https://archive.mariadb.org/mariadb-11.8.2/winx64-packages/mariadb-11.8.2-winx64.msi"
+            },
+            {
+              "label": "MariaDB downloads",
+              "url": "https://mariadb.org/download/"
+            }
+          ]
+        },
+        {
           "id": "11.4",
           "label": "11.4 LTS",
           "links": [
             {
-              "label": "MariaDB downloads",
-              "url": "https://mariadb.org/download/"
+              "label": "Windows x64 — direct MSI",
+              "url": "https://archive.mariadb.org/mariadb-11.4.9/winx64-packages/mariadb-11.4.9-winx64.msi"
             },
             {
-              "label": "Archive",
-              "url": "https://archive.mariadb.org/"
+              "label": "MariaDB downloads",
+              "url": "https://mariadb.org/download/"
             }
           ]
         },
@@ -1273,12 +1295,12 @@
           "label": "10.11 LTS",
           "links": [
             {
-              "label": "MariaDB downloads",
-              "url": "https://mariadb.org/download/"
+              "label": "Windows x64 — direct MSI",
+              "url": "https://archive.mariadb.org/mariadb-10.11.14/winx64-packages/mariadb-10.11.14-winx64.msi"
             },
             {
-              "label": "Archive",
-              "url": "https://archive.mariadb.org/"
+              "label": "MariaDB downloads",
+              "url": "https://mariadb.org/download/"
             }
           ]
         }
@@ -1297,16 +1319,30 @@
       "kind": "software",
       "versions": [
         {
+          "id": "19",
+          "label": "19",
+          "links": [
+            {
+              "label": "Windows x64 — direct ZIP",
+              "url": "https://get.enterprisedb.com/postgresql/postgresql-19.0-2-windows-x64-binaries.zip"
+            },
+            {
+              "label": "PostgreSQL downloads",
+              "url": "https://www.postgresql.org/download/"
+            }
+          ]
+        },
+        {
           "id": "18",
           "label": "18",
           "links": [
             {
-              "label": "PostgreSQL downloads",
-              "url": "https://www.postgresql.org/download/"
+              "label": "Windows x64 — direct ZIP",
+              "url": "https://get.enterprisedb.com/postgresql/postgresql-18.7-2-windows-x64-binaries.zip"
             },
             {
-              "label": "Windows installers (EDB)",
-              "url": "https://www.enterprisedb.com/downloads/postgres-postgresql-downloads"
+              "label": "PostgreSQL downloads",
+              "url": "https://www.postgresql.org/download/"
             }
           ]
         },
@@ -1315,54 +1351,12 @@
           "label": "17",
           "links": [
             {
-              "label": "PostgreSQL downloads",
-              "url": "https://www.postgresql.org/download/"
+              "label": "Windows x64 — direct ZIP",
+              "url": "https://get.enterprisedb.com/postgresql/postgresql-17.12-2-windows-x64-binaries.zip"
             },
-            {
-              "label": "Windows installers (EDB)",
-              "url": "https://www.enterprisedb.com/downloads/postgres-postgresql-downloads"
-            }
-          ]
-        },
-        {
-          "id": "16",
-          "label": "16",
-          "links": [
             {
               "label": "PostgreSQL downloads",
               "url": "https://www.postgresql.org/download/"
-            },
-            {
-              "label": "Windows installers (EDB)",
-              "url": "https://www.enterprisedb.com/downloads/postgres-postgresql-downloads"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "sqlite",
-      "platform": "database",
-      "group": "opensource",
-      "name": "SQLite",
-      "vendor": "SQLite Consortium",
-      "summary": "A single-file SQL engine with no server process. sqlite.org publishes the amalgamation source, command-line tools and precompiled binaries for every platform.",
-      "monogram": "SQ",
-      "color": "#003b57",
-      "homepage": "https://sqlite.org/",
-      "kind": "software",
-      "versions": [
-        {
-          "id": "3",
-          "label": "3.x",
-          "links": [
-            {
-              "label": "SQLite downloads",
-              "url": "https://sqlite.org/download.html"
-            },
-            {
-              "label": "Precompiled binaries",
-              "url": "https://sqlite.org/download.html#win32"
             }
           ]
         }
@@ -1424,6 +1418,10 @@
           "label": "25 LTS",
           "links": [
             {
+              "label": "Windows x64 — direct JDK",
+              "url": "https://api.adoptium.net/v3/binary/latest/25/ga/windows/x64/jdk/hotspot/normal/eclipse"
+            },
+            {
               "label": "Temurin downloads",
               "url": "https://adoptium.net/temurin/releases/"
             },
@@ -1438,6 +1436,10 @@
           "label": "21 LTS",
           "links": [
             {
+              "label": "Windows x64 — direct JDK",
+              "url": "https://api.adoptium.net/v3/binary/latest/21/ga/windows/x64/jdk/hotspot/normal/eclipse"
+            },
+            {
               "label": "Temurin downloads",
               "url": "https://adoptium.net/temurin/releases/"
             },
@@ -1451,6 +1453,10 @@
           "id": "17",
           "label": "17 LTS",
           "links": [
+            {
+              "label": "Windows x64 — direct JDK",
+              "url": "https://api.adoptium.net/v3/binary/latest/17/ga/windows/x64/jdk/hotspot/normal/eclipse"
+            },
             {
               "label": "Temurin downloads",
               "url": "https://adoptium.net/temurin/releases/"

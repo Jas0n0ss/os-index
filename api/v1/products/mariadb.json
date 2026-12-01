@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T14:37:48.358Z",
+  "generated": "2026-12-01T14:47:14.584Z",
   "updated": "2026-12-01T06:55:58.769Z",
   "id": "mariadb",
   "name": "MariaDB",
@@ -11,6 +11,25 @@
   "summary": "Community fork of MySQL, kept compatible at the wire protocol and SQL level. The download page carries the LTS lines, tarballs and the distribution packages.",
   "releases": [
     {
+      "id": "11.8",
+      "label": "11.8 LTS",
+      "lts": false,
+      "released": null,
+      "eol": null,
+      "supported": null,
+      "files": [],
+      "links": [
+        {
+          "label": "Windows x64 — direct MSI",
+          "url": "https://archive.mariadb.org/mariadb-11.8.2/winx64-packages/mariadb-11.8.2-winx64.msi"
+        },
+        {
+          "label": "MariaDB downloads",
+          "url": "https://mariadb.org/download/"
+        }
+      ]
+    },
+    {
       "id": "11.4",
       "label": "11.4 LTS",
       "lts": false,
@@ -20,12 +39,12 @@
       "files": [],
       "links": [
         {
-          "label": "MariaDB downloads",
-          "url": "https://mariadb.org/download/"
+          "label": "Windows x64 — direct MSI",
+          "url": "https://archive.mariadb.org/mariadb-11.4.9/winx64-packages/mariadb-11.4.9-winx64.msi"
         },
         {
-          "label": "Archive",
-          "url": "https://archive.mariadb.org/"
+          "label": "MariaDB downloads",
+          "url": "https://mariadb.org/download/"
         }
       ]
     },
@@ -39,12 +58,12 @@
       "files": [],
       "links": [
         {
-          "label": "MariaDB downloads",
-          "url": "https://mariadb.org/download/"
+          "label": "Windows x64 — direct MSI",
+          "url": "https://archive.mariadb.org/mariadb-10.11.14/winx64-packages/mariadb-10.11.14-winx64.msi"
         },
         {
-          "label": "Archive",
-          "url": "https://archive.mariadb.org/"
+          "label": "MariaDB downloads",
+          "url": "https://mariadb.org/download/"
         }
       ]
     }

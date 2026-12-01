@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T14:37:48.358Z",
+  "generated": "2026-12-01T14:47:14.584Z",
   "site": "https://os.404x.io",
   "products": [
     {
@@ -406,7 +406,7 @@
       "signIn": null,
       "homepage": "https://mariadb.org/",
       "page": "https://os.404x.io/iso.html?id=mariadb",
-      "latest": "11.4 LTS",
+      "latest": "11.8 LTS",
       "api": "https://os.404x.io/api/v1/products/mariadb.json"
     },
     {
@@ -417,19 +417,8 @@
       "signIn": null,
       "homepage": "https://www.postgresql.org/",
       "page": "https://os.404x.io/iso.html?id=postgresql",
-      "latest": "18",
+      "latest": "19",
       "api": "https://os.404x.io/api/v1/products/postgresql.json"
-    },
-    {
-      "id": "sqlite",
-      "name": "SQLite",
-      "platform": "database",
-      "vendor": "SQLite Consortium",
-      "signIn": null,
-      "homepage": "https://sqlite.org/",
-      "page": "https://os.404x.io/iso.html?id=sqlite",
-      "latest": "3.x",
-      "api": "https://os.404x.io/api/v1/products/sqlite.json"
     },
     {
       "id": "oracle-database",

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T14:37:48.358Z",
+  "generated": "2026-12-01T14:47:14.584Z",
   "updated": "2026-12-01T06:55:58.769Z",
   "id": "mysql",
   "name": "MySQL",
@@ -20,6 +20,10 @@
       "files": [],
       "links": [
         {
+          "label": "Windows x64 — direct MSI",
+          "url": "https://cdn.mysql.com/Downloads/MySQL-8.4/mysql-8.4.9-winx64.msi"
+        },
+        {
           "label": "MySQL Community downloads",
           "url": "https://dev.mysql.com/downloads/mysql/"
         },
@@ -38,6 +42,10 @@
       "supported": null,
       "files": [],
       "links": [
+        {
+          "label": "Windows x64 — direct MSI",
+          "url": "https://cdn.mysql.com/Downloads/MySQL-8.0/mysql-8.0.46-winx64.msi"
+        },
         {
           "label": "MySQL Community downloads",
           "url": "https://dev.mysql.com/downloads/mysql/"

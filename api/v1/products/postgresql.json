@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T14:37:48.358Z",
+  "generated": "2026-12-01T14:47:14.584Z",
   "updated": "2026-12-01T06:55:58.769Z",
   "id": "postgresql",
   "name": "PostgreSQL",
@@ -11,6 +11,25 @@
   "summary": "The PostgreSQL project's own releases: source tarballs on postgresql.org, Windows installers from EDB, and packages in every mainstream distribution.",
   "releases": [
     {
+      "id": "19",
+      "label": "19",
+      "lts": false,
+      "released": null,
+      "eol": null,
+      "supported": null,
+      "files": [],
+      "links": [
+        {
+          "label": "Windows x64 — direct ZIP",
+          "url": "https://get.enterprisedb.com/postgresql/postgresql-19.0-2-windows-x64-binaries.zip"
+        },
+        {
+          "label": "PostgreSQL downloads",
+          "url": "https://www.postgresql.org/download/"
+        }
+      ]
+    },
+    {
       "id": "18",
       "label": "18",
       "lts": false,
@@ -20,12 +39,12 @@
       "files": [],
       "links": [
         {
-          "label": "PostgreSQL downloads",
-          "url": "https://www.postgresql.org/download/"
+          "label": "Windows x64 — direct ZIP",
+          "url": "https://get.enterprisedb.com/postgresql/postgresql-18.7-2-windows-x64-binaries.zip"
         },
         {
-          "label": "Windows installers (EDB)",
-          "url": "https://www.enterprisedb.com/downloads/postgres-postgresql-downloads"
+          "label": "PostgreSQL downloads",
+          "url": "https://www.postgresql.org/download/"
         }
       ]
     },
@@ -39,31 +58,12 @@
       "files": [],
       "links": [
         {
-          "label": "PostgreSQL downloads",
-          "url": "https://www.postgresql.org/download/"
+          "label": "Windows x64 — direct ZIP",
+          "url": "https://get.enterprisedb.com/postgresql/postgresql-17.12-2-windows-x64-binaries.zip"
         },
-        {
-          "label": "Windows installers (EDB)",
-          "url": "https://www.enterprisedb.com/downloads/postgres-postgresql-downloads"
-        }
-      ]
-    },
-    {
-      "id": "16",
-      "label": "16",
-      "lts": false,
-      "released": null,
-      "eol": null,
-      "supported": null,
-      "files": [],
-      "links": [
         {
           "label": "PostgreSQL downloads",
           "url": "https://www.postgresql.org/download/"
-        },
-        {
-          "label": "Windows installers (EDB)",
-          "url": "https://www.enterprisedb.com/downloads/postgres-postgresql-downloads"
         }
       ]
     }

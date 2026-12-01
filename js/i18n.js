@@ -808,13 +808,13 @@
         "Oracle's MySQL Community Server: the GPL edition, with the Workbench, connectors and versioned tarballs, RPM/DEB packages and Windows MSI installers.": "Oracle 的 MySQL 社区版（GPL），配套 Workbench、连接器，提供按版本区分的压缩包、RPM/DEB 包和 Windows MSI 安装程序。",
         "Community fork of MySQL, kept compatible at the wire protocol and SQL level. The download page carries the LTS lines, tarballs and the distribution packages.": "MySQL 的社区分支，在通信协议和 SQL 层面保持兼容。下载页提供 LTS 系列、压缩包和各发行版的软件包。",
         "The PostgreSQL project's own releases: source tarballs on postgresql.org, Windows installers from EDB, and packages in every mainstream distribution.": "PostgreSQL 项目自己的发布：postgresql.org 上的源码包、EDB 的 Windows 安装程序，以及各大发行版里的软件包。",
-        "A single-file SQL engine with no server process. sqlite.org publishes the amalgamation source, command-line tools and precompiled binaries for every platform.": "单文件、无需服务进程的 SQL 引擎。sqlite.org 提供 amalgamation 源码、命令行工具和各平台的预编译二进制。",
         "Oracle's commercial database, including the free 23ai edition. The full installers sit behind an Oracle account; the Free edition downloads without one.": "Oracle 的商业数据库，包含免费的 23ai 版本。完整安装包需要 Oracle 账号，Free 版可以直接下载。",
         "OpenJDK builds from Eclipse Temurin, the community distribution of the reference implementation. Adoptium publishes archives for every OS and architecture, plus the API that generates them.": "Eclipse Temurin 提供的 OpenJDK 构建，是参考实现的社区发行版。Adoptium 为每个操作系统和架构发布压缩包，并提供生成这些包的 API。",
         "Oracle's own JDK build, with commercial support and the same release train as OpenJDK. Downloads need an Oracle account; the licence differs from the open builds.": "Oracle 自家的 JDK 构建，提供商业支持，与 OpenJDK 同一发布节奏。下载需要 Oracle 账号，许可证与开源构建不同。",
         "Official OS images, in one index.": "官方镜像与安装包，一个索引。",
         "Windows, Linux and virtualisation installers with the latest three releases of each. Checksums are read from every vendor daily, and downloads come from the mirror nearest you.": "Windows、Linux、虚拟化、数据库与 Java 下载，每个产品提供最新三个版本。校验值每天从各厂商读取，Linux 镜像自动走离你最近的镜像站。",
         "Official installers for Windows, Linux, virtualisation, databases and Java. Each product keeps its latest three releases; Linux images carry the vendor’s checksum and download from the mirror nearest you.": "Windows、Linux、虚拟化、数据库与 Java 的官方安装包。每个产品保留最新三个版本；Linux 镜像附带厂商校验值，并从离你最近的镜像站下载。",
+        "Downloads": "下载",
     };
     const DICT = { zh: ZH, en: {} };
     let lang = 'en';

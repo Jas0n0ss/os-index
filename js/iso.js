@@ -339,7 +339,7 @@
 
         main.innerHTML = `
             <nav class="iso-crumbs" aria-label="Breadcrumb">
-                <a href="iso.html">${escapeHtml(tr('ISO downloads'))}</a><span aria-hidden="true">/</span>
+                <a href="iso.html">${escapeHtml(tr(product.kind === 'software' ? 'Downloads' : 'ISO downloads'))}</a><span aria-hidden="true">/</span>
                 <a href="iso.html#${product.platform}">${escapeHtml(PLATFORM_LABELS[product.platform])}</a><span aria-hidden="true">/</span>
                 <span aria-current="page">${escapeHtml(product.shortName ?? product.name)}</span>
             </nav>

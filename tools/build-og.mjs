@@ -121,7 +121,7 @@ const jobs = [
     { file: path.join(OUT, 'default.png'), html: siteCard, size: '1200,630' },
     { file: path.join(ROOT, 'img', 'icon-512.png'), html: iconPage, size: '512,512' },
 ];
-const platformLabel = { linux: 'LINUX', windows: 'MICROSOFT', virt: 'VIRTUALISATION', tools: 'TOOLS' };
+const platformLabel = { linux: 'LINUX', windows: 'MICROSOFT', database: 'DATABASE', virt: 'VIRTUALISATION', tools: 'TOOLS' };
 for (const product of iso.products) {
     jobs.push({ file: path.join(OUT, `${product.id}.png`), size: '1200,630', html: card({ title: product.shortName ?? product.name, vendor: product.vendor, color: product.color, logo: product.id, monogram: product.monogram, label: platformLabel[product.platform] }) });
 }

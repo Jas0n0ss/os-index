@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T14:37:48.358Z",
+  "generated": "2026-12-01T14:47:14.584Z",
   "updated": "2026-12-01T06:55:58.769Z",
   "id": "openjdk",
   "name": "OpenJDK",
@@ -20,6 +20,10 @@
       "files": [],
       "links": [
         {
+          "label": "Windows x64 — direct JDK",
+          "url": "https://api.adoptium.net/v3/binary/latest/25/ga/windows/x64/jdk/hotspot/normal/eclipse"
+        },
+        {
           "label": "Temurin downloads",
           "url": "https://adoptium.net/temurin/releases/"
         },
@@ -39,6 +43,10 @@
       "files": [],
       "links": [
         {
+          "label": "Windows x64 — direct JDK",
+          "url": "https://api.adoptium.net/v3/binary/latest/21/ga/windows/x64/jdk/hotspot/normal/eclipse"
+        },
+        {
           "label": "Temurin downloads",
           "url": "https://adoptium.net/temurin/releases/"
         },
@@ -57,6 +65,10 @@
       "supported": null,
       "files": [],
       "links": [
+        {
+          "label": "Windows x64 — direct JDK",
+          "url": "https://api.adoptium.net/v3/binary/latest/17/ga/windows/x64/jdk/hotspot/normal/eclipse"
+        },
         {
           "label": "Temurin downloads",
           "url": "https://adoptium.net/temurin/releases/"
