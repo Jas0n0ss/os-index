@@ -281,7 +281,6 @@
                 <p>Windows, Linux, virtualisation, database and Java downloads with the latest three releases of each. Checksums are read from every vendor daily, and Linux images come from the mirror nearest you.</p>
             </section>
             ${section('linux', platformGroups('linux'))}
-            <div class="iso-platform-row">
             ${section('windows', (() => {
                 const groups = platformGroups('windows', { windows: windowsFamilies.map(card) });
                 groups.splice(1, 0, { label: 'Office & post-install', cards: [
@@ -291,9 +290,8 @@
                 ] });
                 return groups;
             })())}
-            ${section('virt', platformGroups('virt'))}
-            </div>
             ${section('database', platformGroups('database'))}
+            ${section('virt', platformGroups('virt'))}
             ${section('tools', platformGroups('tools'))}
             <section class="iso-platform" id="support" aria-labelledby="platform-support">
                 <header><h2 id="platform-support">${escapeHtml(tr('Support timeline'))}</h2></header>

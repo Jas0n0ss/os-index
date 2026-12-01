@@ -5159,26 +5159,55 @@ img.mega-logo {
    an almost empty row. */
 /* Column flow, not grid rows: groups of different heights stack into balanced
    columns, so a short group never leaves a hole beside a tall one. */
+/* Category rows: the label sits on the left, the products run across the rest
+   of the row, so a platform reads horizontally instead of as tall columns. */
 .iso-groups {
-    columns: 4 240px;
-    column-gap: 28px;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
 }
 
 .iso-group {
-    break-inside: avoid;
-    margin-bottom: 18px;
+    display: grid;
+    grid-template-columns: minmax(150px, 190px) minmax(0, 1fr);
+    align-items: start;
+    gap: 4px 26px;
+    padding: 14px 0;
+    border-top: 1px dashed var(--hairline);
+}
+
+.iso-group:first-child {
+    border-top: 0;
+    padding-top: 6px;
+}
+
+.iso-platform header + .iso-groups .iso-group:first-child {
+    border-top: 0;
 }
 
 .iso-group .iso-group-title,
 .iso-platform header + .iso-groups .iso-group-title {
-    margin: 8px 0 6px;
-    padding-top: 0;
+    margin: 0;
+    padding: 4px 0 0;
     border-top: 0;
 }
 
 .iso-group-list {
     display: grid;
-    gap: 2px;
+    grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+    gap: 2px 10px;
+}
+
+@media (max-width: 860px) {
+    .iso-group {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 6px;
+        padding: 12px 0;
+    }
+
+    .iso-group .iso-group-title {
+        padding-top: 0;
+    }
 }
 
 /* ------------------------------------------------ Windows: every release, as cards */
@@ -5402,31 +5431,7 @@ img.mega-logo {
     display: none;
 }
 
-/* Microsoft (three groups) and Virtualisation (two short groups) share one row. */
-.iso-platform-row {
-    display: grid;
-    grid-template-columns: minmax(0, 3fr) minmax(0, 1fr);
-    gap: 28px;
-    align-items: start;
-}
 
-.iso-platform-row > .iso-platform:first-child .iso-groups {
-    columns: 3 220px;
-}
-
-.iso-platform-row > .iso-platform:last-child .iso-groups {
-    columns: 1;
-}
-
-@media (max-width: 1000px) {
-    .iso-platform-row {
-        grid-template-columns: minmax(0, 1fr);
-    }
-
-    .iso-platform-row > .iso-platform .iso-groups {
-        columns: 3 220px;
-    }
-}
 
 /* ----------------------------------------------------------- restraint */
 /* No decoration that says nothing: a flat ground, no film grain, no glow,
