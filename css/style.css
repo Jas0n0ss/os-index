@@ -3079,8 +3079,7 @@ body > .site-header {
 .led,
 .lamp i,
 .pulse,
-.mega-foot .dot,
-.tele .dot {
+.mega-foot .dot {
     border-radius: 50% !important;
 }
 
@@ -4000,62 +3999,69 @@ select {
     text-transform: uppercase;
 }
 
-/* ------------------------------------------------------ telemetry footer */
+/* ------------------------------------------------------------------ footer */
 
-.site-footer.tele {
+.site-footer {
     margin-top: 96px;
-    padding: 0;
+    padding: 40px 0 48px;
     border-top: 1px solid var(--hairline);
     background: var(--surface-deep);
 }
 
-.tele-grid {
+.footer-grid {
     display: grid;
-    grid-template-columns: repeat(4, auto) 1fr;
-    margin: 0;
-    font-size: 11.5px;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr);
+    gap: 40px;
 }
 
-.tele-cell {
-    margin-right: 22px;
-    padding: 14px 22px 14px 0;
-    border-right: 1px solid var(--hairline);
-}
-
-.tele-cell dt {
-    color: var(--text-4);
-    font-size: 10px;
-    letter-spacing: 0.1em;
-}
-
-.tele-cell dd {
-    margin: 0;
+.footer-name {
     color: var(--text);
+    font: 600 16px var(--font-display);
 }
 
-.tele-links {
-    display: flex;
-    align-items: center;
-    justify-content: flex-end;
-    gap: 18px;
+.footer-note {
+    max-width: 46ch;
+    margin-top: 10px;
+    color: var(--text-3);
+    font-size: 12px;
+    line-height: 1.6;
 }
 
-.tele-links a {
+.footer-cols {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.footer-cols p {
+    margin-bottom: 10px;
+    color: var(--text);
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.footer-cols a {
+    display: block;
+    padding: 4px 0;
     color: var(--text-2);
-    font-size: 11.5px;
-    letter-spacing: 0.04em;
+    font-size: 13px;
     text-decoration: none;
 }
 
-.tele-links a:hover {
+.footer-cols a:hover,
+.footer-cols a:focus-visible {
     color: var(--accent);
 }
 
-.tele-note {
-    padding: 12px 0 22px;
-    border-top: 1px dashed var(--hairline);
-    color: var(--text-4);
-    font-size: 11px;
+@media (max-width: 760px) {
+    .footer-grid,
+    .footer-cols {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-cols a {
+        padding: 10px 0;
+    }
 }
 
 .noscript-banner {
@@ -5332,4 +5338,59 @@ img.mega-logo {
     .iso-platform-row > .iso-platform .iso-groups {
         columns: 3 220px;
     }
+}
+
+/* ----------------------------------------------------------- restraint */
+/* No decoration that says nothing: a flat ground, no film grain, no glow,
+   labels in sentence case at normal tracking, headlines in one colour. */
+body {
+    background-image: none;
+}
+
+body::before {
+    display: none;
+}
+
+.manifest-cell dt,
+.manifest-title,
+.result-count,
+.picker-label,
+.fact-cell dt,
+.command-label,
+.act-heading,
+.iso-group-title,
+.mega::before,
+.mega-count,
+.mega-group,
+.tag,
+.chip,
+.sec-head p,
+.accent-switch button,
+.tl-today,
+.pal-group,
+.tool-table th {
+    text-transform: none;
+    letter-spacing: normal;
+}
+
+.iso-group-title,
+.mega-group,
+.pal-group,
+.fact-cell dt,
+.manifest-cell dt {
+    font-size: 12px;
+}
+
+.hero-dim {
+    color: inherit;
+}
+
+.tl-bar {
+    box-shadow: none;
+}
+
+.cmd:hover,
+.button:hover {
+    transform: translateY(-1px);
+    box-shadow: none;
 }

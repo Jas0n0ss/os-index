@@ -66,7 +66,7 @@
             { group: 'Toolbox', title: 'JSON API', hint: 'api', href: 'tools.html#api', keys: 'api json automation' },
             { group: 'Actions', title: 'Support timeline', hint: 'EOL', href: 'iso.html#support', keys: 'support timeline eol end of life' },
             { group: 'Actions', title: 'Subscribe to new releases (Atom feed)', hint: 'RSS', href: 'feed.xml', keys: 'rss atom feed subscribe new releases' },
-            { group: 'Actions', title: 'Switch accent: MATRIX_GREEN / AMBER_CRT', hint: 'theme', action: 'accent', keys: 'theme accent color green amber' },
+            { group: 'Actions', title: 'Switch accent: Green / Amber', hint: 'theme', action: 'accent', keys: 'theme accent color green amber' },
         );
         items = list;
         return items;

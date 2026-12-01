@@ -127,15 +127,15 @@
     const LOCALES = [
         ['en-US', 'English (United States)', 'Pacific Standard Time'],
         ['en-GB', 'English (United Kingdom)', 'GMT Standard Time'],
-        ['zh-CN', '中文（简体）', 'China Standard Time'],
-        ['zh-TW', '中文（繁體）', 'Taipei Standard Time'],
-        ['ja-JP', '日本語', 'Tokyo Standard Time'],
-        ['ko-KR', '한국어', 'Korea Standard Time'],
-        ['de-DE', 'Deutsch', 'W. Europe Standard Time'],
-        ['fr-FR', 'Français', 'Romance Standard Time'],
-        ['es-ES', 'Español', 'Romance Standard Time'],
-        ['ru-RU', 'Русский', 'Russian Standard Time'],
-        ['pt-BR', 'Português (Brasil)', 'E. South America Standard Time'],
+        ['zh-CN', 'Chinese (Simplified)', 'China Standard Time'],
+        ['zh-TW', 'Chinese (Traditional)', 'Taipei Standard Time'],
+        ['ja-JP', 'Japanese', 'Tokyo Standard Time'],
+        ['ko-KR', 'Korean', 'Korea Standard Time'],
+        ['de-DE', 'German', 'W. Europe Standard Time'],
+        ['fr-FR', 'French', 'Romance Standard Time'],
+        ['es-ES', 'Spanish', 'Romance Standard Time'],
+        ['ru-RU', 'Russian', 'Russian Standard Time'],
+        ['pt-BR', 'Portuguese (Brazil)', 'E. South America Standard Time'],
     ];
     const EDITIONS = ['Windows 11 Pro', 'Windows 11 Home', 'Windows 11 Education', 'Windows 11 Enterprise', 'Windows 11 Pro for Workstations', 'Windows 10 Pro', 'Windows 10 Home'];
     const xmlEsc = (value) => String(value).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -226,13 +226,13 @@ ${component('Microsoft-Windows-Shell-Setup', `${account}        <OOBE>
         const root = $('#unattend');
         if (!root) return;
         root.innerHTML = `
-            <header class="tool-head"><span class="tool-id">[02]</span><h2 id="unattend-title">${esc(tr('Unattended Windows install'))}</h2></header>
+            <header class="tool-head"><h2 id="unattend-title">${esc(tr('Unattended Windows install'))}</h2></header>
             <p class="tool-lede">${esc(tr('Builds an autounattend.xml: copy it to the root of your Windows USB stick and setup answers its own questions. Generated in your browser; the password stays on this page.'))}</p>
             <form class="tool-form" id="ua-form">
                 <div class="tool-grid">
-                    <label><span>${esc(tr('Edition'))}</span><select name="edition">${EDITIONS.map((edition) => `<option>${esc(edition)}</option>`).join('')}</select></label>
+                    <label><span>${esc(tr('Edition'))}</span><select name="edition">${EDITIONS.map((edition) => `<option value="${esc(edition)}">${esc(tr(edition))}</option>`).join('')}</select></label>
                     <label><span>${esc(tr('Architecture'))}</span><select name="arch"><option value="amd64">x64</option><option value="arm64">Arm64</option></select></label>
-                    <label><span>${esc(tr('Language and region'))}</span><select name="locale">${LOCALES.map(([code, label]) => `<option value="${code}">${esc(label)} — ${code}</option>`).join('')}</select></label>
+                    <label><span>${esc(tr('Language and region'))}</span><select name="locale">${LOCALES.map(([code, label]) => `<option value="${code}">${esc(tr(label))} (${code})</option>`).join('')}</select></label>
                     <label><span>${esc(tr('Computer name (optional)'))}</span><input class="tool-input" name="computer" maxlength="15" pattern="[A-Za-z0-9-]{1,15}" placeholder="DESKTOP-01"></label>
                     <label><span>${esc(tr('Local user (optional)'))}</span><input class="tool-input" name="user" maxlength="20" placeholder="admin"></label>
                     <label><span>${esc(tr('Password (optional)'))}</span><input class="tool-input" name="password" type="password" autocomplete="new-password"></label>
@@ -325,7 +325,7 @@ ${component('Microsoft-Windows-Shell-Setup', `${account}        <OOBE>
         const root = $('#postinstall');
         if (!root) return;
         root.innerHTML = `
-            <header class="tool-head"><span class="tool-id">[03]</span><h2 id="post-title">${esc(tr('Post-install commands'))}</h2></header>
+            <header class="tool-head"><h2 id="post-title">${esc(tr('Post-install commands'))}</h2></header>
             <p class="tool-lede">${esc(tr('Pick your software, copy one command. Windows uses winget (built into Windows 10 and 11); Linux uses the distribution’s own package manager.'))}
                 <a href="chocolatey.html">${esc(tr('Prefer Chocolatey?'))}</a></p>
             <div class="seg" role="group" aria-label="${esc(tr('System'))}" id="post-os">
@@ -384,7 +384,7 @@ ${component('Microsoft-Windows-Shell-Setup', `${account}        <OOBE>
         const origin = window.isoSite?.origin ?? location.origin;
         const example = `curl -s ${origin}/api/v1/index.json | jq -r '.products[] | "\\(.id)\\t\\(.latest)"'\ncurl -s ${origin}/api/v1/products/ubuntu.json | jq -r '.releases[0].files[] | "\\(.name)  \\(.sha256)  \\(.url)"'`;
         root.innerHTML = `
-            <header class="tool-head"><span class="tool-id">[04]</span><h2 id="api-title">${esc(tr('JSON API'))}</h2></header>
+            <header class="tool-head"><h2 id="api-title">${esc(tr('JSON API'))}</h2></header>
             <p class="tool-lede">${esc(tr('The whole catalogue as static JSON, refreshed daily, open to any origin: releases, files, SHA-256, official URLs, mirrors and support dates.'))}</p>
             <table class="tool-table"><tbody>
                 <tr><td><code>/api/v1/index.json</code></td><td>${esc(tr('Every product with its latest release'))}</td></tr>

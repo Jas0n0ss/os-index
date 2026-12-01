@@ -1,4 +1,4 @@
-/* Shared chrome for every page: the accent (MATRIX_GREEN / AMBER_CRT) and
+/* Shared chrome for every page: the accent (Green / Amber) and
    light/dark switches, visitor location for mirror choice, and the telemetry
    footer (FPS, viewport, build, uptime). Exposes window.isoUi for page scripts. */
 (() => {
@@ -27,9 +27,9 @@
         const accent = name === 'amber' ? 'amber' : 'green';
         root.dataset.accent = accent;
         $$('[data-accent-toggle]').forEach((button) => {
-            const label = accent === 'amber' ? 'AMBER_CRT' : 'MATRIX_GREEN';
+            const label = accent === 'amber' ? 'Amber' : 'Green';
             button.setAttribute('aria-label', `Accent colour: ${label}`);
-            button.title = `${label} → ${accent === 'amber' ? 'MATRIX_GREEN' : 'AMBER_CRT'}`;
+            button.title = `${label} → ${accent === 'amber' ? 'Green' : 'Amber'}`;
         });
         if (persist) remember(ACCENT_KEY, accent);
         document.dispatchEvent(new CustomEvent('iso:accent', { detail: { accent } }));
@@ -92,48 +92,6 @@
         return { ...result, latency };
     })();
 
-    /* ----------------------------------------------------------- telemetry */
-
-    function telemetry() {
-        const fps = $$('[data-tele-fps]');
-        const viewport = $$('[data-tele-viewport]');
-        const uptime = $$('[data-tele-uptime]');
-        $$('[data-tele-build]').forEach((el) => {
-            if (el.textContent.includes('__BUILD__')) el.textContent = 'v2.0 [build dev]';
-        });
-
-        const showViewport = () => viewport.forEach((el) => {
-            el.textContent = `${innerWidth}×${innerHeight}@${(devicePixelRatio || 1).toFixed(1)}x`;
-        });
-        showViewport();
-        addEventListener('resize', showViewport, { passive: true });
-
-        if (fps.length && !reduced) {
-            let frames = 0;
-            let since = performance.now();
-            const tick = (now) => {
-                frames += 1;
-                if (now - since >= 500) {
-                    const value = String(Math.round((frames * 1000) / (now - since))).padStart(3, '0');
-                    fps.forEach((el) => { el.textContent = value; });
-                    frames = 0;
-                    since = now;
-                }
-                requestAnimationFrame(tick);
-            };
-            requestAnimationFrame(tick);
-        } else {
-            fps.forEach((el) => { el.textContent = 'OFF'; });
-        }
-
-        const started = Date.now();
-        setInterval(() => {
-            const seconds = Math.floor((Date.now() - started) / 1000);
-            const value = [seconds / 3600, (seconds / 60) % 60, seconds % 60].map((n) => String(Math.floor(n)).padStart(2, '0')).join(':');
-            uptime.forEach((el) => { el.textContent = value; });
-        }, 1000);
-    }
-
     /* ----------------------------------------------------------------- boot */
 
     let storedAccent = 'green';
@@ -156,9 +114,6 @@
         }
         setTheme(event.matches ? 'light' : 'dark', false);
     });
-
-    // The chrome is static HTML, so it is already parsed when this deferred script runs.
-    telemetry();
 
     window.isoUi = { setAccent, setTheme, location, regionFor, REGION_LABEL };
 

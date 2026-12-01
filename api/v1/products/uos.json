@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T06:55:58.925Z",
+  "generated": "2026-12-01T11:30:54.552Z",
   "updated": "2026-12-01T06:55:58.769Z",
   "id": "uos",
   "name": "UOS",
@@ -8,7 +8,7 @@
   "signIn": null,
   "homepage": "https://www.chinauos.com/resource/download-professional",
   "page": "https://os.404x.io/iso.html?id=uos",
-  "summary": "UnionTech’s desktop distribution (统信 UOS), free to download and use with a trial activation. Links are issued by UnionTech per download; server images need registration on chinauos.com.",
+  "summary": "UnionTech’s desktop distribution, free to download and use with a trial activation. Links are issued by UnionTech per download; server images need registration on chinauos.com.",
   "releases": [
     {
       "id": "25-2500",

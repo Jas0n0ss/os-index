@@ -88,7 +88,7 @@
     const listItem = (entry, extra = '') => `
         <li><a class="home-row" href="${esc(entry.href)}">
             <span class="home-row-name">${mark(entry.id)}<span>${esc(entry.name)}</span>${gatedTag(entry)}</span>
-            ${extra}<span class="home-row-ver">${esc(entry.version)}</span>
+            ${extra}<span class="home-row-ver">${esc(window.msdlI18n?.translate(entry.version) ?? entry.version)}</span>
         </a></li>`;
 
     function renderFinder(query = '') {
@@ -138,7 +138,7 @@
                 const date = entry.released.slice(0, 10);
                 return `<li><a href="${esc(productHref(entry.product))}&amp;v=${esc(encodeURIComponent(entry.key.split('@')[1] ?? ''))}">
                     <span class="home-row-name">${mark(entry.product)}<span>${esc(entry.name)}</span></span>
-                    <span class="home-row-ver">${esc(entry.version)}</span>
+                    <span class="home-row-ver">${esc(window.msdlI18n?.translate(entry.version) ?? entry.version)}</span>
                     <time datetime="${esc(date)}">${esc(date)}</time>
                 </a></li>`;
             }).join('');
@@ -155,7 +155,10 @@
         const images = data.products.reduce((count, product) => count + product.files, 0) + data.windows.reduce((count, entry) => count + entry.versions.length, 0);
         const updated = new Date(data.updated);
         const when = `${updated.toISOString().slice(0, 10)} ${updated.toISOString().slice(11, 16)} UTC`;
-        $('#home-counts').textContent = `${images} images from ${entries.length - PAGES.length} products, ${data.mirrors.length} mirrors. Last checked ${when}.`;
+        const products = entries.length - PAGES.length;
+        $('#home-counts').textContent = document.documentElement.lang.startsWith('zh')
+            ? `共 ${images} 个镜像，来自 ${products} 个产品，${data.mirrors.length} 个镜像站。最后检查于 ${when}。`
+            : `${images} images from ${products} products, ${data.mirrors.length} mirrors. Last checked ${when}.`;
     }
 
     /* Finder keyboard: Enter opens the first match, arrows move between results. */
@@ -182,41 +185,6 @@
             if (event.key === 'ArrowUp' && index === 0) input.focus();
             else links[Math.min(links.length - 1, Math.max(0, index + (event.key === 'ArrowDown' ? 1 : -1)))].focus();
         });
-    }
-
-    /* ------------------------------------------------------------- scramble */
-
-    function scramble(element, delay) {
-        const final = element.dataset.scramble;
-        if (reduced) return;
-        const glyphs = '!<>-_\\/[]{}=+*^?#01ABCDEFX';
-        const queue = [...final].map((ch, index) => ({
-            ch,
-            start: Math.floor(Math.random() * 14) + index * 2,
-            end: Math.floor(Math.random() * 14) + 22 + index * 2,
-        }));
-        let frame = -Math.round(delay / 16);
-        const tick = () => {
-            let done = 0;
-            element.innerHTML = queue
-                .map((c) => {
-                    if (frame >= c.end) {
-                        done += 1;
-                        return esc(c.ch);
-                    }
-                    if (frame >= c.start && c.ch !== ' ') return `<span class="dim">${esc(glyphs[(Math.random() * glyphs.length) | 0])}</span>`;
-                    return esc(c.ch);
-                })
-                .join('');
-            frame += 1;
-            if (done < queue.length) requestAnimationFrame(tick);
-        };
-        tick();
-        // Animation frames can be throttled in background tabs; never leave the headline scrambled.
-        setTimeout(() => {
-            element.textContent = final;
-            frame = 1e6;
-        }, 2600 + delay);
     }
 
     /* ------------------------------------------------------------- terminal */
@@ -398,7 +366,7 @@
                     return;
                 }
                 window.isoUi?.setAccent(name);
-                print(`<span class="ok">theme → ${name === 'amber' ? 'AMBER_CRT' : 'MATRIX_GREEN'}</span>`);
+                print(`<span class="ok">theme → ${name === 'amber' ? 'Amber' : 'Green'}</span>`);
             },
         },
         neofetch: {
@@ -506,7 +474,6 @@
     /* ----------------------------------------------------------------- boot */
 
     async function boot() {
-        $$('[data-scramble]').forEach((element, index) => scramble(element, 120 + index * 260));
         wireFinder();
         print(`<span class="acc">${esc(SITE_NAME)}</span> terminal v2.0 — type <span class="acc">help</span> to begin.`);
         try {
@@ -523,6 +490,9 @@
             print(`catalogue unavailable: ${esc(error.message)}`, 'err');
         }
     }
+
+    // Switching language rebuilds the lists and the count line.
+    document.addEventListener('msdl:lang', () => { if (data) render(); });
 
     if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot, { once: true });
     else boot();

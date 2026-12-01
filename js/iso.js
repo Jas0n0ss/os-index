@@ -223,7 +223,7 @@
         (product.tag === 'cn' ? `<span class="tag tag-cn">${escapeHtml(tr('China'))}</span>` : '');
 
     function renderOverview() {
-        document.title = `ISO downloads — ${window.isoSite?.name ?? location.host}`;
+        document.title = `${tr('ISO downloads')} — ${window.isoSite?.name ?? location.host}`;
         const products = state.data.products;
         const windowsFamilies = (state.windows?.families ?? []).map((family) => ({
             href: (() => {
@@ -248,7 +248,7 @@
             card({
                 href: `iso.html?id=${encodeURIComponent(product.id)}`,
                 name: product.shortName ?? product.name,
-                version: product.versions.map((version) => version.label).join(' · '),
+                version: product.versions.map((version) => tr(version.label)).join(' · '),
                 color: product.color,
                 monogram: product.monogram,
                 tags: tagsFor(product),
@@ -318,7 +318,7 @@
         const { product } = state;
         const release = product.versions.find((entry) => entry.id === state.version) ?? product.versions[0];
         state.version = release.id;
-        document.title = `${product.name} ${(['playbook', 'tool'].includes(product.kind)) ? 'download' : 'ISO download'} — ${window.isoSite?.name ?? location.host}`;
+        document.title = `${tr(product.name)} ${tr((['playbook', 'tool'].includes(product.kind)) ? 'download' : 'ISO download')} — ${window.isoSite?.name ?? location.host}`;
 
         const versions = product.versions
             .map((entry, index) => `
@@ -422,7 +422,7 @@
                 <div class="iso-alt">
                     <a class="iso-alt-head" href="${escapeHtml(page)}">${logo(alt)}<span><strong>${escapeHtml(alt.shortName ?? alt.name)} ${escapeHtml(version.label)}</strong><span>${escapeHtml(alt.vendor)}</span></span></a>
                     ${file ? `<span class="iso-gated-file"><a class="button" href="${escapeHtml(safeUrl(fileUrl(alt, 'official', file)))}" rel="noreferrer noopener">${ICON_DOWNLOAD} ${escapeHtml(file.name)}</a>${hashLine({ sha256: file.sha256 })}</span>` : ''}
-                    <a class="iso-alt-more" href="${escapeHtml(page)}">${escapeHtml(tr('Nearest mirror and other images'))} →</a>
+                    <a class="iso-alt-more" href="${escapeHtml(page)}">${escapeHtml(tr('Nearest mirror and other images'))}</a>
                 </div>`;
         }).join('');
         return `
@@ -505,7 +505,7 @@
         const known = registry();
         const ranked = rankedMirrors(release);
         const auto = autoMirror(release);
-        const autoLabel = (auto === 'official' ? tr('Official server') : known.get(auto)?.label ?? auto) + (speed.ms?.[auto] ? ` · ${speed.ms[auto]} ms` : speed.pending ? ` · ${tr('testing…')}` : '');
+        const autoLabel = (auto === 'official' ? tr('Official server') : tr(known.get(auto)?.label ?? auto)) + (speed.ms?.[auto] ? ` · ${speed.ms[auto]} ms` : speed.pending ? ` · ${tr('testing…')}` : '');
         const regions = ['cn', 'asia', 'oceania', 'europe', 'americas'];
         const REGION_LABELS = { cn: 'Mainland China', asia: 'Asia', oceania: 'Oceania', europe: 'Europe', americas: 'Americas' };
         const groups = regions
@@ -513,7 +513,7 @@
                 const entries = ranked.filter((mirror) => mirror.region === region).sort((a, b) => a.label.localeCompare(b.label));
                 if (!entries.length) return '';
                 return `<optgroup label="${escapeHtml(tr(REGION_LABELS[region]))}">${entries
-                    .map((mirror) => `<option value="${escapeHtml(mirror.id)}"${state.mirror === mirror.id ? ' selected' : ''}${healthy(mirror) ? '' : ' disabled'}>${escapeHtml(mirror.label)}${speed.ms?.[mirror.id] ? ` · ${speed.ms[mirror.id]} ms` : ''}${healthy(mirror) ? '' : ` · ${escapeHtml(tr('down'))}`}</option>`)
+                    .map((mirror) => `<option value="${escapeHtml(mirror.id)}"${state.mirror === mirror.id ? ' selected' : ''}${healthy(mirror) ? '' : ' disabled'}>${escapeHtml(tr(mirror.label))}${speed.ms?.[mirror.id] ? ` · ${speed.ms[mirror.id]} ms` : ''}${healthy(mirror) ? '' : ` · ${escapeHtml(tr('down'))}`}</option>`)
                     .join('')}</optgroup>`;
             })
             .join('');
@@ -701,7 +701,7 @@ sudo dd if='${name}' of=/dev/sdX bs=4M status=progress oflag=sync`,
             <section class="iso-guide" aria-labelledby="install-title">
                 <h2 class="iso-label" id="install-title">${escapeHtml(tr('Install it'))}</h2>
                 <ol>${steps.map((step) => `<li>${escapeHtml(step)}</li>`).join('')}</ol>
-                <p class="iso-links"><a href="tools.html#postinstall">${escapeHtml(tr('Post-install commands'))} →</a></p>
+                <p class="iso-links"><a href="tools.html#postinstall">${escapeHtml(tr('Post-install commands'))}</a></p>
             </section>`;
     }
 
@@ -815,7 +815,7 @@ sudo dd if='${name}' of=/dev/sdX bs=4M status=progress oflag=sync`,
     }
 
     function renderNotFound(id) {
-        document.title = `Not in the index — ${window.isoSite?.name ?? location.host}`;
+        document.title = `${tr('Not in the index')} — ${window.isoSite?.name ?? location.host}`;
         main.innerHTML = `
             <section class="iso-hero">
                 <h1>${escapeHtml(tr('That product is not in the index.'))}</h1>

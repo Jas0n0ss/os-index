@@ -129,16 +129,19 @@
         return hash.toString(16).padStart(8, '0').slice(0, 6);
     }
 
+    const isZh = () => window.msdlI18n?.lang === 'zh';
+
     function relativeTime(date) {
         const delta = Date.now() - date.getTime();
-        if (delta < 60_000) return 'just now';
-        if (delta < 3_600_000) return `${Math.floor(delta / 60_000)}m ago`;
-        if (delta < 86_400_000) return `${Math.floor(delta / 3_600_000)}h ago`;
-        return `${Math.floor(delta / 86_400_000)}d ago`;
+        const zh = isZh();
+        if (delta < 60_000) return zh ? '刚刚' : 'just now';
+        if (delta < 3_600_000) return zh ? `${Math.floor(delta / 60_000)} 分钟前` : `${Math.floor(delta / 60_000)}m ago`;
+        if (delta < 86_400_000) return zh ? `${Math.floor(delta / 3_600_000)} 小时前` : `${Math.floor(delta / 3_600_000)}h ago`;
+        return zh ? `${Math.floor(delta / 86_400_000)} 天前` : `${Math.floor(delta / 86_400_000)}d ago`;
     }
 
     const utcDate = (date) =>
-        date.toLocaleDateString('en-GB', { day: '2-digit', month: 'short', year: 'numeric', timeZone: 'UTC' });
+        date.toLocaleDateString(isZh() ? 'zh-CN' : 'en-GB', { day: '2-digit', month: 'short', year: 'numeric', timeZone: 'UTC' });
 
     const utcTime = (date) =>
         `${date.toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit', timeZone: 'UTC' })} UTC`;
@@ -233,6 +236,14 @@
         }
         return ids;
     }
+
+    // Switching language rebuilds the parts made from data (dates, counts, cards, the open release).
+    document.addEventListener('msdl:lang', () => {
+        if (!state.data) return;
+        renderManifest();
+        renderCatalog();
+        if (state.product) renderDetail();
+    });
 
     function renderManifest() {
         const updated = new Date(state.data?.updated ?? '');
@@ -348,7 +359,7 @@
     }
 
     function renderCatalogError(error) {
-        el.resultCount.textContent = 'unavailable';
+        el.resultCount.textContent = tr('unavailable');
         el.catalogBody.innerHTML = `
             <div class="alert" role="alert">
                 ${icon('alert', 'alert-icon')}
@@ -414,7 +425,7 @@
         if (el.usb) el.usb.hidden = false;
         const select = document.getElementById('product-select');
         if (select) select.value = '';
-        document.title = `Windows ISO downloads — ${window.isoSite?.name ?? location.host}`;
+        document.title = `${tr('Windows ISO downloads')} — ${window.isoSite?.name ?? location.host}`;
 
         if (focus) {
             window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -574,7 +585,7 @@
                             ? 'Microsoft publishes a separate evaluation ISO per language. Picking one opens its official download.'
                             : 'Microsoft generates a fresh download link for the language you pick — use the same language when you install.'}</p>
                     </div>
-                    <span class="group-count">${pad2(languages.length)} available</span>
+                    <span class="group-count">${escapeHtml(tr('{n} available').replace('{n}', pad2(languages.length)))}</span>
                 </div>
 
                 ${searchable

@@ -55,7 +55,7 @@
         return item({
             href: `iso.html?id=${encodeURIComponent(product.id)}`,
             name: product.shortName ?? product.name,
-            version: latest ? `${latest.label}${latest.lts ? ' LTS' : ''}` : '',
+            version: latest ? `${window.msdlI18n?.translate(latest.label) ?? latest.label}${latest.lts ? ' LTS' : ''}` : '',
             sub: product.hosts,
             tags: tagsFor(product),
             logo: product.id,
@@ -162,7 +162,7 @@
             sheet.innerHTML = list.map((section) => `
                 <section class="mega-col" aria-labelledby="sheet-${section.id}">
                     <h2 class="mega-title"><button class="mega-head" type="button" id="sheet-${section.id}" aria-expanded="${section.id === openId}" aria-controls="sheet-list-${section.id}">${title(section)}</button></h2>
-                    <div class="mega-list" id="sheet-list-${section.id}">${section.body}<p class="mega-more-link"><a href="${section.more[0]}">${escapeHtml(section.more[1])} →</a></p></div>
+                    <div class="mega-list" id="sheet-list-${section.id}">${section.body}<p class="mega-more-link"><a href="${section.more[0]}">${escapeHtml(section.more[1])}</a></p></div>
                 </section>`).join('') +
                 `<div class="mega-foot"><span class="dot" aria-hidden="true"></span><span>Links go to each vendor's own servers or the mirror nearest you, checked daily.</span></div>`;
         }

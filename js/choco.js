@@ -35,6 +35,14 @@
         };
     };
 
+    // Switching language re-renders the parts built from data (categories, descriptions, date).
+    document.addEventListener('msdl:lang', () => {
+        if (!state.data) return;
+        if (el.catalogSize) el.catalogSize.textContent = `${state.data.packages.length} ${tr('packages')} · ${tr('updated')} ${formatDate(state.data.updated)}`;
+        renderCategories();
+        renderGrid();
+    });
+
     /* --------------------------------------------------------------- data */
 
     async function loadData() {
@@ -47,11 +55,9 @@
             }
 
             state.data = data;
-            const updated = new Intl.DateTimeFormat('en', {
-                month: 'short',
-                day: 'numeric',
-                year: 'numeric',
-            }).format(new Date(data.updated));
+            // Chinese descriptions and category names, used when the page is in Chinese.
+            state.zh = await fetch('data/chocolatey.zh.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).catch(() => null);
+            const updated = formatDate(data.updated);
 
             el.installCommand.textContent = data.installCommand;
             if (el.catalogSize) {
@@ -130,8 +136,14 @@
         if (state.category !== 'all' && entry.category !== state.category) return false;
         if (!state.query) return true;
         const needle = state.query.toLowerCase();
-        return `${entry.name} ${entry.id} ${entry.summary}`.toLowerCase().includes(needle);
+        return `${entry.name} ${entry.id} ${entry.summary} ${state.zh?.summaries?.[entry.id] ?? ''}`.toLowerCase().includes(needle);
     };
+
+    const isZh = () => document.documentElement.lang.startsWith('zh');
+    const formatDate = (iso) => new Intl.DateTimeFormat(isZh() ? 'zh-CN' : 'en', { month: 'short', day: 'numeric', year: 'numeric' }).format(new Date(iso));
+    const categoryName = (category) => (isZh() && state.zh?.categories?.[category.id]) || category.label;
+    // In Chinese the feed's English summary is replaced by our own line, or left out.
+    const summaryOf = (entry) => (isZh() ? state.zh?.summaries?.[entry.id] ?? '' : entry.summary);
 
     function renderCategories() {
         const counts = new Map();
@@ -139,9 +151,10 @@
             counts.set(entry.category, (counts.get(entry.category) ?? 0) + 1);
         }
 
-        const chips = [{ id: 'all', label: 'All', count: state.data.packages.length }].concat(
+        const chips = [{ id: 'all', label: tr('All'), count: state.data.packages.length }].concat(
             state.data.categories.map((category) => ({
                 ...category,
+                label: categoryName(category),
                 count: counts.get(category.id) ?? 0,
             })),
         );
@@ -159,7 +172,7 @@
         if (!state.data) return;
 
         const visible = state.data.packages.filter(matches);
-        const categoryLabel = new Map(state.data.categories.map((category) => [category.id, category.label]));
+        const categoryLabel = new Map(state.data.categories.map((category) => [category.id, categoryName(category)]));
         const selected = new Set(state.selected);
 
         el.grid.setAttribute('aria-busy', 'false');
@@ -167,8 +180,8 @@
         if (visible.length === 0) {
             el.grid.innerHTML = `
                 <div class="empty">
-                    <p class="empty-title">No packages match</p>
-                    <p class="empty-note">Try a different word, or switch back to all categories.</p>
+                    <p class="empty-title">${escapeHtml(tr('No packages match'))}</p>
+                    <p class="empty-note">${escapeHtml(tr('Try a different word, or switch back to all categories.'))}</p>
                 </div>`;
             return;
         }
@@ -189,7 +202,7 @@
                             <span aria-hidden="true">·</span>
                             <span>${escapeHtml(categoryLabel.get(entry.category) ?? entry.category)}</span>
                         </span>
-                        ${entry.summary ? `<span class="pkg-summary">${escapeHtml(entry.summary)}</span>` : ''}
+                        ${summaryOf(entry) ? `<span class="pkg-summary">${escapeHtml(summaryOf(entry))}</span>` : ''}
                     </span>
                 </button>`,
             )
