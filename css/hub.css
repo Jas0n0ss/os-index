@@ -209,6 +209,68 @@
 /* ------------------------------------------------------------- catalogue */
 /* A single table instead of columns of chips: one row per product, grouped
    by platform, with the release and the kind of download on the right. */
+.catalog-toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+.catalog-filter {
+    display: inline-flex;
+    flex-wrap: wrap;
+    gap: 4px;
+}
+
+.catalog-filter button {
+    padding: 6px 12px;
+    border: 1px solid var(--hairline);
+    background: transparent;
+    color: var(--text-2);
+    font: 12px var(--font-mono);
+    cursor: pointer;
+}
+
+.catalog-filter button:hover {
+    border-color: var(--hairline-strong);
+    color: var(--text);
+}
+
+.catalog-filter button[aria-pressed="true"] {
+    border-color: var(--accent);
+    background: var(--accent-soft);
+    color: var(--text);
+}
+
+.catalog-table thead th button {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 0;
+    border: 0;
+    background: none;
+    color: inherit;
+    font: inherit;
+    letter-spacing: inherit;
+    text-transform: inherit;
+    cursor: pointer;
+}
+
+.catalog-table thead th button:hover {
+    color: var(--text);
+}
+
+.catalog-sort-mark {
+    color: var(--text-4);
+    font-size: 10px;
+}
+
+.catalog-table th[aria-sort="ascending"] .catalog-sort-mark,
+.catalog-table th[aria-sort="descending"] .catalog-sort-mark {
+    color: var(--accent);
+}
+
 .catalog-table {
     width: 100%;
     border-collapse: collapse;

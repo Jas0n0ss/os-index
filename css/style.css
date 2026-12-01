@@ -32,6 +32,7 @@
 :root[data-theme="dark"] {
     --font-mono: "JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
     --font-sans: var(--font-mono);
+    --font-text: "Space Grotesk", ui-sans-serif, system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
     --font-display: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
 
     --bg: #09090b;
@@ -1462,6 +1463,12 @@ button {
     flex-wrap: wrap;
     gap: 10px;
     margin-top: 14px;
+}
+
+/* One visible focus ring everywhere; components may refine it. */
+:where(a, button, summary, [tabindex]):focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
 }
 
 /* -------------------------------------------------------------- buttons */
@@ -2983,6 +2990,26 @@ button.nav-link:hover {
 }
 
 /* Overview */
+/* Reading copy uses the text face; versions, hashes, commands and labels stay
+   in JetBrains Mono. */
+.hub-lede,
+.lede,
+.iso-hero p,
+.iso-head p,
+.iso-guide,
+.iso-guide p,
+.iso-guide li,
+.iso-gated p,
+.doc-main,
+.doc-main p,
+.doc-main li,
+.manifest-foot,
+.finder-hint,
+.alert,
+.empty {
+    font-family: var(--font-text);
+}
+
 .iso-hero {
     display: grid;
     grid-template-columns: minmax(0, 1fr) minmax(230px, 290px);

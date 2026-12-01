@@ -12,6 +12,7 @@
     const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
     const esc = (value) =>
         String(value ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+    const tr = (text) => window.msdlI18n?.translate(text) ?? text;
     const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
     const REGION_LABEL = { cn: 'CN_MAINLAND', asia: 'ASIA', oceania: 'OCEANIA', europe: 'EUROPE', americas: 'AMERICAS' };
     const REGIONS = ['cn', 'asia', 'oceania', 'europe', 'americas'];
@@ -103,6 +104,8 @@
             : `<li class="finder-empty">Nothing matches “${esc(query.trim())}”. Try a vendor name, or <a href="iso.html">browse every image</a>.</li>`;
     }
 
+    const catalogState = { platform: 'all', sort: 'default', dir: 1 };
+
     function renderCatalog() {
         const groupsOf = (platform) => data.platforms.find((entry) => entry.id === platform)?.groups ?? [];
         const byId = (id) => entries.find((entry) => entry.id === id);
@@ -142,6 +145,19 @@
                 <td class="catalog-type">${esc(typeOf(entry))}</td>
             </tr>`;
 
+        const sortValue = (entry) => {
+            switch (catalogState.sort) {
+                case 'name': return entry.name;
+                case 'vendor': return vendorOf(entry);
+                case 'release': return entry.version ?? '';
+                case 'kind': return typeOf(entry);
+                default: return '';
+            }
+        };
+        const sortRows = (items) => catalogState.sort === 'default'
+            ? items
+            : [...items].sort((a, b) => catalogState.dir * String(sortValue(a)).localeCompare(String(sortValue(b)), undefined, { numeric: true, sensitivity: 'base' }));
+
         const sections = [
             ['linux', productsOf('linux'), 'iso.html#linux'],
             ['windows', [
@@ -154,23 +170,62 @@
             ['tools', productsOf('tools'), 'iso.html#tools'],
         ];
 
-        const body = sections
-            .filter(([, items]) => items.length)
+        const visible = sections.filter(([platform, items]) => items.length && (catalogState.platform === 'all' || platform === catalogState.platform));
+
+        const body = visible
             .map(([platform, items, href]) => `
                 <tr class="catalog-group">
                     <th colspan="4"><a href="${esc(href)}">${esc(PLATFORM_NAME[platform])}</a><span>${items.length}</span></th>
                 </tr>
-                ${items.map(row).join('')}`)
+                ${sortRows(items).map(row).join('')}`)
+            .join('');
+
+        const sortHead = (key, label) => {
+            const active = catalogState.sort === key;
+            const dir = active && catalogState.dir < 0 ? 'descending' : active ? 'ascending' : 'none';
+            return `<th scope="col" aria-sort="${dir}"><button type="button" data-sort="${key}">${esc(label)}<span class="catalog-sort-mark" aria-hidden="true">${active ? (catalogState.dir < 0 ? '↓' : '↑') : '↕'}</span></button></th>`;
+        };
+
+        const filters = [['all', 'All'], ...['linux', 'windows', 'database', 'virt', 'tools'].map((id) => [id, PLATFORM_NAME[id]])]
+            .map(([id, label]) => `<button type="button" data-platform="${id}" aria-pressed="${catalogState.platform === id}">${esc(tr(label))}</button>`)
             .join('');
 
         $('#home-catalog').innerHTML = `
+            <div class="catalog-toolbar">
+                <div class="catalog-filter" role="group" aria-label="${esc(tr('Platform'))}">${filters}</div>
+            </div>
             <table class="catalog-table">
-                    <thead>
-                        <tr><th scope="col">Product</th><th scope="col">Vendor</th><th scope="col">Latest release</th><th scope="col">Kind</th></tr>
-                    </thead>
-                    <tbody>${body}</tbody>
+                <thead>
+                    <tr>
+                        ${sortHead('name', 'Product')}
+                        ${sortHead('vendor', 'Vendor')}
+                        ${sortHead('release', 'Latest release')}
+                        ${sortHead('kind', 'Kind')}
+                    </tr>
+                </thead>
+                <tbody>${body}</tbody>
             </table>`;
     }
+
+    $('#home-catalog').addEventListener('click', (event) => {
+        const sort = event.target.closest('[data-sort]');
+        if (sort) {
+            if (catalogState.sort === sort.dataset.sort) catalogState.dir *= -1;
+            else {
+                catalogState.sort = sort.dataset.sort;
+                catalogState.dir = 1;
+            }
+            renderCatalog();
+            $('#home-catalog [data-sort="' + sort.dataset.sort + '"]')?.focus();
+            return;
+        }
+        const chip = event.target.closest('[data-platform]');
+        if (chip) {
+            catalogState.platform = chip.dataset.platform;
+            renderCatalog();
+            $('#home-catalog [data-platform="' + chip.dataset.platform + '"]')?.focus();
+        }
+    });
 
     async function renderRecent() {
         try {
