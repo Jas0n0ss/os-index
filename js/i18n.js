@@ -711,9 +711,14 @@
     const SITE = document.querySelector('meta[name="site-name"]')?.getAttribute('content') || window.location.host;
     const norm = (s) => s.replace(/\s+/g, ' ').trim().split(SITE).join('{site}');
     const fill = (s) => s.split('{site}').join(SITE);
+    // Commands, code and terminal output are never translated: anything inside
+    // code/kbd/samp, a pre block, or an element marked translate="no" (the standard attribute).
+    // A Copy button inside a code block is still interface and still translates.
     const skip = (node) => {
-        const el = node.parentElement;
-        return !el || /^(SCRIPT|STYLE|CODE|PRE)$/.test(el.tagName);
+        const el = node.nodeType === 1 ? node : node.parentElement;
+        if (!el || /^(SCRIPT|STYLE)$/.test(el.tagName)) return true;
+        if (el.closest('[translate="no"], code, kbd, samp')) return true;
+        return Boolean(el.closest('pre, .tool-output') && !el.closest('button'));
     };
 
     function translateNode(node) {
@@ -733,6 +738,7 @@
     const enKey = (attr) => 'en' + attr.replace(/-([a-z])/g, (_, c) => c.toUpperCase());
 
     function translateAttr(el, attr) {
+        if (skip(el)) return;
         const value = el.getAttribute(attr);
         if (!value) return;
         const hit = DICT[lang]?.[norm(value)];
