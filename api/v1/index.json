@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T22:55:10.599Z",
+  "generated": "2026-12-01T23:16:24.860Z",
   "site": "https://os.404x.io",
   "products": [
     {
@@ -516,7 +516,7 @@
       "signIn": null,
       "homepage": "https://support.broadcom.com/group/ecx/downloads",
       "page": "https://os.404x.io/iso.html?id=esxi",
-      "latest": "9.0.0",
+      "latest": "9.1.1",
       "api": "https://os.404x.io/api/v1/products/esxi.json"
     },
     {
@@ -527,7 +527,7 @@
       "signIn": null,
       "homepage": "https://support.broadcom.com/group/ecx/downloads",
       "page": "https://os.404x.io/iso.html?id=vcenter",
-      "latest": "9.0.0",
+      "latest": "9.1.1",
       "api": "https://os.404x.io/api/v1/products/vcenter.json"
     },
     {
@@ -538,7 +538,7 @@
       "signIn": null,
       "homepage": "https://www.vmware.com/products/desktop-hypervisor/workstation-and-fusion",
       "page": "https://os.404x.io/iso.html?id=vmware-workstation-pro",
-      "latest": "17.6.4",
+      "latest": "26H1u1",
       "api": "https://os.404x.io/api/v1/products/vmware-workstation-pro.json"
     },
     {
@@ -549,7 +549,7 @@
       "signIn": null,
       "homepage": "https://www.vmware.com/products/desktop-hypervisor/workstation-and-fusion",
       "page": "https://os.404x.io/iso.html?id=vmware-fusion-pro",
-      "latest": "13.6.4",
+      "latest": "26H1u1",
       "api": "https://os.404x.io/api/v1/products/vmware-fusion-pro.json"
     },
     {
@@ -560,7 +560,7 @@
       "signIn": null,
       "homepage": "https://support.broadcom.com/group/ecx/downloads",
       "page": "https://os.404x.io/iso.html?id=vmrc",
-      "latest": "13.0.0",
+      "latest": "13.1.1",
       "api": "https://os.404x.io/api/v1/products/vmrc.json"
     },
     {

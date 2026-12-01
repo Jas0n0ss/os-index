@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-01T22:55:10.599Z",
-  "updated": "2026-12-01T16:59:29.610Z",
+  "generated": "2026-12-01T23:16:24.860Z",
+  "updated": "2026-12-01T23:15:31.403Z",
   "id": "esxi",
   "name": "VMware ESXi",
   "platform": "virt",
@@ -8,53 +8,51 @@
   "signIn": null,
   "homepage": "https://support.broadcom.com/group/ecx/downloads",
   "page": "https://os.404x.io/iso.html?id=esxi",
-  "summary": "Type-1 hypervisor for bare-metal hosts. Broadcom gates the official installer behind an account; the community keeps a build list and mirrors.",
+  "summary": "Type-1 hypervisor for bare-metal hosts. The community mirror keeps the installers and depots for the 7, 8 and 9 lines.",
   "releases": [
     {
-      "id": "9.0.0",
-      "label": "9.0.0",
+      "id": "9.1.1",
+      "label": "9.1.1",
       "lts": false,
       "released": null,
       "eol": null,
       "supported": null,
-      "files": [],
-      "links": [
+      "files": [
         {
-          "label": "Build list and mirrors",
-          "url": "https://github.com/ayebrian/vmware-downloads#9x"
-        },
-        {
-          "label": "esxi.fr tracker",
-          "url": "https://esxi.fr/"
-        },
-        {
-          "label": "Broadcom downloads",
-          "url": "https://support.broadcom.com/group/ecx/downloads"
+          "name": "VMware-VMvisor-Installer-9.1.1.0.25714478.x86_64.iso",
+          "edition": "Installer",
+          "arch": "x86_64",
+          "size": 733470720,
+          "sha256": null,
+          "sha512": null,
+          "md5": null,
+          "url": "https://vmware.digiboy.ir/9.X/vCF%209.1.1/VMware-VMvisor-Installer-9.1.1.0.25714478.x86_64.iso",
+          "mirrors": []
         }
-      ]
+      ],
+      "links": []
     },
     {
-      "id": "8.0U3g",
-      "label": "8.0U3g",
+      "id": "8.0U3m",
+      "label": "8.0U3m",
       "lts": false,
       "released": null,
       "eol": null,
       "supported": null,
-      "files": [],
-      "links": [
+      "files": [
         {
-          "label": "Build list and mirrors",
-          "url": "https://github.com/ayebrian/vmware-downloads#8x"
-        },
-        {
-          "label": "esxi.fr tracker",
-          "url": "https://esxi.fr/"
-        },
-        {
-          "label": "Broadcom downloads",
-          "url": "https://support.broadcom.com/group/ecx/downloads"
+          "name": "VMware-VMvisor-Installer-8.0U3m-25926933.x86_64.iso",
+          "edition": "Installer",
+          "arch": "x86_64",
+          "size": 664614912,
+          "sha256": null,
+          "sha512": null,
+          "md5": null,
+          "url": "https://vmware.digiboy.ir/8.X/VMware-VMvisor-Installer-8.0U3m-25926933.x86_64.iso",
+          "mirrors": []
         }
-      ]
+      ],
+      "links": []
     },
     {
       "id": "7.0U3n",
@@ -63,21 +61,20 @@
       "released": null,
       "eol": null,
       "supported": null,
-      "files": [],
-      "links": [
+      "files": [
         {
-          "label": "Build list and mirrors",
-          "url": "https://github.com/ayebrian/vmware-downloads#7x"
-        },
-        {
-          "label": "esxi.fr tracker",
-          "url": "https://esxi.fr/"
-        },
-        {
-          "label": "Broadcom downloads",
-          "url": "https://support.broadcom.com/group/ecx/downloads"
+          "name": "VMware-VMvisor-Installer-7.0U3n-21930508.x86_64.iso",
+          "edition": "Installer",
+          "arch": "x86_64",
+          "size": 400605184,
+          "sha256": null,
+          "sha512": null,
+          "md5": null,
+          "url": "https://vmware.digiboy.ir/7.X/VMware-VMvisor-Installer-7.0U3n-21930508.x86_64.iso",
+          "mirrors": []
         }
-      ]
+      ],
+      "links": []
     }
   ]
 }

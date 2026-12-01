@@ -327,7 +327,15 @@
         if (release.supported === false) return 'EOL';
         if (release.lts) return 'LTS';
         if (index === 0) return 'latest';
-        if (release.build) return release.build.replace(/^(\d{4})(\d{2})(\d{2}).*/, '$1-$2-$3');
+        if (release.build) {
+            const raw = String(release.build);
+            // Windows-style builds are dates (20261102); VMware build numbers are not.
+            const date = /^(\d{4})(\d{2})(\d{2})$/.exec(raw);
+            if (date && Number(date[2]) >= 1 && Number(date[2]) <= 12 && Number(date[3]) >= 1 && Number(date[3]) <= 31) {
+                return `${date[1]}-${date[2]}-${date[3]}`;
+            }
+            return raw;
+        }
         return '';
     }
 
@@ -335,7 +343,7 @@
         const { product } = state;
         const release = product.versions.find((entry) => entry.id === state.version) ?? product.versions[0];
         state.version = release.id;
-        document.title = `${tr(product.name)} ${tr((['playbook', 'tool', 'software'].includes(product.kind)) ? 'download' : 'ISO download')} — ${window.isoSite?.name ?? location.host}`;
+        document.title = `${tr(product.name)} ${tr((['playbook', 'tool', 'software', 'installer'].includes(product.kind)) ? 'download' : 'ISO download')} — ${window.isoSite?.name ?? location.host}`;
 
         const versions = product.versions
             .map((entry, index) => `
@@ -352,7 +360,7 @@
 
         main.innerHTML = `
             <nav class="iso-crumbs" aria-label="Breadcrumb">
-                <a href="iso.html">${escapeHtml(tr(product.kind === 'software' ? 'Downloads' : 'ISO downloads'))}</a><span aria-hidden="true">/</span>
+                <a href="iso.html">${escapeHtml(tr(['software', 'installer'].includes(product.kind) ? 'Downloads' : 'ISO downloads'))}</a><span aria-hidden="true">/</span>
                 <a href="iso.html#${product.platform}">${escapeHtml(PLATFORM_LABELS[product.platform])}</a><span aria-hidden="true">/</span>
                 <span aria-current="page">${escapeHtml(product.shortName ?? product.name)}</span>
             </nav>
@@ -609,7 +617,7 @@
                             <button class="link-button" type="button" data-copy="${escapeHtml(commands(fileUrl(product, mirrorId, file), file).ps)}" title="PowerShell (Windows)">PowerShell</button>
                         </div>
                     </details>
-                    <a class="button button-quiet" href="${escapeHtml(safeUrl(fileUrl(product, mirrorId, file)))}" rel="noreferrer noopener">${ICON_DOWNLOAD} ${escapeHtml(tr(product.kind === 'playbook' ? 'Download' : 'Download ISO'))}</a>
+                    <a class="button button-quiet" href="${escapeHtml(safeUrl(fileUrl(product, mirrorId, file)))}" rel="noreferrer noopener">${ICON_DOWNLOAD} ${escapeHtml(tr(file.name.endsWith('.iso') ? 'Download ISO' : 'Download'))}</a>
                 </div>`)
             .join('');
 

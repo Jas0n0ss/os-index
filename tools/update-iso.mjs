@@ -136,9 +136,10 @@ async function listFiles(url) {
     const html = await text(url);
     if (!html) return [];
     const names = new Set();
-    for (const match of html.matchAll(/href="([^"?#/][^"?#]*)"/g)) {
-        const name = decodeURIComponent(match[1]).split('/').pop();
-        if (name && name !== '..' && !/^https?:/.test(name)) names.add(name);
+    for (const match of html.matchAll(/href="([^"?#]+)"/gi)) {
+        if (/^https?:/i.test(match[1])) continue;
+        const name = decodeURIComponent(match[1]).split('/').filter(Boolean).pop();
+        if (name && name !== '..') names.add(name);
     }
     return [...names];
 }
@@ -317,6 +318,68 @@ const scrapers = {
     },
 
     /** VirtIO drivers for Windows guests: the virtio-win ISO and guest tools, newest builds first. */
+    /**
+     * VMware's community mirror, vmware.digiboy.ir: an Apache index of ESXi,
+     * vCenter, Workstation, Fusion and VMRC builds. No checksums are published.
+     */
+    async digiboy(product, keep) {
+        const base = product.official.main;
+        const encodeFolder = (folder) => folder.replace(/^\/+|\/+$/g, '').split('/').map(encodeURIComponent).join('/');
+        const listings = new Map();
+        const list = async (folder) => {
+            const dir = `${base}${encodeFolder(folder)}/`;
+            if (!listings.has(dir)) listings.set(dir, await listFiles(dir));
+            return listings.get(dir);
+        };
+
+        const versions = new Map();
+        for (const spec of product.filePatterns) {
+            const pattern = new RegExp(spec.re);
+            for (const folder of product.folders) {
+                for (const name of await list(folder)) {
+                    const match = name.match(pattern);
+                    if (!match?.groups?.version) continue;
+                    const version = match.groups.version;
+                    const build = Number(match.groups.build ?? 0);
+                    const edition = match.groups.edition ?? spec.edition ?? 'installer';
+                    const arch = match.groups.arch ?? spec.arch ?? 'x86_64';
+                    if (!versions.has(version)) versions.set(version, { build: 0, files: new Map() });
+                    const entry = versions.get(version);
+                    entry.build = Math.max(entry.build, build);
+                    const key = `${edition}|${arch}`;
+                    const current = entry.files.get(key);
+                    if (!current || current.build < build) {
+                        entry.files.set(key, {
+                            edition, arch, name, tree: 'main', build,
+                            path: `${encodeFolder(folder)}/${encodeURIComponent(name)}`,
+                        });
+                    }
+                }
+            }
+        }
+
+        let releases = [...versions.entries()].map(([version, entry]) => ({
+            id: version,
+            label: version,
+            build: entry.build,
+            files: [...entry.files.values()].map(({ build, ...file }) => file),
+        }));
+        releases.sort((a, b) => b.build - a.build);
+
+        if (product.major) {
+            const seen = new Set();
+            releases = releases.filter((release) => {
+                const major = release.id.split('.')[0];
+                if (seen.has(major)) return false;
+                seen.add(major);
+                return true;
+            });
+            // One release per major line, newest line first.
+            releases.sort((a, b) => Number(b.id.split('.')[0]) - Number(a.id.split('.')[0]));
+        }
+        return releases.slice(0, keep);
+    },
+
     /** OpenCloudOS: ISOs per release and build; the mirrors publish no checksum files. */
     async opencloudos(product, keep) {
         const base = product.official.main;
@@ -864,6 +927,9 @@ const EDITIONS = {
     windows: 'Windows package',
     linux: 'Linux package',
     livecd: 'LiveCD',
+    installer: 'Installer',
+    appliance: 'Appliance',
+    macos: 'macOS',
     package: 'Atlas package',
     manager: 'Atlas Manager',
     desktop: 'Desktop',
@@ -953,7 +1019,7 @@ async function finishRelease(sources, release) {
 
 function publicProduct(product) {
     // Scraper inputs stay out of the published catalogue.
-    const { scraper, official, mirrorPaths, versions, eol, releases, linkApi, listing, armPage, labelMatch, versionSort, ...rest } = product;
+    const { scraper, official, mirrorPaths, versions, eol, releases, linkApi, listing, armPage, labelMatch, versionSort, folders, filePatterns, major, ...rest } = product;
     return rest;
 }
 

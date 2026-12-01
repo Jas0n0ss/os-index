@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T16:59:29.610Z",
+  "updated": "2026-12-01T23:15:31.403Z",
   "keep": 3,
   "platforms": [
     {
@@ -118,8 +118,8 @@
       "base": "https://mirrors.tuna.tsinghua.edu.cn/",
       "health": {
         "ok": true,
-        "ms": 820,
-        "checked": "2026-12-01T16:59:27.746Z"
+        "ms": 489,
+        "checked": "2026-12-01T23:15:29.894Z"
       }
     },
     {
@@ -130,8 +130,8 @@
       "base": "https://mirrors.ustc.edu.cn/",
       "health": {
         "ok": true,
-        "ms": 1133,
-        "checked": "2026-12-01T16:59:27.746Z"
+        "ms": 1001,
+        "checked": "2026-12-01T23:15:29.894Z"
       }
     },
     {
@@ -142,8 +142,8 @@
       "base": "https://mirrors.aliyun.com/",
       "health": {
         "ok": true,
-        "ms": 1309,
-        "checked": "2026-12-01T16:59:27.746Z"
+        "ms": 1212,
+        "checked": "2026-12-01T23:15:29.894Z"
       }
     },
     {
@@ -154,8 +154,8 @@
       "base": "https://mirror.xtom.com.hk/",
       "health": {
         "ok": true,
-        "ms": 454,
-        "checked": "2026-12-01T16:59:27.746Z"
+        "ms": 401,
+        "checked": "2026-12-01T23:15:29.894Z"
       }
     },
     {
@@ -166,8 +166,8 @@
       "base": "https://mirrors.xtom.jp/",
       "health": {
         "ok": true,
-        "ms": 621,
-        "checked": "2026-12-01T16:59:27.746Z"
+        "ms": 531,
+        "checked": "2026-12-01T23:15:29.894Z"
       }
     },
     {
@@ -178,8 +178,8 @@
       "base": "https://ftp.jaist.ac.jp/pub/Linux/",
       "health": {
         "ok": true,
-        "ms": 795,
-        "checked": "2026-12-01T16:59:27.746Z"
+        "ms": 698,
+        "checked": "2026-12-01T23:15:29.894Z"
       }
     },
     {
@@ -190,8 +190,8 @@
       "base": "https://mirror.freedif.org/",
       "health": {
         "ok": true,
-        "ms": 355,
-        "checked": "2026-12-01T16:59:27.746Z"
+        "ms": 348,
+        "checked": "2026-12-01T23:15:29.894Z"
       }
     },
     {
@@ -202,8 +202,8 @@
       "base": "https://mirrors.xtom.au/",
       "health": {
         "ok": true,
-        "ms": 631,
-        "checked": "2026-12-01T16:59:27.746Z"
+        "ms": 520,
+        "checked": "2026-12-01T23:15:29.894Z"
       }
     },
     {
@@ -214,8 +214,8 @@
       "base": "https://mirror.aarnet.edu.au/pub/",
       "health": {
         "ok": true,
-        "ms": 856,
-        "checked": "2026-12-01T16:59:27.746Z"
+        "ms": 915,
+        "checked": "2026-12-01T23:15:29.894Z"
       }
     },
     {
@@ -226,8 +226,8 @@
       "base": "https://mirrors.xtom.de/",
       "health": {
         "ok": true,
-        "ms": 440,
-        "checked": "2026-12-01T16:59:27.746Z"
+        "ms": 447,
+        "checked": "2026-12-01T23:15:29.894Z"
       }
     },
     {
@@ -238,8 +238,8 @@
       "base": "https://mirrors.xtom.nl/",
       "health": {
         "ok": true,
-        "ms": 332,
-        "checked": "2026-12-01T16:59:27.746Z"
+        "ms": 427,
+        "checked": "2026-12-01T23:15:29.894Z"
       }
     },
     {
@@ -250,8 +250,8 @@
       "base": "https://mirror.init7.net/",
       "health": {
         "ok": true,
-        "ms": 386,
-        "checked": "2026-12-01T16:59:27.746Z"
+        "ms": 413,
+        "checked": "2026-12-01T23:15:29.894Z"
       }
     },
     {
@@ -262,8 +262,8 @@
       "base": "https://mirrors.dotsrc.org/",
       "health": {
         "ok": true,
-        "ms": 481,
-        "checked": "2026-12-01T16:59:27.746Z"
+        "ms": 504,
+        "checked": "2026-12-01T23:15:29.894Z"
       }
     },
     {
@@ -274,8 +274,8 @@
       "base": "https://mirrors.xtom.com/",
       "health": {
         "ok": true,
-        "ms": 1027,
-        "checked": "2026-12-01T16:59:27.746Z"
+        "ms": 805,
+        "checked": "2026-12-01T23:15:29.894Z"
       }
     },
     {
@@ -286,8 +286,8 @@
       "base": "https://mirrors.edge.kernel.org/",
       "health": {
         "ok": true,
-        "ms": 405,
-        "checked": "2026-12-01T16:59:27.746Z"
+        "ms": 413,
+        "checked": "2026-12-01T23:15:29.894Z"
       }
     }
   ],
@@ -6077,64 +6077,62 @@
       "group": "hypervisor",
       "name": "VMware ESXi",
       "vendor": "VMware by Broadcom",
-      "summary": "Type-1 hypervisor for bare-metal hosts. Broadcom gates the official installer behind an account; the community keeps a build list and mirrors.",
-      "linkNote": "Community build lists mirror the current installers; the official downloads need a Broadcom account.",
+      "summary": "Type-1 hypervisor for bare-metal hosts. The community mirror keeps the installers and depots for the 7, 8 and 9 lines.",
       "monogram": "ESXi",
       "color": "#607078",
       "homepage": "https://support.broadcom.com/group/ecx/downloads",
-      "kind": "software",
+      "checksumless": true,
+      "sources": {
+        "official": {
+          "main": "https://vmware.digiboy.ir/"
+        }
+      },
       "versions": [
         {
-          "id": "9.0.0",
-          "label": "9.0.0",
-          "links": [
+          "id": "9.1.1",
+          "label": "9.1.1",
+          "build": 25714478,
+          "mirrors": [],
+          "files": [
             {
-              "label": "Build list and mirrors",
-              "url": "https://github.com/ayebrian/vmware-downloads#9x"
-            },
-            {
-              "label": "esxi.fr tracker",
-              "url": "https://esxi.fr/"
-            },
-            {
-              "label": "Broadcom downloads",
-              "url": "https://support.broadcom.com/group/ecx/downloads"
+              "edition": "Installer",
+              "arch": "x86_64",
+              "name": "VMware-VMvisor-Installer-9.1.1.0.25714478.x86_64.iso",
+              "tree": "main",
+              "path": "9.X/vCF%209.1.1/VMware-VMvisor-Installer-9.1.1.0.25714478.x86_64.iso",
+              "size": 733470720
             }
           ]
         },
         {
-          "id": "8.0U3g",
-          "label": "8.0U3g",
-          "links": [
+          "id": "8.0U3m",
+          "label": "8.0U3m",
+          "build": 25926933,
+          "mirrors": [],
+          "files": [
             {
-              "label": "Build list and mirrors",
-              "url": "https://github.com/ayebrian/vmware-downloads#8x"
-            },
-            {
-              "label": "esxi.fr tracker",
-              "url": "https://esxi.fr/"
-            },
-            {
-              "label": "Broadcom downloads",
-              "url": "https://support.broadcom.com/group/ecx/downloads"
+              "edition": "Installer",
+              "arch": "x86_64",
+              "name": "VMware-VMvisor-Installer-8.0U3m-25926933.x86_64.iso",
+              "tree": "main",
+              "path": "8.X/VMware-VMvisor-Installer-8.0U3m-25926933.x86_64.iso",
+              "size": 664614912
             }
           ]
         },
         {
           "id": "7.0U3n",
           "label": "7.0U3n",
-          "links": [
+          "build": 21930508,
+          "mirrors": [],
+          "files": [
             {
-              "label": "Build list and mirrors",
-              "url": "https://github.com/ayebrian/vmware-downloads#7x"
-            },
-            {
-              "label": "esxi.fr tracker",
-              "url": "https://esxi.fr/"
-            },
-            {
-              "label": "Broadcom downloads",
-              "url": "https://support.broadcom.com/group/ecx/downloads"
+              "edition": "Installer",
+              "arch": "x86_64",
+              "name": "VMware-VMvisor-Installer-7.0U3n-21930508.x86_64.iso",
+              "tree": "main",
+              "path": "7.X/VMware-VMvisor-Installer-7.0U3n-21930508.x86_64.iso",
+              "size": 400605184
             }
           ]
         }
@@ -6147,51 +6145,61 @@
       "name": "VMware vCenter Server",
       "vendor": "VMware by Broadcom",
       "summary": "The management plane for vSphere, shipped as the VCSA appliance image. Broadcom distributes it from the download portal.",
-      "linkNote": "Community build lists mirror the current installers; the official downloads need a Broadcom account.",
       "monogram": "vC",
       "color": "#1f4e79",
       "homepage": "https://support.broadcom.com/group/ecx/downloads",
-      "kind": "software",
+      "checksumless": true,
+      "sources": {
+        "official": {
+          "main": "https://vmware.digiboy.ir/"
+        }
+      },
       "versions": [
         {
-          "id": "9.0.0",
-          "label": "9.0.0",
-          "links": [
+          "id": "9.1.1",
+          "label": "9.1.1",
+          "build": 25712839,
+          "mirrors": [],
+          "files": [
             {
-              "label": "VCSA build list",
-              "url": "https://github.com/ayebrian/vmware-downloads#9x"
-            },
-            {
-              "label": "Broadcom downloads",
-              "url": "https://support.broadcom.com/group/ecx/downloads"
+              "edition": "Appliance",
+              "arch": "x86_64",
+              "name": "VMware-VCSA-all-9.1.1.0.25712839.iso",
+              "tree": "main",
+              "path": "9.X/vCF%209.1.1/VMware-VCSA-all-9.1.1.0.25712839.iso",
+              "size": 10428225536
             }
           ]
         },
         {
           "id": "8.0.3",
           "label": "8.0.3",
-          "links": [
+          "build": 25934264,
+          "mirrors": [],
+          "files": [
             {
-              "label": "VCSA build list",
-              "url": "https://github.com/ayebrian/vmware-downloads#8x"
-            },
-            {
-              "label": "Broadcom downloads",
-              "url": "https://support.broadcom.com/group/ecx/downloads"
+              "edition": "Appliance",
+              "arch": "x86_64",
+              "name": "VMware-VCSA-all-8.0.3-25934264.iso",
+              "tree": "main",
+              "path": "8.X/VMware-VCSA-all-8.0.3-25934264.iso",
+              "size": 13234241536
             }
           ]
         },
         {
           "id": "7.0.3",
           "label": "7.0.3",
-          "links": [
+          "build": 24927011,
+          "mirrors": [],
+          "files": [
             {
-              "label": "VCSA build list",
-              "url": "https://github.com/ayebrian/vmware-downloads#7x"
-            },
-            {
-              "label": "Broadcom downloads",
-              "url": "https://support.broadcom.com/group/ecx/downloads"
+              "edition": "Appliance",
+              "arch": "x86_64",
+              "name": "VMware-VCSA-all-7.0.3-24927011.iso",
+              "tree": "main",
+              "path": "7.X/VMware-VCSA-all-7.0.3-24927011.iso",
+              "size": 9614575616
             }
           ]
         }
@@ -6203,28 +6211,87 @@
       "group": "desktop",
       "name": "VMware Workstation Pro",
       "vendor": "VMware by Broadcom",
-      "summary": "Desktop hypervisor for Windows and Linux. Broadcom publishes trial installers; the community list tracks the current build.",
-      "linkNote": "Community build lists mirror the current installers; the official downloads need a Broadcom account.",
+      "summary": "Desktop hypervisor for Windows and Linux; the community mirror keeps the current builds.",
       "monogram": "WS",
       "color": "#607078",
       "homepage": "https://www.vmware.com/products/desktop-hypervisor/workstation-and-fusion",
-      "kind": "software",
+      "checksumless": true,
+      "kind": "installer",
+      "sources": {
+        "official": {
+          "main": "https://vmware.digiboy.ir/"
+        }
+      },
       "versions": [
         {
-          "id": "17.6.4",
-          "label": "17.6.4",
-          "links": [
+          "id": "26H1u1",
+          "label": "26H1u1",
+          "build": 25688693,
+          "mirrors": [],
+          "files": [
             {
-              "label": "Windows and Linux installers",
-              "url": "https://github.com/ayebrian/vmware-downloads#workstation--fusion"
+              "edition": "Windows package",
+              "arch": "x64",
+              "name": "VMware-Workstation-Full-26H1u1-25688693.exe",
+              "tree": "main",
+              "path": "VMware%20Worksation/VMware-Workstation-Full-26H1u1-25688693.exe",
+              "size": 280609368
             },
             {
-              "label": "Broadcom downloads",
-              "url": "https://support.broadcom.com/group/ecx/downloads"
+              "edition": "Linux package",
+              "arch": "x86_64",
+              "name": "VMware-Workstation-Full-26H1u1-25688693.x86_64.bundle",
+              "tree": "main",
+              "path": "VMware%20Worksation/VMware-Workstation-Full-26H1u1-25688693.x86_64.bundle",
+              "size": 366828204
+            }
+          ]
+        },
+        {
+          "id": "26H1",
+          "label": "26H1",
+          "build": 25388281,
+          "mirrors": [],
+          "files": [
+            {
+              "edition": "Windows package",
+              "arch": "x64",
+              "name": "VMware-Workstation-Full-26H1-25388281.exe",
+              "tree": "main",
+              "path": "VMware%20Worksation/VMware-Workstation-Full-26H1-25388281.exe",
+              "size": 287670872
             },
             {
-              "label": "Product page",
-              "url": "https://www.vmware.com/products/desktop-hypervisor/workstation-and-fusion"
+              "edition": "Linux package",
+              "arch": "x86_64",
+              "name": "VMware-Workstation-Full-26H1-25388281.x86_64.bundle",
+              "tree": "main",
+              "path": "VMware%20Worksation/VMware-Workstation-Full-26H1-25388281.x86_64.bundle",
+              "size": 340821664
+            }
+          ]
+        },
+        {
+          "id": "25H2u1",
+          "label": "25H2u1",
+          "build": 25219725,
+          "mirrors": [],
+          "files": [
+            {
+              "edition": "Windows package",
+              "arch": "x64",
+              "name": "VMware-Workstation-Full-25H2u1-25219725.exe",
+              "tree": "main",
+              "path": "VMware%20Worksation/VMware-Workstation-Full-25H2u1-25219725.exe",
+              "size": 291831176
+            },
+            {
+              "edition": "Linux package",
+              "arch": "x86_64",
+              "name": "VMware-Workstation-Full-25H2u1-25219725.x86_64.bundle",
+              "tree": "main",
+              "path": "VMware%20Worksation/VMware-Workstation-Full-25H2u1-25219725.x86_64.bundle",
+              "size": 310606197
             }
           ]
         }
@@ -6237,27 +6304,62 @@
       "name": "VMware Fusion Pro",
       "vendor": "VMware by Broadcom",
       "summary": "Desktop hypervisor for Apple silicon and Intel Macs, the macOS counterpart to Workstation.",
-      "linkNote": "Community build lists mirror the current installers; the official downloads need a Broadcom account.",
       "monogram": "F",
       "color": "#607078",
       "homepage": "https://www.vmware.com/products/desktop-hypervisor/workstation-and-fusion",
-      "kind": "software",
+      "checksumless": true,
+      "kind": "installer",
+      "sources": {
+        "official": {
+          "main": "https://vmware.digiboy.ir/"
+        }
+      },
       "versions": [
         {
-          "id": "13.6.4",
-          "label": "13.6.4",
-          "links": [
+          "id": "26H1u1",
+          "label": "26H1u1",
+          "build": 25689522,
+          "mirrors": [],
+          "files": [
             {
-              "label": "macOS installer",
-              "url": "https://github.com/ayebrian/vmware-downloads#workstation--fusion"
-            },
+              "edition": "macOS package",
+              "arch": "universal",
+              "name": "VMware-Fusion-26H1u1-25689522_universal.dmg",
+              "tree": "main",
+              "path": "VMware%20Worksation/VMware-Fusion-26H1u1-25689522_universal.dmg",
+              "size": 521403629
+            }
+          ]
+        },
+        {
+          "id": "26H1",
+          "label": "26H1",
+          "build": 25388279,
+          "mirrors": [],
+          "files": [
             {
-              "label": "Broadcom downloads",
-              "url": "https://support.broadcom.com/group/ecx/downloads"
-            },
+              "edition": "macOS package",
+              "arch": "universal",
+              "name": "VMware-Fusion-26H1-25388279_universal.dmg",
+              "tree": "main",
+              "path": "VMware%20Worksation/VMware-Fusion-26H1-25388279_universal.dmg",
+              "size": 504065184
+            }
+          ]
+        },
+        {
+          "id": "25H2u1",
+          "label": "25H2u1",
+          "build": 25219963,
+          "mirrors": [],
+          "files": [
             {
-              "label": "Product page",
-              "url": "https://www.vmware.com/products/desktop-hypervisor/workstation-and-fusion"
+              "edition": "macOS package",
+              "arch": "universal",
+              "name": "VMware-Fusion-25H2u1-25219963_universal.dmg",
+              "tree": "main",
+              "path": "VMware%20Worksation/VMware-Fusion-25H2u1-25219963_universal.dmg",
+              "size": 508374284
             }
           ]
         }
@@ -6270,37 +6372,78 @@
       "name": "VMware Remote Console",
       "vendor": "VMware by Broadcom",
       "summary": "Standalone remote console for vSphere virtual machines, for hosts without the vSphere Client.",
-      "linkNote": "Community build lists mirror the current installers; the official downloads need a Broadcom account.",
       "monogram": "RC",
       "color": "#607078",
       "homepage": "https://support.broadcom.com/group/ecx/downloads",
-      "kind": "software",
+      "checksumless": true,
+      "kind": "installer",
+      "sources": {
+        "official": {
+          "main": "https://vmware.digiboy.ir/"
+        }
+      },
       "versions": [
         {
-          "id": "13.0.0",
-          "label": "13.0.0",
-          "links": [
+          "id": "13.1.1",
+          "label": "13.1.1",
+          "build": 25665422,
+          "mirrors": [],
+          "files": [
             {
-              "label": "Build list",
-              "url": "https://github.com/ayebrian/vmware-downloads#vmrc"
-            },
-            {
-              "label": "Broadcom downloads",
-              "url": "https://support.broadcom.com/group/ecx/downloads"
+              "edition": "Windows package",
+              "arch": "x64",
+              "name": "VMware-VMRC-13.1.1.25665422_x64.exe",
+              "tree": "main",
+              "path": "VMware%20Remote%20Console/VMware-VMRC-13.1.1.25665422_x64.exe",
+              "size": 62258776
             }
           ]
         },
         {
-          "id": "12.0.5",
-          "label": "12.0.5",
-          "links": [
+          "id": "13.1.0",
+          "label": "13.1.0",
+          "build": 25236164,
+          "mirrors": [],
+          "files": [
             {
-              "label": "Build list",
-              "url": "https://github.com/ayebrian/vmware-downloads#vmrc"
+              "edition": "Windows package",
+              "arch": "x64",
+              "name": "VMware-VMRC-13.1.0.25236164_x64.exe",
+              "tree": "main",
+              "path": "VMware%20Remote%20Console/VMware-VMRC-13.1.0.25236164_x64.exe",
+              "size": 62639704
             },
             {
-              "label": "Broadcom downloads",
-              "url": "https://support.broadcom.com/group/ecx/downloads"
+              "edition": "Linux package",
+              "arch": "x86_64",
+              "name": "VMware-Remote-Console-13.1.0.25236164.x86_64.bundle",
+              "tree": "main",
+              "path": "VMware%20Remote%20Console/VMware-Remote-Console-13.1.0.25236164.x86_64.bundle",
+              "size": 69532957
+            }
+          ]
+        },
+        {
+          "id": "13.0.0",
+          "label": "13.0.0",
+          "build": 24645870,
+          "mirrors": [],
+          "files": [
+            {
+              "edition": "Windows package",
+              "arch": "x64",
+              "name": "VMware-VMRC-13.0.0.0.24645870.exe",
+              "tree": "main",
+              "path": "VMware%20Remote%20Console/VMware-VMRC-13.0.0.0.24645870.exe",
+              "size": 104507928
+            },
+            {
+              "edition": "Linux package",
+              "arch": "x86_64",
+              "name": "VMware-Remote-Console-13.0.0.0.24645870.x86_64.bundle",
+              "tree": "main",
+              "path": "VMware%20Remote%20Console/VMware-Remote-Console-13.0.0.0.24645870.x86_64.bundle",
+              "size": 74613502
             }
           ]
         }

@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-01T22:55:10.599Z",
-  "updated": "2026-12-01T16:59:29.610Z",
+  "generated": "2026-12-01T23:16:24.860Z",
+  "updated": "2026-12-01T23:15:31.403Z",
   "id": "vmrc",
   "name": "VMware Remote Console",
   "platform": "virt",
@@ -11,42 +11,92 @@
   "summary": "Standalone remote console for vSphere virtual machines, for hosts without the vSphere Client.",
   "releases": [
     {
+      "id": "13.1.1",
+      "label": "13.1.1",
+      "lts": false,
+      "released": null,
+      "eol": null,
+      "supported": null,
+      "files": [
+        {
+          "name": "VMware-VMRC-13.1.1.25665422_x64.exe",
+          "edition": "Windows package",
+          "arch": "x64",
+          "size": 62258776,
+          "sha256": null,
+          "sha512": null,
+          "md5": null,
+          "url": "https://vmware.digiboy.ir/VMware%20Remote%20Console/VMware-VMRC-13.1.1.25665422_x64.exe",
+          "mirrors": []
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "13.1.0",
+      "label": "13.1.0",
+      "lts": false,
+      "released": null,
+      "eol": null,
+      "supported": null,
+      "files": [
+        {
+          "name": "VMware-VMRC-13.1.0.25236164_x64.exe",
+          "edition": "Windows package",
+          "arch": "x64",
+          "size": 62639704,
+          "sha256": null,
+          "sha512": null,
+          "md5": null,
+          "url": "https://vmware.digiboy.ir/VMware%20Remote%20Console/VMware-VMRC-13.1.0.25236164_x64.exe",
+          "mirrors": []
+        },
+        {
+          "name": "VMware-Remote-Console-13.1.0.25236164.x86_64.bundle",
+          "edition": "Linux package",
+          "arch": "x86_64",
+          "size": 69532957,
+          "sha256": null,
+          "sha512": null,
+          "md5": null,
+          "url": "https://vmware.digiboy.ir/VMware%20Remote%20Console/VMware-Remote-Console-13.1.0.25236164.x86_64.bundle",
+          "mirrors": []
+        }
+      ],
+      "links": []
+    },
+    {
       "id": "13.0.0",
       "label": "13.0.0",
       "lts": false,
       "released": null,
       "eol": null,
       "supported": null,
-      "files": [],
-      "links": [
+      "files": [
         {
-          "label": "Build list",
-          "url": "https://github.com/ayebrian/vmware-downloads#vmrc"
+          "name": "VMware-VMRC-13.0.0.0.24645870.exe",
+          "edition": "Windows package",
+          "arch": "x64",
+          "size": 104507928,
+          "sha256": null,
+          "sha512": null,
+          "md5": null,
+          "url": "https://vmware.digiboy.ir/VMware%20Remote%20Console/VMware-VMRC-13.0.0.0.24645870.exe",
+          "mirrors": []
         },
         {
-          "label": "Broadcom downloads",
-          "url": "https://support.broadcom.com/group/ecx/downloads"
+          "name": "VMware-Remote-Console-13.0.0.0.24645870.x86_64.bundle",
+          "edition": "Linux package",
+          "arch": "x86_64",
+          "size": 74613502,
+          "sha256": null,
+          "sha512": null,
+          "md5": null,
+          "url": "https://vmware.digiboy.ir/VMware%20Remote%20Console/VMware-Remote-Console-13.0.0.0.24645870.x86_64.bundle",
+          "mirrors": []
         }
-      ]
-    },
-    {
-      "id": "12.0.5",
-      "label": "12.0.5",
-      "lts": false,
-      "released": null,
-      "eol": null,
-      "supported": null,
-      "files": [],
-      "links": [
-        {
-          "label": "Build list",
-          "url": "https://github.com/ayebrian/vmware-downloads#vmrc"
-        },
-        {
-          "label": "Broadcom downloads",
-          "url": "https://support.broadcom.com/group/ecx/downloads"
-        }
-      ]
+      ],
+      "links": []
     }
   ]
 }

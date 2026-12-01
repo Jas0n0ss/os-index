@@ -77,7 +77,7 @@ for (const product of data.products ?? []) {
         }
         for (const file of version.files ?? []) {
             check(Boolean(product.checksumless) || /^[0-9a-f]{64}$/.test(file.sha256 ?? '') || /^[0-9a-f]{128}$/.test(file.sha512 ?? '') || /^[0-9a-f]{32}$/.test(file.md5 ?? ''), `${where}: ${file.name} has no checksum`);
-            check(product.kind === 'playbook' || product.kind === 'tool' ? /\.(atlaspkg|apbx|exe|zip|tar\.gz|iso|img|usb|efi|kpxe|dmg|AppImage)$/.test(file.name ?? '') : /\.iso$/.test(file.name ?? ''), `${where}: ${file.name} is not an ISO`);
+            check(['playbook', 'tool', 'installer'].includes(product.kind) ? /\.(atlaspkg|apbx|exe|zip|tar\.gz|iso|img|usb|efi|kpxe|dmg|bundle|msi|pkg|AppImage)$/.test(file.name ?? '') : /\.iso$/.test(file.name ?? ''), `${where}: ${file.name} is not an ISO`);
             check(Boolean(product.sources.official[file.tree]), `${where}: ${file.name} uses unknown tree "${file.tree}"`);
             check(typeof file.path === 'string' && !file.path.startsWith('/') && !file.path.includes('..'), `${where}: ${file.name} has a bad path`);
         }

@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-01T22:55:10.599Z",
-  "updated": "2026-12-01T16:59:29.610Z",
+  "generated": "2026-12-01T23:16:24.860Z",
+  "updated": "2026-12-01T23:15:31.403Z",
   "id": "vcenter",
   "name": "VMware vCenter Server",
   "platform": "virt",
@@ -11,23 +11,26 @@
   "summary": "The management plane for vSphere, shipped as the VCSA appliance image. Broadcom distributes it from the download portal.",
   "releases": [
     {
-      "id": "9.0.0",
-      "label": "9.0.0",
+      "id": "9.1.1",
+      "label": "9.1.1",
       "lts": false,
       "released": null,
       "eol": null,
       "supported": null,
-      "files": [],
-      "links": [
+      "files": [
         {
-          "label": "VCSA build list",
-          "url": "https://github.com/ayebrian/vmware-downloads#9x"
-        },
-        {
-          "label": "Broadcom downloads",
-          "url": "https://support.broadcom.com/group/ecx/downloads"
+          "name": "VMware-VCSA-all-9.1.1.0.25712839.iso",
+          "edition": "Appliance",
+          "arch": "x86_64",
+          "size": 10428225536,
+          "sha256": null,
+          "sha512": null,
+          "md5": null,
+          "url": "https://vmware.digiboy.ir/9.X/vCF%209.1.1/VMware-VCSA-all-9.1.1.0.25712839.iso",
+          "mirrors": []
         }
-      ]
+      ],
+      "links": []
     },
     {
       "id": "8.0.3",
@@ -36,17 +39,20 @@
       "released": null,
       "eol": null,
       "supported": null,
-      "files": [],
-      "links": [
+      "files": [
         {
-          "label": "VCSA build list",
-          "url": "https://github.com/ayebrian/vmware-downloads#8x"
-        },
-        {
-          "label": "Broadcom downloads",
-          "url": "https://support.broadcom.com/group/ecx/downloads"
+          "name": "VMware-VCSA-all-8.0.3-25934264.iso",
+          "edition": "Appliance",
+          "arch": "x86_64",
+          "size": 13234241536,
+          "sha256": null,
+          "sha512": null,
+          "md5": null,
+          "url": "https://vmware.digiboy.ir/8.X/VMware-VCSA-all-8.0.3-25934264.iso",
+          "mirrors": []
         }
-      ]
+      ],
+      "links": []
     },
     {
       "id": "7.0.3",
@@ -55,17 +61,20 @@
       "released": null,
       "eol": null,
       "supported": null,
-      "files": [],
-      "links": [
+      "files": [
         {
-          "label": "VCSA build list",
-          "url": "https://github.com/ayebrian/vmware-downloads#7x"
-        },
-        {
-          "label": "Broadcom downloads",
-          "url": "https://support.broadcom.com/group/ecx/downloads"
+          "name": "VMware-VCSA-all-7.0.3-24927011.iso",
+          "edition": "Appliance",
+          "arch": "x86_64",
+          "size": 9614575616,
+          "sha256": null,
+          "sha512": null,
+          "md5": null,
+          "url": "https://vmware.digiboy.ir/7.X/VMware-VCSA-all-7.0.3-24927011.iso",
+          "mirrors": []
         }
-      ]
+      ],
+      "links": []
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-01T22:55:10.599Z",
-  "updated": "2026-12-01T16:59:29.610Z",
+  "generated": "2026-12-01T23:16:24.860Z",
+  "updated": "2026-12-01T23:15:31.403Z",
   "id": "vmware-fusion-pro",
   "name": "VMware Fusion Pro",
   "platform": "virt",
@@ -11,27 +11,70 @@
   "summary": "Desktop hypervisor for Apple silicon and Intel Macs, the macOS counterpart to Workstation.",
   "releases": [
     {
-      "id": "13.6.4",
-      "label": "13.6.4",
+      "id": "26H1u1",
+      "label": "26H1u1",
       "lts": false,
       "released": null,
       "eol": null,
       "supported": null,
-      "files": [],
-      "links": [
+      "files": [
         {
-          "label": "macOS installer",
-          "url": "https://github.com/ayebrian/vmware-downloads#workstation--fusion"
-        },
-        {
-          "label": "Broadcom downloads",
-          "url": "https://support.broadcom.com/group/ecx/downloads"
-        },
-        {
-          "label": "Product page",
-          "url": "https://www.vmware.com/products/desktop-hypervisor/workstation-and-fusion"
+          "name": "VMware-Fusion-26H1u1-25689522_universal.dmg",
+          "edition": "macOS package",
+          "arch": "universal",
+          "size": 521403629,
+          "sha256": null,
+          "sha512": null,
+          "md5": null,
+          "url": "https://vmware.digiboy.ir/VMware%20Worksation/VMware-Fusion-26H1u1-25689522_universal.dmg",
+          "mirrors": []
         }
-      ]
+      ],
+      "links": []
+    },
+    {
+      "id": "26H1",
+      "label": "26H1",
+      "lts": false,
+      "released": null,
+      "eol": null,
+      "supported": null,
+      "files": [
+        {
+          "name": "VMware-Fusion-26H1-25388279_universal.dmg",
+          "edition": "macOS package",
+          "arch": "universal",
+          "size": 504065184,
+          "sha256": null,
+          "sha512": null,
+          "md5": null,
+          "url": "https://vmware.digiboy.ir/VMware%20Worksation/VMware-Fusion-26H1-25388279_universal.dmg",
+          "mirrors": []
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "25H2u1",
+      "label": "25H2u1",
+      "lts": false,
+      "released": null,
+      "eol": null,
+      "supported": null,
+      "files": [
+        {
+          "name": "VMware-Fusion-25H2u1-25219963_universal.dmg",
+          "edition": "macOS package",
+          "arch": "universal",
+          "size": 508374284,
+          "sha256": null,
+          "sha512": null,
+          "md5": null,
+          "url": "https://vmware.digiboy.ir/VMware%20Worksation/VMware-Fusion-25H2u1-25219963_universal.dmg",
+          "mirrors": []
+        }
+      ],
+      "links": []
     }
   ]
 }

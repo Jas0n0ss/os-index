@@ -847,6 +847,11 @@
         "Desktop hypervisor for Apple silicon and Intel Macs, the macOS counterpart to Workstation.": "面向 Apple 芯片与 Intel Mac 的桌面虚拟化软件，Workstation 的 macOS 版本。",
         "Standalone remote console for vSphere virtual machines, for hosts without the vSphere Client.": "独立的 vSphere 虚拟机远程控制台，适用于没有 vSphere Client 的机器。",
         "Community build lists mirror the current installers; the official downloads need a Broadcom account.": "社区构建列表收录了当前的安装包；官方下载需要 Broadcom 账号。",
+        "Type-1 hypervisor for bare-metal hosts. The community mirror keeps the installers and depots for the 7, 8 and 9 lines.": "面向物理服务器的裸金属 Type-1 虚拟化平台。社区镜像收录了 7、8、9 三个大版本的安装镜像与 depot。",
+        "Desktop hypervisor for Windows and Linux; the community mirror keeps the current builds.": "面向 Windows 与 Linux 的桌面虚拟化软件，社区镜像收录当前构建。",
+        "Installer": "安装镜像",
+        "Appliance": "虚拟设备",
+        "macOS": "macOS",
     };
     const DICT = { zh: ZH, en: {} };
     let lang = 'en';

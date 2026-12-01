@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-01T22:55:10.599Z",
-  "updated": "2026-12-01T16:59:29.610Z",
+  "generated": "2026-12-01T23:16:24.860Z",
+  "updated": "2026-12-01T23:15:31.403Z",
   "id": "vmware-workstation-pro",
   "name": "VMware Workstation Pro",
   "platform": "virt",
@@ -8,30 +8,106 @@
   "signIn": null,
   "homepage": "https://www.vmware.com/products/desktop-hypervisor/workstation-and-fusion",
   "page": "https://os.404x.io/iso.html?id=vmware-workstation-pro",
-  "summary": "Desktop hypervisor for Windows and Linux. Broadcom publishes trial installers; the community list tracks the current build.",
+  "summary": "Desktop hypervisor for Windows and Linux; the community mirror keeps the current builds.",
   "releases": [
     {
-      "id": "17.6.4",
-      "label": "17.6.4",
+      "id": "26H1u1",
+      "label": "26H1u1",
       "lts": false,
       "released": null,
       "eol": null,
       "supported": null,
-      "files": [],
-      "links": [
+      "files": [
         {
-          "label": "Windows and Linux installers",
-          "url": "https://github.com/ayebrian/vmware-downloads#workstation--fusion"
+          "name": "VMware-Workstation-Full-26H1u1-25688693.exe",
+          "edition": "Windows package",
+          "arch": "x64",
+          "size": 280609368,
+          "sha256": null,
+          "sha512": null,
+          "md5": null,
+          "url": "https://vmware.digiboy.ir/VMware%20Worksation/VMware-Workstation-Full-26H1u1-25688693.exe",
+          "mirrors": []
         },
         {
-          "label": "Broadcom downloads",
-          "url": "https://support.broadcom.com/group/ecx/downloads"
-        },
-        {
-          "label": "Product page",
-          "url": "https://www.vmware.com/products/desktop-hypervisor/workstation-and-fusion"
+          "name": "VMware-Workstation-Full-26H1u1-25688693.x86_64.bundle",
+          "edition": "Linux package",
+          "arch": "x86_64",
+          "size": 366828204,
+          "sha256": null,
+          "sha512": null,
+          "md5": null,
+          "url": "https://vmware.digiboy.ir/VMware%20Worksation/VMware-Workstation-Full-26H1u1-25688693.x86_64.bundle",
+          "mirrors": []
         }
-      ]
+      ],
+      "links": []
+    },
+    {
+      "id": "26H1",
+      "label": "26H1",
+      "lts": false,
+      "released": null,
+      "eol": null,
+      "supported": null,
+      "files": [
+        {
+          "name": "VMware-Workstation-Full-26H1-25388281.exe",
+          "edition": "Windows package",
+          "arch": "x64",
+          "size": 287670872,
+          "sha256": null,
+          "sha512": null,
+          "md5": null,
+          "url": "https://vmware.digiboy.ir/VMware%20Worksation/VMware-Workstation-Full-26H1-25388281.exe",
+          "mirrors": []
+        },
+        {
+          "name": "VMware-Workstation-Full-26H1-25388281.x86_64.bundle",
+          "edition": "Linux package",
+          "arch": "x86_64",
+          "size": 340821664,
+          "sha256": null,
+          "sha512": null,
+          "md5": null,
+          "url": "https://vmware.digiboy.ir/VMware%20Worksation/VMware-Workstation-Full-26H1-25388281.x86_64.bundle",
+          "mirrors": []
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "25H2u1",
+      "label": "25H2u1",
+      "lts": false,
+      "released": null,
+      "eol": null,
+      "supported": null,
+      "files": [
+        {
+          "name": "VMware-Workstation-Full-25H2u1-25219725.exe",
+          "edition": "Windows package",
+          "arch": "x64",
+          "size": 291831176,
+          "sha256": null,
+          "sha512": null,
+          "md5": null,
+          "url": "https://vmware.digiboy.ir/VMware%20Worksation/VMware-Workstation-Full-25H2u1-25219725.exe",
+          "mirrors": []
+        },
+        {
+          "name": "VMware-Workstation-Full-25H2u1-25219725.x86_64.bundle",
+          "edition": "Linux package",
+          "arch": "x86_64",
+          "size": 310606197,
+          "sha256": null,
+          "sha512": null,
+          "md5": null,
+          "url": "https://vmware.digiboy.ir/VMware%20Worksation/VMware-Workstation-Full-25H2u1-25219725.x86_64.bundle",
+          "mirrors": []
+        }
+      ],
+      "links": []
     }
   ]
 }
