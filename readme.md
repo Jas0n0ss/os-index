@@ -4,8 +4,8 @@ os.404x.io
 **[os.404x.io](https://os.404x.io)** (formerly iso.404x.io and MSDL) is a static index of
 official operating system images:
 
-- **Windows** — every release Microsoft still serves (retail, Arm64, Server), plus Office and
-  SQL Server;
+- **Windows** — every release Microsoft still serves (retail, Arm64, Server), the archived
+  LTSC releases, plus Office and SQL Server;
 - **Linux** — Ubuntu, CentOS Stream, Rocky Linux, Red Hat Enterprise Linux, Deepin, UOS,
   openEuler and Kali;
 - **Virtualisation** — Proxmox VE and VirtIO drivers.
@@ -29,6 +29,7 @@ Pages
 | `chocolatey.html` | Install Chocolatey and build a `choco install` command from 150+ packages |
 | `office.html` | Download and install Office: ODT route, ready-made C2R images, checks |
 | `activation.html` | Step-by-step guide to the MAS one-line command for Windows and Office |
+| `uup.html` | Build a Windows ISO from Windows Update packages with UUP dump: the site flow, the scripts for Windows / Linux / macOS, and the oscdimg / mkisofs commands |
 | `404.html` | Self-contained not-found page |
 
 **Activation** explains the Microsoft Activation Scripts one-liner
@@ -45,10 +46,18 @@ Products listed
 | Windows 11 | Software Download connector | x64 and Arm64, retail channel |
 | Windows 10 | Software Download connector | The editions Microsoft still publishes |
 | Windows Server | Microsoft Evaluation Center | 180-day evaluation ISOs, linked per language; the Chinese retail ISO is offered as a magnet link |
+| Archive | `data/archive.config.json` | Windows 10 LTSC 2021/2019, LTSB 2016 and Windows 11 LTSC 2024 — HTTP mirrors of Microsoft's own ISOs |
 
-**Windows 8 / 8.1 is deliberately excluded.** The curation policy in
-`data/catalog.config.json` drops it, and `tools/validate-products.mjs` fails the build if a
-Windows 8.x entry ever reaches `data/products.json`.
+The archive keeps the **latest three releases of each line** (Windows 10 LTSC 2021 → 2019 → 2016).
+Those ISOs come from the HTTP mirrors
+[massgrave.dev](https://massgrave.dev/genuine-installation-media) publishes for Microsoft's
+media; magnet and HTTP links are preferred, eD2k is not used. **Windows 7 and 8.x stay
+excluded**: the curation policy in `data/catalog.config.json` drops them and
+`tools/validate-products.mjs` fails if one ever reaches `data/products.json`.
+
+**Language policy.** Windows products list Chinese (Simplified) and English only: `locales` in
+`data/catalog.config.json` filters the Evaluation Center links, `js/msdl.js` filters the
+connector's SKU languages, and the validator rejects any other locale in an archive entry.
 
 The data
 --------
@@ -89,6 +98,36 @@ node tools/check-assets.mjs                # every local href/src/font resolves
 Pinned products (`"pinned": true`) survive automatic pruning — that is how the Windows 10
 entries stay listed.
 
+### Archive releases
+
+`data/archive.config.json` holds the Windows releases Microsoft no longer publishes on its
+download pages. Each product lists its ISO files with a locale, an architecture, the file name
+and an HTTP `url`; `tools/update-products.mjs` copies them into `data/products.json` with
+`"source": "archive"` and pins them, so pruning never drops them.
+
+```json
+{
+  "id": "windows-10-ltsc-2021",
+  "name": "Windows 10 LTSC 2021",
+  "version": "2021",
+  "build": "19044.1288",
+  "arch": "x64",
+  "links": [
+    {
+      "locale": "zh-CN",
+      "arch": "x64",
+      "file": "zh-cn_windows_10_enterprise_ltsc_2021_x64_dvd_033b7312.iso",
+      "url": "https://buzzheavier.com/h1yn52aj10ft"
+    }
+  ]
+}
+```
+
+`windows.html` shows the family as **Archive**; its product pages list every file with a
+download link and a copy button, no language step. `tools/validate-products.mjs` requires an
+HTTPS link and an `.iso` file name, and `tools/check-links.mjs` probes every archive URL daily.
+To add or refresh a release, edit the JSON file — the next catalog run carries it through.
+
 ### Chinese Windows Server ISOs
 
 Each `evalPages` entry in `data/catalog.config.json` may also carry a `torrents` list: the
@@ -122,8 +161,9 @@ JSON API exposes them under each release.
 2. scans the next 300 product IDs for newly published releases,
 3. refreshes the Windows Server evaluation links and their build numbers, and carries the
    Chinese ISO magnet links from the policy file,
-4. refreshes the Chocolatey package list,
-5. validates both files and commits them when anything changed.
+4. carries the hand-kept archive releases from `data/archive.config.json`,
+5. refreshes the Chocolatey package list,
+6. validates both files and commits them when anything changed.
 
 `.github/workflows/validate.yml` runs on every push and pull request: syntax-checks the scripts,
 validates both data files against their policies, and verifies that every local stylesheet,
@@ -178,6 +218,26 @@ node tools/validate-iso.mjs          # structural check (runs in CI)
   releases in the config by hand and link to the vendor's portal.
 - If a vendor is unreachable the previous entry is kept, so one flaky server never empties a page.
 
+**Chinese SQL Server images.** A version can also carry an `images` list for editions Microsoft
+only publishes over eD2k or BitTorrent:
+
+```json
+"images": [
+  {
+    "label": "Enterprise (x64)",
+    "links": [
+      "ed2k://|file|cn_sql_server_2019_enterprise_x64_dvd_2bfe815a.iso|1632086016|58C2…|/",
+      "magnet:?xt=urn:btih:…&dn=…iso&xl=1632086016"
+    ]
+  }
+]
+```
+
+`tools/update-iso.mjs` parses every link, checks that two links to the same ISO agree on the
+file name and size, and publishes one `{ label, file, size, links: [{ kind, url }] }` entry per
+edition. `tools/validate-iso.mjs` rejects a malformed link, `tools/check-links.mjs` skips eD2k
+and magnet URLs (they are not HTTP resources), and the JSON API exposes the list.
+
 **Nearest mirror.** `iso.config.json` lists public mirrors worldwide with their country and
 region (mainland China, Asia, Oceania, Europe, Americas). For every release the updater asks
 each mirror for the release's first file and only offers the mirrors that have it. In the
@@ -212,7 +272,8 @@ Catalogue sources
 
 The top menus are **Linux**, **Microsoft**, **Virtualisation** and **Tools**. Each product's menu and
 overview group comes from `platforms[].groups` in `data/iso.config.json` (for example Linux →
-General purpose, Enterprise (RHEL family), Desktop & security, China, NAS & storage), and
+General purpose, Enterprise (RHEL family), Desktop & security, China, NAS & storage; Microsoft →
+Windows, Database), and
 `tools/validate-iso.mjs` fails if a product names a group its platform does not define.
 
 | Product | Source | Notes |
@@ -226,7 +287,9 @@ General purpose, Enterprise (RHEL family), Desktop & security, China, NAS & stor
 | UOS desktop | UnionTech link API | `/uos/` route on the API worker fetches a fresh link per download |
 | VirtIO drivers | fedorapeople.org | no published ISO checksum; direct links |
 | fnOS (飞牛 NAS) | fnnas.com download page | current version only; the vendor blocks downloads linked from other sites, so the page links to its download page |
-| SQL Server 2022 / 2019 | Microsoft fwlinks | direct Developer installers |
+| SQL Server 2025 / 2022 / 2019 | Microsoft fwlinks and Chinese ISOs | direct Developer installers; Chinese editions as eD2k and magnet links (Microsoft → Database) |
+| Windows LTSC | massgrave.dev HTTP mirrors | Microsoft's own ISOs, kept by hand in `data/archive.config.json`, latest three releases per line |
+| UUP dump | Microsoft's Windows Update servers | `uup.html` documents building any current or Insider ISO; ready-made mirrors are on massgrave.dev |
 | RHEL | Red Hat Customer Portal API | optional `RH_OFFLINE_TOKEN` secret: the daily job reads point releases and SHA-256 (metadata only); downloads stay on Red Hat's portal with each visitor's own login, plus a bring-your-own-token script |
 | UOS server | vendor portal | sign-in or registration required; no official public route |
 
@@ -363,6 +426,7 @@ index.html                  home hub (css/hub.css, js/hub.js)
 windows.html                the Windows catalogue
 iso.html                    Linux / virtualisation / tools / SQL Server images
 chocolatey.html             the package builder
+uup.html                    UUP dump ISO-building guide
 404.html                    self-contained not-found page
 css/style.css               design tokens, layout, components
 js/msdl.js                  catalogue, picker, routing, download flow
@@ -372,6 +436,7 @@ js/iso.js                   ISO pages and nearest-mirror choice
 js/choco.js                 Chocolatey builder
 data/products.json          generated Windows catalogue
 data/catalog.config.json    curation policy
+data/archive.config.json    hand-kept Windows LTSC releases
 data/iso.json               generated Linux / virtualisation / tools catalogue
 data/iso.config.json        its products, mirrors and curation policy
 data/chocolatey.json        generated package catalogue
