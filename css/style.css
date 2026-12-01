@@ -2407,6 +2407,7 @@ button.nav-link:hover {
 .plat-windows { background: #0078d4; }
 .plat-linux { background: #f2b51b; color: #1d1d1f; }
 .plat-database { background: #0b7285; }
+.plat-router { background: #7c3aed; }
 .plat-virt { background: #607078; }
 .plat-tools { background: #8a5a2b; }
 

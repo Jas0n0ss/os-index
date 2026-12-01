@@ -78,10 +78,12 @@ const header = `<header class="site-header">
                 <div class="drop" id="menu-database" popover="auto"><p class="mega-fallback"><a href="iso.html#database">All database downloads</a></p></div>
                 <button class="nav-link menu-trigger" type="button" popovertarget="menu-virt" aria-expanded="false" aria-controls="menu-virt">Virtualisation ${CHEVRON}</button>
                 <div class="drop" id="menu-virt" popover="auto"><p class="mega-fallback"><a href="iso.html#virt">All virtualisation products</a></p></div>
+                <button class="nav-link menu-trigger" type="button" popovertarget="menu-router" aria-expanded="false" aria-controls="menu-router">Router ${CHEVRON}</button>
+                <div class="drop" id="menu-router" popover="auto"><p class="mega-fallback"><a href="iso.html#router">All router firmware</a></p></div>
                 <button class="nav-link menu-trigger" type="button" popovertarget="menu-tools" aria-expanded="false" aria-controls="menu-tools">Tools ${CHEVRON}</button>
                 <div class="drop" id="menu-tools" popover="auto"><p class="mega-fallback"><a href="iso.html#tools">All tools</a><a href="tools.html">Toolbox</a></p></div>
                 <button class="nav-link menu-trigger menu-all-trigger" type="button" popovertarget="menu-all" aria-expanded="false" aria-controls="menu-all">Menu ${CHEVRON}</button>
-                <div class="mega" id="menu-all" popover="auto"><p class="mega-fallback"><a href="iso.html#linux">Linux</a><a href="windows.html">Microsoft</a><a href="iso.html#database">Database</a><a href="iso.html#virt">Virtualisation</a><a href="iso.html#tools">Tools</a></p></div>
+                <div class="mega" id="menu-all" popover="auto"><p class="mega-fallback"><a href="iso.html#linux">Linux</a><a href="windows.html">Microsoft</a><a href="iso.html#database">Database</a><a href="iso.html#virt">Virtualisation</a><a href="iso.html#router">Router</a><a href="iso.html#tools">Tools</a></p></div>
             </nav>
 
             <div class="header-tools">

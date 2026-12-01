@@ -42,7 +42,7 @@ for (const product of data.products ?? []) {
     check(typeof product.summary === 'string' && product.summary.length > 0, `${label}: missing summary`);
     check(isHttps(product.homepage), `${label}: homepage must be https`);
     check(Array.isArray(product.versions) && product.versions.length > 0, `${label}: no versions`);
-    check((product.versions ?? []).length <= keep, `${label}: more than ${keep} versions`);
+    check((product.versions ?? []).length <= (product.maxVersions ?? keep), `${label}: more than ${product.maxVersions ?? keep} versions`);
 
     for (const version of product.versions ?? []) {
         const where = `${label} ${version.label}`;

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T23:16:24.860Z",
+  "generated": "2026-12-01T23:32:40.946Z",
   "site": "https://os.404x.io",
   "products": [
     {
@@ -562,6 +562,72 @@
       "page": "https://os.404x.io/iso.html?id=vmrc",
       "latest": "13.1.1",
       "api": "https://os.404x.io/api/v1/products/vmrc.json"
+    },
+    {
+      "id": "asus-rt-be88u",
+      "name": "ASUS RT-BE88U",
+      "platform": "router",
+      "vendor": "ASUS",
+      "signIn": null,
+      "homepage": "https://www.asus.com/networking-iot-servers/wifi-routers/asus-wifi-routers/rt-be88u/",
+      "page": "https://os.404x.io/iso.html?id=asus-rt-be88u",
+      "latest": "Merlin 3006.102.9",
+      "api": "https://os.404x.io/api/v1/products/asus-rt-be88u.json"
+    },
+    {
+      "id": "xiaomi-cr660x",
+      "name": "Xiaomi CR660x",
+      "platform": "router",
+      "vendor": "Xiaomi",
+      "signIn": null,
+      "homepage": "https://openwrt.org/toh/xiaomi/cr660x",
+      "page": "https://os.404x.io/iso.html?id=xiaomi-cr660x",
+      "latest": "OpenWrt 25.12.6",
+      "api": "https://os.404x.io/api/v1/products/xiaomi-cr660x.json"
+    },
+    {
+      "id": "nanopi-r2s",
+      "name": "NanoPi R2S",
+      "platform": "router",
+      "vendor": "FriendlyElec",
+      "signIn": null,
+      "homepage": "https://www.friendlyelec.com/",
+      "page": "https://os.404x.io/iso.html?id=nanopi-r2s",
+      "latest": "OpenWrt 25.12.6",
+      "api": "https://os.404x.io/api/v1/products/nanopi-r2s.json"
+    },
+    {
+      "id": "raspberry-pi-4b",
+      "name": "Raspberry Pi 4B",
+      "platform": "router",
+      "vendor": "Raspberry Pi",
+      "signIn": null,
+      "homepage": "https://www.raspberrypi.com/products/raspberry-pi-4-model-b/",
+      "page": "https://os.404x.io/iso.html?id=raspberry-pi-4b",
+      "latest": "OpenWrt 25.12.6",
+      "api": "https://os.404x.io/api/v1/products/raspberry-pi-4b.json"
+    },
+    {
+      "id": "openwrt-x86",
+      "name": "x86 soft router",
+      "platform": "router",
+      "vendor": "OpenWrt project",
+      "signIn": null,
+      "homepage": "https://openwrt.org/",
+      "page": "https://os.404x.io/iso.html?id=openwrt-x86",
+      "latest": "OpenWrt 25.12.6",
+      "api": "https://os.404x.io/api/v1/products/openwrt-x86.json"
+    },
+    {
+      "id": "beeconmini-ac1",
+      "name": "Beeconmini AC1",
+      "platform": "router",
+      "vendor": "Beeconmini",
+      "signIn": null,
+      "homepage": "https://openwrt.org/toh/beeconmini/ac1",
+      "page": "https://os.404x.io/iso.html?id=beeconmini-ac1",
+      "latest": "OpenWrt 25.12.6",
+      "api": "https://os.404x.io/api/v1/products/beeconmini-ac1.json"
     },
     {
       "id": "windows-11",

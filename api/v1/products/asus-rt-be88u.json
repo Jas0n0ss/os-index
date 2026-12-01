@@ -1,0 +1,113 @@
+{
+  "generated": "2026-12-01T23:32:40.946Z",
+  "updated": "2026-12-01T23:15:31.403Z",
+  "id": "asus-rt-be88u",
+  "name": "ASUS RT-BE88U",
+  "platform": "router",
+  "vendor": "ASUS",
+  "signIn": null,
+  "homepage": "https://www.asus.com/networking-iot-servers/wifi-routers/asus-wifi-routers/rt-be88u/",
+  "page": "https://os.404x.io/iso.html?id=asus-rt-be88u",
+  "summary": "Wi-Fi 7 router. Community firmware lines (Merlin, Reaper, SWRT, fancyss) and ASUS's GPL source all cover it.",
+  "releases": [
+    {
+      "id": "merlin-3006.102.9",
+      "label": "Merlin 3006.102.9",
+      "lts": false,
+      "released": null,
+      "eol": null,
+      "supported": null,
+      "files": [],
+      "links": [
+        {
+          "label": "Asuswrt-Merlin repo",
+          "url": "https://github.com/RMerl/asuswrt-merlin.ng"
+        },
+        {
+          "label": "Releases",
+          "url": "https://github.com/RMerl/asuswrt-merlin.ng/releases"
+        },
+        {
+          "label": "Merlin site",
+          "url": "https://www.asuswrt-merlin.net/"
+        }
+      ]
+    },
+    {
+      "id": "reaper-3.8.3",
+      "label": "Reaper v3.8.3",
+      "lts": false,
+      "released": null,
+      "eol": null,
+      "supported": null,
+      "files": [],
+      "links": [
+        {
+          "label": "AM-Reaper repo",
+          "url": "https://github.com/TheUnboundDeveloper/AM-Reaper"
+        },
+        {
+          "label": "Releases",
+          "url": "https://github.com/TheUnboundDeveloper/AM-Reaper/releases"
+        }
+      ]
+    },
+    {
+      "id": "swrt",
+      "label": "SWRT",
+      "lts": false,
+      "released": null,
+      "eol": null,
+      "supported": null,
+      "files": [],
+      "links": [
+        {
+          "label": "Supported devices",
+          "url": "https://github.com/SWRT-dev/Supported_Devices"
+        },
+        {
+          "label": "SWRT site",
+          "url": "https://www.swrt.cn/"
+        }
+      ]
+    },
+    {
+      "id": "asuswrt-gpl",
+      "label": "ASUS GPL",
+      "lts": false,
+      "released": null,
+      "eol": null,
+      "supported": null,
+      "files": [],
+      "links": [
+        {
+          "label": "ASUS GPL source",
+          "url": "https://www.asus.com/support/gpl/"
+        },
+        {
+          "label": "Product support",
+          "url": "https://www.asus.com/networking-iot-servers/wifi-routers/asus-wifi-routers/rt-be88u/"
+        }
+      ]
+    },
+    {
+      "id": "fancyss-3.1.3",
+      "label": "fancyss v3.1.3",
+      "lts": false,
+      "released": null,
+      "eol": null,
+      "supported": null,
+      "files": [],
+      "links": [
+        {
+          "label": "fancyss repo",
+          "url": "https://github.com/hq450/fancyss"
+        },
+        {
+          "label": "Releases",
+          "url": "https://github.com/hq450/fancyss/releases"
+        }
+      ]
+    }
+  ]
+}

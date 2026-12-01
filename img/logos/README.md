@@ -22,7 +22,7 @@ to the symbol.
 | mariadb.png | https://mariadb.org/ (site icon) |
 | postgresql.svg | https://simpleicons.org — PostgreSQL elephant in the brand blue |
 | openjdk.svg | https://simpleicons.org — OpenJDK glyph (inverted in the dark theme) |
-| vmware.svg | https://simpleicons.org — VMware mark (Remote Console) |
+|  vmware.svg | https://simpleicons.org — VMware mark (Remote Console) |
 | esxi.png | https://dashboardicons.com — VMware ESXi mark |
 | vcenter.png | https://dashboardicons.com — VMware vCenter mark |
 | vmware-workstation-pro.png | https://dashboardicons.com — Workstation mark |

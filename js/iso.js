@@ -49,7 +49,7 @@
         'Atlas Manager': 'Applies the package; run it on Windows',
     };
 
-    const PLATFORM_LABELS = { windows: 'Microsoft', linux: 'Linux', database: 'Database', virt: 'Virtualisation', tools: 'Tools' };
+    const PLATFORM_LABELS = { windows: 'Microsoft', linux: 'Linux', database: 'Database', virt: 'Virtualisation', router: 'Router', tools: 'Tools' };
 
     /* ------------------------------------------------------------ location */
 
@@ -307,6 +307,7 @@
             })())}
             ${section('database', platformGroups('database'))}
             ${section('virt', platformGroups('virt'))}
+            ${section('router', platformGroups('router'))}
             ${section('tools', platformGroups('tools'))}
             <section class="iso-platform" id="support" aria-labelledby="platform-support">
                 <header><h2 id="platform-support">${escapeHtml(tr('Support timeline'))}</h2></header>

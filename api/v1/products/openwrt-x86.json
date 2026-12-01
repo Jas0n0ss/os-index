@@ -1,0 +1,33 @@
+{
+  "generated": "2026-12-01T23:32:40.946Z",
+  "updated": "2026-12-01T23:15:31.403Z",
+  "id": "openwrt-x86",
+  "name": "x86 soft router",
+  "platform": "router",
+  "vendor": "OpenWrt project",
+  "signIn": null,
+  "homepage": "https://openwrt.org/",
+  "page": "https://os.404x.io/iso.html?id=openwrt-x86",
+  "summary": "Any mini PC or old desktop can run OpenWrt's x86_64 image from a USB stick or disk.",
+  "releases": [
+    {
+      "id": "openwrt-25.12.6",
+      "label": "OpenWrt 25.12.6",
+      "lts": false,
+      "released": null,
+      "eol": null,
+      "supported": null,
+      "files": [],
+      "links": [
+        {
+          "label": "Downloads (x86/64)",
+          "url": "https://downloads.openwrt.org/releases/25.12.6/targets/x86/64/"
+        },
+        {
+          "label": "Firmware selector",
+          "url": "https://firmware-selector.openwrt.org/"
+        }
+      ]
+    }
+  ]
+}

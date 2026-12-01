@@ -66,7 +66,7 @@
 
     /* --------------------------------------------------------------- render */
 
-    const PLATFORM_NAME = { linux: 'Linux', windows: 'Microsoft', database: 'Database', virt: 'Virtualisation', tools: 'Tools' };
+    const PLATFORM_NAME = { linux: 'Linux', windows: 'Microsoft', database: 'Database', virt: 'Virtualisation', router: 'Router', tools: 'Tools' };
     const PAGES = [
         { id: 'office', name: 'Office', version: 'LTSC 2024', href: 'office.html', platform: 'windows', keys: 'office word excel' },
         { id: 'chocolatey', name: 'Chocolatey', version: 'choco', href: 'chocolatey.html', platform: 'windows', keys: 'chocolatey choco packages' },

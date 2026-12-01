@@ -1,0 +1,33 @@
+{
+  "generated": "2026-12-01T23:32:40.946Z",
+  "updated": "2026-12-01T23:15:31.403Z",
+  "id": "beeconmini-ac1",
+  "name": "Beeconmini AC1",
+  "platform": "router",
+  "vendor": "Beeconmini",
+  "signIn": null,
+  "homepage": "https://openwrt.org/toh/beeconmini/ac1",
+  "page": "https://os.404x.io/iso.html?id=beeconmini-ac1",
+  "summary": "Small MediaTek-based router with an OpenWrt port.",
+  "releases": [
+    {
+      "id": "openwrt-25.12.6",
+      "label": "OpenWrt 25.12.6",
+      "lts": false,
+      "released": null,
+      "eol": null,
+      "supported": null,
+      "files": [],
+      "links": [
+        {
+          "label": "Device page",
+          "url": "https://openwrt.org/toh/beeconmini/ac1"
+        },
+        {
+          "label": "Firmware selector",
+          "url": "https://firmware-selector.openwrt.org/"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "generated": "2026-12-01T23:32:40.946Z",
+  "updated": "2026-12-01T23:15:31.403Z",
+  "id": "raspberry-pi-4b",
+  "name": "Raspberry Pi 4B",
+  "platform": "router",
+  "vendor": "Raspberry Pi",
+  "signIn": null,
+  "homepage": "https://www.raspberrypi.com/products/raspberry-pi-4-model-b/",
+  "page": "https://os.404x.io/iso.html?id=raspberry-pi-4b",
+  "summary": "The Pi 4 doubles as a router with a USB Ethernet adapter; OpenWrt images exist for 2 GB and up.",
+  "releases": [
+    {
+      "id": "openwrt-25.12.6",
+      "label": "OpenWrt 25.12.6",
+      "lts": false,
+      "released": null,
+      "eol": null,
+      "supported": null,
+      "files": [],
+      "links": [
+        {
+          "label": "Device page",
+          "url": "https://openwrt.org/toh/raspberry_pi_foundation/raspberry_pi"
+        },
+        {
+          "label": "Downloads (bcm27xx/bcm2711)",
+          "url": "https://downloads.openwrt.org/releases/25.12.6/targets/bcm27xx/bcm2711/"
+        }
+      ]
+    }
+  ]
+}

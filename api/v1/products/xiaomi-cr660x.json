@@ -1,0 +1,75 @@
+{
+  "generated": "2026-12-01T23:32:40.946Z",
+  "updated": "2026-12-01T23:15:31.403Z",
+  "id": "xiaomi-cr660x",
+  "name": "Xiaomi CR660x",
+  "platform": "router",
+  "vendor": "Xiaomi",
+  "signIn": null,
+  "homepage": "https://openwrt.org/toh/xiaomi/cr660x",
+  "page": "https://os.404x.io/iso.html?id=xiaomi-cr660x",
+  "summary": "Carrier CR6606 / CR6608 / CR6609 routers. OpenWrt has a device port; SWRT and Merlin-based builds are the community alternatives.",
+  "releases": [
+    {
+      "id": "openwrt-25.12.6",
+      "label": "OpenWrt 25.12.6",
+      "lts": false,
+      "released": null,
+      "eol": null,
+      "supported": null,
+      "files": [],
+      "links": [
+        {
+          "label": "Device page",
+          "url": "https://openwrt.org/toh/xiaomi/cr660x"
+        },
+        {
+          "label": "Downloads (ramips/mt7621)",
+          "url": "https://downloads.openwrt.org/releases/25.12.6/targets/ramips/mt7621/"
+        },
+        {
+          "label": "Firmware selector",
+          "url": "https://firmware-selector.openwrt.org/"
+        }
+      ]
+    },
+    {
+      "id": "swrt",
+      "label": "SWRT",
+      "lts": false,
+      "released": null,
+      "eol": null,
+      "supported": null,
+      "files": [],
+      "links": [
+        {
+          "label": "Supported devices",
+          "url": "https://github.com/SWRT-dev/Supported_Devices"
+        },
+        {
+          "label": "SWRT site",
+          "url": "https://www.swrt.cn/"
+        }
+      ]
+    },
+    {
+      "id": "merlin",
+      "label": "Merlin",
+      "lts": false,
+      "released": null,
+      "eol": null,
+      "supported": null,
+      "files": [],
+      "links": [
+        {
+          "label": "Merlin site",
+          "url": "https://www.asuswrt-merlin.net/"
+        },
+        {
+          "label": "Asuswrt-Merlin repo",
+          "url": "https://github.com/RMerl/asuswrt-merlin.ng"
+        }
+      ]
+    }
+  ]
+}

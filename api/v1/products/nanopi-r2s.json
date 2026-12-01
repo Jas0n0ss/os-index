@@ -1,0 +1,33 @@
+{
+  "generated": "2026-12-01T23:32:40.946Z",
+  "updated": "2026-12-01T23:15:31.403Z",
+  "id": "nanopi-r2s",
+  "name": "NanoPi R2S",
+  "platform": "router",
+  "vendor": "FriendlyElec",
+  "signIn": null,
+  "homepage": "https://www.friendlyelec.com/",
+  "page": "https://os.404x.io/iso.html?id=nanopi-r2s",
+  "summary": "Two-port Rockchip SBC that makes a quiet wired router; OpenWrt ships a dedicated image.",
+  "releases": [
+    {
+      "id": "openwrt-25.12.6",
+      "label": "OpenWrt 25.12.6",
+      "lts": false,
+      "released": null,
+      "eol": null,
+      "supported": null,
+      "files": [],
+      "links": [
+        {
+          "label": "Device page",
+          "url": "https://openwrt.org/toh/friendlyarm/nanopi_r2s"
+        },
+        {
+          "label": "Downloads (rockchip/armv8)",
+          "url": "https://downloads.openwrt.org/releases/25.12.6/targets/rockchip/armv8/"
+        }
+      ]
+    }
+  ]
+}

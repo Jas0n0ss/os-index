@@ -6,7 +6,7 @@
 (() => {
     'use strict';
 
-    const MENUS = ['linux', 'microsoft', 'database', 'virt', 'tools'];
+    const MENUS = ['linux', 'microsoft', 'database', 'virt', 'router', 'tools'];
     const panels = Object.fromEntries(MENUS.map((id) => [id, document.getElementById(`menu-${id}`)]));
     const sheet = document.getElementById('menu-all');
     if (!sheet && !panels.linux) return;
@@ -24,8 +24,9 @@
         database: '<svg viewBox="0 0 16 16" aria-hidden="true"><ellipse cx="8" cy="3.6" rx="5.2" ry="2.1" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M2.8 3.6v8.8c0 1.2 2.3 2.1 5.2 2.1s5.2-.9 5.2-2.1V3.6M2.8 8c0 1.2 2.3 2.1 5.2 2.1s5.2-.9 5.2-2.1" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>',
         virt: '<svg viewBox="0 0 16 16" aria-hidden="true"><rect x="1.5" y="3" width="13" height="8.5" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M5 14h6" stroke="currentColor" stroke-width="1.5"/></svg>',
     };
+    ICONS.router = '<svg viewBox="0 0 16 16" aria-hidden="true"><rect x="1.8" y="6.4" width="12.4" height="6" rx="1.4" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M4.4 12.4v1.4M11.6 12.4v1.4M3.4 9.6h2.2M8 9.6h1.2M8 9.6a2.2 2.2 0 0 1 4.4 0M6 6.2a5 5 0 0 1 8 0" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>';
     ICONS.tools = '<svg viewBox="0 0 16 16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" d="M10.2 2.2a3.3 3.3 0 0 0-3.9 4.4L2 10.9a1.4 1.4 0 0 0 2 2l4.4-4.3a3.3 3.3 0 0 0 4.4-3.9l-2 2-1.7-.4-.4-1.7z"/></svg>';
-    const LABELS = { linux: 'Linux', microsoft: 'Microsoft', database: 'Database', virt: 'Virtualisation', tools: 'Tools' };
+    const LABELS = { linux: 'Linux', microsoft: 'Microsoft', database: 'Database', virt: 'Virtualisation', router: 'Router', tools: 'Tools' };
 
     const isCurrent = (href) => {
         const target = new URL(href, here);
@@ -138,6 +139,13 @@
                 unit: 'products',
                 body: grouped('virt'),
                 more: ['iso.html#virt', 'All virtualisation products'],
+            },
+            {
+                id: 'router',
+                count: of('router').length,
+                unit: 'devices',
+                body: grouped('router'),
+                more: ['iso.html#router', 'All router firmware'],
             },
             {
                 id: 'tools',
