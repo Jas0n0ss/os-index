@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-01T23:47:34.164Z",
-  "updated": "2026-12-01T23:15:31.403Z",
+  "generated": "2026-12-02T13:55:08.907Z",
+  "updated": "2026-12-02T13:55:08.742Z",
   "id": "centos-stream",
   "name": "CentOS Stream",
   "platform": "linux",
@@ -81,6 +81,12 @@
               "label": "dotsrc.org Denmark",
               "region": "europe",
               "url": "https://mirrors.dotsrc.org/centos-stream/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261130.0-x86_64-dvd1.iso"
+            },
+            {
+              "id": "xtom-us",
+              "label": "xTom United States",
+              "region": "americas",
+              "url": "https://mirrors.xtom.com/centos-stream/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261130.0-x86_64-dvd1.iso"
             }
           ]
         },
@@ -147,6 +153,12 @@
               "label": "dotsrc.org Denmark",
               "region": "europe",
               "url": "https://mirrors.dotsrc.org/centos-stream/10-stream/BaseOS/aarch64/iso/CentOS-Stream-10-20261130.0-aarch64-dvd1.iso"
+            },
+            {
+              "id": "xtom-us",
+              "label": "xTom United States",
+              "region": "americas",
+              "url": "https://mirrors.xtom.com/centos-stream/10-stream/BaseOS/aarch64/iso/CentOS-Stream-10-20261130.0-aarch64-dvd1.iso"
             }
           ]
         },
@@ -213,6 +225,12 @@
               "label": "dotsrc.org Denmark",
               "region": "europe",
               "url": "https://mirrors.dotsrc.org/centos-stream/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261130.0-x86_64-boot.iso"
+            },
+            {
+              "id": "xtom-us",
+              "label": "xTom United States",
+              "region": "americas",
+              "url": "https://mirrors.xtom.com/centos-stream/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261130.0-x86_64-boot.iso"
             }
           ]
         },
@@ -279,6 +297,12 @@
               "label": "dotsrc.org Denmark",
               "region": "europe",
               "url": "https://mirrors.dotsrc.org/centos-stream/10-stream/BaseOS/aarch64/iso/CentOS-Stream-10-20261130.0-aarch64-boot.iso"
+            },
+            {
+              "id": "xtom-us",
+              "label": "xTom United States",
+              "region": "americas",
+              "url": "https://mirrors.xtom.com/centos-stream/10-stream/BaseOS/aarch64/iso/CentOS-Stream-10-20261130.0-aarch64-boot.iso"
             }
           ]
         }
@@ -358,10 +382,10 @@
               "url": "https://mirrors.dotsrc.org/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261130.0-x86_64-dvd1.iso"
             },
             {
-              "id": "kernel",
-              "label": "kernel.org",
+              "id": "xtom-us",
+              "label": "xTom United States",
               "region": "americas",
-              "url": "https://mirrors.edge.kernel.org/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261130.0-x86_64-dvd1.iso"
+              "url": "https://mirrors.xtom.com/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261130.0-x86_64-dvd1.iso"
             }
           ]
         },
@@ -430,10 +454,10 @@
               "url": "https://mirrors.dotsrc.org/centos-stream/9-stream/BaseOS/aarch64/iso/CentOS-Stream-9-20261130.0-aarch64-dvd1.iso"
             },
             {
-              "id": "kernel",
-              "label": "kernel.org",
+              "id": "xtom-us",
+              "label": "xTom United States",
               "region": "americas",
-              "url": "https://mirrors.edge.kernel.org/centos-stream/9-stream/BaseOS/aarch64/iso/CentOS-Stream-9-20261130.0-aarch64-dvd1.iso"
+              "url": "https://mirrors.xtom.com/centos-stream/9-stream/BaseOS/aarch64/iso/CentOS-Stream-9-20261130.0-aarch64-dvd1.iso"
             }
           ]
         },
@@ -502,10 +526,10 @@
               "url": "https://mirrors.dotsrc.org/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261130.0-x86_64-boot.iso"
             },
             {
-              "id": "kernel",
-              "label": "kernel.org",
+              "id": "xtom-us",
+              "label": "xTom United States",
               "region": "americas",
-              "url": "https://mirrors.edge.kernel.org/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261130.0-x86_64-boot.iso"
+              "url": "https://mirrors.xtom.com/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261130.0-x86_64-boot.iso"
             }
           ]
         },
@@ -574,10 +598,10 @@
               "url": "https://mirrors.dotsrc.org/centos-stream/9-stream/BaseOS/aarch64/iso/CentOS-Stream-9-20261130.0-aarch64-boot.iso"
             },
             {
-              "id": "kernel",
-              "label": "kernel.org",
+              "id": "xtom-us",
+              "label": "xTom United States",
               "region": "americas",
-              "url": "https://mirrors.edge.kernel.org/centos-stream/9-stream/BaseOS/aarch64/iso/CentOS-Stream-9-20261130.0-aarch64-boot.iso"
+              "url": "https://mirrors.xtom.com/centos-stream/9-stream/BaseOS/aarch64/iso/CentOS-Stream-9-20261130.0-aarch64-boot.iso"
             }
           ]
         }

@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-01T23:47:34.164Z",
-  "updated": "2026-12-01T23:15:31.403Z",
+  "generated": "2026-12-02T13:55:08.907Z",
+  "updated": "2026-12-02T13:55:08.742Z",
   "id": "asus-rt-be88u",
   "name": "ASUS RT-BE88U",
   "platform": "router",
@@ -81,44 +81,6 @@
         {
           "label": "SWRT site",
           "url": "https://www.swrt.cn/"
-        }
-      ]
-    },
-    {
-      "id": "asuswrt-gpl",
-      "label": "ASUS GPL",
-      "lts": false,
-      "released": null,
-      "eol": null,
-      "supported": null,
-      "files": [],
-      "links": [
-        {
-          "label": "ASUS GPL source",
-          "url": "https://www.asus.com/support/gpl/"
-        },
-        {
-          "label": "Product support",
-          "url": "https://www.asus.com/networking-iot-servers/wifi-routers/asus-wifi-routers/rt-be88u/"
-        }
-      ]
-    },
-    {
-      "id": "fancyss-3.1.3",
-      "label": "fancyss v3.1.3",
-      "lts": false,
-      "released": null,
-      "eol": null,
-      "supported": null,
-      "files": [],
-      "links": [
-        {
-          "label": "fancyss repo",
-          "url": "https://github.com/hq450/fancyss"
-        },
-        {
-          "label": "Releases",
-          "url": "https://github.com/hq450/fancyss/releases"
         }
       ]
     }

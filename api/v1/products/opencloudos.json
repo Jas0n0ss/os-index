@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-01T23:47:34.164Z",
-  "updated": "2026-12-01T23:15:31.403Z",
+  "generated": "2026-12-02T13:55:08.907Z",
+  "updated": "2026-12-02T13:55:08.742Z",
   "id": "opencloudos",
   "name": "OpenCloudOS",
   "platform": "linux",
@@ -10,83 +10,6 @@
   "page": "https://os.404x.io/iso.html?id=opencloudos",
   "summary": "Community server OS backed by Tencent, RHEL-compatible and shipped in long-term streams. Tencent's mirror carries the ISOs for every release.",
   "releases": [
-    {
-      "id": "9.6",
-      "label": "9.6",
-      "lts": false,
-      "released": null,
-      "eol": null,
-      "supported": null,
-      "files": [
-        {
-          "name": "OpenCloudOS-9.6-20260930.1-x86_64-everything.iso",
-          "edition": "everything",
-          "arch": "x86_64",
-          "size": 11754659840,
-          "sha256": null,
-          "sha512": null,
-          "md5": null,
-          "url": "https://mirrors.opencloudos.tech/opencloudos/9.6/isos/x86_64/20260930.1/OpenCloudOS-9.6-20260930.1-x86_64-everything.iso",
-          "mirrors": []
-        },
-        {
-          "name": "OpenCloudOS-9.6-20260930.1-aarch64-everything.iso",
-          "edition": "everything",
-          "arch": "aarch64",
-          "size": 11145730048,
-          "sha256": null,
-          "sha512": null,
-          "md5": null,
-          "url": "https://mirrors.opencloudos.tech/opencloudos/9.6/isos/aarch64/20260930.1/OpenCloudOS-9.6-20260930.1-aarch64-everything.iso",
-          "mirrors": []
-        },
-        {
-          "name": "OpenCloudOS-9.6-20260930.1-x86_64-minimal.iso",
-          "edition": "Minimal",
-          "arch": "x86_64",
-          "size": 1713717248,
-          "sha256": null,
-          "sha512": null,
-          "md5": null,
-          "url": "https://mirrors.opencloudos.tech/opencloudos/9.6/isos/x86_64/20260930.1/OpenCloudOS-9.6-20260930.1-x86_64-minimal.iso",
-          "mirrors": []
-        },
-        {
-          "name": "OpenCloudOS-9.6-20260930.1-aarch64-minimal.iso",
-          "edition": "Minimal",
-          "arch": "aarch64",
-          "size": 1613852672,
-          "sha256": null,
-          "sha512": null,
-          "md5": null,
-          "url": "https://mirrors.opencloudos.tech/opencloudos/9.6/isos/aarch64/20260930.1/OpenCloudOS-9.6-20260930.1-aarch64-minimal.iso",
-          "mirrors": []
-        },
-        {
-          "name": "OpenCloudOS-9.6-20260930.1-x86_64-boot.iso",
-          "edition": "Boot",
-          "arch": "x86_64",
-          "size": 1080000512,
-          "sha256": null,
-          "sha512": null,
-          "md5": null,
-          "url": "https://mirrors.opencloudos.tech/opencloudos/9.6/isos/x86_64/20260930.1/OpenCloudOS-9.6-20260930.1-x86_64-boot.iso",
-          "mirrors": []
-        },
-        {
-          "name": "OpenCloudOS-9.6-20260930.1-aarch64-boot.iso",
-          "edition": "Boot",
-          "arch": "aarch64",
-          "size": 1053720576,
-          "sha256": null,
-          "sha512": null,
-          "md5": null,
-          "url": "https://mirrors.opencloudos.tech/opencloudos/9.6/isos/aarch64/20260930.1/OpenCloudOS-9.6-20260930.1-aarch64-boot.iso",
-          "mirrors": []
-        }
-      ],
-      "links": []
-    },
     {
       "id": "9.4",
       "label": "9.4",

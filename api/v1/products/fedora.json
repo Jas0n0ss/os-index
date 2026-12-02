@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-01T23:47:34.164Z",
-  "updated": "2026-12-01T23:15:31.403Z",
+  "generated": "2026-12-02T13:55:08.907Z",
+  "updated": "2026-12-02T13:55:08.742Z",
   "id": "fedora",
   "name": "Fedora",
   "platform": "linux",
@@ -470,7 +470,7 @@
       "lts": false,
       "released": "2025-10-28",
       "eol": "2026-12-01",
-      "supported": true,
+      "supported": false,
       "files": [
         {
           "name": "Fedora-Workstation-Live-43-1.6.x86_64.iso",

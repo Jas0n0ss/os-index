@@ -5,326 +5,326 @@
   <subtitle>New Windows, Linux and virtualisation releases as they reach the index.</subtitle>
   <link rel="self" href="https://os.404x.io/feed.xml"/>
   <link rel="alternate" href="https://os.404x.io/"/>
-  <updated>2026-12-01T06:55:58.888Z</updated>
+  <updated>2026-12-02T13:55:08.867Z</updated>
   <author><name>os.404x.io</name></author>
   <entry>
-    <id>tag:os.404x.io,2026:alpine@3.25</id>
-    <title>Alpine Linux 3.25.0_rc1 is available</title>
-    <link href="https://os.404x.io/iso.html?id=alpine&amp;v=3.25"/>
-    <updated>2026-12-01T06:55:58.888Z</updated>
-    <category term="alpine"/>
-    <summary>Released 2026-11-30. Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:os.404x.io,2026:clonezilla@3.3.5-3</id>
-    <title>Clonezilla Live 3.3.5-3 is available</title>
-    <link href="https://os.404x.io/iso.html?id=clonezilla&amp;v=3.3.5-3"/>
-    <updated>2026-11-29T18:50:28.082Z</updated>
-    <category term="clonezilla"/>
+    <id>tag:os.404x.io,2026:alibaba-cloud-linux@2</id>
+    <title>Alibaba Cloud Linux 2 is available</title>
+    <link href="https://os.404x.io/iso.html?id=alibaba-cloud-linux&amp;v=2"/>
+    <updated>2026-12-02T13:55:08.867Z</updated>
+    <category term="alibaba-cloud-linux"/>
     <summary>Checksums and the nearest download mirror are on the product page.</summary>
   </entry>
   <entry>
-    <id>tag:os.404x.io,2026:etcher@v2.1.7</id>
-    <title>balenaEtcher 2.1.7 is available</title>
-    <link href="https://os.404x.io/iso.html?id=etcher&amp;v=v2.1.7"/>
-    <updated>2026-11-29T18:50:28.082Z</updated>
-    <category term="etcher"/>
-    <summary>Released 2026-09-18. Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:os.404x.io,2026:etcher@v2.1.8</id>
-    <title>balenaEtcher 2.1.8 is available</title>
-    <link href="https://os.404x.io/iso.html?id=etcher&amp;v=v2.1.8"/>
-    <updated>2026-11-29T18:50:28.082Z</updated>
-    <category term="etcher"/>
-    <summary>Released 2026-10-19. Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:os.404x.io,2026:etcher@v2.1.9</id>
-    <title>balenaEtcher 2.1.9 is available</title>
-    <link href="https://os.404x.io/iso.html?id=etcher&amp;v=v2.1.9"/>
-    <updated>2026-11-29T18:50:28.082Z</updated>
-    <category term="etcher"/>
-    <summary>Released 2026-10-22. Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:os.404x.io,2026:gparted@1.8.1-3</id>
-    <title>GParted Live 1.8.1-3 is available</title>
-    <link href="https://os.404x.io/iso.html?id=gparted&amp;v=1.8.1-3"/>
-    <updated>2026-11-29T18:50:28.082Z</updated>
-    <category term="gparted"/>
-    <summary>Released 2026-04-04. Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:os.404x.io,2026:hirens@1.0.8</id>
-    <title>Hiren’s BootCD PE 1.0.8 is available</title>
-    <link href="https://os.404x.io/iso.html?id=hirens&amp;v=1.0.8"/>
-    <updated>2026-11-29T18:50:28.082Z</updated>
-    <category term="hirens"/>
+    <id>tag:os.404x.io,2026:alibaba-cloud-linux@3</id>
+    <title>Alibaba Cloud Linux 3 is available</title>
+    <link href="https://os.404x.io/iso.html?id=alibaba-cloud-linux&amp;v=3"/>
+    <updated>2026-12-02T13:55:08.867Z</updated>
+    <category term="alibaba-cloud-linux"/>
     <summary>Checksums and the nearest download mirror are on the product page.</summary>
   </entry>
   <entry>
-    <id>tag:os.404x.io,2026:ipxe@v2.0.0</id>
-    <title>iPXE 2.0.0 is available</title>
-    <link href="https://os.404x.io/iso.html?id=ipxe&amp;v=v2.0.0"/>
-    <updated>2026-11-29T18:50:28.082Z</updated>
-    <category term="ipxe"/>
-    <summary>Released 2026-03-06. Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:os.404x.io,2026:iventoy@v1.0.49</id>
-    <title>iVentoy 1.0.49 is available</title>
-    <link href="https://os.404x.io/iso.html?id=iventoy&amp;v=v1.0.49"/>
-    <updated>2026-11-29T18:50:28.082Z</updated>
-    <category term="iventoy"/>
-    <summary>Released 2026-10-30. Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:os.404x.io,2026:iventoy@v1.0.50</id>
-    <title>iVentoy 1.0.50 is available</title>
-    <link href="https://os.404x.io/iso.html?id=iventoy&amp;v=v1.0.50"/>
-    <updated>2026-11-29T18:50:28.082Z</updated>
-    <category term="iventoy"/>
-    <summary>Released 2026-11-13. Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:os.404x.io,2026:iventoy@v1.0.51</id>
-    <title>iVentoy 1.0.51 is available</title>
-    <link href="https://os.404x.io/iso.html?id=iventoy&amp;v=v1.0.51"/>
-    <updated>2026-11-29T18:50:28.082Z</updated>
-    <category term="iventoy"/>
-    <summary>Released 2026-11-27. Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:os.404x.io,2026:memtest86plus@9.00</id>
-    <title>Memtest86+ 9.00 is available</title>
-    <link href="https://os.404x.io/iso.html?id=memtest86plus&amp;v=9.00"/>
-    <updated>2026-11-29T18:50:28.082Z</updated>
-    <category term="memtest86plus"/>
+    <id>tag:os.404x.io,2026:alibaba-cloud-linux@4</id>
+    <title>Alibaba Cloud Linux 4 is available</title>
+    <link href="https://os.404x.io/iso.html?id=alibaba-cloud-linux&amp;v=4"/>
+    <updated>2026-12-02T13:55:08.867Z</updated>
+    <category term="alibaba-cloud-linux"/>
     <summary>Checksums and the nearest download mirror are on the product page.</summary>
   </entry>
   <entry>
-    <id>tag:os.404x.io,2026:netbootxyz@3.0.1</id>
-    <title>netboot.xyz 3.0.1 is available</title>
-    <link href="https://os.404x.io/iso.html?id=netbootxyz&amp;v=3.0.1"/>
-    <updated>2026-11-29T18:50:28.082Z</updated>
-    <category term="netbootxyz"/>
-    <summary>Released 2026-03-30. Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:os.404x.io,2026:netbootxyz@3.0.2</id>
-    <title>netboot.xyz 3.0.2 is available</title>
-    <link href="https://os.404x.io/iso.html?id=netbootxyz&amp;v=3.0.2"/>
-    <updated>2026-11-29T18:50:28.082Z</updated>
-    <category term="netbootxyz"/>
-    <summary>Released 2026-05-06. Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:os.404x.io,2026:netbootxyz@3.0.3</id>
-    <title>netboot.xyz 3.0.3 is available</title>
-    <link href="https://os.404x.io/iso.html?id=netbootxyz&amp;v=3.0.3"/>
-    <updated>2026-11-29T18:50:28.082Z</updated>
-    <category term="netbootxyz"/>
-    <summary>Released 2026-08-29. Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:os.404x.io,2026:rpi-imager@v2.0.11</id>
-    <title>Raspberry Pi Imager 2.0.11 is available</title>
-    <link href="https://os.404x.io/iso.html?id=rpi-imager&amp;v=v2.0.11"/>
-    <updated>2026-11-29T18:50:28.082Z</updated>
-    <category term="rpi-imager"/>
-    <summary>Released 2026-08-14. Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:os.404x.io,2026:rpi-imager@v2.0.11.1</id>
-    <title>Raspberry Pi Imager 2.0.11.1 is available</title>
-    <link href="https://os.404x.io/iso.html?id=rpi-imager&amp;v=v2.0.11.1"/>
-    <updated>2026-11-29T18:50:28.082Z</updated>
-    <category term="rpi-imager"/>
-    <summary>Released 2026-08-17. Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:os.404x.io,2026:rpi-imager@v2.0.12</id>
-    <title>Raspberry Pi Imager 2.0.12 is available</title>
-    <link href="https://os.404x.io/iso.html?id=rpi-imager&amp;v=v2.0.12"/>
-    <updated>2026-11-29T18:50:28.082Z</updated>
-    <category term="rpi-imager"/>
-    <summary>Released 2026-10-08. Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:os.404x.io,2026:rufus@v4.14</id>
-    <title>Rufus 4.14 is available</title>
-    <link href="https://os.404x.io/iso.html?id=rufus&amp;v=v4.14"/>
-    <updated>2026-11-29T18:50:28.082Z</updated>
-    <category term="rufus"/>
-    <summary>Released 2026-04-30. Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:os.404x.io,2026:rufus@v4.15</id>
-    <title>Rufus 4.15 is available</title>
-    <link href="https://os.404x.io/iso.html?id=rufus&amp;v=v4.15"/>
-    <updated>2026-11-29T18:50:28.082Z</updated>
-    <category term="rufus"/>
-    <summary>Released 2026-06-30. Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:os.404x.io,2026:rufus@v4.16</id>
-    <title>Rufus 4.16 is available</title>
-    <link href="https://os.404x.io/iso.html?id=rufus&amp;v=v4.16"/>
-    <updated>2026-11-29T18:50:28.082Z</updated>
-    <category term="rufus"/>
-    <summary>Released 2026-11-17. Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:os.404x.io,2026:shredos@v2025.11_30_x86-64_0.41</id>
-    <title>ShredOS 0.41 is available</title>
-    <link href="https://os.404x.io/iso.html?id=shredos&amp;v=v2025.11_30_x86-64_0.41"/>
-    <updated>2026-11-29T18:50:28.082Z</updated>
-    <category term="shredos"/>
-    <summary>Released 2026-05-21. Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:os.404x.io,2026:shredos@v2025.11_31_x86-64_0.42</id>
-    <title>ShredOS 0.42 is available</title>
-    <link href="https://os.404x.io/iso.html?id=shredos&amp;v=v2025.11_31_x86-64_0.42"/>
-    <updated>2026-11-29T18:50:28.082Z</updated>
-    <category term="shredos"/>
-    <summary>Released 2026-07-16. Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:os.404x.io,2026:shredos@v2025.11_32_x86-64_0.43.1</id>
-    <title>ShredOS 0.43.1 is available</title>
-    <link href="https://os.404x.io/iso.html?id=shredos&amp;v=v2025.11_32_x86-64_0.43.1"/>
-    <updated>2026-11-29T18:50:28.082Z</updated>
-    <category term="shredos"/>
-    <summary>Released 2026-10-11. Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:os.404x.io,2026:systemrescue@13.03</id>
-    <title>SystemRescue 13.03 is available</title>
-    <link href="https://os.404x.io/iso.html?id=systemrescue&amp;v=13.03"/>
-    <updated>2026-11-29T18:50:28.082Z</updated>
-    <category term="systemrescue"/>
+    <id>tag:os.404x.io,2026:anolis@23.3</id>
+    <title>Anolis OS 23.3 is available</title>
+    <link href="https://os.404x.io/iso.html?id=anolis&amp;v=23.3"/>
+    <updated>2026-12-02T13:55:08.867Z</updated>
+    <category term="anolis"/>
     <summary>Checksums and the nearest download mirror are on the product page.</summary>
   </entry>
   <entry>
-    <id>tag:os.404x.io,2026:uos@20-1070</id>
-    <title>UOS V20 Professional 1070 is available</title>
-    <link href="https://os.404x.io/iso.html?id=uos&amp;v=20-1070"/>
-    <updated>2026-11-29T16:22:12.352Z</updated>
-    <category term="uos"/>
+    <id>tag:os.404x.io,2026:anolis@23.4</id>
+    <title>Anolis OS 23.4 is available</title>
+    <link href="https://os.404x.io/iso.html?id=anolis&amp;v=23.4"/>
+    <updated>2026-12-02T13:55:08.867Z</updated>
+    <category term="anolis"/>
     <summary>Checksums and the nearest download mirror are on the product page.</summary>
   </entry>
   <entry>
-    <id>tag:os.404x.io,2026:uos@25-2500</id>
-    <title>UOS V25 Professional 2500 is available</title>
-    <link href="https://os.404x.io/iso.html?id=uos&amp;v=25-2500"/>
-    <updated>2026-11-29T16:22:12.352Z</updated>
-    <category term="uos"/>
+    <id>tag:os.404x.io,2026:anolis@23.5</id>
+    <title>Anolis OS 23.5 is available</title>
+    <link href="https://os.404x.io/iso.html?id=anolis&amp;v=23.5"/>
+    <updated>2026-12-02T13:55:08.867Z</updated>
+    <category term="anolis"/>
     <summary>Checksums and the nearest download mirror are on the product page.</summary>
   </entry>
   <entry>
-    <id>tag:os.404x.io,2026:uos@25-2500-edu</id>
-    <title>UOS V25 Education 2500 is available</title>
-    <link href="https://os.404x.io/iso.html?id=uos&amp;v=25-2500-edu"/>
-    <updated>2026-11-29T16:22:12.352Z</updated>
-    <category term="uos"/>
+    <id>tag:os.404x.io,2026:arch@2026.12.01</id>
+    <title>Arch Linux 2026.12.01 is available</title>
+    <link href="https://os.404x.io/iso.html?id=arch&amp;v=2026.12.01"/>
+    <updated>2026-12-02T13:55:08.867Z</updated>
+    <category term="arch"/>
+    <summary>Released 2026-12-01. Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
+  <entry>
+    <id>tag:os.404x.io,2026:asus-rt-be88u@merlin-3006.102.9</id>
+    <title>ASUS RT-BE88U Merlin 3006.102.9 is available</title>
+    <link href="https://os.404x.io/iso.html?id=asus-rt-be88u&amp;v=merlin-3006.102.9"/>
+    <updated>2026-12-02T13:55:08.867Z</updated>
+    <category term="asus-rt-be88u"/>
     <summary>Checksums and the nearest download mirror are on the product page.</summary>
   </entry>
   <entry>
-    <id>tag:os.404x.io,2026:alpine@3.22</id>
-    <title>Alpine Linux 3.22.8 is available</title>
-    <link href="https://os.404x.io/iso.html?id=alpine&amp;v=3.22"/>
-    <updated>2026-11-29T15:23:04.781Z</updated>
-    <category term="alpine"/>
-    <summary>Released 2025-05-30. Supported until 2027-05-01. Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:os.404x.io,2026:alpine@3.23</id>
-    <title>Alpine Linux 3.23.8 is available</title>
-    <link href="https://os.404x.io/iso.html?id=alpine&amp;v=3.23"/>
-    <updated>2026-11-29T15:23:04.781Z</updated>
-    <category term="alpine"/>
-    <summary>Released 2025-12-04. Supported until 2027-11-01. Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:os.404x.io,2026:alpine@3.24</id>
-    <title>Alpine Linux 3.24.4 is available</title>
-    <link href="https://os.404x.io/iso.html?id=alpine&amp;v=3.24"/>
-    <updated>2026-11-29T15:23:04.781Z</updated>
-    <category term="alpine"/>
-    <summary>Released 2026-06-09. Supported until 2028-06-01. Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:os.404x.io,2026:fnos@1.2.1011</id>
-    <title>fnOS (飞牛 NAS) 1.2.1011 is available</title>
-    <link href="https://os.404x.io/iso.html?id=fnos&amp;v=1.2.1011"/>
-    <updated>2026-11-29T15:23:04.781Z</updated>
-    <category term="fnos"/>
+    <id>tag:os.404x.io,2026:asus-rt-be88u@reaper-3.8.8-beta</id>
+    <title>ASUS RT-BE88U Reaper v3.8.8 beta is available</title>
+    <link href="https://os.404x.io/iso.html?id=asus-rt-be88u&amp;v=reaper-3.8.8-beta"/>
+    <updated>2026-12-02T13:55:08.867Z</updated>
+    <category term="asus-rt-be88u"/>
     <summary>Checksums and the nearest download mirror are on the product page.</summary>
   </entry>
   <entry>
-    <id>tag:os.404x.io,2026:linuxmint@22.1</id>
-    <title>Linux Mint 22.1 is available</title>
-    <link href="https://os.404x.io/iso.html?id=linuxmint&amp;v=22.1"/>
-    <updated>2026-11-29T15:23:04.781Z</updated>
-    <category term="linuxmint"/>
-    <summary>Released 2025-01-16. Supported until 2029-04-30. Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:os.404x.io,2026:linuxmint@22.2</id>
-    <title>Linux Mint 22.2 is available</title>
-    <link href="https://os.404x.io/iso.html?id=linuxmint&amp;v=22.2"/>
-    <updated>2026-11-29T15:23:04.781Z</updated>
-    <category term="linuxmint"/>
-    <summary>Released 2025-09-04. Supported until 2029-04-30. Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:os.404x.io,2026:linuxmint@22.3</id>
-    <title>Linux Mint 22.3 is available</title>
-    <link href="https://os.404x.io/iso.html?id=linuxmint&amp;v=22.3"/>
-    <updated>2026-11-29T15:23:04.781Z</updated>
-    <category term="linuxmint"/>
-    <summary>Released 2026-01-11. Supported until 2029-04-30. Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:os.404x.io,2026:manjaro@26.1.0</id>
-    <title>Manjaro 26.1.0 is available</title>
-    <link href="https://os.404x.io/iso.html?id=manjaro&amp;v=26.1.0"/>
-    <updated>2026-11-29T15:23:04.781Z</updated>
-    <category term="manjaro"/>
+    <id>tag:os.404x.io,2026:asus-rt-be88u@swrt</id>
+    <title>ASUS RT-BE88U SWRT R5.2.9 is available</title>
+    <link href="https://os.404x.io/iso.html?id=asus-rt-be88u&amp;v=swrt"/>
+    <updated>2026-12-02T13:55:08.867Z</updated>
+    <category term="asus-rt-be88u"/>
     <summary>Checksums and the nearest download mirror are on the product page.</summary>
   </entry>
   <entry>
-    <id>tag:os.404x.io,2026:macos@15.8.3</id>
-    <title>macOS Sequoia 15.8.3 is available</title>
-    <link href="https://iso.404x.io/iso.html?id=macos&amp;v=15.8.3"/>
-    <updated>2026-11-29T15:07:14.989Z</updated>
-    <category term="macos"/>
-    <summary>Released 2024-09-16. Checksums and the nearest download mirror are on the product page.</summary>
+    <id>tag:os.404x.io,2026:beeconmini-ac1@istoreos-25.12.6</id>
+    <title>Beeconmini AC1 iStoreOS 25.12.6 is available</title>
+    <link href="https://os.404x.io/iso.html?id=beeconmini-ac1&amp;v=istoreos-25.12.6"/>
+    <updated>2026-12-02T13:55:08.867Z</updated>
+    <category term="beeconmini-ac1"/>
+    <summary>Checksums and the nearest download mirror are on the product page.</summary>
   </entry>
   <entry>
-    <id>tag:os.404x.io,2026:macos@26.7.3</id>
-    <title>macOS Tahoe 26.7.3 is available</title>
-    <link href="https://iso.404x.io/iso.html?id=macos&amp;v=26.7.3"/>
-    <updated>2026-11-29T15:07:14.989Z</updated>
-    <category term="macos"/>
-    <summary>Released 2025-09-15. Checksums and the nearest download mirror are on the product page.</summary>
+    <id>tag:os.404x.io,2026:esxi@7.0U3n</id>
+    <title>VMware ESXi 7.0U3n is available</title>
+    <link href="https://os.404x.io/iso.html?id=esxi&amp;v=7.0U3n"/>
+    <updated>2026-12-02T13:55:08.867Z</updated>
+    <category term="esxi"/>
+    <summary>Checksums and the nearest download mirror are on the product page.</summary>
   </entry>
   <entry>
-    <id>tag:os.404x.io,2026:macos@27.2.1</id>
-    <title>macOS Golden Gate 27.2.1 is available</title>
-    <link href="https://iso.404x.io/iso.html?id=macos&amp;v=27.2.1"/>
-    <updated>2026-11-29T15:07:14.989Z</updated>
-    <category term="macos"/>
-    <summary>Released 2026-09-14. Checksums and the nearest download mirror are on the product page.</summary>
+    <id>tag:os.404x.io,2026:esxi@8.0U3m</id>
+    <title>VMware ESXi 8.0U3m is available</title>
+    <link href="https://os.404x.io/iso.html?id=esxi&amp;v=8.0U3m"/>
+    <updated>2026-12-02T13:55:08.867Z</updated>
+    <category term="esxi"/>
+    <summary>Checksums and the nearest download mirror are on the product page.</summary>
   </entry>
   <entry>
-    <id>tag:os.404x.io,2026:almalinux@10</id>
-    <title>AlmaLinux 10.3 is available</title>
-    <link href="https://iso.404x.io/iso.html?id=almalinux&amp;v=10"/>
-    <updated>2026-11-29T14:45:37.076Z</updated>
-    <category term="almalinux"/>
-    <summary>Released 2025-05-27. Supported until 2035-05-31. Checksums and the nearest download mirror are on the product page.</summary>
+    <id>tag:os.404x.io,2026:esxi@9.1.1</id>
+    <title>VMware ESXi 9.1.1 is available</title>
+    <link href="https://os.404x.io/iso.html?id=esxi&amp;v=9.1.1"/>
+    <updated>2026-12-02T13:55:08.867Z</updated>
+    <category term="esxi"/>
+    <summary>Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
+  <entry>
+    <id>tag:os.404x.io,2026:mariadb@10.11</id>
+    <title>MariaDB 10.11 LTS is available</title>
+    <link href="https://os.404x.io/iso.html?id=mariadb&amp;v=10.11"/>
+    <updated>2026-12-02T13:55:08.867Z</updated>
+    <category term="mariadb"/>
+    <summary>Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
+  <entry>
+    <id>tag:os.404x.io,2026:mariadb@11.4</id>
+    <title>MariaDB 11.4 LTS is available</title>
+    <link href="https://os.404x.io/iso.html?id=mariadb&amp;v=11.4"/>
+    <updated>2026-12-02T13:55:08.867Z</updated>
+    <category term="mariadb"/>
+    <summary>Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
+  <entry>
+    <id>tag:os.404x.io,2026:mariadb@11.8</id>
+    <title>MariaDB 11.8 LTS is available</title>
+    <link href="https://os.404x.io/iso.html?id=mariadb&amp;v=11.8"/>
+    <updated>2026-12-02T13:55:08.867Z</updated>
+    <category term="mariadb"/>
+    <summary>Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
+  <entry>
+    <id>tag:os.404x.io,2026:mysql@8.0</id>
+    <title>MySQL 8.0 is available</title>
+    <link href="https://os.404x.io/iso.html?id=mysql&amp;v=8.0"/>
+    <updated>2026-12-02T13:55:08.867Z</updated>
+    <category term="mysql"/>
+    <summary>Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
+  <entry>
+    <id>tag:os.404x.io,2026:mysql@8.4</id>
+    <title>MySQL 8.4 LTS is available</title>
+    <link href="https://os.404x.io/iso.html?id=mysql&amp;v=8.4"/>
+    <updated>2026-12-02T13:55:08.867Z</updated>
+    <category term="mysql"/>
+    <summary>Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
+  <entry>
+    <id>tag:os.404x.io,2026:nanopi-r2s@istoreos-25.12.6</id>
+    <title>NanoPi R2S iStoreOS 25.12.6 is available</title>
+    <link href="https://os.404x.io/iso.html?id=nanopi-r2s&amp;v=istoreos-25.12.6"/>
+    <updated>2026-12-02T13:55:08.867Z</updated>
+    <category term="nanopi-r2s"/>
+    <summary>Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
+  <entry>
+    <id>tag:os.404x.io,2026:nanopi-r2s@openwrt-25.12.6</id>
+    <title>NanoPi R2S OpenWrt 25.12.6 is available</title>
+    <link href="https://os.404x.io/iso.html?id=nanopi-r2s&amp;v=openwrt-25.12.6"/>
+    <updated>2026-12-02T13:55:08.867Z</updated>
+    <category term="nanopi-r2s"/>
+    <summary>Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
+  <entry>
+    <id>tag:os.404x.io,2026:opencloudos@9.2</id>
+    <title>OpenCloudOS 9.2 is available</title>
+    <link href="https://os.404x.io/iso.html?id=opencloudos&amp;v=9.2"/>
+    <updated>2026-12-02T13:55:08.867Z</updated>
+    <category term="opencloudos"/>
+    <summary>Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
+  <entry>
+    <id>tag:os.404x.io,2026:opencloudos@9.4</id>
+    <title>OpenCloudOS 9.4 is available</title>
+    <link href="https://os.404x.io/iso.html?id=opencloudos&amp;v=9.4"/>
+    <updated>2026-12-02T13:55:08.867Z</updated>
+    <category term="opencloudos"/>
+    <summary>Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
+  <entry>
+    <id>tag:os.404x.io,2026:openjdk@17</id>
+    <title>OpenJDK 17 LTS is available</title>
+    <link href="https://os.404x.io/iso.html?id=openjdk&amp;v=17"/>
+    <updated>2026-12-02T13:55:08.867Z</updated>
+    <category term="openjdk"/>
+    <summary>Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
+  <entry>
+    <id>tag:os.404x.io,2026:openjdk@21</id>
+    <title>OpenJDK 21 LTS is available</title>
+    <link href="https://os.404x.io/iso.html?id=openjdk&amp;v=21"/>
+    <updated>2026-12-02T13:55:08.867Z</updated>
+    <category term="openjdk"/>
+    <summary>Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
+  <entry>
+    <id>tag:os.404x.io,2026:openjdk@25</id>
+    <title>OpenJDK 25 LTS is available</title>
+    <link href="https://os.404x.io/iso.html?id=openjdk&amp;v=25"/>
+    <updated>2026-12-02T13:55:08.867Z</updated>
+    <category term="openjdk"/>
+    <summary>Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
+  <entry>
+    <id>tag:os.404x.io,2026:openwrt-x86@istoreos-25.12.6</id>
+    <title>x86 soft router iStoreOS 25.12.6 is available</title>
+    <link href="https://os.404x.io/iso.html?id=openwrt-x86&amp;v=istoreos-25.12.6"/>
+    <updated>2026-12-02T13:55:08.867Z</updated>
+    <category term="openwrt-x86"/>
+    <summary>Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
+  <entry>
+    <id>tag:os.404x.io,2026:openwrt-x86@openwrt-25.12.6</id>
+    <title>x86 soft router OpenWrt 25.12.6 is available</title>
+    <link href="https://os.404x.io/iso.html?id=openwrt-x86&amp;v=openwrt-25.12.6"/>
+    <updated>2026-12-02T13:55:08.867Z</updated>
+    <category term="openwrt-x86"/>
+    <summary>Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
+  <entry>
+    <id>tag:os.404x.io,2026:oracle-database@19</id>
+    <title>Oracle Database 19c is available</title>
+    <link href="https://os.404x.io/iso.html?id=oracle-database&amp;v=19"/>
+    <updated>2026-12-02T13:55:08.867Z</updated>
+    <category term="oracle-database"/>
+    <summary>Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
+  <entry>
+    <id>tag:os.404x.io,2026:oracle-database@23</id>
+    <title>Oracle Database 23ai is available</title>
+    <link href="https://os.404x.io/iso.html?id=oracle-database&amp;v=23"/>
+    <updated>2026-12-02T13:55:08.867Z</updated>
+    <category term="oracle-database"/>
+    <summary>Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
+  <entry>
+    <id>tag:os.404x.io,2026:oracle-jdk@21</id>
+    <title>Oracle JDK 21 LTS is available</title>
+    <link href="https://os.404x.io/iso.html?id=oracle-jdk&amp;v=21"/>
+    <updated>2026-12-02T13:55:08.867Z</updated>
+    <category term="oracle-jdk"/>
+    <summary>Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
+  <entry>
+    <id>tag:os.404x.io,2026:oracle-jdk@25</id>
+    <title>Oracle JDK 25 LTS is available</title>
+    <link href="https://os.404x.io/iso.html?id=oracle-jdk&amp;v=25"/>
+    <updated>2026-12-02T13:55:08.867Z</updated>
+    <category term="oracle-jdk"/>
+    <summary>Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
+  <entry>
+    <id>tag:os.404x.io,2026:postgresql@17</id>
+    <title>PostgreSQL 17 is available</title>
+    <link href="https://os.404x.io/iso.html?id=postgresql&amp;v=17"/>
+    <updated>2026-12-02T13:55:08.867Z</updated>
+    <category term="postgresql"/>
+    <summary>Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
+  <entry>
+    <id>tag:os.404x.io,2026:postgresql@18</id>
+    <title>PostgreSQL 18 is available</title>
+    <link href="https://os.404x.io/iso.html?id=postgresql&amp;v=18"/>
+    <updated>2026-12-02T13:55:08.867Z</updated>
+    <category term="postgresql"/>
+    <summary>Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
+  <entry>
+    <id>tag:os.404x.io,2026:postgresql@19</id>
+    <title>PostgreSQL 19 is available</title>
+    <link href="https://os.404x.io/iso.html?id=postgresql&amp;v=19"/>
+    <updated>2026-12-02T13:55:08.867Z</updated>
+    <category term="postgresql"/>
+    <summary>Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
+  <entry>
+    <id>tag:os.404x.io,2026:raspberry-pi-4b@istoreos-25.12.6</id>
+    <title>Raspberry Pi 4B iStoreOS 25.12.6 is available</title>
+    <link href="https://os.404x.io/iso.html?id=raspberry-pi-4b&amp;v=istoreos-25.12.6"/>
+    <updated>2026-12-02T13:55:08.867Z</updated>
+    <category term="raspberry-pi-4b"/>
+    <summary>Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
+  <entry>
+    <id>tag:os.404x.io,2026:raspberry-pi-4b@openwrt-25.12.6</id>
+    <title>Raspberry Pi 4B OpenWrt 25.12.6 is available</title>
+    <link href="https://os.404x.io/iso.html?id=raspberry-pi-4b&amp;v=openwrt-25.12.6"/>
+    <updated>2026-12-02T13:55:08.867Z</updated>
+    <category term="raspberry-pi-4b"/>
+    <summary>Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
+  <entry>
+    <id>tag:os.404x.io,2026:talos@v1.14.5</id>
+    <title>Talos Linux 1.14.5 is available</title>
+    <link href="https://os.404x.io/iso.html?id=talos&amp;v=v1.14.5"/>
+    <updated>2026-12-02T13:55:08.867Z</updated>
+    <category term="talos"/>
+    <summary>Released 2026-10-26. Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
+  <entry>
+    <id>tag:os.404x.io,2026:talos@v1.14.6</id>
+    <title>Talos Linux 1.14.6 is available</title>
+    <link href="https://os.404x.io/iso.html?id=talos&amp;v=v1.14.6"/>
+    <updated>2026-12-02T13:55:08.867Z</updated>
+    <category term="talos"/>
+    <summary>Released 2026-11-11. Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
+  <entry>
+    <id>tag:os.404x.io,2026:talos@v1.14.7</id>
+    <title>Talos Linux 1.14.7 is available</title>
+    <link href="https://os.404x.io/iso.html?id=talos&amp;v=v1.14.7"/>
+    <updated>2026-12-02T13:55:08.867Z</updated>
+    <category term="talos"/>
+    <summary>Released 2026-11-24. Checksums and the nearest download mirror are on the product page.</summary>
   </entry>
 </feed>

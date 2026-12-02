@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-01T23:47:34.164Z",
-  "updated": "2026-12-01T23:15:31.403Z",
+  "generated": "2026-12-02T13:55:08.907Z",
+  "updated": "2026-12-02T13:55:08.742Z",
   "id": "arch",
   "name": "Arch Linux",
   "platform": "linux",
@@ -10,6 +10,107 @@
   "page": "https://os.404x.io/iso.html?id=arch",
   "summary": "Rolling-release distribution with a monthly installer image; you build the system up yourself.",
   "releases": [
+    {
+      "id": "2026.12.01",
+      "label": "2026.12.01",
+      "lts": false,
+      "released": "2026-12-01",
+      "eol": null,
+      "supported": null,
+      "files": [
+        {
+          "name": "archlinux-2026.12.01-x86_64.iso",
+          "edition": "Installer",
+          "arch": "x86_64",
+          "size": 1333084160,
+          "sha256": "f8afaefe7db7f33017f6b510526f565867b4482977c68e8b2d3b6471f274f468",
+          "sha512": null,
+          "md5": null,
+          "url": "https://geo.mirror.pkgbuild.com/iso/2026.12.01/archlinux-2026.12.01-x86_64.iso",
+          "mirrors": [
+            {
+              "id": "tuna",
+              "label": "Tsinghua University TUNA",
+              "region": "cn",
+              "url": "https://mirrors.tuna.tsinghua.edu.cn/archlinux/iso/2026.12.01/archlinux-2026.12.01-x86_64.iso"
+            },
+            {
+              "id": "ustc",
+              "label": "USTC",
+              "region": "cn",
+              "url": "https://mirrors.ustc.edu.cn/archlinux/iso/2026.12.01/archlinux-2026.12.01-x86_64.iso"
+            },
+            {
+              "id": "aliyun",
+              "label": "Alibaba Cloud",
+              "region": "cn",
+              "url": "https://mirrors.aliyun.com/archlinux/iso/2026.12.01/archlinux-2026.12.01-x86_64.iso"
+            },
+            {
+              "id": "xtom-hk",
+              "label": "xTom Hong Kong",
+              "region": "asia",
+              "url": "https://mirror.xtom.com.hk/archlinux/iso/2026.12.01/archlinux-2026.12.01-x86_64.iso"
+            },
+            {
+              "id": "xtom-jp",
+              "label": "xTom Japan",
+              "region": "asia",
+              "url": "https://mirrors.xtom.jp/archlinux/iso/2026.12.01/archlinux-2026.12.01-x86_64.iso"
+            },
+            {
+              "id": "freedif",
+              "label": "Freedif Singapore",
+              "region": "asia",
+              "url": "https://mirror.freedif.org/archlinux/iso/2026.12.01/archlinux-2026.12.01-x86_64.iso"
+            },
+            {
+              "id": "aarnet",
+              "label": "AARNet",
+              "region": "oceania",
+              "url": "https://mirror.aarnet.edu.au/pub/archlinux/iso/2026.12.01/archlinux-2026.12.01-x86_64.iso"
+            },
+            {
+              "id": "xtom-de",
+              "label": "xTom Germany",
+              "region": "europe",
+              "url": "https://mirrors.xtom.de/archlinux/iso/2026.12.01/archlinux-2026.12.01-x86_64.iso"
+            },
+            {
+              "id": "xtom-nl",
+              "label": "xTom Netherlands",
+              "region": "europe",
+              "url": "https://mirrors.xtom.nl/archlinux/iso/2026.12.01/archlinux-2026.12.01-x86_64.iso"
+            },
+            {
+              "id": "init7",
+              "label": "Init7 Switzerland",
+              "region": "europe",
+              "url": "https://mirror.init7.net/archlinux/iso/2026.12.01/archlinux-2026.12.01-x86_64.iso"
+            },
+            {
+              "id": "dotsrc",
+              "label": "dotsrc.org Denmark",
+              "region": "europe",
+              "url": "https://mirrors.dotsrc.org/archlinux/iso/2026.12.01/archlinux-2026.12.01-x86_64.iso"
+            },
+            {
+              "id": "xtom-us",
+              "label": "xTom United States",
+              "region": "americas",
+              "url": "https://mirrors.xtom.com/archlinux/iso/2026.12.01/archlinux-2026.12.01-x86_64.iso"
+            },
+            {
+              "id": "kernel",
+              "label": "kernel.org",
+              "region": "americas",
+              "url": "https://mirrors.edge.kernel.org/archlinux/iso/2026.12.01/archlinux-2026.12.01-x86_64.iso"
+            }
+          ]
+        }
+      ],
+      "links": []
+    },
     {
       "id": "2026.11.01",
       "label": "2026.11.01",
@@ -206,107 +307,6 @@
               "label": "kernel.org",
               "region": "americas",
               "url": "https://mirrors.edge.kernel.org/archlinux/iso/2026.10.01/archlinux-2026.10.01-x86_64.iso"
-            }
-          ]
-        }
-      ],
-      "links": []
-    },
-    {
-      "id": "2026.09.01",
-      "label": "2026.09.01",
-      "lts": false,
-      "released": "2026-09-01",
-      "eol": null,
-      "supported": null,
-      "files": [
-        {
-          "name": "archlinux-2026.09.01-x86_64.iso",
-          "edition": "Installer",
-          "arch": "x86_64",
-          "size": 1608286208,
-          "sha256": "be8458032f8105e60ee2a3067f950b6e3c007ee51b38dac50e8b48e765561c91",
-          "sha512": null,
-          "md5": null,
-          "url": "https://geo.mirror.pkgbuild.com/iso/2026.09.01/archlinux-2026.09.01-x86_64.iso",
-          "mirrors": [
-            {
-              "id": "tuna",
-              "label": "Tsinghua University TUNA",
-              "region": "cn",
-              "url": "https://mirrors.tuna.tsinghua.edu.cn/archlinux/iso/2026.09.01/archlinux-2026.09.01-x86_64.iso"
-            },
-            {
-              "id": "ustc",
-              "label": "USTC",
-              "region": "cn",
-              "url": "https://mirrors.ustc.edu.cn/archlinux/iso/2026.09.01/archlinux-2026.09.01-x86_64.iso"
-            },
-            {
-              "id": "aliyun",
-              "label": "Alibaba Cloud",
-              "region": "cn",
-              "url": "https://mirrors.aliyun.com/archlinux/iso/2026.09.01/archlinux-2026.09.01-x86_64.iso"
-            },
-            {
-              "id": "xtom-hk",
-              "label": "xTom Hong Kong",
-              "region": "asia",
-              "url": "https://mirror.xtom.com.hk/archlinux/iso/2026.09.01/archlinux-2026.09.01-x86_64.iso"
-            },
-            {
-              "id": "xtom-jp",
-              "label": "xTom Japan",
-              "region": "asia",
-              "url": "https://mirrors.xtom.jp/archlinux/iso/2026.09.01/archlinux-2026.09.01-x86_64.iso"
-            },
-            {
-              "id": "freedif",
-              "label": "Freedif Singapore",
-              "region": "asia",
-              "url": "https://mirror.freedif.org/archlinux/iso/2026.09.01/archlinux-2026.09.01-x86_64.iso"
-            },
-            {
-              "id": "aarnet",
-              "label": "AARNet",
-              "region": "oceania",
-              "url": "https://mirror.aarnet.edu.au/pub/archlinux/iso/2026.09.01/archlinux-2026.09.01-x86_64.iso"
-            },
-            {
-              "id": "xtom-de",
-              "label": "xTom Germany",
-              "region": "europe",
-              "url": "https://mirrors.xtom.de/archlinux/iso/2026.09.01/archlinux-2026.09.01-x86_64.iso"
-            },
-            {
-              "id": "xtom-nl",
-              "label": "xTom Netherlands",
-              "region": "europe",
-              "url": "https://mirrors.xtom.nl/archlinux/iso/2026.09.01/archlinux-2026.09.01-x86_64.iso"
-            },
-            {
-              "id": "init7",
-              "label": "Init7 Switzerland",
-              "region": "europe",
-              "url": "https://mirror.init7.net/archlinux/iso/2026.09.01/archlinux-2026.09.01-x86_64.iso"
-            },
-            {
-              "id": "dotsrc",
-              "label": "dotsrc.org Denmark",
-              "region": "europe",
-              "url": "https://mirrors.dotsrc.org/archlinux/iso/2026.09.01/archlinux-2026.09.01-x86_64.iso"
-            },
-            {
-              "id": "xtom-us",
-              "label": "xTom United States",
-              "region": "americas",
-              "url": "https://mirrors.xtom.com/archlinux/iso/2026.09.01/archlinux-2026.09.01-x86_64.iso"
-            },
-            {
-              "id": "kernel",
-              "label": "kernel.org",
-              "region": "americas",
-              "url": "https://mirrors.edge.kernel.org/archlinux/iso/2026.09.01/archlinux-2026.09.01-x86_64.iso"
             }
           ]
         }

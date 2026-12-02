@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T06:52:07.380Z",
+  "updated": "2026-12-02T13:51:48.530Z",
   "source": "community.chocolatey.org",
   "installCommand": "Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://community.chocolatey.org/install.ps1'))",
   "categories": [
@@ -301,14 +301,7 @@
       "name": "Evernote",
       "summary": "A cross-platform, freemium app designed for note taking, organizing, and archiving.",
       "category": "office",
-      "downloads": 910617
-    },
-    {
-      "id": "notion",
-      "name": "Notion",
-      "summary": "Your connected workspace for wiki, docs and projects.",
-      "category": "office",
-      "downloads": 475340
+      "downloads": 912147
     },
     {
       "id": "sumatrapdf",
@@ -423,13 +416,6 @@
       "downloads": 4146947
     },
     {
-      "id": "powertoys",
-      "name": "PowerToys",
-      "summary": "Windows system utilities to maximize productivity",
-      "category": "utilities",
-      "downloads": 4004307
-    },
-    {
       "id": "winscp",
       "name": "WinSCP",
       "summary": "Open source free SFTP client, SCP client, FTPS client and FTP client",
@@ -462,7 +448,7 @@
       "name": "1Password",
       "summary": "1Password - Have you ever forgotten a password?",
       "category": "utilities",
-      "downloads": 1226811
+      "downloads": 1230419
     },
     {
       "id": "nmap",
@@ -616,7 +602,7 @@
       "name": "AWS Command Line Interface v2 (Install)",
       "summary": "The AWS CLI is an open source tool built on top of the AWS SDK for Python (Boto) that provides commands for interacting with AWS services.",
       "category": "developer",
-      "downloads": 7489801
+      "downloads": 7492553
     },
     {
       "id": "nodejs",
@@ -647,13 +633,6 @@
       "downloads": 4966457
     },
     {
-      "id": "nodejs-lts",
-      "name": "Node.js LTS (Install)",
-      "summary": "Node.js is a JavaScript runtime built on Chrome's V8 JavaScript engine",
-      "category": "developer",
-      "downloads": 4961983
-    },
-    {
       "id": "jdk8",
       "name": "Java SE",
       "summary": "The Java Development Kit (JDK) version 8.0.211",
@@ -675,13 +654,6 @@
       "downloads": 3679296
     },
     {
-      "id": "azure-cli",
-      "name": "Azure CLI",
-      "summary": "The Azure command-line interface (Azure CLI) is a set of commands used to create and manage Azure resources.",
-      "category": "developer",
-      "downloads": 3491511
-    },
-    {
       "id": "visualstudio2022buildtools",
       "name": "Visual Studio 2022 Build Tools",
       "summary": "Build Tools allow you to build native and managed MSBuild-based applications without requiring the Visual Studio IDE.",
@@ -694,13 +666,6 @@
       "summary": "LLVM Compiler Infrastructure",
       "category": "developer",
       "downloads": 2833618
-    },
-    {
-      "id": "postman",
-      "name": "Postman for Windows",
-      "summary": "Postman for Windows",
-      "category": "developer",
-      "downloads": 2704949
     },
     {
       "id": "terraform",
@@ -829,6 +794,13 @@
       "downloads": 778709
     },
     {
+      "id": "neovim",
+      "name": "Neovim",
+      "summary": "Vim-fork focused on extensibility and usability.",
+      "category": "developer",
+      "downloads": 753513
+    },
+    {
       "id": "mysql.workbench",
       "name": "MySQL Workbench",
       "summary": "MySQL Workbench (GUI Tool)",
@@ -841,13 +813,6 @@
       "summary": "Minikube is a tool that makes it easy to run Kubernetes locally.",
       "category": "developer",
       "downloads": 747823
-    },
-    {
-      "id": "neovim",
-      "name": "Neovim",
-      "summary": "Vim-fork focused on extensibility and usability.",
-      "category": "developer",
-      "downloads": 744386
     },
     {
       "id": "sqlite",
@@ -904,13 +869,6 @@
       "summary": "A secure runtime for JavaScript and TypeScript built with V8, Rust, and Tokio.",
       "category": "developer",
       "downloads": 249674
-    },
-    {
-      "id": "pnpm",
-      "name": "pnpm",
-      "summary": "Fast, disk space efficient package manager for Node-based projects.",
-      "category": "developer",
-      "downloads": 228389
     },
     {
       "id": "julia",
@@ -1022,14 +980,7 @@
       "name": "NVidia Display Driver",
       "summary": "NVIDIA Display Driver",
       "category": "runtimes",
-      "downloads": 3753785
-    },
-    {
-      "id": "openssl",
-      "name": "OpenSSL",
-      "summary": "The Win32/Win64 OpenSSL Installation Project is dedicated to providing a simple installation of OpenSSL for Microsoft Windows.",
-      "category": "runtimes",
-      "downloads": 3578557
+      "downloads": 3757808
     },
     {
       "id": "dotnet-8.0-runtime",

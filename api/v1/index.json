@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T23:47:34.164Z",
+  "generated": "2026-12-02T13:55:08.907Z",
   "site": "https://os.404x.io",
   "products": [
     {
@@ -54,7 +54,7 @@
       "signIn": null,
       "homepage": "https://archlinux.org/download/",
       "page": "https://os.404x.io/iso.html?id=arch",
-      "latest": "2026.11.01",
+      "latest": "2026.12.01",
       "api": "https://os.404x.io/api/v1/products/arch.json"
     },
     {
@@ -472,7 +472,7 @@
       "signIn": null,
       "homepage": "https://www.opencloudos.org/",
       "page": "https://os.404x.io/iso.html?id=opencloudos",
-      "latest": "9.6",
+      "latest": "9.4",
       "api": "https://os.404x.io/api/v1/products/opencloudos.json"
     },
     {

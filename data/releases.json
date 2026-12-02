@@ -1,6 +1,626 @@
 {
-  "updated": "2026-12-01T11:30:54.629Z",
+  "updated": "2026-12-02T13:55:08.867Z",
   "entries": [
+    {
+      "key": "alibaba-cloud-linux@2",
+      "product": "alibaba-cloud-linux",
+      "name": "Alibaba Cloud Linux",
+      "version": "2",
+      "url": "https://os.404x.io/iso.html?id=alibaba-cloud-linux&v=2",
+      "released": null,
+      "eol": null,
+      "seen": "2026-12-02T13:55:08.867Z"
+    },
+    {
+      "key": "alibaba-cloud-linux@3",
+      "product": "alibaba-cloud-linux",
+      "name": "Alibaba Cloud Linux",
+      "version": "3",
+      "url": "https://os.404x.io/iso.html?id=alibaba-cloud-linux&v=3",
+      "released": null,
+      "eol": null,
+      "seen": "2026-12-02T13:55:08.867Z"
+    },
+    {
+      "key": "alibaba-cloud-linux@4",
+      "product": "alibaba-cloud-linux",
+      "name": "Alibaba Cloud Linux",
+      "version": "4",
+      "url": "https://os.404x.io/iso.html?id=alibaba-cloud-linux&v=4",
+      "released": null,
+      "eol": null,
+      "seen": "2026-12-02T13:55:08.867Z"
+    },
+    {
+      "key": "anolis@23.3",
+      "product": "anolis",
+      "name": "Anolis OS",
+      "version": "23.3",
+      "url": "https://os.404x.io/iso.html?id=anolis&v=23.3",
+      "released": null,
+      "eol": null,
+      "seen": "2026-12-02T13:55:08.867Z"
+    },
+    {
+      "key": "anolis@23.4",
+      "product": "anolis",
+      "name": "Anolis OS",
+      "version": "23.4",
+      "url": "https://os.404x.io/iso.html?id=anolis&v=23.4",
+      "released": null,
+      "eol": null,
+      "seen": "2026-12-02T13:55:08.867Z"
+    },
+    {
+      "key": "anolis@23.5",
+      "product": "anolis",
+      "name": "Anolis OS",
+      "version": "23.5",
+      "url": "https://os.404x.io/iso.html?id=anolis&v=23.5",
+      "released": null,
+      "eol": null,
+      "seen": "2026-12-02T13:55:08.867Z"
+    },
+    {
+      "key": "arch@2026.12.01",
+      "product": "arch",
+      "name": "Arch Linux",
+      "version": "2026.12.01",
+      "url": "https://os.404x.io/iso.html?id=arch&v=2026.12.01",
+      "released": "2026-12-01",
+      "eol": null,
+      "seen": "2026-12-02T13:55:08.867Z"
+    },
+    {
+      "key": "asus-rt-be88u@merlin-3006.102.9",
+      "product": "asus-rt-be88u",
+      "name": "ASUS RT-BE88U",
+      "version": "Merlin 3006.102.9",
+      "url": "https://os.404x.io/iso.html?id=asus-rt-be88u&v=merlin-3006.102.9",
+      "released": null,
+      "eol": null,
+      "seen": "2026-12-02T13:55:08.867Z"
+    },
+    {
+      "key": "asus-rt-be88u@reaper-3.8.8-beta",
+      "product": "asus-rt-be88u",
+      "name": "ASUS RT-BE88U",
+      "version": "Reaper v3.8.8 beta",
+      "url": "https://os.404x.io/iso.html?id=asus-rt-be88u&v=reaper-3.8.8-beta",
+      "released": null,
+      "eol": null,
+      "seen": "2026-12-02T13:55:08.867Z"
+    },
+    {
+      "key": "asus-rt-be88u@swrt",
+      "product": "asus-rt-be88u",
+      "name": "ASUS RT-BE88U",
+      "version": "SWRT R5.2.9",
+      "url": "https://os.404x.io/iso.html?id=asus-rt-be88u&v=swrt",
+      "released": null,
+      "eol": null,
+      "seen": "2026-12-02T13:55:08.867Z"
+    },
+    {
+      "key": "beeconmini-ac1@istoreos-25.12.6",
+      "product": "beeconmini-ac1",
+      "name": "Beeconmini AC1",
+      "version": "iStoreOS 25.12.6",
+      "url": "https://os.404x.io/iso.html?id=beeconmini-ac1&v=istoreos-25.12.6",
+      "released": null,
+      "eol": null,
+      "seen": "2026-12-02T13:55:08.867Z"
+    },
+    {
+      "key": "esxi@7.0U3n",
+      "product": "esxi",
+      "name": "VMware ESXi",
+      "version": "7.0U3n",
+      "url": "https://os.404x.io/iso.html?id=esxi&v=7.0U3n",
+      "released": null,
+      "eol": null,
+      "seen": "2026-12-02T13:55:08.867Z"
+    },
+    {
+      "key": "esxi@8.0U3m",
+      "product": "esxi",
+      "name": "VMware ESXi",
+      "version": "8.0U3m",
+      "url": "https://os.404x.io/iso.html?id=esxi&v=8.0U3m",
+      "released": null,
+      "eol": null,
+      "seen": "2026-12-02T13:55:08.867Z"
+    },
+    {
+      "key": "esxi@9.1.1",
+      "product": "esxi",
+      "name": "VMware ESXi",
+      "version": "9.1.1",
+      "url": "https://os.404x.io/iso.html?id=esxi&v=9.1.1",
+      "released": null,
+      "eol": null,
+      "seen": "2026-12-02T13:55:08.867Z"
+    },
+    {
+      "key": "mariadb@10.11",
+      "product": "mariadb",
+      "name": "MariaDB",
+      "version": "10.11 LTS",
+      "url": "https://os.404x.io/iso.html?id=mariadb&v=10.11",
+      "released": null,
+      "eol": null,
+      "seen": "2026-12-02T13:55:08.867Z"
+    },
+    {
+      "key": "mariadb@11.4",
+      "product": "mariadb",
+      "name": "MariaDB",
+      "version": "11.4 LTS",
+      "url": "https://os.404x.io/iso.html?id=mariadb&v=11.4",
+      "released": null,
+      "eol": null,
+      "seen": "2026-12-02T13:55:08.867Z"
+    },
+    {
+      "key": "mariadb@11.8",
+      "product": "mariadb",
+      "name": "MariaDB",
+      "version": "11.8 LTS",
+      "url": "https://os.404x.io/iso.html?id=mariadb&v=11.8",
+      "released": null,
+      "eol": null,
+      "seen": "2026-12-02T13:55:08.867Z"
+    },
+    {
+      "key": "mysql@8.0",
+      "product": "mysql",
+      "name": "MySQL",
+      "version": "8.0",
+      "url": "https://os.404x.io/iso.html?id=mysql&v=8.0",
+      "released": null,
+      "eol": null,
+      "seen": "2026-12-02T13:55:08.867Z"
+    },
+    {
+      "key": "mysql@8.4",
+      "product": "mysql",
+      "name": "MySQL",
+      "version": "8.4 LTS",
+      "url": "https://os.404x.io/iso.html?id=mysql&v=8.4",
+      "released": null,
+      "eol": null,
+      "seen": "2026-12-02T13:55:08.867Z"
+    },
+    {
+      "key": "nanopi-r2s@istoreos-25.12.6",
+      "product": "nanopi-r2s",
+      "name": "NanoPi R2S",
+      "version": "iStoreOS 25.12.6",
+      "url": "https://os.404x.io/iso.html?id=nanopi-r2s&v=istoreos-25.12.6",
+      "released": null,
+      "eol": null,
+      "seen": "2026-12-02T13:55:08.867Z"
+    },
+    {
+      "key": "nanopi-r2s@openwrt-25.12.6",
+      "product": "nanopi-r2s",
+      "name": "NanoPi R2S",
+      "version": "OpenWrt 25.12.6",
+      "url": "https://os.404x.io/iso.html?id=nanopi-r2s&v=openwrt-25.12.6",
+      "released": null,
+      "eol": null,
+      "seen": "2026-12-02T13:55:08.867Z"
+    },
+    {
+      "key": "opencloudos@9.2",
+      "product": "opencloudos",
+      "name": "OpenCloudOS",
+      "version": "9.2",
+      "url": "https://os.404x.io/iso.html?id=opencloudos&v=9.2",
+      "released": null,
+      "eol": null,
+      "seen": "2026-12-02T13:55:08.867Z"
+    },
+    {
+      "key": "opencloudos@9.4",
+      "product": "opencloudos",
+      "name": "OpenCloudOS",
+      "version": "9.4",
+      "url": "https://os.404x.io/iso.html?id=opencloudos&v=9.4",
+      "released": null,
+      "eol": null,
+      "seen": "2026-12-02T13:55:08.867Z"
+    },
+    {
+      "key": "openjdk@17",
+      "product": "openjdk",
+      "name": "OpenJDK",
+      "version": "17 LTS",
+      "url": "https://os.404x.io/iso.html?id=openjdk&v=17",
+      "released": null,
+      "eol": null,
+      "seen": "2026-12-02T13:55:08.867Z"
+    },
+    {
+      "key": "openjdk@21",
+      "product": "openjdk",
+      "name": "OpenJDK",
+      "version": "21 LTS",
+      "url": "https://os.404x.io/iso.html?id=openjdk&v=21",
+      "released": null,
+      "eol": null,
+      "seen": "2026-12-02T13:55:08.867Z"
+    },
+    {
+      "key": "openjdk@25",
+      "product": "openjdk",
+      "name": "OpenJDK",
+      "version": "25 LTS",
+      "url": "https://os.404x.io/iso.html?id=openjdk&v=25",
+      "released": null,
+      "eol": null,
+      "seen": "2026-12-02T13:55:08.867Z"
+    },
+    {
+      "key": "openwrt-x86@istoreos-25.12.6",
+      "product": "openwrt-x86",
+      "name": "x86 soft router",
+      "version": "iStoreOS 25.12.6",
+      "url": "https://os.404x.io/iso.html?id=openwrt-x86&v=istoreos-25.12.6",
+      "released": null,
+      "eol": null,
+      "seen": "2026-12-02T13:55:08.867Z"
+    },
+    {
+      "key": "openwrt-x86@openwrt-25.12.6",
+      "product": "openwrt-x86",
+      "name": "x86 soft router",
+      "version": "OpenWrt 25.12.6",
+      "url": "https://os.404x.io/iso.html?id=openwrt-x86&v=openwrt-25.12.6",
+      "released": null,
+      "eol": null,
+      "seen": "2026-12-02T13:55:08.867Z"
+    },
+    {
+      "key": "oracle-database@19",
+      "product": "oracle-database",
+      "name": "Oracle Database",
+      "version": "19c",
+      "url": "https://os.404x.io/iso.html?id=oracle-database&v=19",
+      "released": null,
+      "eol": null,
+      "seen": "2026-12-02T13:55:08.867Z"
+    },
+    {
+      "key": "oracle-database@23",
+      "product": "oracle-database",
+      "name": "Oracle Database",
+      "version": "23ai",
+      "url": "https://os.404x.io/iso.html?id=oracle-database&v=23",
+      "released": null,
+      "eol": null,
+      "seen": "2026-12-02T13:55:08.867Z"
+    },
+    {
+      "key": "oracle-jdk@21",
+      "product": "oracle-jdk",
+      "name": "Oracle JDK",
+      "version": "21 LTS",
+      "url": "https://os.404x.io/iso.html?id=oracle-jdk&v=21",
+      "released": null,
+      "eol": null,
+      "seen": "2026-12-02T13:55:08.867Z"
+    },
+    {
+      "key": "oracle-jdk@25",
+      "product": "oracle-jdk",
+      "name": "Oracle JDK",
+      "version": "25 LTS",
+      "url": "https://os.404x.io/iso.html?id=oracle-jdk&v=25",
+      "released": null,
+      "eol": null,
+      "seen": "2026-12-02T13:55:08.867Z"
+    },
+    {
+      "key": "postgresql@17",
+      "product": "postgresql",
+      "name": "PostgreSQL",
+      "version": "17",
+      "url": "https://os.404x.io/iso.html?id=postgresql&v=17",
+      "released": null,
+      "eol": null,
+      "seen": "2026-12-02T13:55:08.867Z"
+    },
+    {
+      "key": "postgresql@18",
+      "product": "postgresql",
+      "name": "PostgreSQL",
+      "version": "18",
+      "url": "https://os.404x.io/iso.html?id=postgresql&v=18",
+      "released": null,
+      "eol": null,
+      "seen": "2026-12-02T13:55:08.867Z"
+    },
+    {
+      "key": "postgresql@19",
+      "product": "postgresql",
+      "name": "PostgreSQL",
+      "version": "19",
+      "url": "https://os.404x.io/iso.html?id=postgresql&v=19",
+      "released": null,
+      "eol": null,
+      "seen": "2026-12-02T13:55:08.867Z"
+    },
+    {
+      "key": "raspberry-pi-4b@istoreos-25.12.6",
+      "product": "raspberry-pi-4b",
+      "name": "Raspberry Pi 4B",
+      "version": "iStoreOS 25.12.6",
+      "url": "https://os.404x.io/iso.html?id=raspberry-pi-4b&v=istoreos-25.12.6",
+      "released": null,
+      "eol": null,
+      "seen": "2026-12-02T13:55:08.867Z"
+    },
+    {
+      "key": "raspberry-pi-4b@openwrt-25.12.6",
+      "product": "raspberry-pi-4b",
+      "name": "Raspberry Pi 4B",
+      "version": "OpenWrt 25.12.6",
+      "url": "https://os.404x.io/iso.html?id=raspberry-pi-4b&v=openwrt-25.12.6",
+      "released": null,
+      "eol": null,
+      "seen": "2026-12-02T13:55:08.867Z"
+    },
+    {
+      "key": "talos@v1.14.5",
+      "product": "talos",
+      "name": "Talos Linux",
+      "version": "1.14.5",
+      "url": "https://os.404x.io/iso.html?id=talos&v=v1.14.5",
+      "released": "2026-10-26",
+      "eol": null,
+      "seen": "2026-12-02T13:55:08.867Z"
+    },
+    {
+      "key": "talos@v1.14.6",
+      "product": "talos",
+      "name": "Talos Linux",
+      "version": "1.14.6",
+      "url": "https://os.404x.io/iso.html?id=talos&v=v1.14.6",
+      "released": "2026-11-11",
+      "eol": null,
+      "seen": "2026-12-02T13:55:08.867Z"
+    },
+    {
+      "key": "talos@v1.14.7",
+      "product": "talos",
+      "name": "Talos Linux",
+      "version": "1.14.7",
+      "url": "https://os.404x.io/iso.html?id=talos&v=v1.14.7",
+      "released": "2026-11-24",
+      "eol": null,
+      "seen": "2026-12-02T13:55:08.867Z"
+    },
+    {
+      "key": "tencentos-server@4.2",
+      "product": "tencentos-server",
+      "name": "TencentOS Server",
+      "version": "4.2",
+      "url": "https://os.404x.io/iso.html?id=tencentos-server&v=4.2",
+      "released": null,
+      "eol": null,
+      "seen": "2026-12-02T13:55:08.867Z"
+    },
+    {
+      "key": "tencentos-server@4.4",
+      "product": "tencentos-server",
+      "name": "TencentOS Server",
+      "version": "4.4",
+      "url": "https://os.404x.io/iso.html?id=tencentos-server&v=4.4",
+      "released": null,
+      "eol": null,
+      "seen": "2026-12-02T13:55:08.867Z"
+    },
+    {
+      "key": "tencentos-server@4.6",
+      "product": "tencentos-server",
+      "name": "TencentOS Server",
+      "version": "4.6",
+      "url": "https://os.404x.io/iso.html?id=tencentos-server&v=4.6",
+      "released": null,
+      "eol": null,
+      "seen": "2026-12-02T13:55:08.867Z"
+    },
+    {
+      "key": "vcenter@7.0.3",
+      "product": "vcenter",
+      "name": "VMware vCenter Server",
+      "version": "7.0.3",
+      "url": "https://os.404x.io/iso.html?id=vcenter&v=7.0.3",
+      "released": null,
+      "eol": null,
+      "seen": "2026-12-02T13:55:08.867Z"
+    },
+    {
+      "key": "vcenter@8.0.3",
+      "product": "vcenter",
+      "name": "VMware vCenter Server",
+      "version": "8.0.3",
+      "url": "https://os.404x.io/iso.html?id=vcenter&v=8.0.3",
+      "released": null,
+      "eol": null,
+      "seen": "2026-12-02T13:55:08.867Z"
+    },
+    {
+      "key": "vcenter@9.1.1",
+      "product": "vcenter",
+      "name": "VMware vCenter Server",
+      "version": "9.1.1",
+      "url": "https://os.404x.io/iso.html?id=vcenter&v=9.1.1",
+      "released": null,
+      "eol": null,
+      "seen": "2026-12-02T13:55:08.867Z"
+    },
+    {
+      "key": "vmrc@13.0.0",
+      "product": "vmrc",
+      "name": "VMware Remote Console",
+      "version": "13.0.0",
+      "url": "https://os.404x.io/iso.html?id=vmrc&v=13.0.0",
+      "released": null,
+      "eol": null,
+      "seen": "2026-12-02T13:55:08.867Z"
+    },
+    {
+      "key": "vmrc@13.1.0",
+      "product": "vmrc",
+      "name": "VMware Remote Console",
+      "version": "13.1.0",
+      "url": "https://os.404x.io/iso.html?id=vmrc&v=13.1.0",
+      "released": null,
+      "eol": null,
+      "seen": "2026-12-02T13:55:08.867Z"
+    },
+    {
+      "key": "vmrc@13.1.1",
+      "product": "vmrc",
+      "name": "VMware Remote Console",
+      "version": "13.1.1",
+      "url": "https://os.404x.io/iso.html?id=vmrc&v=13.1.1",
+      "released": null,
+      "eol": null,
+      "seen": "2026-12-02T13:55:08.867Z"
+    },
+    {
+      "key": "vmware-fusion-pro@25H2u1",
+      "product": "vmware-fusion-pro",
+      "name": "VMware Fusion Pro",
+      "version": "25H2u1",
+      "url": "https://os.404x.io/iso.html?id=vmware-fusion-pro&v=25H2u1",
+      "released": null,
+      "eol": null,
+      "seen": "2026-12-02T13:55:08.867Z"
+    },
+    {
+      "key": "vmware-fusion-pro@26H1",
+      "product": "vmware-fusion-pro",
+      "name": "VMware Fusion Pro",
+      "version": "26H1",
+      "url": "https://os.404x.io/iso.html?id=vmware-fusion-pro&v=26H1",
+      "released": null,
+      "eol": null,
+      "seen": "2026-12-02T13:55:08.867Z"
+    },
+    {
+      "key": "vmware-fusion-pro@26H1u1",
+      "product": "vmware-fusion-pro",
+      "name": "VMware Fusion Pro",
+      "version": "26H1u1",
+      "url": "https://os.404x.io/iso.html?id=vmware-fusion-pro&v=26H1u1",
+      "released": null,
+      "eol": null,
+      "seen": "2026-12-02T13:55:08.867Z"
+    },
+    {
+      "key": "vmware-workstation-pro@25H2u1",
+      "product": "vmware-workstation-pro",
+      "name": "VMware Workstation Pro",
+      "version": "25H2u1",
+      "url": "https://os.404x.io/iso.html?id=vmware-workstation-pro&v=25H2u1",
+      "released": null,
+      "eol": null,
+      "seen": "2026-12-02T13:55:08.867Z"
+    },
+    {
+      "key": "vmware-workstation-pro@26H1",
+      "product": "vmware-workstation-pro",
+      "name": "VMware Workstation Pro",
+      "version": "26H1",
+      "url": "https://os.404x.io/iso.html?id=vmware-workstation-pro&v=26H1",
+      "released": null,
+      "eol": null,
+      "seen": "2026-12-02T13:55:08.867Z"
+    },
+    {
+      "key": "vmware-workstation-pro@26H1u1",
+      "product": "vmware-workstation-pro",
+      "name": "VMware Workstation Pro",
+      "version": "26H1u1",
+      "url": "https://os.404x.io/iso.html?id=vmware-workstation-pro&v=26H1u1",
+      "released": null,
+      "eol": null,
+      "seen": "2026-12-02T13:55:08.867Z"
+    },
+    {
+      "key": "windows-archive@2016",
+      "product": "windows-archive",
+      "name": "Archive",
+      "version": "2016",
+      "url": "https://os.404x.io/windows.html?family=windows-archive",
+      "released": null,
+      "eol": null,
+      "seen": "2026-12-02T13:55:08.867Z"
+    },
+    {
+      "key": "windows-archive@2019",
+      "product": "windows-archive",
+      "name": "Archive",
+      "version": "2019",
+      "url": "https://os.404x.io/windows.html?family=windows-archive",
+      "released": null,
+      "eol": null,
+      "seen": "2026-12-02T13:55:08.867Z"
+    },
+    {
+      "key": "windows-archive@2021",
+      "product": "windows-archive",
+      "name": "Archive",
+      "version": "2021",
+      "url": "https://os.404x.io/windows.html?family=windows-archive",
+      "released": null,
+      "eol": null,
+      "seen": "2026-12-02T13:55:08.867Z"
+    },
+    {
+      "key": "windows-archive@2024",
+      "product": "windows-archive",
+      "name": "Archive",
+      "version": "2024",
+      "url": "https://os.404x.io/windows.html?family=windows-archive",
+      "released": null,
+      "eol": null,
+      "seen": "2026-12-02T13:55:08.867Z"
+    },
+    {
+      "key": "xiaomi-cr660x@merlin",
+      "product": "xiaomi-cr660x",
+      "name": "Xiaomi CR660x",
+      "version": "Merlin",
+      "url": "https://os.404x.io/iso.html?id=xiaomi-cr660x&v=merlin",
+      "released": null,
+      "eol": null,
+      "seen": "2026-12-02T13:55:08.867Z"
+    },
+    {
+      "key": "xiaomi-cr660x@openwrt-25.12.6",
+      "product": "xiaomi-cr660x",
+      "name": "Xiaomi CR660x",
+      "version": "OpenWrt 25.12.6",
+      "url": "https://os.404x.io/iso.html?id=xiaomi-cr660x&v=openwrt-25.12.6",
+      "released": null,
+      "eol": null,
+      "seen": "2026-12-02T13:55:08.867Z"
+    },
+    {
+      "key": "xiaomi-cr660x@swrt",
+      "product": "xiaomi-cr660x",
+      "name": "Xiaomi CR660x",
+      "version": "SWRT B5.2.9",
+      "url": "https://os.404x.io/iso.html?id=xiaomi-cr660x&v=swrt",
+      "released": null,
+      "eol": null,
+      "seen": "2026-12-02T13:55:08.867Z"
+    },
     {
       "key": "alpine@3.25",
       "product": "alpine",
