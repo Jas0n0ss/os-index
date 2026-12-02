@@ -132,6 +132,19 @@
         buildEntries();
         renderFinder($('#finder-input').value);
         renderRecent();
+        const countOf = (platform) => data.products.filter((product) => product.platform === platform).length;
+        const platformsInHero = [
+            ['linux', 'iso.html#linux', countOf('linux')],
+            ['windows', 'windows.html', data.windows.length + countOf('windows') + PAGES.length],
+            ['database', 'iso.html#database', countOf('database')],
+            ['virt', 'iso.html#virt', countOf('virt')],
+            ['router', 'iso.html#router', countOf('router')],
+            ['tools', 'iso.html#tools', countOf('tools')],
+        ];
+        $('#home-platforms').innerHTML = platformsInHero
+            .map(([id, href, count]) => `<a href="${href}"><span>${esc(tr(PLATFORM_NAME[id]))}</span><span class="n">${count}</span></a>`)
+            .join('');
+
         const images = data.products.reduce((count, product) => count + product.files, 0) + data.windows.reduce((count, entry) => count + entry.versions.length, 0);
         const updated = new Date(data.updated);
         const when = `${updated.toISOString().slice(0, 10)} ${updated.toISOString().slice(11, 16)} UTC`;
