@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T13:51:48.530Z",
+  "updated": "2026-12-03T18:09:23.038Z",
   "source": "community.chocolatey.org",
   "installCommand": "Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://community.chocolatey.org/install.ps1'))",
   "categories": [
@@ -42,14 +42,14 @@
       "name": "Google Chrome",
       "summary": "",
       "category": "browsers",
-      "downloads": 394460187
+      "downloads": 394541638
     },
     {
       "id": "firefox",
       "name": "Mozilla Firefox",
       "summary": "Bringing together all kinds of awesomeness to make browsing better for you",
       "category": "browsers",
-      "downloads": 111755604
+      "downloads": 111775592
     },
     {
       "id": "microsoft-edge",
@@ -63,7 +63,7 @@
       "name": "Brave Browser",
       "summary": "A browser that lets you browse safer and faster by blocking ads and trackers.",
       "category": "browsers",
-      "downloads": 4951703
+      "downloads": 4964042
     },
     {
       "id": "chromium",
@@ -84,7 +84,7 @@
       "name": "LibreWolf",
       "summary": "A fork of Firefox, focused on privacy, security and freedom.",
       "category": "browsers",
-      "downloads": 470428
+      "downloads": 472325
     },
     {
       "id": "zoom",
@@ -126,14 +126,14 @@
       "name": "Signal (Desktop)",
       "summary": "Fast, simple, secure. Privacy that fits in your pocket",
       "category": "communication",
-      "downloads": 3411414
+      "downloads": 3422564
     },
     {
       "id": "telegram",
       "name": "Telegram",
       "summary": "Cloud-based synchronized messaging app with a focus on speed and security",
       "category": "communication",
-      "downloads": 953998
+      "downloads": 956097
     },
     {
       "id": "discord",
@@ -161,7 +161,7 @@
       "name": "Spotify",
       "summary": "Spotify is a new way to listen to music",
       "category": "media",
-      "downloads": 5477787
+      "downloads": 5483317
     },
     {
       "id": "gimp",
@@ -304,6 +304,13 @@
       "downloads": 912147
     },
     {
+      "id": "notion",
+      "name": "Notion",
+      "summary": "Your connected workspace for wiki, docs and projects.",
+      "category": "office",
+      "downloads": 478243
+    },
+    {
       "id": "sumatrapdf",
       "name": "Sumatra PDF (Install)",
       "summary": "Sumatra PDF is a PDF, ePub, MOBI, CHM, XPS, DjVu, CBZ, CBR reader for Windows",
@@ -336,7 +343,7 @@
       "name": "Teamviewer (Install)",
       "summary": "Empowering secure remote desktop access and support.",
       "category": "utilities",
-      "downloads": 50567521
+      "downloads": 50598370
     },
     {
       "id": "7zip",
@@ -371,7 +378,7 @@
       "name": "Wireshark",
       "summary": "Wireshark",
       "category": "utilities",
-      "downloads": 6648407
+      "downloads": 6656997
     },
     {
       "id": "filezilla",
@@ -416,6 +423,13 @@
       "downloads": 4146947
     },
     {
+      "id": "powertoys",
+      "name": "PowerToys",
+      "summary": "Windows system utilities to maximize productivity",
+      "category": "utilities",
+      "downloads": 4004373
+    },
+    {
       "id": "winscp",
       "name": "WinSCP",
       "summary": "Open source free SFTP client, SCP client, FTPS client and FTP client",
@@ -427,7 +441,7 @@
       "name": "Bitwarden",
       "summary": "A secure and free password manager for all of your devices.",
       "category": "utilities",
-      "downloads": 2287997
+      "downloads": 2291337
     },
     {
       "id": "crystaldiskinfo",
@@ -469,7 +483,7 @@
       "name": "Revo Uninstaller Free (Install)",
       "summary": "Revo Uninstaller removes programs along with the leftover files, folders, and registry entries their uninstallers leave behind.",
       "category": "utilities",
-      "downloads": 706330
+      "downloads": 712250
     },
     {
       "id": "cpu-z",
@@ -574,14 +588,14 @@
       "name": "Visual Studio Code (Install)",
       "summary": "Visual Studio Code",
       "category": "developer",
-      "downloads": 10511289
+      "downloads": 10520815
     },
     {
       "id": "vscode",
       "name": "Visual Studio Code",
       "summary": "Visual Studio Code",
       "category": "developer",
-      "downloads": 10414399
+      "downloads": 10423345
     },
     {
       "id": "powershell-core",
@@ -602,7 +616,7 @@
       "name": "AWS Command Line Interface v2 (Install)",
       "summary": "The AWS CLI is an open source tool built on top of the AWS SDK for Python (Boto) that provides commands for interacting with AWS services.",
       "category": "developer",
-      "downloads": 7492553
+      "downloads": 7494979
     },
     {
       "id": "nodejs",
@@ -626,11 +640,18 @@
       "downloads": 5141676
     },
     {
+      "id": "nodejs-lts",
+      "name": "Node.js LTS (Install)",
+      "summary": "Node.js is a JavaScript runtime built on Chrome's V8 JavaScript engine",
+      "category": "developer",
+      "downloads": 4986768
+    },
+    {
       "id": "vim",
       "name": "Vim",
       "summary": "Vim is an advanced text editor that seeks to provide the power of the de-facto Unix editor 'Vi', with a more complete feature set. It's useful whether you're already using vi or using a different editor.",
       "category": "developer",
-      "downloads": 4966457
+      "downloads": 4970290
     },
     {
       "id": "jdk8",
@@ -654,6 +675,13 @@
       "downloads": 3679296
     },
     {
+      "id": "azure-cli",
+      "name": "Azure CLI",
+      "summary": "The Azure command-line interface (Azure CLI) is a set of commands used to create and manage Azure resources.",
+      "category": "developer",
+      "downloads": 3502289
+    },
+    {
       "id": "visualstudio2022buildtools",
       "name": "Visual Studio 2022 Build Tools",
       "summary": "Build Tools allow you to build native and managed MSBuild-based applications without requiring the Visual Studio IDE.",
@@ -668,11 +696,18 @@
       "downloads": 2833618
     },
     {
+      "id": "postman",
+      "name": "Postman for Windows",
+      "summary": "Postman for Windows",
+      "category": "developer",
+      "downloads": 2707088
+    },
+    {
       "id": "terraform",
       "name": "Terraform",
       "summary": "Terraform is a tool for building, changing, and versioning infrastructure safely and efficiently. Terraform can manage existing and popular service providers as well as custom in-house solutions.",
       "category": "developer",
-      "downloads": 2640271
+      "downloads": 2652617
     },
     {
       "id": "mingw",
@@ -700,7 +735,7 @@
       "name": "Docker Desktop",
       "summary": "The fastest way to containerize applications on your desktop",
       "category": "developer",
-      "downloads": 2249478
+      "downloads": 2253814
     },
     {
       "id": "golang",
@@ -714,7 +749,7 @@
       "name": "Gradle",
       "summary": "Accelerate developer productivity",
       "category": "developer",
-      "downloads": 1972082
+      "downloads": 1977605
     },
     {
       "id": "ruby",
@@ -871,6 +906,13 @@
       "downloads": 249674
     },
     {
+      "id": "pnpm",
+      "name": "pnpm",
+      "summary": "Fast, disk space efficient package manager for Node-based projects.",
+      "category": "developer",
+      "downloads": 229289
+    },
+    {
       "id": "julia",
       "name": "Julia programming language",
       "summary": "The Julia Language: A fresh approach to technical computing.",
@@ -882,7 +924,7 @@
       "name": "MongoDB Compass (Install)",
       "summary": "",
       "category": "developer",
-      "downloads": 160880
+      "downloads": 162001
     },
     {
       "id": "kustomize",
@@ -910,7 +952,7 @@
       "name": "Argo CD CLI",
       "summary": "Argo CD is a declarative, GitOps continuous delivery tool for Kubernetes.",
       "category": "developer",
-      "downloads": 70039
+      "downloads": 70782
     },
     {
       "id": "flux",
@@ -981,6 +1023,13 @@
       "summary": "NVIDIA Display Driver",
       "category": "runtimes",
       "downloads": 3757808
+    },
+    {
+      "id": "openssl",
+      "name": "OpenSSL",
+      "summary": "The Win32/Win64 OpenSSL Installation Project is dedicated to providing a simple installation of OpenSSL for Microsoft Windows.",
+      "category": "runtimes",
+      "downloads": 3608317
     },
     {
       "id": "dotnet-8.0-runtime",

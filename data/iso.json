@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T13:55:08.742Z",
+  "updated": "2026-12-03T18:17:03.316Z",
   "keep": 3,
   "platforms": [
     {
@@ -141,7 +141,7 @@
       "health": {
         "ok": false,
         "ms": null,
-        "checked": "2026-12-02T13:55:04.389Z"
+        "checked": "2026-12-03T18:17:00.236Z"
       }
     },
     {
@@ -153,7 +153,7 @@
       "health": {
         "ok": false,
         "ms": null,
-        "checked": "2026-12-02T13:55:04.389Z"
+        "checked": "2026-12-03T18:17:00.236Z"
       }
     },
     {
@@ -164,8 +164,8 @@
       "base": "https://mirrors.aliyun.com/",
       "health": {
         "ok": true,
-        "ms": 4352,
-        "checked": "2026-12-02T13:55:04.389Z"
+        "ms": 3079,
+        "checked": "2026-12-03T18:17:00.236Z"
       }
     },
     {
@@ -176,8 +176,8 @@
       "base": "https://mirror.xtom.com.hk/",
       "health": {
         "ok": true,
-        "ms": 819,
-        "checked": "2026-12-02T13:55:04.389Z"
+        "ms": 1006,
+        "checked": "2026-12-03T18:17:00.236Z"
       }
     },
     {
@@ -188,8 +188,8 @@
       "base": "https://mirrors.xtom.jp/",
       "health": {
         "ok": true,
-        "ms": 746,
-        "checked": "2026-12-02T13:55:04.389Z"
+        "ms": 877,
+        "checked": "2026-12-03T18:17:00.236Z"
       }
     },
     {
@@ -200,8 +200,8 @@
       "base": "https://ftp.jaist.ac.jp/pub/Linux/",
       "health": {
         "ok": true,
-        "ms": 980,
-        "checked": "2026-12-02T13:55:04.389Z"
+        "ms": 1049,
+        "checked": "2026-12-03T18:17:00.236Z"
       }
     },
     {
@@ -212,8 +212,8 @@
       "base": "https://mirror.freedif.org/",
       "health": {
         "ok": true,
-        "ms": 985,
-        "checked": "2026-12-02T13:55:04.389Z"
+        "ms": 1043,
+        "checked": "2026-12-03T18:17:00.236Z"
       }
     },
     {
@@ -224,8 +224,8 @@
       "base": "https://mirrors.xtom.au/",
       "health": {
         "ok": true,
-        "ms": 823,
-        "checked": "2026-12-02T13:55:04.389Z"
+        "ms": 958,
+        "checked": "2026-12-03T18:17:00.236Z"
       }
     },
     {
@@ -236,8 +236,8 @@
       "base": "https://mirror.aarnet.edu.au/pub/",
       "health": {
         "ok": true,
-        "ms": 600,
-        "checked": "2026-12-02T13:55:04.389Z"
+        "ms": 729,
+        "checked": "2026-12-03T18:17:00.236Z"
       }
     },
     {
@@ -248,8 +248,8 @@
       "base": "https://mirrors.xtom.de/",
       "health": {
         "ok": true,
-        "ms": 327,
-        "checked": "2026-12-02T13:55:04.389Z"
+        "ms": 355,
+        "checked": "2026-12-03T18:17:00.236Z"
       }
     },
     {
@@ -260,8 +260,8 @@
       "base": "https://mirrors.xtom.nl/",
       "health": {
         "ok": true,
-        "ms": 263,
-        "checked": "2026-12-02T13:55:04.389Z"
+        "ms": 258,
+        "checked": "2026-12-03T18:17:00.236Z"
       }
     },
     {
@@ -272,8 +272,8 @@
       "base": "https://mirror.init7.net/",
       "health": {
         "ok": true,
-        "ms": 323,
-        "checked": "2026-12-02T13:55:04.389Z"
+        "ms": 284,
+        "checked": "2026-12-03T18:17:00.236Z"
       }
     },
     {
@@ -284,8 +284,8 @@
       "base": "https://mirrors.dotsrc.org/",
       "health": {
         "ok": true,
-        "ms": 319,
-        "checked": "2026-12-02T13:55:04.389Z"
+        "ms": 280,
+        "checked": "2026-12-03T18:17:00.236Z"
       }
     },
     {
@@ -296,8 +296,8 @@
       "base": "https://mirrors.xtom.com/",
       "health": {
         "ok": true,
-        "ms": 190,
-        "checked": "2026-12-02T13:55:04.389Z"
+        "ms": 207,
+        "checked": "2026-12-03T18:17:00.236Z"
       }
     },
     {
@@ -308,8 +308,8 @@
       "base": "https://mirrors.edge.kernel.org/",
       "health": {
         "ok": true,
-        "ms": 192,
-        "checked": "2026-12-02T13:55:04.389Z"
+        "ms": 498,
+        "checked": "2026-12-03T18:17:00.236Z"
       }
     }
   ],
@@ -1306,66 +1306,61 @@
       "versions": [
         {
           "id": "3.25",
-          "label": "3.25.0_rc1",
-          "released": "2026-11-30",
+          "label": "3.25.0_rc2",
+          "released": "2026-12-03",
           "mirrors": [
             "tuna",
             "ustc",
             "aliyun",
-            "xtom-hk",
-            "xtom-jp",
             "freedif",
-            "xtom-au",
             "aarnet",
-            "xtom-de",
-            "xtom-nl",
             "dotsrc"
           ],
           "files": [
             {
               "edition": "Standard",
               "arch": "x86_64",
-              "name": "alpine-standard-3.25.0_rc1-x86_64.iso",
+              "name": "alpine-standard-3.25.0_rc2-x86_64.iso",
               "tree": "main",
-              "path": "v3.25/releases/x86_64/alpine-standard-3.25.0_rc1-x86_64.iso",
-              "size": 394264576,
-              "sha256": "9740db0b2b2196568d7653d549b51159ededa60ef5404f734bd815ea66c38590"
+              "path": "v3.25/releases/x86_64/alpine-standard-3.25.0_rc2-x86_64.iso",
+              "size": 396361728,
+              "sha256": "d360423b135eb2965c24f1786903fad847975e1035510847c77411a75b365d91"
             },
             {
               "edition": "Standard",
               "arch": "aarch64",
-              "name": "alpine-standard-3.25.0_rc1-aarch64.iso",
+              "name": "alpine-standard-3.25.0_rc2-aarch64.iso",
               "tree": "main",
-              "path": "v3.25/releases/aarch64/alpine-standard-3.25.0_rc1-aarch64.iso",
-              "size": 431038464,
-              "sha256": "751c137e6aec43de0502180156cfc11b8c7a12a81c3af753423262e68d3c9fc1"
+              "path": "v3.25/releases/aarch64/alpine-standard-3.25.0_rc2-aarch64.iso",
+              "size": 432345088,
+              "sha256": "d7d6d1376df88718e8d497fbf12e192c6a98cac46d6dd311f35c739a2cfaacd0"
             },
             {
               "edition": "Extended",
               "arch": "x86_64",
-              "name": "alpine-extended-3.25.0_rc1-x86_64.iso",
+              "name": "alpine-extended-3.25.0_rc2-x86_64.iso",
               "tree": "main",
-              "path": "v3.25/releases/x86_64/alpine-extended-3.25.0_rc1-x86_64.iso",
-              "size": 1572438016,
-              "sha256": "2874aaf92cff7eb74e6844279ca13fa8f5fd72d6218d79fcb34f93ad03471dd7"
+              "path": "v3.25/releases/x86_64/alpine-extended-3.25.0_rc2-x86_64.iso",
+              "size": 1573978112,
+              "sha256": "37a5492c9a4746e04c655eb6862f1a24445b42091f51f80a23d9e3b10e8dbb14"
             },
             {
               "edition": "Virtual",
               "arch": "x86_64",
-              "name": "alpine-virt-3.25.0_rc1-x86_64.iso",
+              "name": "alpine-virt-3.25.0_rc2-x86_64.iso",
               "tree": "main",
-              "path": "v3.25/releases/x86_64/alpine-virt-3.25.0_rc1-x86_64.iso",
+              "path": "v3.25/releases/x86_64/alpine-virt-3.25.0_rc2-x86_64.iso",
               "size": 71303168,
-              "sha256": "ea69c9a4f3a3cb881eeb11a0c7076e4ef5f0cfa7689898fdfe18aff0f38523d5"
+              "sha256": "9ec6c041fc16f9c607d789173d084058db64a8483db911a8abc2585c1f21e70a"
             },
             {
               "edition": "Virtual",
               "arch": "aarch64",
-              "name": "alpine-virt-3.25.0_rc1-aarch64.iso",
+              "name": "alpine-virt-3.25.0_rc2-aarch64.iso",
               "tree": "main",
-              "path": "v3.25/releases/aarch64/alpine-virt-3.25.0_rc1-aarch64.iso",
-              "size": 106651648,
-              "sha256": "1d9e9c7cc389bacd22fd3d9c585e5b3bc56f371f8256cb016268f894873aa48c"
+              "path": "v3.25/releases/aarch64/alpine-virt-3.25.0_rc2-aarch64.iso",
+              "size": 106803200,
+              "sha256": "14a34038c8776200c777138f1f3cad6d1e151972517a87b5a6a8ddf98a373e13"
             }
           ]
         },
@@ -1676,6 +1671,9 @@
         },
         "xtom-us": {
           "main": "https://mirrors.xtom.com/centos-stream/"
+        },
+        "kernel": {
+          "main": "https://mirrors.edge.kernel.org/centos-stream/"
         }
       },
       "versions": [
@@ -1693,7 +1691,8 @@
             "xtom-de",
             "xtom-nl",
             "dotsrc",
-            "xtom-us"
+            "xtom-us",
+            "kernel"
           ],
           "files": [
             {
@@ -1751,7 +1750,8 @@
             "xtom-de",
             "xtom-nl",
             "dotsrc",
-            "xtom-us"
+            "xtom-us",
+            "kernel"
           ],
           "files": [
             {
@@ -2736,8 +2736,17 @@
               "name": "kali-linux-2026.1-installer-amd64.iso",
               "tree": "old",
               "path": "kali-2026.1/kali-linux-2026.1-installer-amd64.iso",
-              "size": 4728471552,
+              "size": null,
               "sha256": "271477ad6ea2676c7346576971b9acc2d32fabd9c2bbaf0e6302397626149306"
+            },
+            {
+              "edition": "Installer",
+              "arch": "arm64",
+              "name": "kali-linux-2026.1-installer-arm64.iso",
+              "tree": "old",
+              "path": "kali-2026.1/kali-linux-2026.1-installer-arm64.iso",
+              "size": 3967463424,
+              "sha256": "c92c79d7267c93245962cf696c9da8105bf40855744513fbaaec41db17d307e1"
             }
           ]
         }
