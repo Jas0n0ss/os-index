@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-03T18:17:03.513Z",
-  "updated": "2026-12-03T18:17:03.316Z",
+  "generated": "2026-12-04T23:18:54.189Z",
+  "updated": "2026-12-04T23:18:53.581Z",
   "id": "ventoy",
   "name": "Ventoy",
   "platform": "tools",
@@ -10,6 +10,50 @@
   "page": "https://os.404x.io/iso.html?id=ventoy",
   "summary": "Install it once on a USB stick, then copy any number of ISOs onto it and pick one at boot.",
   "releases": [
+    {
+      "id": "v1.1.19",
+      "label": "1.1.19",
+      "lts": false,
+      "released": "2026-12-04",
+      "eol": null,
+      "supported": null,
+      "files": [
+        {
+          "name": "ventoy-1.1.19-windows.zip",
+          "edition": "Windows package",
+          "arch": "x64",
+          "size": 16644654,
+          "sha256": "08c5b2ffabcb81da89eb24fc3607842cb58ada3ee67579f16682208aef685b00",
+          "sha512": null,
+          "md5": null,
+          "url": "https://github.com/ventoy/Ventoy/releases/download/v1.1.19/ventoy-1.1.19-windows.zip",
+          "mirrors": []
+        },
+        {
+          "name": "ventoy-1.1.19-linux.tar.gz",
+          "edition": "Linux package",
+          "arch": "x64",
+          "size": 20287824,
+          "sha256": "7eaa775fc5ecaef75ee81b5f0e98c976560db8e1d4032190ea8d70144da1e4a9",
+          "sha512": null,
+          "md5": null,
+          "url": "https://github.com/ventoy/Ventoy/releases/download/v1.1.19/ventoy-1.1.19-linux.tar.gz",
+          "mirrors": []
+        },
+        {
+          "name": "ventoy-1.1.19-livecd.iso",
+          "edition": "LiveCD",
+          "arch": "x64",
+          "size": 195952640,
+          "sha256": "3ef9d79c62c266f1eaadcd992b7c60fd77f2ec317e47a1fe1ad5359eb8685cc3",
+          "sha512": null,
+          "md5": null,
+          "url": "https://github.com/ventoy/Ventoy/releases/download/v1.1.19/ventoy-1.1.19-livecd.iso",
+          "mirrors": []
+        }
+      ],
+      "links": []
+    },
     {
       "id": "v1.1.18",
       "label": "1.1.18",
@@ -93,50 +137,6 @@
           "sha512": null,
           "md5": null,
           "url": "https://github.com/ventoy/Ventoy/releases/download/v1.1.17/ventoy-1.1.17-livecd.iso",
-          "mirrors": []
-        }
-      ],
-      "links": []
-    },
-    {
-      "id": "v1.1.16",
-      "label": "1.1.16",
-      "lts": false,
-      "released": "2026-06-25",
-      "eol": null,
-      "supported": null,
-      "files": [
-        {
-          "name": "ventoy-1.1.16-windows.zip",
-          "edition": "Windows package",
-          "arch": "x64",
-          "size": 16652563,
-          "sha256": "7db5b3a1e23af39d0a648843c263eb5cf51493ccbf2a38c6a4315db80a4f9b58",
-          "sha512": null,
-          "md5": null,
-          "url": "https://github.com/ventoy/Ventoy/releases/download/v1.1.16/ventoy-1.1.16-windows.zip",
-          "mirrors": []
-        },
-        {
-          "name": "ventoy-1.1.16-linux.tar.gz",
-          "edition": "Linux package",
-          "arch": "x64",
-          "size": 20292474,
-          "sha256": "a9ffd7bd5e26df486cafff924b8dbcb6caae20cbe2b179a009fe59ae740c7572",
-          "sha512": null,
-          "md5": null,
-          "url": "https://github.com/ventoy/Ventoy/releases/download/v1.1.16/ventoy-1.1.16-linux.tar.gz",
-          "mirrors": []
-        },
-        {
-          "name": "ventoy-1.1.16-livecd.iso",
-          "edition": "LiveCD",
-          "arch": "x64",
-          "size": 195960832,
-          "sha256": "6bf8e53de52289b8281705610a6a2c47c731e285ce28cfd18efa1b00b45ca535",
-          "sha512": null,
-          "md5": null,
-          "url": "https://github.com/ventoy/Ventoy/releases/download/v1.1.16/ventoy-1.1.16-livecd.iso",
           "mirrors": []
         }
       ],

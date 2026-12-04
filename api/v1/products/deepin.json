@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-03T18:17:03.513Z",
-  "updated": "2026-12-03T18:17:03.316Z",
+  "generated": "2026-12-04T23:18:54.189Z",
+  "updated": "2026-12-04T23:18:53.581Z",
   "id": "deepin",
   "name": "Deepin",
   "platform": "linux",
@@ -154,12 +154,6 @@
               "url": "https://mirrors.tuna.tsinghua.edu.cn/deepin-cd/25.2.0/amd64/deepin-desktop-community-25.2.0-amd64.iso"
             },
             {
-              "id": "ustc",
-              "label": "USTC",
-              "region": "cn",
-              "url": "https://mirrors.ustc.edu.cn/deepin-cd/25.2.0/amd64/deepin-desktop-community-25.2.0-amd64.iso"
-            },
-            {
               "id": "aliyun",
               "label": "Alibaba Cloud",
               "region": "cn",
@@ -206,12 +200,6 @@
               "label": "Tsinghua University TUNA",
               "region": "cn",
               "url": "https://mirrors.tuna.tsinghua.edu.cn/deepin-cd/25.2.0/arm64/deepin-desktop-community-25.2.0-arm64.iso"
-            },
-            {
-              "id": "ustc",
-              "label": "USTC",
-              "region": "cn",
-              "url": "https://mirrors.ustc.edu.cn/deepin-cd/25.2.0/arm64/deepin-desktop-community-25.2.0-arm64.iso"
             },
             {
               "id": "aliyun",
@@ -273,12 +261,6 @@
               "url": "https://mirrors.tuna.tsinghua.edu.cn/deepin-cd/25.1.0/amd64/deepin-desktop-community-25.1.0-amd64.iso"
             },
             {
-              "id": "ustc",
-              "label": "USTC",
-              "region": "cn",
-              "url": "https://mirrors.ustc.edu.cn/deepin-cd/25.1.0/amd64/deepin-desktop-community-25.1.0-amd64.iso"
-            },
-            {
               "id": "aliyun",
               "label": "Alibaba Cloud",
               "region": "cn",
@@ -325,12 +307,6 @@
               "label": "Tsinghua University TUNA",
               "region": "cn",
               "url": "https://mirrors.tuna.tsinghua.edu.cn/deepin-cd/25.1.0/arm64/deepin-desktop-community-25.1.0-arm64.iso"
-            },
-            {
-              "id": "ustc",
-              "label": "USTC",
-              "region": "cn",
-              "url": "https://mirrors.ustc.edu.cn/deepin-cd/25.1.0/arm64/deepin-desktop-community-25.1.0-arm64.iso"
             },
             {
               "id": "aliyun",

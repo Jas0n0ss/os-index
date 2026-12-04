@@ -5,8 +5,32 @@
   <subtitle>New Windows, Linux and virtualisation releases as they reach the index.</subtitle>
   <link rel="self" href="https://os.404x.io/feed.xml"/>
   <link rel="alternate" href="https://os.404x.io/"/>
-  <updated>2026-12-02T13:55:08.867Z</updated>
+  <updated>2026-12-04T23:18:54.150Z</updated>
   <author><name>os.404x.io</name></author>
+  <entry>
+    <id>tag:os.404x.io,2026:fnos@1.2.1202</id>
+    <title>fnOS 1.2.1202 is available</title>
+    <link href="https://os.404x.io/iso.html?id=fnos&amp;v=1.2.1202"/>
+    <updated>2026-12-04T23:18:54.150Z</updated>
+    <category term="fnos"/>
+    <summary>Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
+  <entry>
+    <id>tag:os.404x.io,2026:memtest86plus@9.10</id>
+    <title>Memtest86+ 9.10 is available</title>
+    <link href="https://os.404x.io/iso.html?id=memtest86plus&amp;v=9.10"/>
+    <updated>2026-12-04T23:18:54.150Z</updated>
+    <category term="memtest86plus"/>
+    <summary>Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
+  <entry>
+    <id>tag:os.404x.io,2026:ventoy@v1.1.19</id>
+    <title>Ventoy 1.1.19 is available</title>
+    <link href="https://os.404x.io/iso.html?id=ventoy&amp;v=v1.1.19"/>
+    <updated>2026-12-04T23:18:54.150Z</updated>
+    <category term="ventoy"/>
+    <summary>Released 2026-12-04. Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
   <entry>
     <id>tag:os.404x.io,2026:alibaba-cloud-linux@2</id>
     <title>Alibaba Cloud Linux 2 is available</title>
@@ -302,29 +326,5 @@
     <updated>2026-12-02T13:55:08.867Z</updated>
     <category term="raspberry-pi-4b"/>
     <summary>Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:os.404x.io,2026:talos@v1.14.5</id>
-    <title>Talos Linux 1.14.5 is available</title>
-    <link href="https://os.404x.io/iso.html?id=talos&amp;v=v1.14.5"/>
-    <updated>2026-12-02T13:55:08.867Z</updated>
-    <category term="talos"/>
-    <summary>Released 2026-10-26. Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:os.404x.io,2026:talos@v1.14.6</id>
-    <title>Talos Linux 1.14.6 is available</title>
-    <link href="https://os.404x.io/iso.html?id=talos&amp;v=v1.14.6"/>
-    <updated>2026-12-02T13:55:08.867Z</updated>
-    <category term="talos"/>
-    <summary>Released 2026-11-11. Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:os.404x.io,2026:talos@v1.14.7</id>
-    <title>Talos Linux 1.14.7 is available</title>
-    <link href="https://os.404x.io/iso.html?id=talos&amp;v=v1.14.7"/>
-    <updated>2026-12-02T13:55:08.867Z</updated>
-    <category term="talos"/>
-    <summary>Released 2026-11-24. Checksums and the nearest download mirror are on the product page.</summary>
   </entry>
 </feed>

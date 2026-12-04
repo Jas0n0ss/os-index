@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-03T18:17:03.513Z",
-  "updated": "2026-12-03T18:17:03.316Z",
+  "generated": "2026-12-04T23:18:54.189Z",
+  "updated": "2026-12-04T23:18:53.581Z",
   "id": "fnos",
   "name": "fnOS",
   "platform": "linux",
@@ -11,8 +11,8 @@
   "summary": "Free Debian-based NAS operating system from China with photo, media and file apps. x86 and ARM installers come straight from fnnas.com; ARM boards have their own images.",
   "releases": [
     {
-      "id": "1.2.1011",
-      "label": "1.2.1011",
+      "id": "1.2.1202",
+      "label": "1.2.1202",
       "lts": false,
       "released": null,
       "eol": null,
@@ -21,8 +21,8 @@
       "links": [
         {
           "label": "x86_64 ISO",
-          "url": "https://iso.liveupdate.fnnas.com/x86_64/trim/fnos_Mainland-PE_x86_1.2.1011_3121.iso",
-          "md5": "1714f802cdca5118a80e0991897b7a92",
+          "url": "https://iso.liveupdate.fnnas.com/x86_64/trim/fnos_Mainland-PE_x86_1.2.1202_3296.iso",
+          "md5": "c8c966349679fc245803ab06e2741b07",
           "direct": true
         },
         {

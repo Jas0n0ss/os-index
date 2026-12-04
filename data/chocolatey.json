@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T18:09:23.038Z",
+  "updated": "2026-12-04T23:15:01.629Z",
   "source": "community.chocolatey.org",
   "installCommand": "Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://community.chocolatey.org/install.ps1'))",
   "categories": [
@@ -56,7 +56,7 @@
       "name": "Microsoft Edge",
       "summary": "Microsoft Edge browser, based on the Chromium open source browser.",
       "category": "browsers",
-      "downloads": 102746757
+      "downloads": 102767708
     },
     {
       "id": "brave",
@@ -77,7 +77,7 @@
       "name": "Opera",
       "summary": "The Opera web browser makes the Web fast and fun, giving you a better web browser experience on any computer.",
       "category": "browsers",
-      "downloads": 1852390
+      "downloads": 1855389
     },
     {
       "id": "librewolf",
@@ -133,14 +133,14 @@
       "name": "Telegram",
       "summary": "Cloud-based synchronized messaging app with a focus on speed and security",
       "category": "communication",
-      "downloads": 956097
+      "downloads": 956656
     },
     {
       "id": "discord",
       "name": "Discord",
       "summary": "Discord is an all-in-one voice and text chat for gamers that's free, secure, and works on both your desktop and phone.",
       "category": "communication",
-      "downloads": 890159
+      "downloads": 892378
     },
     {
       "id": "hexchat",
@@ -455,7 +455,7 @@
       "name": "AnyDesk",
       "summary": "Remote Desktop Software",
       "category": "utilities",
-      "downloads": 1882963
+      "downloads": 1890498
     },
     {
       "id": "1password",
@@ -651,7 +651,7 @@
       "name": "Vim",
       "summary": "Vim is an advanced text editor that seeks to provide the power of the de-facto Unix editor 'Vi', with a more complete feature set. It's useful whether you're already using vi or using a different editor.",
       "category": "developer",
-      "downloads": 4970290
+      "downloads": 4972083
     },
     {
       "id": "jdk8",
@@ -700,7 +700,7 @@
       "name": "Postman for Windows",
       "summary": "Postman for Windows",
       "category": "developer",
-      "downloads": 2707088
+      "downloads": 2708327
     },
     {
       "id": "terraform",
@@ -791,7 +791,7 @@
       "name": "GitHub CLI",
       "summary": "Command line wrapper for git that makes you better at GitHub.",
       "category": "developer",
-      "downloads": 1127620
+      "downloads": 1133047
     },
     {
       "id": "protoc",
@@ -910,7 +910,7 @@
       "name": "pnpm",
       "summary": "Fast, disk space efficient package manager for Node-based projects.",
       "category": "developer",
-      "downloads": 229289
+      "downloads": 229660
     },
     {
       "id": "julia",
@@ -1078,7 +1078,7 @@
       "name": "Discord (Install)",
       "summary": "Discord is an all-in-one voice and text chat for gamers that's free, secure, and works on both your desktop and phone.",
       "category": "gaming",
-      "downloads": 1166718
+      "downloads": 1169752
     },
     {
       "id": "steam",

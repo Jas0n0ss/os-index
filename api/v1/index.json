@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T18:17:03.513Z",
+  "generated": "2026-12-04T23:18:54.189Z",
   "site": "https://os.404x.io",
   "products": [
     {
@@ -65,7 +65,7 @@
       "signIn": null,
       "homepage": "https://alpinelinux.org/downloads/",
       "page": "https://os.404x.io/iso.html?id=alpine",
-      "latest": "3.25.0_rc2",
+      "latest": "3.25.0",
       "api": "https://os.404x.io/api/v1/products/alpine.json"
     },
     {
@@ -197,7 +197,7 @@
       "signIn": null,
       "homepage": "https://www.fnnas.com/download",
       "page": "https://os.404x.io/iso.html?id=fnos",
-      "latest": "1.2.1011",
+      "latest": "1.2.1202",
       "api": "https://os.404x.io/api/v1/products/fnos.json"
     },
     {
@@ -252,7 +252,7 @@
       "signIn": null,
       "homepage": "https://www.ventoy.net/",
       "page": "https://os.404x.io/iso.html?id=ventoy",
-      "latest": "1.1.18",
+      "latest": "1.1.19",
       "api": "https://os.404x.io/api/v1/products/ventoy.json"
     },
     {
@@ -384,7 +384,7 @@
       "signIn": null,
       "homepage": "https://memtest.org/",
       "page": "https://os.404x.io/iso.html?id=memtest86plus",
-      "latest": "9.00",
+      "latest": "9.10",
       "api": "https://os.404x.io/api/v1/products/memtest86plus.json"
     },
     {

@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-03T18:17:03.513Z",
-  "updated": "2026-12-03T18:17:03.316Z",
+  "generated": "2026-12-04T23:18:54.189Z",
+  "updated": "2026-12-04T23:18:53.581Z",
   "id": "alpine",
   "name": "Alpine Linux",
   "platform": "linux",
@@ -12,249 +12,399 @@
   "releases": [
     {
       "id": "3.25",
-      "label": "3.25.0_rc2",
+      "label": "3.25.0",
       "lts": false,
       "released": "2026-12-03",
-      "eol": null,
-      "supported": null,
+      "eol": "2028-11-01",
+      "supported": true,
       "files": [
         {
-          "name": "alpine-standard-3.25.0_rc2-x86_64.iso",
+          "name": "alpine-standard-3.25.0-x86_64.iso",
           "edition": "Standard",
           "arch": "x86_64",
           "size": 396361728,
-          "sha256": "d360423b135eb2965c24f1786903fad847975e1035510847c77411a75b365d91",
+          "sha256": "41e0182e9059c9732806a3ce648f9a39146ac30924d9bc87e187be87c052fa11",
           "sha512": null,
           "md5": null,
-          "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/x86_64/alpine-standard-3.25.0_rc2-x86_64.iso",
+          "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/x86_64/alpine-standard-3.25.0-x86_64.iso",
           "mirrors": [
             {
               "id": "tuna",
               "label": "Tsinghua University TUNA",
               "region": "cn",
-              "url": "https://mirrors.tuna.tsinghua.edu.cn/alpine/v3.25/releases/x86_64/alpine-standard-3.25.0_rc2-x86_64.iso"
+              "url": "https://mirrors.tuna.tsinghua.edu.cn/alpine/v3.25/releases/x86_64/alpine-standard-3.25.0-x86_64.iso"
             },
             {
               "id": "ustc",
               "label": "USTC",
               "region": "cn",
-              "url": "https://mirrors.ustc.edu.cn/alpine/v3.25/releases/x86_64/alpine-standard-3.25.0_rc2-x86_64.iso"
+              "url": "https://mirrors.ustc.edu.cn/alpine/v3.25/releases/x86_64/alpine-standard-3.25.0-x86_64.iso"
             },
             {
               "id": "aliyun",
               "label": "Alibaba Cloud",
               "region": "cn",
-              "url": "https://mirrors.aliyun.com/alpine/v3.25/releases/x86_64/alpine-standard-3.25.0_rc2-x86_64.iso"
+              "url": "https://mirrors.aliyun.com/alpine/v3.25/releases/x86_64/alpine-standard-3.25.0-x86_64.iso"
+            },
+            {
+              "id": "xtom-hk",
+              "label": "xTom Hong Kong",
+              "region": "asia",
+              "url": "https://mirror.xtom.com.hk/alpine/v3.25/releases/x86_64/alpine-standard-3.25.0-x86_64.iso"
+            },
+            {
+              "id": "xtom-jp",
+              "label": "xTom Japan",
+              "region": "asia",
+              "url": "https://mirrors.xtom.jp/alpine/v3.25/releases/x86_64/alpine-standard-3.25.0-x86_64.iso"
             },
             {
               "id": "freedif",
               "label": "Freedif Singapore",
               "region": "asia",
-              "url": "https://mirror.freedif.org/alpine/v3.25/releases/x86_64/alpine-standard-3.25.0_rc2-x86_64.iso"
+              "url": "https://mirror.freedif.org/alpine/v3.25/releases/x86_64/alpine-standard-3.25.0-x86_64.iso"
+            },
+            {
+              "id": "xtom-au",
+              "label": "xTom Australia",
+              "region": "oceania",
+              "url": "https://mirrors.xtom.au/alpine/v3.25/releases/x86_64/alpine-standard-3.25.0-x86_64.iso"
             },
             {
               "id": "aarnet",
               "label": "AARNet",
               "region": "oceania",
-              "url": "https://mirror.aarnet.edu.au/pub/alpine/v3.25/releases/x86_64/alpine-standard-3.25.0_rc2-x86_64.iso"
+              "url": "https://mirror.aarnet.edu.au/pub/alpine/v3.25/releases/x86_64/alpine-standard-3.25.0-x86_64.iso"
+            },
+            {
+              "id": "xtom-de",
+              "label": "xTom Germany",
+              "region": "europe",
+              "url": "https://mirrors.xtom.de/alpine/v3.25/releases/x86_64/alpine-standard-3.25.0-x86_64.iso"
+            },
+            {
+              "id": "xtom-nl",
+              "label": "xTom Netherlands",
+              "region": "europe",
+              "url": "https://mirrors.xtom.nl/alpine/v3.25/releases/x86_64/alpine-standard-3.25.0-x86_64.iso"
             },
             {
               "id": "dotsrc",
               "label": "dotsrc.org Denmark",
               "region": "europe",
-              "url": "https://mirrors.dotsrc.org/alpine/v3.25/releases/x86_64/alpine-standard-3.25.0_rc2-x86_64.iso"
+              "url": "https://mirrors.dotsrc.org/alpine/v3.25/releases/x86_64/alpine-standard-3.25.0-x86_64.iso"
             }
           ]
         },
         {
-          "name": "alpine-standard-3.25.0_rc2-aarch64.iso",
+          "name": "alpine-standard-3.25.0-aarch64.iso",
           "edition": "Standard",
           "arch": "aarch64",
           "size": 432345088,
-          "sha256": "d7d6d1376df88718e8d497fbf12e192c6a98cac46d6dd311f35c739a2cfaacd0",
+          "sha256": "a396e97702975648cbec290945db1c36c2a3a23fb401f3d4ba654fc968a28993",
           "sha512": null,
           "md5": null,
-          "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/aarch64/alpine-standard-3.25.0_rc2-aarch64.iso",
+          "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/aarch64/alpine-standard-3.25.0-aarch64.iso",
           "mirrors": [
             {
               "id": "tuna",
               "label": "Tsinghua University TUNA",
               "region": "cn",
-              "url": "https://mirrors.tuna.tsinghua.edu.cn/alpine/v3.25/releases/aarch64/alpine-standard-3.25.0_rc2-aarch64.iso"
+              "url": "https://mirrors.tuna.tsinghua.edu.cn/alpine/v3.25/releases/aarch64/alpine-standard-3.25.0-aarch64.iso"
             },
             {
               "id": "ustc",
               "label": "USTC",
               "region": "cn",
-              "url": "https://mirrors.ustc.edu.cn/alpine/v3.25/releases/aarch64/alpine-standard-3.25.0_rc2-aarch64.iso"
+              "url": "https://mirrors.ustc.edu.cn/alpine/v3.25/releases/aarch64/alpine-standard-3.25.0-aarch64.iso"
             },
             {
               "id": "aliyun",
               "label": "Alibaba Cloud",
               "region": "cn",
-              "url": "https://mirrors.aliyun.com/alpine/v3.25/releases/aarch64/alpine-standard-3.25.0_rc2-aarch64.iso"
+              "url": "https://mirrors.aliyun.com/alpine/v3.25/releases/aarch64/alpine-standard-3.25.0-aarch64.iso"
+            },
+            {
+              "id": "xtom-hk",
+              "label": "xTom Hong Kong",
+              "region": "asia",
+              "url": "https://mirror.xtom.com.hk/alpine/v3.25/releases/aarch64/alpine-standard-3.25.0-aarch64.iso"
+            },
+            {
+              "id": "xtom-jp",
+              "label": "xTom Japan",
+              "region": "asia",
+              "url": "https://mirrors.xtom.jp/alpine/v3.25/releases/aarch64/alpine-standard-3.25.0-aarch64.iso"
             },
             {
               "id": "freedif",
               "label": "Freedif Singapore",
               "region": "asia",
-              "url": "https://mirror.freedif.org/alpine/v3.25/releases/aarch64/alpine-standard-3.25.0_rc2-aarch64.iso"
+              "url": "https://mirror.freedif.org/alpine/v3.25/releases/aarch64/alpine-standard-3.25.0-aarch64.iso"
+            },
+            {
+              "id": "xtom-au",
+              "label": "xTom Australia",
+              "region": "oceania",
+              "url": "https://mirrors.xtom.au/alpine/v3.25/releases/aarch64/alpine-standard-3.25.0-aarch64.iso"
             },
             {
               "id": "aarnet",
               "label": "AARNet",
               "region": "oceania",
-              "url": "https://mirror.aarnet.edu.au/pub/alpine/v3.25/releases/aarch64/alpine-standard-3.25.0_rc2-aarch64.iso"
+              "url": "https://mirror.aarnet.edu.au/pub/alpine/v3.25/releases/aarch64/alpine-standard-3.25.0-aarch64.iso"
+            },
+            {
+              "id": "xtom-de",
+              "label": "xTom Germany",
+              "region": "europe",
+              "url": "https://mirrors.xtom.de/alpine/v3.25/releases/aarch64/alpine-standard-3.25.0-aarch64.iso"
+            },
+            {
+              "id": "xtom-nl",
+              "label": "xTom Netherlands",
+              "region": "europe",
+              "url": "https://mirrors.xtom.nl/alpine/v3.25/releases/aarch64/alpine-standard-3.25.0-aarch64.iso"
             },
             {
               "id": "dotsrc",
               "label": "dotsrc.org Denmark",
               "region": "europe",
-              "url": "https://mirrors.dotsrc.org/alpine/v3.25/releases/aarch64/alpine-standard-3.25.0_rc2-aarch64.iso"
+              "url": "https://mirrors.dotsrc.org/alpine/v3.25/releases/aarch64/alpine-standard-3.25.0-aarch64.iso"
             }
           ]
         },
         {
-          "name": "alpine-extended-3.25.0_rc2-x86_64.iso",
+          "name": "alpine-extended-3.25.0-x86_64.iso",
           "edition": "Extended",
           "arch": "x86_64",
           "size": 1573978112,
-          "sha256": "37a5492c9a4746e04c655eb6862f1a24445b42091f51f80a23d9e3b10e8dbb14",
+          "sha256": "a02d9955b563fc6261a1814b485481e43d43a0834e25bb36493822ffd1e4a7e2",
           "sha512": null,
           "md5": null,
-          "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/x86_64/alpine-extended-3.25.0_rc2-x86_64.iso",
+          "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/x86_64/alpine-extended-3.25.0-x86_64.iso",
           "mirrors": [
             {
               "id": "tuna",
               "label": "Tsinghua University TUNA",
               "region": "cn",
-              "url": "https://mirrors.tuna.tsinghua.edu.cn/alpine/v3.25/releases/x86_64/alpine-extended-3.25.0_rc2-x86_64.iso"
+              "url": "https://mirrors.tuna.tsinghua.edu.cn/alpine/v3.25/releases/x86_64/alpine-extended-3.25.0-x86_64.iso"
             },
             {
               "id": "ustc",
               "label": "USTC",
               "region": "cn",
-              "url": "https://mirrors.ustc.edu.cn/alpine/v3.25/releases/x86_64/alpine-extended-3.25.0_rc2-x86_64.iso"
+              "url": "https://mirrors.ustc.edu.cn/alpine/v3.25/releases/x86_64/alpine-extended-3.25.0-x86_64.iso"
             },
             {
               "id": "aliyun",
               "label": "Alibaba Cloud",
               "region": "cn",
-              "url": "https://mirrors.aliyun.com/alpine/v3.25/releases/x86_64/alpine-extended-3.25.0_rc2-x86_64.iso"
+              "url": "https://mirrors.aliyun.com/alpine/v3.25/releases/x86_64/alpine-extended-3.25.0-x86_64.iso"
+            },
+            {
+              "id": "xtom-hk",
+              "label": "xTom Hong Kong",
+              "region": "asia",
+              "url": "https://mirror.xtom.com.hk/alpine/v3.25/releases/x86_64/alpine-extended-3.25.0-x86_64.iso"
+            },
+            {
+              "id": "xtom-jp",
+              "label": "xTom Japan",
+              "region": "asia",
+              "url": "https://mirrors.xtom.jp/alpine/v3.25/releases/x86_64/alpine-extended-3.25.0-x86_64.iso"
             },
             {
               "id": "freedif",
               "label": "Freedif Singapore",
               "region": "asia",
-              "url": "https://mirror.freedif.org/alpine/v3.25/releases/x86_64/alpine-extended-3.25.0_rc2-x86_64.iso"
+              "url": "https://mirror.freedif.org/alpine/v3.25/releases/x86_64/alpine-extended-3.25.0-x86_64.iso"
+            },
+            {
+              "id": "xtom-au",
+              "label": "xTom Australia",
+              "region": "oceania",
+              "url": "https://mirrors.xtom.au/alpine/v3.25/releases/x86_64/alpine-extended-3.25.0-x86_64.iso"
             },
             {
               "id": "aarnet",
               "label": "AARNet",
               "region": "oceania",
-              "url": "https://mirror.aarnet.edu.au/pub/alpine/v3.25/releases/x86_64/alpine-extended-3.25.0_rc2-x86_64.iso"
+              "url": "https://mirror.aarnet.edu.au/pub/alpine/v3.25/releases/x86_64/alpine-extended-3.25.0-x86_64.iso"
+            },
+            {
+              "id": "xtom-de",
+              "label": "xTom Germany",
+              "region": "europe",
+              "url": "https://mirrors.xtom.de/alpine/v3.25/releases/x86_64/alpine-extended-3.25.0-x86_64.iso"
+            },
+            {
+              "id": "xtom-nl",
+              "label": "xTom Netherlands",
+              "region": "europe",
+              "url": "https://mirrors.xtom.nl/alpine/v3.25/releases/x86_64/alpine-extended-3.25.0-x86_64.iso"
             },
             {
               "id": "dotsrc",
               "label": "dotsrc.org Denmark",
               "region": "europe",
-              "url": "https://mirrors.dotsrc.org/alpine/v3.25/releases/x86_64/alpine-extended-3.25.0_rc2-x86_64.iso"
+              "url": "https://mirrors.dotsrc.org/alpine/v3.25/releases/x86_64/alpine-extended-3.25.0-x86_64.iso"
             }
           ]
         },
         {
-          "name": "alpine-virt-3.25.0_rc2-x86_64.iso",
+          "name": "alpine-virt-3.25.0-x86_64.iso",
           "edition": "Virtual",
           "arch": "x86_64",
           "size": 71303168,
-          "sha256": "9ec6c041fc16f9c607d789173d084058db64a8483db911a8abc2585c1f21e70a",
+          "sha256": "185c413aa9120a3a44caa6a63f8591fd4780f20a551fd3f9a7c96851f3c83360",
           "sha512": null,
           "md5": null,
-          "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/x86_64/alpine-virt-3.25.0_rc2-x86_64.iso",
+          "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/x86_64/alpine-virt-3.25.0-x86_64.iso",
           "mirrors": [
             {
               "id": "tuna",
               "label": "Tsinghua University TUNA",
               "region": "cn",
-              "url": "https://mirrors.tuna.tsinghua.edu.cn/alpine/v3.25/releases/x86_64/alpine-virt-3.25.0_rc2-x86_64.iso"
+              "url": "https://mirrors.tuna.tsinghua.edu.cn/alpine/v3.25/releases/x86_64/alpine-virt-3.25.0-x86_64.iso"
             },
             {
               "id": "ustc",
               "label": "USTC",
               "region": "cn",
-              "url": "https://mirrors.ustc.edu.cn/alpine/v3.25/releases/x86_64/alpine-virt-3.25.0_rc2-x86_64.iso"
+              "url": "https://mirrors.ustc.edu.cn/alpine/v3.25/releases/x86_64/alpine-virt-3.25.0-x86_64.iso"
             },
             {
               "id": "aliyun",
               "label": "Alibaba Cloud",
               "region": "cn",
-              "url": "https://mirrors.aliyun.com/alpine/v3.25/releases/x86_64/alpine-virt-3.25.0_rc2-x86_64.iso"
+              "url": "https://mirrors.aliyun.com/alpine/v3.25/releases/x86_64/alpine-virt-3.25.0-x86_64.iso"
+            },
+            {
+              "id": "xtom-hk",
+              "label": "xTom Hong Kong",
+              "region": "asia",
+              "url": "https://mirror.xtom.com.hk/alpine/v3.25/releases/x86_64/alpine-virt-3.25.0-x86_64.iso"
+            },
+            {
+              "id": "xtom-jp",
+              "label": "xTom Japan",
+              "region": "asia",
+              "url": "https://mirrors.xtom.jp/alpine/v3.25/releases/x86_64/alpine-virt-3.25.0-x86_64.iso"
             },
             {
               "id": "freedif",
               "label": "Freedif Singapore",
               "region": "asia",
-              "url": "https://mirror.freedif.org/alpine/v3.25/releases/x86_64/alpine-virt-3.25.0_rc2-x86_64.iso"
+              "url": "https://mirror.freedif.org/alpine/v3.25/releases/x86_64/alpine-virt-3.25.0-x86_64.iso"
+            },
+            {
+              "id": "xtom-au",
+              "label": "xTom Australia",
+              "region": "oceania",
+              "url": "https://mirrors.xtom.au/alpine/v3.25/releases/x86_64/alpine-virt-3.25.0-x86_64.iso"
             },
             {
               "id": "aarnet",
               "label": "AARNet",
               "region": "oceania",
-              "url": "https://mirror.aarnet.edu.au/pub/alpine/v3.25/releases/x86_64/alpine-virt-3.25.0_rc2-x86_64.iso"
+              "url": "https://mirror.aarnet.edu.au/pub/alpine/v3.25/releases/x86_64/alpine-virt-3.25.0-x86_64.iso"
+            },
+            {
+              "id": "xtom-de",
+              "label": "xTom Germany",
+              "region": "europe",
+              "url": "https://mirrors.xtom.de/alpine/v3.25/releases/x86_64/alpine-virt-3.25.0-x86_64.iso"
+            },
+            {
+              "id": "xtom-nl",
+              "label": "xTom Netherlands",
+              "region": "europe",
+              "url": "https://mirrors.xtom.nl/alpine/v3.25/releases/x86_64/alpine-virt-3.25.0-x86_64.iso"
             },
             {
               "id": "dotsrc",
               "label": "dotsrc.org Denmark",
               "region": "europe",
-              "url": "https://mirrors.dotsrc.org/alpine/v3.25/releases/x86_64/alpine-virt-3.25.0_rc2-x86_64.iso"
+              "url": "https://mirrors.dotsrc.org/alpine/v3.25/releases/x86_64/alpine-virt-3.25.0-x86_64.iso"
             }
           ]
         },
         {
-          "name": "alpine-virt-3.25.0_rc2-aarch64.iso",
+          "name": "alpine-virt-3.25.0-aarch64.iso",
           "edition": "Virtual",
           "arch": "aarch64",
           "size": 106803200,
-          "sha256": "14a34038c8776200c777138f1f3cad6d1e151972517a87b5a6a8ddf98a373e13",
+          "sha256": "5a5c3af8b52faecae4bfae32ba103a96ab15ccbfc3ba36c079cc7b245fa2627a",
           "sha512": null,
           "md5": null,
-          "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/aarch64/alpine-virt-3.25.0_rc2-aarch64.iso",
+          "url": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/aarch64/alpine-virt-3.25.0-aarch64.iso",
           "mirrors": [
             {
               "id": "tuna",
               "label": "Tsinghua University TUNA",
               "region": "cn",
-              "url": "https://mirrors.tuna.tsinghua.edu.cn/alpine/v3.25/releases/aarch64/alpine-virt-3.25.0_rc2-aarch64.iso"
+              "url": "https://mirrors.tuna.tsinghua.edu.cn/alpine/v3.25/releases/aarch64/alpine-virt-3.25.0-aarch64.iso"
             },
             {
               "id": "ustc",
               "label": "USTC",
               "region": "cn",
-              "url": "https://mirrors.ustc.edu.cn/alpine/v3.25/releases/aarch64/alpine-virt-3.25.0_rc2-aarch64.iso"
+              "url": "https://mirrors.ustc.edu.cn/alpine/v3.25/releases/aarch64/alpine-virt-3.25.0-aarch64.iso"
             },
             {
               "id": "aliyun",
               "label": "Alibaba Cloud",
               "region": "cn",
-              "url": "https://mirrors.aliyun.com/alpine/v3.25/releases/aarch64/alpine-virt-3.25.0_rc2-aarch64.iso"
+              "url": "https://mirrors.aliyun.com/alpine/v3.25/releases/aarch64/alpine-virt-3.25.0-aarch64.iso"
+            },
+            {
+              "id": "xtom-hk",
+              "label": "xTom Hong Kong",
+              "region": "asia",
+              "url": "https://mirror.xtom.com.hk/alpine/v3.25/releases/aarch64/alpine-virt-3.25.0-aarch64.iso"
+            },
+            {
+              "id": "xtom-jp",
+              "label": "xTom Japan",
+              "region": "asia",
+              "url": "https://mirrors.xtom.jp/alpine/v3.25/releases/aarch64/alpine-virt-3.25.0-aarch64.iso"
             },
             {
               "id": "freedif",
               "label": "Freedif Singapore",
               "region": "asia",
-              "url": "https://mirror.freedif.org/alpine/v3.25/releases/aarch64/alpine-virt-3.25.0_rc2-aarch64.iso"
+              "url": "https://mirror.freedif.org/alpine/v3.25/releases/aarch64/alpine-virt-3.25.0-aarch64.iso"
+            },
+            {
+              "id": "xtom-au",
+              "label": "xTom Australia",
+              "region": "oceania",
+              "url": "https://mirrors.xtom.au/alpine/v3.25/releases/aarch64/alpine-virt-3.25.0-aarch64.iso"
             },
             {
               "id": "aarnet",
               "label": "AARNet",
               "region": "oceania",
-              "url": "https://mirror.aarnet.edu.au/pub/alpine/v3.25/releases/aarch64/alpine-virt-3.25.0_rc2-aarch64.iso"
+              "url": "https://mirror.aarnet.edu.au/pub/alpine/v3.25/releases/aarch64/alpine-virt-3.25.0-aarch64.iso"
+            },
+            {
+              "id": "xtom-de",
+              "label": "xTom Germany",
+              "region": "europe",
+              "url": "https://mirrors.xtom.de/alpine/v3.25/releases/aarch64/alpine-virt-3.25.0-aarch64.iso"
+            },
+            {
+              "id": "xtom-nl",
+              "label": "xTom Netherlands",
+              "region": "europe",
+              "url": "https://mirrors.xtom.nl/alpine/v3.25/releases/aarch64/alpine-virt-3.25.0-aarch64.iso"
             },
             {
               "id": "dotsrc",
               "label": "dotsrc.org Denmark",
               "region": "europe",
-              "url": "https://mirrors.dotsrc.org/alpine/v3.25/releases/aarch64/alpine-virt-3.25.0_rc2-aarch64.iso"
+              "url": "https://mirrors.dotsrc.org/alpine/v3.25/releases/aarch64/alpine-virt-3.25.0-aarch64.iso"
             }
           ]
         }
