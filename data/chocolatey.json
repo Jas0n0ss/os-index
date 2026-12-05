@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T23:15:01.629Z",
+  "updated": "2026-12-05T22:42:28.199Z",
   "source": "community.chocolatey.org",
   "installCommand": "Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://community.chocolatey.org/install.ps1'))",
   "categories": [
@@ -308,7 +308,7 @@
       "name": "Notion",
       "summary": "Your connected workspace for wiki, docs and projects.",
       "category": "office",
-      "downloads": 478243
+      "downloads": 478591
     },
     {
       "id": "sumatrapdf",
@@ -490,7 +490,7 @@
       "name": "CPU-Z",
       "summary": "System information software",
       "category": "utilities",
-      "downloads": 670304
+      "downloads": 676096
     },
     {
       "id": "sharex",
@@ -616,7 +616,7 @@
       "name": "AWS Command Line Interface v2 (Install)",
       "summary": "The AWS CLI is an open source tool built on top of the AWS SDK for Python (Boto) that provides commands for interacting with AWS services.",
       "category": "developer",
-      "downloads": 7494979
+      "downloads": 7498946
     },
     {
       "id": "nodejs",
@@ -987,7 +987,7 @@
       "name": "Tilt",
       "summary": "Kubernetes for Prod, Tilt for Dev",
       "category": "developer",
-      "downloads": 10110
+      "downloads": 10474
     },
     {
       "id": "vcredist2015",
