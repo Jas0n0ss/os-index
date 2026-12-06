@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T22:42:28.199Z",
+  "updated": "2026-12-06T22:47:07.220Z",
   "source": "community.chocolatey.org",
   "installCommand": "Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://community.chocolatey.org/install.ps1'))",
   "categories": [
@@ -539,7 +539,7 @@
       "name": "Ventoy",
       "summary": "Ventoy is an open source tool to create bootable USB drive for ISO files.",
       "category": "utilities",
-      "downloads": 206497
+      "downloads": 216086
     },
     {
       "id": "quicklook",
@@ -889,7 +889,7 @@
       "name": "k9s: Kubernetes CLI To Manage Your Clusters In Style!",
       "summary": "K9s is a terminal based UI to interact with your Kubernetes clusters.",
       "category": "developer",
-      "downloads": 299322
+      "downloads": 323443
     },
     {
       "id": "rust",
