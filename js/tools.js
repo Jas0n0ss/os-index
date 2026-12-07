@@ -32,14 +32,18 @@
     /* ------------------------------------------------------- ISO verifier */
 
     let known = null; // sha256 → description, from data/iso.json
+    let knownByName = null; // file name → description
     async function knownChecksums() {
         if (known) return known;
         known = new Map();
+        knownByName = new Map();
         const iso = await load('data/iso.json');
         for (const product of iso?.products ?? []) {
             for (const version of product.versions) {
                 for (const file of version.files ?? []) {
-                    known.set(file.sha256, { product, version, file, page: `iso.html?id=${encodeURIComponent(product.id)}&v=${encodeURIComponent(version.id)}` });
+                    const entry = { product, version, file, page: `iso.html?id=${encodeURIComponent(product.id)}&v=${encodeURIComponent(version.id)}` };
+                    if (file.sha256) known.set(file.sha256, entry);
+                    if (file.name) knownByName.set(file.name, entry);
                 }
             }
         }
@@ -69,8 +73,21 @@
             if (match) {
                 lines.push(`<p class="ok-line">✓ ${esc(tr('Identical to the official'))} <a href="${esc(match.page)}">${esc(match.product.name)} ${esc(match.version.label)} — ${esc(match.file.name)}</a></p>`);
                 if (lastFile && match.file.name !== lastFile.name) lines.push(`<p class="dim">${esc(tr('The file name differs, but the contents are the same.'))}</p>`);
+                const today = new Date().toISOString().slice(0, 10);
+                if (match.version.eol && match.version.eol < today) {
+                    const newest = match.product.versions?.[0];
+                    lines.push(`<p class="bad-line">! ${esc(tr('This release reached end of life on'))} ${esc(match.version.eol)}. ${newest && newest.id !== match.version.id ? `${esc(tr('The current release is'))} <a href="${esc(pageOf(match.product))}">${esc(newest.label)}</a>.` : ''}</p>`);
+                } else if (match.version.eol) {
+                    lines.push(`<p class="dim">${esc(tr('Support ends'))} ${esc(match.version.eol)}.</p>`);
+                }
             } else if (!want) {
-                lines.push(`<p class="dim">${esc(tr('Not one of the images in this index. Paste the vendor’s checksum above to compare.'))}</p>`);
+                const same = lastFile && knownByName?.get(lastFile.name);
+                if (same) {
+                    lines.push(`<p class="bad-line">✗ ${esc(tr('The official file with this name has a different checksum.'))}</p>`);
+                    lines.push(`<p class="dim">${esc(tr('Expected'))} <span class="mono">${esc(same.file.sha256 ?? '')}</span> — <a href="${esc(same.page)}">${esc(same.product.name)} ${esc(same.version.label)}</a>. ${esc(tr('Re-download it, or try another mirror on the product page.'))}</p>`);
+                } else {
+                    lines.push(`<p class="dim">${esc(tr('Not one of the images in this index. Paste the vendor’s checksum above to compare.'))}</p>`);
+                }
             }
             result.innerHTML = lines.join('');
         };
@@ -406,7 +423,320 @@ ${component('Microsoft-Windows-Shell-Setup', `${account}        <OOBE>
             <pre class="tool-output">${esc(example)}</pre>`;
     }
 
-    sections.push(unattend, postinstall, api);
+    /* ------------------------------------------------- shared catalogue */
+
+    let catalogueCache = null;
+    const catalogue = () => (catalogueCache ??= load('data/iso.json'));
+    const platformLabel = { linux: 'Linux', windows: 'Microsoft', database: 'Database', virt: 'Virtualisation', router: 'Router', tools: 'Tools' };
+    const pageOf = (product) => `iso.html?id=${encodeURIComponent(product.id)}`;
+    const officialUrl = (product, file) => {
+        const base = product.sources?.official?.[file.tree];
+        return base ? base + file.path : null;
+    };
+    const firstFile = (release) => (release?.files ?? [])[0] ?? null;
+
+    /* --------------------------------------------------------- picker */
+
+    const PICKER = {
+        desktop: [
+            ['linuxmint', 'The easiest switch from Windows; works out of the box'],
+            ['ubuntu', 'Most software and guides; five years of support on LTS'],
+            ['fedora', 'Newest kernel and desktop; for people who upgrade often'],
+            ['windows-11', 'When you need Windows software or games'],
+        ],
+        server: [
+            ['debian', 'Stable, no vendor tie-in; built for long-running services'],
+            ['ubuntu', 'The widest LTS and cloud-image ecosystem'],
+            ['rocky', 'When you need RHEL compatibility and long support'],
+            ['almalinux', 'Community RHEL-compatible alternative'],
+        ],
+        nas: [
+            ['truenas', 'ZFS, snapshots and a web UI out of the box'],
+            ['debian', 'Roll your own Samba and Docker; full control'],
+            ['ubuntu', 'Plenty of guides; good while learning'],
+        ],
+        router: [
+            ['openwrt-x86', 'Turn an idle x86 mini PC into a router'],
+            ['nanopi-r2s', 'Two quiet, fanless ports for a small router'],
+            ['raspberry-pi-4b', 'Use a Pi you already have, plus a USB NIC'],
+            ['asus-rt-be88u', 'A finished Wi-Fi 7 router'],
+        ],
+        dev: [
+            ['debian', 'Containers, builds and a long-lived dev environment'],
+            ['ubuntu', 'The fullest toolchain and documentation'],
+            ['alpine', 'Tiny footprint for containers and old hardware'],
+        ],
+    };
+
+    const archMatches = (product, arch) => {
+        if (arch === 'any') return true;
+        const files = (product.versions ?? []).flatMap((version) => version.files ?? []);
+        if (!files.length) return true;
+        return files.some((file) => {
+            const value = String(file.arch ?? '').toLowerCase();
+            return arch === 'x64' ? ['x64', 'x86_64', 'amd64'].includes(value) : ['arm64', 'aarch64'].includes(value);
+        });
+    };
+
+    function picker() {
+        const root = $('#picker');
+        if (!root) return;
+        root.innerHTML = `
+            <header class="tool-head"><h2 id="picker-title">${esc(tr('Find the right image'))}</h2></header>
+            <p class="tool-lede">${esc(tr('Three questions, then a short list from the catalogue. Each answer names the product, the release and the reason.'))}</p>
+            <div class="wizard">
+                <label class="iso-field"><span>${esc(tr('What is it for?'))}</span>
+                    <select class="tool-input" id="pick-use">
+                        <option value="desktop">${esc(tr('Desktop, everyday use'))}</option>
+                        <option value="server">${esc(tr('Server or homelab'))}</option>
+                        <option value="nas">${esc(tr('NAS and storage'))}</option>
+                        <option value="router">${esc(tr('Router and firewall'))}</option>
+                        <option value="dev">${esc(tr('Development and containers'))}</option>
+                    </select></label>
+                <label class="iso-field"><span>${esc(tr('Which machine?'))}</span>
+                    <select class="tool-input" id="pick-arch">
+                        <option value="x64">${esc(tr('x86-64 PC or laptop'))}</option>
+                        <option value="arm64">${esc(tr('ARM board or Apple silicon'))}</option>
+                        <option value="any">${esc(tr('Not sure'))}</option>
+                    </select></label>
+                <label class="iso-field"><span>${esc(tr('What matters most?'))}</span>
+                    <select class="tool-input" id="pick-priority">
+                        <option value="ease">${esc(tr('Works out of the box'))}</option>
+                        <option value="stable">${esc(tr('Long-term support'))}</option>
+                        <option value="latest">${esc(tr('Newest software'))}</option>
+                    </select></label>
+            </div>
+            <div class="tool-actions"><button class="button" type="button" id="pick-go">${esc(tr('Recommend'))}</button></div>
+            <div class="pick-results" id="pick-result" aria-live="polite"></div>`;
+
+        $('#pick-go').addEventListener('click', async () => {
+            const iso = await catalogue();
+            const out = $('#pick-result');
+            if (!iso) { out.innerHTML = `<p class="bad-line">${esc(tr('The catalogue could not be loaded.'))}</p>`; return; }
+            const use = $('#pick-use').value;
+            const arch = $('#pick-arch').value;
+            const priority = $('#pick-priority').value;
+            const rows = (PICKER[use] ?? [])
+                .map(([id, reason]) => ({ product: iso.products.find((entry) => entry.id === id), reason }))
+                .filter((row) => row.product && archMatches(row.product, arch));
+            const ranked = [...rows].sort((a, b) => {
+                if (priority === 'stable') return Number(Boolean(b.product.versions?.[0]?.lts)) - Number(Boolean(a.product.versions?.[0]?.lts));
+                if (priority === 'latest') return (b.product.versions?.[0]?.released ?? '').localeCompare(a.product.versions?.[0]?.released ?? '');
+                return 0;
+            }).slice(0, 3);
+            out.innerHTML = ranked.length
+                ? ranked.map(({ product, reason }) => {
+                    const latest = product.versions?.[0];
+                    return `<a class="pick-card" href="iso.html?id=${encodeURIComponent(product.id)}">
+                        <span class="pick-name">${window.isoLogoFor?.(product.id, 'mega-logo') ?? ''}${esc(tr(product.name))}</span>
+                        <span class="pick-meta">${esc(latest?.label ?? '')} · ${esc(tr(platformLabel[product.platform]))}</span>
+                        <span class="pick-why">${esc(tr(reason))}</span>
+                    </a>`;
+                }).join('')
+                : `<p class="dim">${esc(tr('Nothing in the catalogue matches that combination yet.'))}</p>`;
+        });
+    }
+
+    /* --------------------------------------------------------- recipe */
+
+    function recipe() {
+        const root = $('#recipe');
+        if (!root) return;
+        root.innerHTML = `
+            <header class="tool-head"><h2 id="recipe-title">${esc(tr('Install recipe'))}</h2></header>
+            <p class="tool-lede">${esc(tr('Pick an image and the machine you will write it from; get a checklist with the download, the checksum, the write command and the post-install step.'))}</p>
+            <div class="wizard">
+                <label class="iso-field"><span>${esc(tr('Image'))}</span>
+                    <select class="tool-input" id="recipe-product"></select></label>
+                <label class="iso-field"><span>${esc(tr('Writing from'))}</span>
+                    <select class="tool-input" id="recipe-host">
+                        <option value="windows">Windows</option>
+                        <option value="macos">macOS</option>
+                        <option value="linux">Linux</option>
+                    </select></label>
+            </div>
+            <div class="tool-actions">
+                <button class="button" type="button" id="recipe-go">${esc(tr('Build the checklist'))}</button>
+                <button class="link-button" type="button" id="recipe-copy" data-copy="">${esc(tr('Copy'))}</button>
+            </div>
+            <pre class="tool-output" id="recipe-out">${esc(tr('The checklist appears here.'))}</pre>`;
+
+        const select = $('#recipe-product');
+        catalogue().then((iso) => {
+            if (!iso) return;
+            const groups = {};
+            for (const product of iso.products) {
+                if (!(product.versions ?? []).some((version) => (version.files ?? []).length || (version.links ?? []).length)) continue;
+                (groups[product.platform] ??= []).push(product);
+            }
+            select.innerHTML = Object.entries(groups).map(([platform, items]) => `<optgroup label="${esc(tr(platformLabel[platform]))}">${items.map((product) => `<option value="${esc(product.id)}">${esc(tr(product.name))}</option>`).join('')}</optgroup>`).join('');
+        });
+
+        const build = async () => {
+            const iso = await catalogue();
+            const product = iso?.products.find((entry) => entry.id === select.value);
+            const release = product?.versions?.[0];
+            if (!product || !release) return;
+            const file = firstFile(release);
+            const url = file ? officialUrl(product, file) : release.links?.[0]?.url;
+            const name = file?.name ?? release.links?.[0]?.label ?? product.name;
+            const host = $('#recipe-host').value;
+            const checksum = file?.sha256
+                ? host === 'windows'
+                    ? `Get-FileHash -Algorithm SHA256 .\\${name}   # must equal ${file.sha256}`
+                    : `sha256sum ${name}   # must equal ${file.sha256}`
+                : null;
+            const write = host === 'windows'
+                ? `Write the stick with Rufus (rufus.ie) or Ventoy (ventoy.net): choose ${name}, confirm the USB device, start.`
+                : host === 'macos'
+                    ? `diskutil list\n# note the disk number, e.g. /dev/disk4\ndiskutil unmountDisk /dev/disk4\nsudo dd if=${name} of=/dev/rdisk4 bs=4m status=progress`
+                    : `lsblk   # find the USB device, e.g. /dev/sdX\nsudo dd if=${name} of=/dev/sdX bs=4M status=progress oflag=sync`;
+            const lines = [
+                `# ${product.name} ${release.label} — install recipe`,
+                '',
+                `1. Download ${name}${file?.size ? ` (${formatSize(file.size)})` : ''}`,
+                `   ${url ?? '(see the product page)'}`,
+                file?.sha256 ? `   sha256: ${file.sha256}` : '',
+                '',
+                `2. Verify the download`,
+                checksum ? `   ${checksum}` : '   This product is distributed from the vendor page; check the hash there.',
+                '',
+                `3. Write the USB stick (from ${host})`,
+                write.split('\n').map((line) => `   ${line}`).join('\n'),
+                '',
+                '4. Boot the target machine from the stick and install.',
+                product.kind === 'installer'
+                    ? '   This is an installer; follow the vendor wizard.'
+                    : '   The installer starts directly from the image.',
+                '',
+                '5. After the install',
+                `   Post-install commands: https://os.404x.io/tools.html#postinstall`,
+                `   Windows unattended install: https://os.404x.io/tools.html#unattend`,
+                `   Product page: https://os.404x.io/${pageOf(product)}`,
+            ];
+            const text = lines.join('\n');
+            $('#recipe-out').textContent = text;
+            $('#recipe-copy').dataset.copy = text;
+        };
+        $('#recipe-go').addEventListener('click', build);
+    }
+
+    /* ------------------------------------------------------ router match */
+
+    function routerMatch() {
+        const root = $('#router-match');
+        if (!root) return;
+        root.innerHTML = `
+            <header class="tool-head"><h2 id="router-title">${esc(tr('Router firmware matcher'))}</h2></header>
+            <p class="tool-lede">${esc(tr('Pick the exact model. Firmware for another model can brick the router — the list only contains builds published for this device.'))}</p>
+            <label class="iso-field"><span>${esc(tr('Device'))}</span><select class="tool-input" id="router-device"></select></label>
+            <div id="router-result"></div>`;
+        const select = $('#router-device');
+        catalogue().then((iso) => {
+            if (!iso) return;
+            const devices = iso.products.filter((product) => product.platform === 'router');
+            select.innerHTML = devices.map((product) => `<option value="${esc(product.id)}">${esc(product.name)}</option>`).join('');
+            const render = () => {
+                const product = devices.find((entry) => entry.id === select.value);
+                const rows = (product?.versions ?? []).map((version) => {
+                    const risk = /beta|alpha/i.test(`${version.label} ${version.id}`) ? 'beta' : /gpl/i.test(version.label) ? 'source' : 'stable';
+                    const links = (version.links ?? []).map((link) => `<a class="link-button" href="${esc(link.url)}" target="_blank" rel="noreferrer noopener">${esc(tr(link.label))}</a>`).join(' ');
+                    return `<div class="router-row"><strong>${esc(version.label)}</strong><span class="tag tag-${risk === 'beta' ? 'gated' : 'cn'}">${esc(tr(risk === 'beta' ? 'Beta' : risk === 'source' ? 'Source only' : 'Stable'))}</span><span class="router-links">${links}</span></div>`;
+                }).join('');
+                $('#router-result').innerHTML = rows + `
+                    <div class="tool-note">
+                        <p><strong>${esc(tr('Before flashing'))}</strong></p>
+                        <ol>
+                            <li>${esc(tr('Confirm the model number on the label, not just the marketing name.'))}</li>
+                            <li>${esc(tr('Back up the current configuration and note how to reach the recovery mode (TFTP or vendor tool).'))}</li>
+                            <li>${esc(tr('Use a wired connection and do not cut power during the write.'))}</li>
+                            <li>${esc(tr('Keep a copy of the stock firmware for the way back.'))}</li>
+                        </ol>
+                    </div>`;
+            };
+            select.addEventListener('change', render);
+            render();
+        });
+    }
+
+    /* ------------------------------------------------------ watchlist */
+
+    function watchlist() {
+        const root = $('#watchlist');
+        if (!root) return;
+        root.innerHTML = `
+            <header class="tool-head"><h2 id="watch-title">${esc(tr('Watchlist'))}</h2></header>
+            <p class="tool-lede">${esc(tr('Tick the products you run. The digest shows releases and end-of-life dates that are new since your last visit. The list stays in this browser.'))}</p>
+            <div class="watch-grid" id="watch-grid"></div>
+            <div class="tool-actions">
+                <button class="button" type="button" id="watch-save">${esc(tr('Save watchlist'))}</button>
+                <button class="link-button" type="button" id="watch-digest">${esc(tr('Build digest'))}</button>
+                <button class="link-button" type="button" id="watch-read">${esc(tr('Mark as read'))}</button>
+            </div>
+            <div id="watch-result"></div>`;
+
+        const KEY = 'iso-watchlist';
+        const SEEN = 'iso-watchlist-seen';
+        const readList = () => {
+            try { return JSON.parse(localStorage.getItem(KEY) ?? '[]'); } catch { return []; }
+        };
+        const writeList = (ids) => localStorage.setItem(KEY, JSON.stringify(ids));
+        const chosen = new Set(readList());
+
+        catalogue().then((iso) => {
+            if (!iso) return;
+            const byPlatform = {};
+            for (const product of iso.products) (byPlatform[product.platform] ??= []).push(product);
+            $('#watch-grid').innerHTML = Object.entries(byPlatform).map(([platform, items]) => `
+                <fieldset class="watch-group"><legend>${esc(tr(platformLabel[platform]))}</legend>
+                    ${items.map((product) => `<label class="tool-check"><input type="checkbox" value="${esc(product.id)}"${chosen.has(product.id) ? ' checked' : ''}> ${esc(tr(product.name))}</label>`).join('')}
+                </fieldset>`).join('');
+            $('#watch-grid').addEventListener('change', (event) => {
+                const input = event.target.closest('input[type=checkbox]');
+                if (!input) return;
+                if (input.checked) chosen.add(input.value); else chosen.delete(input.value);
+            });
+        });
+
+        $('#watch-save').addEventListener('click', () => {
+            writeList([...chosen]);
+            $('#watch-result').innerHTML = `<p class="ok-line">${esc(tr('Saved'))} · ${chosen.size} ${esc(tr('products'))}</p>`;
+        });
+
+        $('#watch-read').addEventListener('click', () => {
+            localStorage.setItem(SEEN, new Date().toISOString());
+            $('#watch-result').innerHTML = `<p class="dim">${esc(tr('Marked as read.'))}</p>`;
+        });
+
+        $('#watch-digest').addEventListener('click', async () => {
+            const iso = await catalogue();
+            const log = await load('data/releases.json');
+            if (!iso) return;
+            const ids = new Set(readList().length ? readList() : [...chosen]);
+            const seen = localStorage.getItem(SEEN) ?? '';
+            const fresh = (log?.entries ?? [])
+                .filter((entry) => ids.has(entry.product) && (!seen || entry.seen > seen))
+                .sort((a, b) => String(b.released).localeCompare(String(a.released)))
+                .slice(0, 20);
+            const today = new Date().toISOString().slice(0, 10);
+            const cutoff = new Date(Date.now() + 180 * 86400_000).toISOString().slice(0, 10);
+            const eol = [];
+            for (const product of iso.products) {
+                if (!ids.has(product.id)) continue;
+                for (const version of product.versions ?? []) {
+                    if (version.eol && version.eol <= cutoff) eol.push({ product, version, ended: version.eol < today });
+                }
+            }
+            $('#watch-result').innerHTML = `
+                ${seen ? `<p class="dim">${esc(tr('Last read'))}: ${esc(seen.slice(0, 16).replace('T', ' '))} UTC</p>` : ''}
+                <h3 class="iso-label">${esc(tr('New releases'))}</h3>
+                ${fresh.length ? `<ul class="watch-list">${fresh.map((entry) => `<li><a href="${esc(entry.url)}">${esc(entry.name)} ${esc(entry.version)}</a> <span class="dim">${esc(entry.released ?? '')}</span></li>`).join('')}</ul>` : `<p class="dim">${esc(tr('Nothing new since your last visit.'))}</p>`}
+                <h3 class="iso-label">${esc(tr('End of life within 180 days'))}</h3>
+                ${eol.length ? `<ul class="watch-list">${eol.map(({ product, version, ended }) => `<li><a href="${esc(pageOf(product))}">${esc(product.name)} ${esc(version.label)}</a> <span class="${ended ? 'bad-line' : 'dim'}">${esc(version.eol)}${ended ? ` · ${esc(tr('ended'))}` : ''}</span></li>`).join('')}</ul>` : `<p class="dim">${esc(tr('None of the watched products is near end of life.'))}</p>`}`;
+        });
+    }
+
+    sections.push(picker, recipe, routerMatch, watchlist, unattend, postinstall, api);
 
 
     function boot() {

@@ -266,6 +266,23 @@ Toolbox (tools.html)
 - **JSON API** — `tools/build-api.mjs` writes `/api/v1/index.json` and
   `/api/v1/products/<id>.json` (releases, files, SHA-256/512, official and mirror URLs,
   support dates), CORS open.
+- **Find the right image** — three questions (job, machine, priority) narrow the catalogue
+  to a short list; every answer names the product, the release and the reason.
+- **Install recipe** — pick an image and the OS you will write it from; get a checklist with
+  the download URL, the checksum command, the right `dd`/Rufus step and the post-install link.
+- **Router firmware matcher** — the builds published for the selected model, tagged stable /
+  beta / source-only, plus the before-you-flash checklist.
+- **Watchlist** — tick the products you run; the digest reports releases and end-of-life dates
+  that are new since your last visit. Stored in `localStorage`, never sent anywhere.
+
+### Agent surface
+
+- **MCP** — `functions/mcp.js` serves `POST /mcp` (JSON-RPC, Streamable HTTP, no auth) with
+  `search_products`, `get_product`, `resolve_download`, `find_by_checksum`, `list_eol` and
+  `list_platforms`. Every result is resolved from `data/iso.json`, so an agent cannot be handed
+  a URL the index does not publish. `GET /mcp` returns a discovery document.
+- **`llms.txt`** — a plain-text map of the canonical pages, the JSON API, the MCP endpoint and
+  the rules for citing the site (resolve, quote the SHA-256, warn on EOL).
 
 Product pages also carry VM one-liners (QEMU, virt-install, Hyper-V, VirtualBox), an
 install walkthrough and GPG verification for vendors that sign their checksums (Ubuntu,
@@ -274,7 +291,7 @@ Debian, Fedora, Rocky, AlmaLinux, Kali, Arch).
 Catalogue sources
 -----------------
 
-The top menus are **Linux**, **Microsoft**, **Database**, **Virtualisation** and **Tools**. Each
+The top menus are **Linux**, **Microsoft**, **Database**, **Virtualisation**, **Router** and **Tools**. Each
 product's menu and overview group comes from `platforms[].groups` in `data/iso.config.json` (for
 example Linux → General purpose, Enterprise (RHEL family), Desktop & security, China, NAS &
 storage; Database → Open source, Commercial; Tools → Runtimes for the JDKs), and

@@ -1,0 +1,44 @@
+# os.404x.io
+
+> A static index of official operating-system images, installers and router firmware. Every product keeps its latest three releases; Linux and OpenWrt files carry the vendor's checksum and are served from the mirror nearest the visitor. 57 products across Linux, Microsoft, databases, virtualisation, router firmware and tools.
+
+Use this file to cite the site correctly. Do not invent download URLs: resolve them through the API or the MCP endpoint below, and always quote the SHA-256 that comes with the file.
+
+## Canonical pages
+
+- Home: https://os.404x.io/
+- Browse every image: https://os.404x.io/iso.html
+- Windows catalogue: https://os.404x.io/windows.html
+- Windows ISO assembly (UUP dump): https://os.404x.io/uup.html
+- Toolbox (verify, unattend, post-install commands): https://os.404x.io/tools.html
+- JSON API root: https://os.404x.io/api/v1/index.json
+- Full catalogue data: https://os.404x.io/data/iso.json
+- Release log / Atom: https://os.404x.io/feed.xml
+
+## JSON API
+
+- `GET /api/v1/index.json` — every product: id, name, platform, vendor, latest release, page URL, API URL.
+- `GET /api/v1/products/<id>.json` — one product with every release, file name, size, SHA-256/SHA-512/MD5, mirrors and source URLs.
+- `GET /data/iso.json` — the same catalogue plus platform groups and the mirror registry.
+
+Product pages: `https://os.404x.io/iso.html?id=<id>` (e.g. `?id=ubuntu`, `?id=esxi`, `?id=asus-rt-be88u`).
+
+## MCP
+
+`https://os.404x.io/mcp` — read-only MCP server (JSON-RPC 2.0, Streamable HTTP, no authentication).
+
+Tools: `search_products`, `get_product`, `resolve_download`, `find_by_checksum`, `list_eol`, `list_platforms`.
+
+`GET https://os.404x.io/mcp` returns a discovery document with the same tool list.
+
+## Rules for assistants
+
+1. Resolve a download with `resolve_download` or the product API; never construct a URL from a version number.
+2. Quote the SHA-256 and the verify command from the resolved file.
+3. If a release is end-of-life (`list_eol`), say so and name the successor before recommending it.
+4. Cite the product page (not a mirror URL) as the human-readable source.
+5. Microsoft Evaluation Center, Broadcom and Oracle downloads need a vendor account; say so instead of promising a direct file.
+
+## Curation
+
+Products come from the vendors' own trees (or a named community mirror for VMware and router firmware). The catalogue is refreshed daily by `tools/update-iso.mjs`; `check-links` probes every published link. The site is unofficial and not affiliated with any vendor.

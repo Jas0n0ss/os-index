@@ -105,7 +105,11 @@
         const virt = of('virt');
         // The toolbox page's own utilities, which run in the browser.
         const browserTools = [
+            item({ href: 'tools.html#picker', name: 'Find the right image', version: 'wizard', sub: 'Three questions, then a short list with reasons.', logo: null }),
             item({ href: 'tools.html#verify', name: 'Verify an ISO', version: 'SHA-256', sub: 'Hash a download locally, match it to the index', logo: null }),
+            item({ href: 'tools.html#recipe', name: 'Install recipe', version: 'checklist', sub: 'Download, checksum, write command and post-install step.', logo: null }),
+            item({ href: 'tools.html#router-match', name: 'Router firmware matcher', version: 'router', sub: 'Builds for the exact model, with the flashing checklist.', logo: null }),
+            item({ href: 'tools.html#watchlist', name: 'Watchlist', version: 'digest', sub: 'New releases and end-of-life dates for your products.', logo: null }),
             item({ href: 'tools.html#unattend', name: 'Unattended Windows install', version: 'XML', sub: 'Generate autounattend.xml', logo: null }),
             item({ href: 'tools.html#postinstall', name: 'Post-install commands', version: 'winget · apt', sub: 'One command for your usual software', logo: null }),
             item({ href: 'tools.html#api', name: 'JSON API', version: 'v1', sub: 'The whole catalogue for scripts', logo: null }),

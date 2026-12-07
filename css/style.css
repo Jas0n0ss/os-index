@@ -4828,6 +4828,135 @@ img.mega-logo {
     font-size: 13.5px;
 }
 
+.wizard {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 14px;
+    margin: 18px 0 6px;
+}
+
+.wizard .iso-field {
+    margin: 0;
+}
+
+.wizard select {
+    width: 100%;
+}
+
+.pick-results {
+    display: grid;
+    gap: 10px;
+    margin-top: 18px;
+}
+
+.pick-card {
+    display: grid;
+    gap: 3px;
+    padding: 14px 16px;
+    border: 1px solid var(--hairline);
+    background: var(--bg-2);
+    color: var(--text);
+    text-decoration: none;
+}
+
+.pick-card:hover,
+.pick-card:focus-visible {
+    border-color: var(--accent);
+}
+
+.pick-name {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 600;
+}
+
+.pick-meta {
+    color: var(--text-3);
+    font: 11.5px var(--font-mono);
+}
+
+.pick-why {
+    color: var(--text-2);
+    font-size: 13px;
+}
+
+.router-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 10px;
+    padding: 12px 0;
+    border-bottom: 1px solid var(--hairline);
+}
+
+.router-links {
+    display: inline-flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-left: auto;
+}
+
+.tool-note {
+    margin-top: 18px;
+    padding: 14px 16px;
+    border: 1px solid var(--hairline);
+    background: var(--bg-2);
+    color: var(--text-2);
+    font-size: 13px;
+}
+
+.tool-note ol {
+    display: grid;
+    gap: 6px;
+    margin: 8px 0 0 18px;
+}
+
+.watch-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px 24px;
+    max-height: 360px;
+    overflow: auto;
+    padding: 6px 2px;
+}
+
+.watch-group {
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+.watch-group legend {
+    margin-bottom: 6px;
+    color: var(--text-3);
+    font: 11px var(--font-mono);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.watch-list {
+    display: grid;
+    gap: 6px;
+    margin: 8px 0 18px;
+    padding-left: 18px;
+}
+
+.watch-list a {
+    color: var(--text);
+}
+
+@media (max-width: 860px) {
+    .wizard {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .watch-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
 .dropzone {
     display: grid;
     gap: 6px;
@@ -5390,16 +5519,29 @@ img.mega-logo {
 
 /* Toolbox: the four tools as described links beside the headline. */
 .tools-hero {
-    display: grid;
-    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
-    gap: clamp(28px, 4vw, 56px);
-    align-items: end;
+    display: block;
+}
+
+.tools-hero .tools-cards {
+    margin-top: 28px;
 }
 
 .tools-cards {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 10px;
+}
+
+@media (max-width: 1100px) {
+    .tools-cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 620px) {
+    .tools-cards {
+        grid-template-columns: minmax(0, 1fr);
+    }
 }
 
 .tools-cards a {

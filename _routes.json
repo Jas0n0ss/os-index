@@ -1,5 +1,9 @@
 {
   "version": 1,
-  "include": ["/iso", "/iso.html"],
+  "include": [
+    "/iso",
+    "/iso.html",
+    "/mcp"
+  ],
   "exclude": []
 }
