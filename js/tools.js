@@ -419,6 +419,8 @@ ${component('Microsoft-Windows-Shell-Setup', `${account}        <OOBE>
                 <tr><td><code>/api/v1/index.json</code></td><td>${esc(tr('Every product with its latest release'))}</td></tr>
                 <tr><td><code>/api/v1/products/&lt;id&gt;.json</code></td><td>${esc(tr('One product: releases, files, checksums, mirrors'))}</td></tr>
                 <tr><td><code>/feed.xml</code></td><td>${esc(tr('Atom feed of new releases'))}</td></tr>
+                <tr><td><code>/mcp</code></td><td>${esc(tr('MCP server for AI assistants: search, resolve a download, look up a checksum, list EOL releases'))}</td></tr>
+                <tr><td><code>/llms.txt</code></td><td>${esc(tr('Map of the site for assistants, with the rules for citing it'))}</td></tr>
             </tbody></table>
             <pre class="tool-output">${esc(example)}</pre>`;
     }

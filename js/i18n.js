@@ -953,6 +953,9 @@
         "The official file with this name has a different checksum.": "官方同名文件的校验值不同。",
         "Expected": "期望值",
         "Re-download it, or try another mirror on the product page.": "重新下载，或在产品页换一个镜像。",
+        "MCP server for AI assistants: search, resolve a download, look up a checksum, list EOL releases": "给 AI 助手的 MCP 服务：搜索、解析下载、查校验值、列出停止支持的版本",
+        "Map of the site for assistants, with the rules for citing it": "给 AI 助手的站点地图与引用规则",
+        "The checklist appears here.": "生成后的清单显示在这里。",
     };
     const DICT = { zh: ZH, en: {} };
     let lang = 'en';
