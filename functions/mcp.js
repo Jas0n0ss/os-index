@@ -305,6 +305,10 @@ export async function onRequestOptions() {
 }
 
 export async function onRequestGet(context) {
+    // A client probing for an SSE stream gets 405; a human or a crawler gets the map.
+    if ((context.request.headers.get('accept') ?? '').includes('text/event-stream')) {
+        return new Response(null, { status: 405, headers: { ...CORS, allow: 'POST' } });
+    }
     return reply({
         name: SERVER.name,
         version: SERVER.version,
