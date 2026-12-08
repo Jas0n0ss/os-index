@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06T22:50:21.980Z",
+  "generated": "2026-12-08T05:04:24.780Z",
   "site": "https://os.404x.io",
   "products": [
     {
@@ -274,7 +274,7 @@
       "signIn": null,
       "homepage": "https://etcher.balena.io/",
       "page": "https://os.404x.io/iso.html?id=etcher",
-      "latest": "2.1.9",
+      "latest": "2.1.12",
       "api": "https://os.404x.io/api/v1/products/etcher.json"
     },
     {
@@ -329,7 +329,7 @@
       "signIn": null,
       "homepage": "https://www.iventoy.com/",
       "page": "https://os.404x.io/iso.html?id=iventoy",
-      "latest": "1.0.51",
+      "latest": "1.0.52",
       "api": "https://os.404x.io/api/v1/products/iventoy.json"
     },
     {
@@ -472,7 +472,7 @@
       "signIn": null,
       "homepage": "https://www.opencloudos.org/",
       "page": "https://os.404x.io/iso.html?id=opencloudos",
-      "latest": "9.4",
+      "latest": "9.6",
       "api": "https://os.404x.io/api/v1/products/opencloudos.json"
     },
     {

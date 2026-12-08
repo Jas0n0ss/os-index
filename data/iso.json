@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T22:50:21.706Z",
+  "updated": "2026-12-08T05:04:24.651Z",
   "keep": 3,
   "platforms": [
     {
@@ -139,9 +139,9 @@
       "region": "cn",
       "base": "https://mirrors.tuna.tsinghua.edu.cn/",
       "health": {
-        "ok": true,
-        "ms": 1285,
-        "checked": "2026-12-06T22:50:18.823Z"
+        "ok": false,
+        "ms": null,
+        "checked": "2026-12-08T05:04:21.922Z"
       }
     },
     {
@@ -151,9 +151,9 @@
       "region": "cn",
       "base": "https://mirrors.ustc.edu.cn/",
       "health": {
-        "ok": true,
-        "ms": 742,
-        "checked": "2026-12-06T22:50:18.823Z"
+        "ok": false,
+        "ms": null,
+        "checked": "2026-12-08T05:04:21.922Z"
       }
     },
     {
@@ -164,8 +164,8 @@
       "base": "https://mirrors.aliyun.com/",
       "health": {
         "ok": true,
-        "ms": 2880,
-        "checked": "2026-12-06T22:50:18.823Z"
+        "ms": 2728,
+        "checked": "2026-12-08T05:04:21.922Z"
       }
     },
     {
@@ -176,8 +176,8 @@
       "base": "https://mirror.xtom.com.hk/",
       "health": {
         "ok": true,
-        "ms": 858,
-        "checked": "2026-12-06T22:50:18.823Z"
+        "ms": 1407,
+        "checked": "2026-12-08T05:04:21.922Z"
       }
     },
     {
@@ -188,8 +188,8 @@
       "base": "https://mirrors.xtom.jp/",
       "health": {
         "ok": true,
-        "ms": 768,
-        "checked": "2026-12-06T22:50:18.823Z"
+        "ms": 506,
+        "checked": "2026-12-08T05:04:21.922Z"
       }
     },
     {
@@ -200,8 +200,8 @@
       "base": "https://ftp.jaist.ac.jp/pub/Linux/",
       "health": {
         "ok": true,
-        "ms": 924,
-        "checked": "2026-12-06T22:50:18.823Z"
+        "ms": 663,
+        "checked": "2026-12-08T05:04:21.922Z"
       }
     },
     {
@@ -212,8 +212,8 @@
       "base": "https://mirror.freedif.org/",
       "health": {
         "ok": true,
-        "ms": 933,
-        "checked": "2026-12-06T22:50:18.823Z"
+        "ms": 691,
+        "checked": "2026-12-08T05:04:21.922Z"
       }
     },
     {
@@ -224,8 +224,8 @@
       "base": "https://mirrors.xtom.au/",
       "health": {
         "ok": true,
-        "ms": 860,
-        "checked": "2026-12-06T22:50:18.823Z"
+        "ms": 617,
+        "checked": "2026-12-08T05:04:21.922Z"
       }
     },
     {
@@ -236,8 +236,8 @@
       "base": "https://mirror.aarnet.edu.au/pub/",
       "health": {
         "ok": true,
-        "ms": 604,
-        "checked": "2026-12-06T22:50:18.823Z"
+        "ms": 545,
+        "checked": "2026-12-08T05:04:21.922Z"
       }
     },
     {
@@ -248,8 +248,8 @@
       "base": "https://mirrors.xtom.de/",
       "health": {
         "ok": true,
-        "ms": 265,
-        "checked": "2026-12-06T22:50:18.823Z"
+        "ms": 342,
+        "checked": "2026-12-08T05:04:21.922Z"
       }
     },
     {
@@ -260,8 +260,8 @@
       "base": "https://mirrors.xtom.nl/",
       "health": {
         "ok": true,
-        "ms": 256,
-        "checked": "2026-12-06T22:50:18.823Z"
+        "ms": 352,
+        "checked": "2026-12-08T05:04:21.922Z"
       }
     },
     {
@@ -272,8 +272,8 @@
       "base": "https://mirror.init7.net/",
       "health": {
         "ok": true,
-        "ms": 299,
-        "checked": "2026-12-06T22:50:18.823Z"
+        "ms": 335,
+        "checked": "2026-12-08T05:04:21.922Z"
       }
     },
     {
@@ -283,9 +283,9 @@
       "region": "europe",
       "base": "https://mirrors.dotsrc.org/",
       "health": {
-        "ok": true,
-        "ms": 278,
-        "checked": "2026-12-06T22:50:18.823Z"
+        "ok": false,
+        "ms": null,
+        "checked": "2026-12-08T05:04:21.922Z"
       }
     },
     {
@@ -296,8 +296,8 @@
       "base": "https://mirrors.xtom.com/",
       "health": {
         "ok": true,
-        "ms": 224,
-        "checked": "2026-12-06T22:50:18.823Z"
+        "ms": 123,
+        "checked": "2026-12-08T05:04:21.922Z"
       }
     },
     {
@@ -309,7 +309,7 @@
       "health": {
         "ok": false,
         "ms": null,
-        "checked": "2026-12-06T22:50:18.823Z"
+        "checked": "2026-12-08T05:04:21.922Z"
       }
     }
   ],
@@ -1004,6 +1004,9 @@
         },
         "dotsrc": {
           "main": "https://mirrors.dotsrc.org/opensuse/distribution/leap/"
+        },
+        "kernel": {
+          "main": "https://mirrors.edge.kernel.org/opensuse/distribution/leap/"
         }
       },
       "versions": [
@@ -1048,7 +1051,8 @@
             "aliyun",
             "freedif",
             "aarnet",
-            "dotsrc"
+            "dotsrc",
+            "kernel"
           ],
           "files": [
             {
@@ -1079,9 +1083,11 @@
           "label": "Leap 15.6",
           "mirrors": [
             "tuna",
+            "ustc",
             "aliyun",
             "freedif",
-            "dotsrc"
+            "dotsrc",
+            "kernel"
           ],
           "files": [
             {
@@ -1318,7 +1324,8 @@
             "aarnet",
             "xtom-de",
             "xtom-nl",
-            "dotsrc"
+            "dotsrc",
+            "kernel"
           ],
           "files": [
             {
@@ -1678,6 +1685,9 @@
         },
         "xtom-us": {
           "main": "https://mirrors.xtom.com/centos-stream/"
+        },
+        "kernel": {
+          "main": "https://mirrors.edge.kernel.org/centos-stream/"
         }
       },
       "versions": [
@@ -1689,13 +1699,9 @@
             "tuna",
             "ustc",
             "aliyun",
-            "xtom-hk",
-            "xtom-jp",
-            "aarnet",
-            "xtom-de",
             "xtom-nl",
-            "dotsrc",
-            "xtom-us"
+            "xtom-us",
+            "kernel"
           ],
           "files": [
             {
@@ -1753,7 +1759,8 @@
             "xtom-de",
             "xtom-nl",
             "dotsrc",
-            "xtom-us"
+            "xtom-us",
+            "kernel"
           ],
           "files": [
             {
@@ -1813,6 +1820,9 @@
         "official": {
           "main": "https://download.rockylinux.org/pub/rocky/"
         },
+        "tuna": {
+          "main": "https://mirrors.tuna.tsinghua.edu.cn/rocky/"
+        },
         "ustc": {
           "main": "https://mirrors.ustc.edu.cn/rocky/"
         },
@@ -1845,6 +1855,9 @@
         },
         "xtom-us": {
           "main": "https://mirrors.xtom.com/rocky/"
+        },
+        "kernel": {
+          "main": "https://mirrors.edge.kernel.org/rocky/"
         }
       },
       "versions": [
@@ -1852,6 +1865,7 @@
           "id": "10",
           "label": "10.3",
           "mirrors": [
+            "tuna",
             "ustc",
             "aliyun",
             "xtom-hk",
@@ -1862,7 +1876,8 @@
             "aarnet",
             "xtom-de",
             "xtom-nl",
-            "xtom-us"
+            "xtom-us",
+            "kernel"
           ],
           "files": [
             {
@@ -2006,6 +2021,7 @@
           "id": "8",
           "label": "8.10",
           "mirrors": [
+            "tuna",
             "ustc",
             "aliyun",
             "xtom-hk",
@@ -2016,7 +2032,8 @@
             "aarnet",
             "xtom-de",
             "xtom-nl",
-            "xtom-us"
+            "xtom-us",
+            "kernel"
           ],
           "files": [
             {
@@ -2096,6 +2113,12 @@
         "official": {
           "main": "https://repo.almalinux.org/almalinux/"
         },
+        "tuna": {
+          "main": "https://mirrors.tuna.tsinghua.edu.cn/almalinux/"
+        },
+        "ustc": {
+          "main": "https://mirrors.ustc.edu.cn/almalinux/"
+        },
         "aliyun": {
           "main": "https://mirrors.aliyun.com/almalinux/"
         },
@@ -2141,6 +2164,8 @@
           "id": "10",
           "label": "10.3",
           "mirrors": [
+            "tuna",
+            "ustc",
             "aliyun",
             "xtom-hk",
             "xtom-jp",
@@ -2220,6 +2245,8 @@
           "id": "9",
           "label": "9.9",
           "mirrors": [
+            "tuna",
+            "ustc",
             "aliyun",
             "xtom-hk",
             "xtom-jp",
@@ -2299,6 +2326,8 @@
           "id": "8",
           "label": "8.10",
           "mirrors": [
+            "tuna",
+            "ustc",
             "aliyun",
             "xtom-hk",
             "xtom-jp",
@@ -2634,6 +2663,9 @@
         },
         "dotsrc": {
           "main": "https://mirrors.dotsrc.org/kali-images/"
+        },
+        "kernel": {
+          "main": "https://mirrors.edge.kernel.org/kali-images/"
         }
       },
       "versions": [
@@ -2650,7 +2682,8 @@
             "freedif",
             "xtom-au",
             "init7",
-            "dotsrc"
+            "dotsrc",
+            "kernel"
           ],
           "files": [
             {
@@ -2686,7 +2719,8 @@
             "freedif",
             "xtom-au",
             "init7",
-            "dotsrc"
+            "dotsrc",
+            "kernel"
           ],
           "files": [
             {
@@ -2729,7 +2763,7 @@
               "name": "kali-linux-2026.1-installer-arm64.iso",
               "tree": "old",
               "path": "kali-2026.1/kali-linux-2026.1-installer-arm64.iso",
-              "size": 3967463424,
+              "size": null,
               "sha256": "c92c79d7267c93245962cf696c9da8105bf40855744513fbaaec41db17d307e1"
             }
           ]
@@ -2812,6 +2846,7 @@
           "label": "25.2.0",
           "mirrors": [
             "tuna",
+            "ustc",
             "aliyun",
             "jaist",
             "aarnet",
@@ -2844,6 +2879,7 @@
           "label": "25.1.0",
           "mirrors": [
             "tuna",
+            "ustc",
             "aliyun",
             "jaist",
             "aarnet",
@@ -3020,6 +3056,12 @@
         },
         "xtom-de": {
           "main": "https://mirrors.xtom.de/openeuler/"
+        },
+        "dotsrc": {
+          "main": "https://mirrors.dotsrc.org/openeuler/"
+        },
+        "kernel": {
+          "main": "https://mirrors.edge.kernel.org/openeuler/"
         }
       },
       "versions": [
@@ -3029,7 +3071,9 @@
           "mirrors": [
             "tuna",
             "ustc",
-            "aliyun"
+            "aliyun",
+            "dotsrc",
+            "kernel"
           ],
           "files": [
             {
@@ -3077,7 +3121,8 @@
             "tuna",
             "ustc",
             "aliyun",
-            "xtom-de"
+            "xtom-de",
+            "kernel"
           ],
           "files": [
             {
@@ -3125,7 +3170,8 @@
             "tuna",
             "ustc",
             "aliyun",
-            "xtom-de"
+            "xtom-de",
+            "kernel"
           ],
           "files": [
             {
@@ -3547,6 +3593,9 @@
         },
         "xtom-us": {
           "main": "https://mirrors.xtom.com/proxmox/iso/"
+        },
+        "kernel": {
+          "main": "https://mirrors.edge.kernel.org/proxmox/iso/"
         }
       },
       "versions": [
@@ -3562,7 +3611,8 @@
             "xtom-au",
             "xtom-de",
             "xtom-nl",
-            "xtom-us"
+            "xtom-us",
+            "kernel"
           ],
           "files": [
             {
@@ -3620,7 +3670,8 @@
             "xtom-au",
             "xtom-de",
             "xtom-nl",
-            "xtom-us"
+            "xtom-us",
+            "kernel"
           ],
           "files": [
             {
@@ -4024,6 +4075,50 @@
       },
       "versions": [
         {
+          "id": "v2.1.12",
+          "label": "2.1.12",
+          "released": "2026-12-07",
+          "mirrors": [],
+          "files": [
+            {
+              "edition": "macOS package",
+              "arch": "arm64",
+              "name": "Etcher-2.1.12-arm64.dmg",
+              "tree": "main",
+              "path": "v2.1.12/Etcher-2.1.12-arm64.dmg",
+              "size": 201357364,
+              "sha256": "93e01f2fc970e8f6d6fd3a5eded7c3e3bf102a31514476868a9dd72113691ebf"
+            },
+            {
+              "edition": "macOS package",
+              "arch": "x64",
+              "name": "Etcher-2.1.12-x64.dmg",
+              "tree": "main",
+              "path": "v2.1.12/Etcher-2.1.12-x64.dmg",
+              "size": 210903344,
+              "sha256": "f3b5c747450109a90482262349600f92196f9961f8f1554ca0112e8697caf043"
+            },
+            {
+              "edition": "Windows package",
+              "arch": "x64",
+              "name": "Etcher-2.1.12.Setup.exe",
+              "tree": "main",
+              "path": "v2.1.12/Etcher-2.1.12.Setup.exe",
+              "size": 273744536,
+              "sha256": "6d05593b1b08ae886ff85c4bb70db494d7c628538b18aecd54a436fcb19c078e"
+            },
+            {
+              "edition": "Linux package",
+              "arch": "x64",
+              "name": "Etcher-linux-x64-2.1.12.zip",
+              "tree": "main",
+              "path": "v2.1.12/Etcher-linux-x64-2.1.12.zip",
+              "size": 200080239,
+              "sha256": "6062c6e50e7716d602506fa0568557e2c66d97f839a0f0c80b7b1dc4891ad7db"
+            }
+          ]
+        },
+        {
           "id": "v2.1.9",
           "label": "2.1.9",
           "released": "2026-10-22",
@@ -4108,50 +4203,6 @@
               "path": "v2.1.8/balenaEtcher-linux-x64-2.1.8.zip",
               "size": 163329803,
               "sha256": "45b51cad0c8e1ebad3fde1d9c2e4c90c409d533b736b307d4b26f82fb3f05ce5"
-            }
-          ]
-        },
-        {
-          "id": "v2.1.7",
-          "label": "2.1.7",
-          "released": "2026-09-18",
-          "mirrors": [],
-          "files": [
-            {
-              "edition": "macOS package",
-              "arch": "arm64",
-              "name": "balenaEtcher-2.1.7-arm64.dmg",
-              "tree": "main",
-              "path": "v2.1.7/balenaEtcher-2.1.7-arm64.dmg",
-              "size": 154704595,
-              "sha256": "7408b5c5d3382e337f27a81aec8cc122b875b47809aca9b60a5a513100292344"
-            },
-            {
-              "edition": "macOS package",
-              "arch": "x64",
-              "name": "balenaEtcher-2.1.7-x64.dmg",
-              "tree": "main",
-              "path": "v2.1.7/balenaEtcher-2.1.7-x64.dmg",
-              "size": 166251987,
-              "sha256": "01dfd649a9bfbab4b3d9b5c45d0b80146bc0b7c5c8077456bdf5c6d1b350bff0"
-            },
-            {
-              "edition": "Windows package",
-              "arch": "x64",
-              "name": "balenaEtcher-2.1.7.Setup.exe",
-              "tree": "main",
-              "path": "v2.1.7/balenaEtcher-2.1.7.Setup.exe",
-              "size": 200093336,
-              "sha256": "386bb45da6e0edeb20e065427cdef30a876e4d2a59579f8add329d8510ac12f8"
-            },
-            {
-              "edition": "Linux package",
-              "arch": "x64",
-              "name": "balenaEtcher-linux-x64-2.1.7.zip",
-              "tree": "main",
-              "path": "v2.1.7/balenaEtcher-linux-x64-2.1.7.zip",
-              "size": 163379817,
-              "sha256": "6602dc2195f422daf7c5bc3eaf0eaff1def7ccd8aba0cd9b36e8966b4e0e6d16"
             }
           ]
         }
@@ -4495,6 +4546,32 @@
       },
       "versions": [
         {
+          "id": "v1.0.52",
+          "label": "1.0.52",
+          "released": "2026-12-07",
+          "mirrors": [],
+          "files": [
+            {
+              "edition": "Windows package",
+              "arch": "x64",
+              "name": "iventoy-1.0.52-win64-free.zip",
+              "tree": "main",
+              "path": "v1.0.52/iventoy-1.0.52-win64-free.zip",
+              "size": 24941214,
+              "sha256": "5e13c7097b01035346ec440de7da113238fa9ece392cc41c298df6c9f95d75c4"
+            },
+            {
+              "edition": "Linux package",
+              "arch": "x64",
+              "name": "iventoy-1.0.52-linux-x86_64-free.tar.gz",
+              "tree": "main",
+              "path": "v1.0.52/iventoy-1.0.52-linux-x86_64-free.tar.gz",
+              "size": 28048192,
+              "sha256": "871c32c51c7bd885cd43b73f3649a878d143d93766f5e7debb2f237c3609c03b"
+            }
+          ]
+        },
+        {
           "id": "v1.0.51",
           "label": "1.0.51",
           "released": "2026-11-27",
@@ -4543,32 +4620,6 @@
               "path": "v1.0.50/iventoy-1.0.50-linux-x86_64-free.tar.gz",
               "size": 25286800,
               "sha256": "07ad1ce9c81c3b1697471cedeb9483a7c92485eff016d140d5759c96c5eac0d0"
-            }
-          ]
-        },
-        {
-          "id": "v1.0.49",
-          "label": "1.0.49",
-          "released": "2026-10-30",
-          "mirrors": [],
-          "files": [
-            {
-              "edition": "Windows package",
-              "arch": "x64",
-              "name": "iventoy-1.0.49-win64-free.zip",
-              "tree": "main",
-              "path": "v1.0.49/iventoy-1.0.49-win64-free.zip",
-              "size": 21945241,
-              "sha256": "e25f01d7948e345b6b1a82f2d1c4e8eb6ca17cc4c3d3efb010256967d04885cf"
-            },
-            {
-              "edition": "Linux package",
-              "arch": "x64",
-              "name": "iventoy-1.0.49-linux-x86_64-free.tar.gz",
-              "tree": "main",
-              "path": "v1.0.49/iventoy-1.0.49-linux-x86_64-free.tar.gz",
-              "size": 24774458,
-              "sha256": "5f7983b9c8139c55812ad5a75e9f5b72dda53fd201546cbbc6455b9df0a0f342"
             }
           ]
         }
@@ -5563,6 +5614,62 @@
         }
       },
       "versions": [
+        {
+          "id": "9.6",
+          "label": "9.6",
+          "build": "20261109.0",
+          "mirrors": [],
+          "files": [
+            {
+              "edition": "everything",
+              "arch": "x86_64",
+              "name": "OpenCloudOS-9.6-20261109.0-x86_64-everything.iso",
+              "tree": "main",
+              "path": "9.6/isos/x86_64/20261109.0/OpenCloudOS-9.6-20261109.0-x86_64-everything.iso",
+              "size": 11541106688
+            },
+            {
+              "edition": "everything",
+              "arch": "aarch64",
+              "name": "OpenCloudOS-9.6-20261109.0-aarch64-everything.iso",
+              "tree": "main",
+              "path": "9.6/isos/aarch64/20261109.0/OpenCloudOS-9.6-20261109.0-aarch64-everything.iso",
+              "size": 10924793856
+            },
+            {
+              "edition": "Minimal",
+              "arch": "x86_64",
+              "name": "OpenCloudOS-9.6-20261109.0-x86_64-minimal.iso",
+              "tree": "main",
+              "path": "9.6/isos/x86_64/20261109.0/OpenCloudOS-9.6-20261109.0-x86_64-minimal.iso",
+              "size": 1721260032
+            },
+            {
+              "edition": "Minimal",
+              "arch": "aarch64",
+              "name": "OpenCloudOS-9.6-20261109.0-aarch64-minimal.iso",
+              "tree": "main",
+              "path": "9.6/isos/aarch64/20261109.0/OpenCloudOS-9.6-20261109.0-aarch64-minimal.iso",
+              "size": 1615806464
+            },
+            {
+              "edition": "Boot",
+              "arch": "x86_64",
+              "name": "OpenCloudOS-9.6-20261109.0-x86_64-boot.iso",
+              "tree": "main",
+              "path": "9.6/isos/x86_64/20261109.0/OpenCloudOS-9.6-20261109.0-x86_64-boot.iso",
+              "size": 1081051136
+            },
+            {
+              "edition": "Boot",
+              "arch": "aarch64",
+              "name": "OpenCloudOS-9.6-20261109.0-aarch64-boot.iso",
+              "tree": "main",
+              "path": "9.6/isos/aarch64/20261109.0/OpenCloudOS-9.6-20261109.0-aarch64-boot.iso",
+              "size": 1053724672
+            }
+          ]
+        },
         {
           "id": "9.4",
           "label": "9.4",

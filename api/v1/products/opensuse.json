@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-06T22:50:21.980Z",
-  "updated": "2026-12-06T22:50:21.706Z",
+  "generated": "2026-12-08T05:04:24.780Z",
+  "updated": "2026-12-08T05:04:24.651Z",
   "id": "opensuse",
   "name": "openSUSE Leap",
   "platform": "linux",
@@ -170,6 +170,12 @@
               "label": "dotsrc.org Denmark",
               "region": "europe",
               "url": "https://mirrors.dotsrc.org/opensuse/distribution/leap/16.0/offline/Leap-16.0-offline-installer-x86_64-Build178.27.install.iso"
+            },
+            {
+              "id": "kernel",
+              "label": "kernel.org",
+              "region": "americas",
+              "url": "https://mirrors.edge.kernel.org/opensuse/distribution/leap/16.0/offline/Leap-16.0-offline-installer-x86_64-Build178.27.install.iso"
             }
           ]
         },
@@ -218,6 +224,12 @@
               "label": "dotsrc.org Denmark",
               "region": "europe",
               "url": "https://mirrors.dotsrc.org/opensuse/distribution/leap/16.0/offline/Leap-16.0-offline-installer-aarch64-Build178.27.install.iso"
+            },
+            {
+              "id": "kernel",
+              "label": "kernel.org",
+              "region": "americas",
+              "url": "https://mirrors.edge.kernel.org/opensuse/distribution/leap/16.0/offline/Leap-16.0-offline-installer-aarch64-Build178.27.install.iso"
             }
           ]
         }
@@ -249,6 +261,12 @@
               "url": "https://mirrors.tuna.tsinghua.edu.cn/opensuse/distribution/leap/15.6/iso/openSUSE-Leap-15.6-DVD-x86_64-Media.iso"
             },
             {
+              "id": "ustc",
+              "label": "USTC",
+              "region": "cn",
+              "url": "https://mirrors.ustc.edu.cn/opensuse/distribution/leap/15.6/iso/openSUSE-Leap-15.6-DVD-x86_64-Media.iso"
+            },
+            {
               "id": "aliyun",
               "label": "Alibaba Cloud",
               "region": "cn",
@@ -265,6 +283,12 @@
               "label": "dotsrc.org Denmark",
               "region": "europe",
               "url": "https://mirrors.dotsrc.org/opensuse/distribution/leap/15.6/iso/openSUSE-Leap-15.6-DVD-x86_64-Media.iso"
+            },
+            {
+              "id": "kernel",
+              "label": "kernel.org",
+              "region": "americas",
+              "url": "https://mirrors.edge.kernel.org/opensuse/distribution/leap/15.6/iso/openSUSE-Leap-15.6-DVD-x86_64-Media.iso"
             }
           ]
         }

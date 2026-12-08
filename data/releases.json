@@ -1,6 +1,36 @@
 {
-  "updated": "2026-12-06T22:50:21.904Z",
+  "updated": "2026-12-08T05:04:24.751Z",
   "entries": [
+    {
+      "key": "etcher@v2.1.12",
+      "product": "etcher",
+      "name": "balenaEtcher",
+      "version": "2.1.12",
+      "url": "https://os.404x.io/iso.html?id=etcher&v=v2.1.12",
+      "released": "2026-12-07",
+      "eol": null,
+      "seen": "2026-12-08T05:04:24.751Z"
+    },
+    {
+      "key": "iventoy@v1.0.52",
+      "product": "iventoy",
+      "name": "iVentoy",
+      "version": "1.0.52",
+      "url": "https://os.404x.io/iso.html?id=iventoy&v=v1.0.52",
+      "released": "2026-12-07",
+      "eol": null,
+      "seen": "2026-12-08T05:04:24.751Z"
+    },
+    {
+      "key": "opencloudos@9.6",
+      "product": "opencloudos",
+      "name": "OpenCloudOS",
+      "version": "9.6",
+      "url": "https://os.404x.io/iso.html?id=opencloudos&v=9.6",
+      "released": null,
+      "eol": null,
+      "seen": "2026-12-08T05:04:24.751Z"
+    },
     {
       "key": "fnos@1.2.1202",
       "product": "fnos",

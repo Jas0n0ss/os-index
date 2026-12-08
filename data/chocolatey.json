@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T22:47:07.220Z",
+  "updated": "2026-12-08T05:00:33.430Z",
   "source": "community.chocolatey.org",
   "installCommand": "Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://community.chocolatey.org/install.ps1'))",
   "categories": [
@@ -77,7 +77,7 @@
       "name": "Opera",
       "summary": "The Opera web browser makes the Web fast and fun, giving you a better web browser experience on any computer.",
       "category": "browsers",
-      "downloads": 1855389
+      "downloads": 1856733
     },
     {
       "id": "librewolf",
@@ -105,7 +105,7 @@
       "name": "Slack for Windows",
       "summary": "Slack for Windows",
       "category": "communication",
-      "downloads": 9895048
+      "downloads": 9918208
     },
     {
       "id": "skype",
@@ -192,18 +192,18 @@
       "downloads": 1365833
     },
     {
+      "id": "imagemagick",
+      "name": "ImageMagick",
+      "summary": "ImageMagick® is a software suite to create, edit, compose, or convert bitmap images",
+      "category": "media",
+      "downloads": 814978
+    },
+    {
       "id": "obs-studio",
       "name": "OBS Studio",
       "summary": "Free and open source software for video recording and live streaming.",
       "category": "media",
       "downloads": 814680
-    },
-    {
-      "id": "imagemagick",
-      "name": "ImageMagick",
-      "summary": "ImageMagick® is a software suite to create, edit, compose, or convert bitmap images",
-      "category": "media",
-      "downloads": 807172
     },
     {
       "id": "handbrake",
@@ -343,7 +343,7 @@
       "name": "Teamviewer (Install)",
       "summary": "Empowering secure remote desktop access and support.",
       "category": "utilities",
-      "downloads": 50598370
+      "downloads": 50607294
     },
     {
       "id": "7zip",
@@ -518,7 +518,7 @@
       "name": "RustDesk",
       "summary": "Open source virtual / remote desktop infrastructure for everyone! The open source TeamViewer alternative. Display and control your PC and Android devices.",
       "category": "utilities",
-      "downloads": 337133
+      "downloads": 343006
     },
     {
       "id": "bleachbit",
@@ -616,7 +616,7 @@
       "name": "AWS Command Line Interface v2 (Install)",
       "summary": "The AWS CLI is an open source tool built on top of the AWS SDK for Python (Boto) that provides commands for interacting with AWS services.",
       "category": "developer",
-      "downloads": 7498946
+      "downloads": 7502592
     },
     {
       "id": "nodejs",
@@ -651,7 +651,7 @@
       "name": "Vim",
       "summary": "Vim is an advanced text editor that seeks to provide the power of the de-facto Unix editor 'Vi', with a more complete feature set. It's useful whether you're already using vi or using a different editor.",
       "category": "developer",
-      "downloads": 4972083
+      "downloads": 4975040
     },
     {
       "id": "jdk8",
@@ -700,7 +700,7 @@
       "name": "Postman for Windows",
       "summary": "Postman for Windows",
       "category": "developer",
-      "downloads": 2708327
+      "downloads": 2710175
     },
     {
       "id": "terraform",
@@ -819,7 +819,7 @@
       "name": "JetBrains IntelliJ IDEA",
       "summary": "Capable and Ergonomic Java IDE",
       "category": "developer",
-      "downloads": 848351
+      "downloads": 850409
     },
     {
       "id": "nvm",
@@ -836,6 +836,13 @@
       "downloads": 753513
     },
     {
+      "id": "sqlite",
+      "name": "SQLite",
+      "summary": "A DLL for the SQLite SQL database engine installed in your user path.",
+      "category": "developer",
+      "downloads": 750398
+    },
+    {
       "id": "mysql.workbench",
       "name": "MySQL Workbench",
       "summary": "MySQL Workbench (GUI Tool)",
@@ -848,13 +855,6 @@
       "summary": "Minikube is a tool that makes it easy to run Kubernetes locally.",
       "category": "developer",
       "downloads": 747823
-    },
-    {
-      "id": "sqlite",
-      "name": "SQLite",
-      "summary": "A DLL for the SQLite SQL database engine installed in your user path.",
-      "category": "developer",
-      "downloads": 731333
     },
     {
       "id": "visualstudio2022community",

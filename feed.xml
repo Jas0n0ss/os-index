@@ -5,8 +5,32 @@
   <subtitle>New Windows, Linux and virtualisation releases as they reach the index.</subtitle>
   <link rel="self" href="https://os.404x.io/feed.xml"/>
   <link rel="alternate" href="https://os.404x.io/"/>
-  <updated>2026-12-04T23:18:54.150Z</updated>
+  <updated>2026-12-08T05:04:24.751Z</updated>
   <author><name>os.404x.io</name></author>
+  <entry>
+    <id>tag:os.404x.io,2026:etcher@v2.1.12</id>
+    <title>balenaEtcher 2.1.12 is available</title>
+    <link href="https://os.404x.io/iso.html?id=etcher&amp;v=v2.1.12"/>
+    <updated>2026-12-08T05:04:24.751Z</updated>
+    <category term="etcher"/>
+    <summary>Released 2026-12-07. Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
+  <entry>
+    <id>tag:os.404x.io,2026:iventoy@v1.0.52</id>
+    <title>iVentoy 1.0.52 is available</title>
+    <link href="https://os.404x.io/iso.html?id=iventoy&amp;v=v1.0.52"/>
+    <updated>2026-12-08T05:04:24.751Z</updated>
+    <category term="iventoy"/>
+    <summary>Released 2026-12-07. Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
+  <entry>
+    <id>tag:os.404x.io,2026:opencloudos@9.6</id>
+    <title>OpenCloudOS 9.6 is available</title>
+    <link href="https://os.404x.io/iso.html?id=opencloudos&amp;v=9.6"/>
+    <updated>2026-12-08T05:04:24.751Z</updated>
+    <category term="opencloudos"/>
+    <summary>Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
   <entry>
     <id>tag:os.404x.io,2026:fnos@1.2.1202</id>
     <title>fnOS 1.2.1202 is available</title>
@@ -301,30 +325,6 @@
     <link href="https://os.404x.io/iso.html?id=postgresql&amp;v=18"/>
     <updated>2026-12-02T13:55:08.867Z</updated>
     <category term="postgresql"/>
-    <summary>Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:os.404x.io,2026:postgresql@19</id>
-    <title>PostgreSQL 19 is available</title>
-    <link href="https://os.404x.io/iso.html?id=postgresql&amp;v=19"/>
-    <updated>2026-12-02T13:55:08.867Z</updated>
-    <category term="postgresql"/>
-    <summary>Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:os.404x.io,2026:raspberry-pi-4b@istoreos-25.12.6</id>
-    <title>Raspberry Pi 4B iStoreOS 25.12.6 is available</title>
-    <link href="https://os.404x.io/iso.html?id=raspberry-pi-4b&amp;v=istoreos-25.12.6"/>
-    <updated>2026-12-02T13:55:08.867Z</updated>
-    <category term="raspberry-pi-4b"/>
-    <summary>Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:os.404x.io,2026:raspberry-pi-4b@openwrt-25.12.6</id>
-    <title>Raspberry Pi 4B OpenWrt 25.12.6 is available</title>
-    <link href="https://os.404x.io/iso.html?id=raspberry-pi-4b&amp;v=openwrt-25.12.6"/>
-    <updated>2026-12-02T13:55:08.867Z</updated>
-    <category term="raspberry-pi-4b"/>
     <summary>Checksums and the nearest download mirror are on the product page.</summary>
   </entry>
 </feed>

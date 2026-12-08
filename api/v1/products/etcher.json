@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-06T22:50:21.980Z",
-  "updated": "2026-12-06T22:50:21.706Z",
+  "generated": "2026-12-08T05:04:24.780Z",
+  "updated": "2026-12-08T05:04:24.651Z",
   "id": "etcher",
   "name": "balenaEtcher",
   "platform": "tools",
@@ -10,6 +10,61 @@
   "page": "https://os.404x.io/iso.html?id=etcher",
   "summary": "Flashes images to USB sticks and SD cards on Windows, macOS and Linux, and checks the write.",
   "releases": [
+    {
+      "id": "v2.1.12",
+      "label": "2.1.12",
+      "lts": false,
+      "released": "2026-12-07",
+      "eol": null,
+      "supported": null,
+      "files": [
+        {
+          "name": "Etcher-2.1.12-arm64.dmg",
+          "edition": "macOS package",
+          "arch": "arm64",
+          "size": 201357364,
+          "sha256": "93e01f2fc970e8f6d6fd3a5eded7c3e3bf102a31514476868a9dd72113691ebf",
+          "sha512": null,
+          "md5": null,
+          "url": "https://github.com/balena-io/etcher/releases/download/v2.1.12/Etcher-2.1.12-arm64.dmg",
+          "mirrors": []
+        },
+        {
+          "name": "Etcher-2.1.12-x64.dmg",
+          "edition": "macOS package",
+          "arch": "x64",
+          "size": 210903344,
+          "sha256": "f3b5c747450109a90482262349600f92196f9961f8f1554ca0112e8697caf043",
+          "sha512": null,
+          "md5": null,
+          "url": "https://github.com/balena-io/etcher/releases/download/v2.1.12/Etcher-2.1.12-x64.dmg",
+          "mirrors": []
+        },
+        {
+          "name": "Etcher-2.1.12.Setup.exe",
+          "edition": "Windows package",
+          "arch": "x64",
+          "size": 273744536,
+          "sha256": "6d05593b1b08ae886ff85c4bb70db494d7c628538b18aecd54a436fcb19c078e",
+          "sha512": null,
+          "md5": null,
+          "url": "https://github.com/balena-io/etcher/releases/download/v2.1.12/Etcher-2.1.12.Setup.exe",
+          "mirrors": []
+        },
+        {
+          "name": "Etcher-linux-x64-2.1.12.zip",
+          "edition": "Linux package",
+          "arch": "x64",
+          "size": 200080239,
+          "sha256": "6062c6e50e7716d602506fa0568557e2c66d97f839a0f0c80b7b1dc4891ad7db",
+          "sha512": null,
+          "md5": null,
+          "url": "https://github.com/balena-io/etcher/releases/download/v2.1.12/Etcher-linux-x64-2.1.12.zip",
+          "mirrors": []
+        }
+      ],
+      "links": []
+    },
     {
       "id": "v2.1.9",
       "label": "2.1.9",
@@ -115,61 +170,6 @@
           "sha512": null,
           "md5": null,
           "url": "https://github.com/balena-io/etcher/releases/download/v2.1.8/balenaEtcher-linux-x64-2.1.8.zip",
-          "mirrors": []
-        }
-      ],
-      "links": []
-    },
-    {
-      "id": "v2.1.7",
-      "label": "2.1.7",
-      "lts": false,
-      "released": "2026-09-18",
-      "eol": null,
-      "supported": null,
-      "files": [
-        {
-          "name": "balenaEtcher-2.1.7-arm64.dmg",
-          "edition": "macOS package",
-          "arch": "arm64",
-          "size": 154704595,
-          "sha256": "7408b5c5d3382e337f27a81aec8cc122b875b47809aca9b60a5a513100292344",
-          "sha512": null,
-          "md5": null,
-          "url": "https://github.com/balena-io/etcher/releases/download/v2.1.7/balenaEtcher-2.1.7-arm64.dmg",
-          "mirrors": []
-        },
-        {
-          "name": "balenaEtcher-2.1.7-x64.dmg",
-          "edition": "macOS package",
-          "arch": "x64",
-          "size": 166251987,
-          "sha256": "01dfd649a9bfbab4b3d9b5c45d0b80146bc0b7c5c8077456bdf5c6d1b350bff0",
-          "sha512": null,
-          "md5": null,
-          "url": "https://github.com/balena-io/etcher/releases/download/v2.1.7/balenaEtcher-2.1.7-x64.dmg",
-          "mirrors": []
-        },
-        {
-          "name": "balenaEtcher-2.1.7.Setup.exe",
-          "edition": "Windows package",
-          "arch": "x64",
-          "size": 200093336,
-          "sha256": "386bb45da6e0edeb20e065427cdef30a876e4d2a59579f8add329d8510ac12f8",
-          "sha512": null,
-          "md5": null,
-          "url": "https://github.com/balena-io/etcher/releases/download/v2.1.7/balenaEtcher-2.1.7.Setup.exe",
-          "mirrors": []
-        },
-        {
-          "name": "balenaEtcher-linux-x64-2.1.7.zip",
-          "edition": "Linux package",
-          "arch": "x64",
-          "size": 163379817,
-          "sha256": "6602dc2195f422daf7c5bc3eaf0eaff1def7ccd8aba0cd9b36e8966b4e0e6d16",
-          "sha512": null,
-          "md5": null,
-          "url": "https://github.com/balena-io/etcher/releases/download/v2.1.7/balenaEtcher-linux-x64-2.1.7.zip",
           "mirrors": []
         }
       ],
