@@ -1,0 +1,37 @@
+{
+  "$schema": "../schema/vm-plan.schema.json",
+  "schemaVersion": 1,
+  "platform": "esxi",
+  "connection": {
+    "host": "esxi.lab.local",
+    "user": "root",
+    "passwordEnv": "ESXI_PASSWORD",
+    "insecure": true
+  },
+  "vm": {
+    "name": "win11-lab",
+    "template": "windows-11",
+    "guestOs": "windows11_64Guest",
+    "cpu": 4,
+    "memoryMb": 8192,
+    "diskGb": 64,
+    "firmware": "efi",
+    "secureBoot": true,
+    "vtpm": true
+  },
+  "storage": {
+    "datastore": "datastore1",
+    "diskFormat": "thin"
+  },
+  "network": {
+    "name": "VM Network",
+    "adapter": "e1000e",
+    "mac": null
+  },
+  "media": {
+    "iso": "[datastore1] ISO/Win11_24H2_English_x64.iso"
+  },
+  "options": {
+    "start": false
+  }
+}

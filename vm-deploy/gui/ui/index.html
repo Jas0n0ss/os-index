@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="vmd-token" content="__VMD_TOKEN__">
+    <meta name="color-scheme" content="dark light">
+    <title>VM Deploy — Windows guests on ESXi, Proxmox VE and Workstation</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="wizard.css">
+</head>
+
+<body>
+    <a class="skip-link" href="#wizard">Skip to the wizard</a>
+
+    <header class="topbar">
+        <div class="brand">
+            <span class="brand-mark" aria-hidden="true">
+                <i></i><i></i><i></i><i></i>
+            </span>
+            <span class="brand-text">
+                <strong>VM Deploy</strong>
+                <small>Windows guests · ESXi / PVE / Workstation</small>
+            </span>
+        </div>
+        <div class="top-actions">
+            <span class="local-pill" title="The wizard only listens on this machine">
+                <span class="dot" aria-hidden="true"></span> localhost only
+            </span>
+            <button class="icon-button" id="theme-toggle" type="button" aria-label="Toggle colour theme">
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor"
+                    stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="4"></circle>
+                    <path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4">
+                    </path>
+                </svg>
+            </button>
+        </div>
+    </header>
+
+    <main class="shell">
+        <aside class="rail" aria-label="Wizard steps">
+            <ol class="steps" id="step-list">
+                <li data-step-item="1">
+                    <button type="button" class="step-link" data-step-go="1">
+                        <span class="step-num">01</span>
+                        <span class="step-copy"><strong>Platform</strong><small>Where the VM lives</small></span>
+                    </button>
+                </li>
+                <li data-step-item="2">
+                    <button type="button" class="step-link" data-step-go="2">
+                        <span class="step-num">02</span>
+                        <span class="step-copy"><strong>Template</strong><small>Windows edition</small></span>
+                    </button>
+                </li>
+                <li data-step-item="3">
+                    <button type="button" class="step-link" data-step-go="3">
+                        <span class="step-num">03</span>
+                        <span class="step-copy"><strong>Hardware</strong><small>CPU, RAM, disk</small></span>
+                    </button>
+                </li>
+                <li data-step-item="4">
+                    <button type="button" class="step-link" data-step-go="4">
+                        <span class="step-num">04</span>
+                        <span class="step-copy"><strong>Placement</strong><small>Network and storage</small></span>
+                    </button>
+                </li>
+                <li data-step-item="5">
+                    <button type="button" class="step-link" data-step-go="5">
+                        <span class="step-num">05</span>
+                        <span class="step-copy"><strong>Deploy</strong><small>Review and run</small></span>
+                    </button>
+                </li>
+            </ol>
+            <div class="rail-foot">
+                <p class="rail-label">Entry point</p>
+                <code id="rail-entry">scripts/deploy.sh</code>
+                <p class="rail-note">The wizard writes a plan and runs the same entry script a terminal user would.</p>
+            </div>
+        </aside>
+
+        <section class="wizard" id="wizard" aria-label="VM deployment wizard">
+            <div class="wizard-top">
+                <span class="wizard-progress" aria-hidden="true"><i id="progress-bar"></i></span>
+                <span class="wizard-count" id="step-counter">Step 1 of 5</span>
+            </div>
+
+            <form id="wizard-form" novalidate autocomplete="off">
+                <section class="panel" data-panel="1">
+                    <header class="panel-head">
+                        <p class="eyebrow">Step 01 / 05</p>
+                        <h1>Where should the VM live?</h1>
+                        <p class="lede">Pick the hypervisor. The connection fields, the guest OS id and every command
+                            in the preview change with it.</p>
+                    </header>
+                    <div class="platform-grid" id="platform-grid" role="radiogroup" aria-label="Platform"></div>
+                    <p class="platform-note" id="platform-note" role="status"></p>
+                    <div class="fields" id="connection-fields"></div>
+                </section>
+
+                <section class="panel" data-panel="2" hidden>
+                    <header class="panel-head">
+                        <p class="eyebrow">Step 02 / 05</p>
+                        <h1>Which Windows?</h1>
+                        <p class="lede">The template sets the platform-native guest OS id, the safe defaults and the
+                            Windows 11 requirements.</p>
+                    </header>
+                    <div class="template-grid" id="template-grid" role="radiogroup" aria-label="Windows template"></div>
+                    <div class="template-detail" id="template-detail"></div>
+                </section>
+
+                <section class="panel" data-panel="3" hidden>
+                    <header class="panel-head">
+                        <p class="eyebrow">Step 03 / 05</p>
+                        <h1>Size the machine.</h1>
+                        <p class="lede">Defaults come from the template. The installer needs a little headroom; 4
+                            vCPU, 8 GB and 64 GB is a safe Windows 11 lab.</p>
+                    </header>
+                    <div class="fields" id="hardware-fields"></div>
+                </section>
+
+                <section class="panel" data-panel="4" hidden>
+                    <header class="panel-head">
+                        <p class="eyebrow">Step 04 / 05</p>
+                        <h1>Place the VM.</h1>
+                        <p class="lede">Storage, network and the installer media. Paths are checked where this machine
+                            can see them.</p>
+                    </header>
+                    <div class="fields" id="placement-fields"></div>
+                </section>
+
+                <section class="panel" data-panel="5" hidden>
+                    <header class="panel-head">
+                        <p class="eyebrow">Step 05 / 05</p>
+                        <h1>Review and deploy.</h1>
+                        <p class="lede">The plan is validated by the entry script itself; the preview below is the
+                            exact command log, not a guess.</p>
+                    </header>
+
+                    <div class="review-grid" id="review-grid"></div>
+
+                    <div class="review-block">
+                        <div class="review-head">
+                            <h2>Warnings</h2>
+                            <span class="tag" id="warning-count">0</span>
+                        </div>
+                        <ul class="warning-list" id="review-warnings"></ul>
+                    </div>
+
+                    <div class="review-block">
+                        <div class="review-head">
+                            <h2>Validation</h2>
+                            <span class="status-pill" id="validate-status" role="status" aria-live="polite">Not validated yet</span>
+                        </div>
+                        <div class="validate-actions">
+                            <button class="button button-quiet" type="button" id="validate-button">Validate plan</button>
+                            <button class="link-button" type="button" id="download-button">Download plan</button>
+                            <button class="link-button" type="button" id="copy-button">Copy CLI command</button>
+                        </div>
+                        <details class="preview" id="preview-wrap">
+                            <summary>Commands this plan will run</summary>
+                            <pre class="preview-log" id="preview-log" tabindex="0">Validate the plan to see the exact commands.</pre>
+                        </details>
+                    </div>
+
+                    <div class="deploy-block">
+                        <button class="button button-primary" type="button" id="deploy-button" disabled>
+                            <span class="button-label">Deploy now</span>
+                            <span class="button-spinner" aria-hidden="true"></span>
+                        </button>
+                        <p class="deploy-hint" id="deploy-hint">Validate first. Nothing is created until you press
+                            Deploy.</p>
+                    </div>
+
+                    <div class="run-panel" id="run-panel" hidden>
+                        <div class="run-head">
+                            <div>
+                                <p class="eyebrow">Deployment log</p>
+                                <h2 id="run-title">Starting…</h2>
+                            </div>
+                            <span class="status-pill" id="run-status" role="status" aria-live="polite">running</span>
+                        </div>
+                        <pre class="run-log" id="run-log" aria-live="polite" tabindex="0"></pre>
+                        <div class="run-next" id="run-next" hidden></div>
+                    </div>
+                </section>
+            </form>
+
+            <footer class="wizard-foot">
+                <button class="button button-quiet" type="button" id="back-button" hidden>Back</button>
+                <span class="foot-spacer"></span>
+                <span class="foot-step" id="foot-step">01 — Platform</span>
+                <button class="button button-primary" type="button" id="next-button">
+                    <span class="button-label">Continue</span>
+                </button>
+            </footer>
+        </section>
+    </main>
+
+    <noscript>
+        <div class="noscript">This wizard needs JavaScript. The plan format and the CLI are documented in
+            <code>vm-deploy/README.md</code>; you can use the scripts without the GUI.</div>
+    </noscript>
+
+    <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+    <script src="wizard.js"></script>
+</body>
+
+</html>

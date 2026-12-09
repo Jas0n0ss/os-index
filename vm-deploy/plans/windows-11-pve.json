@@ -1,0 +1,37 @@
+{
+  "$schema": "../schema/vm-plan.schema.json",
+  "schemaVersion": 1,
+  "platform": "pve",
+  "connection": {
+    "host": "pve.lab.local",
+    "user": "root",
+    "port": 22
+  },
+  "vm": {
+    "name": "win11-lab",
+    "vmid": 200,
+    "template": "windows-11",
+    "guestOs": "win11",
+    "cpu": 4,
+    "memoryMb": 8192,
+    "diskGb": 64,
+    "firmware": "efi",
+    "secureBoot": true,
+    "vtpm": true
+  },
+  "storage": {
+    "datastore": "local-lvm"
+  },
+  "network": {
+    "name": "vmbr0",
+    "adapter": "virtio",
+    "mac": null
+  },
+  "media": {
+    "iso": "local:iso/Win11_24H2_English_x64.iso",
+    "virtioIso": "local:iso/virtio-win.iso"
+  },
+  "options": {
+    "start": true
+  }
+}

@@ -280,6 +280,9 @@ Toolbox (tools.html)
 - **Virtual machine builder** — pick an image, host (Windows / macOS / Linux), hypervisor (QEMU,
   Hyper-V, VirtualBox, virt-install) and resources; the page emits the create-and-boot script for
   that host, copyable or downloadable as `.ps1` / `.sh`.
+- **VM deploy wizard** — `vm-deploy/` adds a local five-step wizard and CLI for Windows guests on
+  ESXi, Proxmox VE and VMware Workstation. One JSON plan drives both `deploy.sh` and `deploy.ps1`,
+  with the same fields, validation and five-stage flow.
 
 ### Agent surface
 

@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/vm-plan.schema.json",
+  "schemaVersion": 1,
+  "platform": "workstation",
+  "vm": {
+    "name": "win11-lab",
+    "template": "windows-11",
+    "guestOs": "windows11-64",
+    "cpu": 4,
+    "memoryMb": 8192,
+    "diskGb": 64,
+    "firmware": "efi",
+    "secureBoot": true,
+    "vtpm": true,
+    "hardwareVersion": 20
+  },
+  "storage": {
+    "directory": "VMs"
+  },
+  "network": {
+    "name": "nat",
+    "adapter": "e1000e",
+    "mac": null
+  },
+  "media": {
+    "iso": "iso/Win11_24H2_English_x64.iso"
+  },
+  "options": {
+    "start": true
+  }
+}

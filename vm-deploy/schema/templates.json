@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 1,
+  "platforms": [
+    {
+      "id": "esxi",
+      "label": "VMware ESXi",
+      "short": "ESXi",
+      "driver": "govc",
+      "transport": "vSphere API over HTTPS",
+      "requirements": [
+        "govc 0.30 or newer on PATH",
+        "ESXi 7.0+ or vCenter 7.0+",
+        "an account that may create and power on VMs"
+      ],
+      "defaults": {
+        "host": "",
+        "user": "root",
+        "passwordEnv": "ESXI_PASSWORD",
+        "insecure": true,
+        "datastore": "datastore1",
+        "diskFormat": "thin",
+        "networkName": "VM Network",
+        "networkAdapter": "e1000e",
+        "isoHint": "[datastore1] ISO/Win11_24H2_English_x64.iso"
+      },
+      "notes": [
+        "govc creates the VM, attaches the ISO and can enable EFI Secure Boot.",
+        "govc cannot add a vTPM. For Windows 11, add the vTPM in the vSphere Client before the first boot, or deploy with start disabled."
+      ]
+    },
+    {
+      "id": "pve",
+      "label": "Proxmox VE",
+      "short": "PVE",
+      "driver": "qm over SSH",
+      "transport": "OpenSSH to the PVE node",
+      "requirements": [
+        "Proxmox VE 8.x",
+        "SSH key authentication from this machine to the node",
+        "qm available on the node (it runs as root)"
+      ],
+      "defaults": {
+        "host": "",
+        "user": "root",
+        "port": 22,
+        "vmid": 200,
+        "datastore": "local-lvm",
+        "networkName": "vmbr0",
+        "networkAdapter": "virtio",
+        "isoHint": "local:iso/Win11_24H2_English_x64.iso",
+        "virtioIsoHint": "local:iso/virtio-win.iso"
+      },
+      "notes": [
+        "The Linux and Windows scripts both send the same qm script over SSH; nothing has to be installed on the PVE node except qm.",
+        "Windows Setup cannot see a virtio-scsi disk until the VirtIO driver is loaded from the second CD-ROM."
+      ]
+    },
+    {
+      "id": "workstation",
+      "label": "VMware Workstation",
+      "short": "Workstation",
+      "driver": "vmrun",
+      "transport": "local desktop hypervisor",
+      "requirements": [
+        "VMware Workstation 17 Pro on Windows or Linux, or Fusion 13 on macOS",
+        "vmrun and vmware-vdiskmanager on PATH (or at the standard install path)",
+        "about 1.2x the disk size in free space while the disk grows"
+      ],
+      "defaults": {
+        "directory": "VMs",
+        "networkName": "nat",
+        "networkAdapter": "e1000e",
+        "hardwareVersion": 20,
+        "isoHint": "iso/Win11_24H2_English_x64.iso"
+      },
+      "notes": [
+        "The script writes a normal .vmx next to the .vmdk, then starts it with vmrun.",
+        "On macOS the same adapter uses Fusion's vmrun (-T fusion). Fusion and Workstation share the .vmx format."
+      ]
+    }
+  ],
+  "templates": [
+    {
+      "id": "windows-11",
+      "label": "Windows 11",
+      "release": "24H2 / 23H2",
+      "guestOs": {
+        "esxi": "windows11_64Guest",
+        "pve": "win11",
+        "workstation": "windows11-64"
+      },
+      "firmware": "efi",
+      "secureBoot": true,
+      "vtpm": true,
+      "defaults": {
+        "cpu": 4,
+        "memoryMb": 8192,
+        "diskGb": 64
+      },
+      "notes": {
+        "esxi": "Secure Boot is enabled by govc; the vTPM must be added once in the vSphere Client (or set start=false and add it before booting).",
+        "pve": "The EFI disk and TPM state are created on the same storage as the system disk; attach virtio-win.iso for the disk driver.",
+        "workstation": "managedVM.autoAddVTPM is used for the vTPM. Treat it as experimental; the GUI route is more predictable for production."
+      }
+    },
+    {
+      "id": "windows-10",
+      "label": "Windows 10",
+      "release": "22H2",
+      "guestOs": {
+        "esxi": "windows9_64Guest",
+        "pve": "win10",
+        "workstation": "windows9-64"
+      },
+      "firmware": "efi",
+      "secureBoot": false,
+      "vtpm": false,
+      "defaults": {
+        "cpu": 2,
+        "memoryMb": 4096,
+        "diskGb": 64
+      },
+      "notes": {
+        "esxi": "UEFI without Secure Boot; the installer boots without extra steps.",
+        "pve": "win10 covers Windows 10 and Server 2016/2019-style guests in qm.",
+        "workstation": "UEFI without Secure Boot; no TPM is needed."
+      }
+    },
+    {
+      "id": "windows-server-2022",
+      "label": "Windows Server 2022",
+      "release": "21H2 / LTSC",
+      "guestOs": {
+        "esxi": "windows2022srvNext_64Guest",
+        "pve": "win11",
+        "workstation": "windows2019srvnext-64"
+      },
+      "firmware": "efi",
+      "secureBoot": true,
+      "vtpm": false,
+      "defaults": {
+        "cpu": 4,
+        "memoryMb": 8192,
+        "diskGb": 80
+      },
+      "notes": {
+        "esxi": "Secure Boot is on; a vTPM is optional for Server 2022.",
+        "pve": "qm uses the win11 profile for Server 2022 hypervisor enlightenments.",
+        "workstation": "UEFI with Secure Boot; a vTPM is optional."
+      }
+    }
+  ]
+}

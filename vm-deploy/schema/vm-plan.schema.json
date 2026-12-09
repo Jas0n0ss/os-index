@@ -1,0 +1,243 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://os.404x.io/vm-deploy/vm-plan.schema.json",
+  "title": "VM Deploy plan",
+  "description": "One plan covers the GUI, deploy.sh and deploy.ps1. Platform-specific fields are read only by the matching adapter; every field below is part of the shared contract.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "platform", "vm", "storage", "network", "media"],
+  "properties": {
+    "$schema": {
+      "type": "string",
+      "description": "Optional editor hint pointing at this schema. The scripts ignore it."
+    },
+    "schemaVersion": {
+      "const": 1,
+      "description": "Contract version. Bump only when a field changes meaning."
+    },
+    "platform": {
+      "enum": ["esxi", "pve", "workstation"],
+      "description": "esxi = VMware ESXi/vCenter via govc; pve = Proxmox VE via qm over SSH; workstation = VMware Workstation/Fusion via vmrun."
+    },
+    "connection": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "How to reach the target. Omitted for a local Workstation deployment.",
+      "properties": {
+        "host": {
+          "type": "string",
+          "minLength": 1,
+          "description": "ESXi host or vCenter FQDN/IP; for PVE, the node's SSH host."
+        },
+        "user": {
+          "type": "string",
+          "minLength": 1,
+          "description": "ESXi/vCenter user (usually root) or the PVE SSH user (usually root)."
+        },
+        "port": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 65535,
+          "default": 22,
+          "description": "SSH port for PVE. Ignored by ESXi (HTTPS 443) and Workstation."
+        },
+        "passwordEnv": {
+          "type": "string",
+          "pattern": "^[A-Za-z_][A-Za-z0-9_]*$",
+          "default": "ESXI_PASSWORD",
+          "description": "Name of the environment variable that holds the ESXi password. Secrets never live in the plan file."
+        },
+        "insecure": {
+          "type": "boolean",
+          "default": true,
+          "description": "ESXi only: accept the self-signed certificate (govc -k / GOVC_INSECURE)."
+        },
+        "govcPath": {
+          "type": "string",
+          "description": "Optional explicit path to govc."
+        },
+        "vmrunPath": {
+          "type": "string",
+          "description": "Optional explicit path to vmrun (Workstation/Fusion)."
+        }
+      }
+    },
+    "vm": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name", "template", "guestOs", "cpu", "memoryMb", "diskGb", "firmware"],
+      "properties": {
+        "name": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,62}$",
+          "description": "Inventory name, disk/vmx file stem and vSphere display name."
+        },
+        "template": {
+          "enum": ["windows-10", "windows-11", "windows-server-2022"],
+          "description": "Windows template id from schema/templates.json."
+        },
+        "guestOs": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Platform-native guest OS id: ESXi windows11_64Guest; PVE win11; Workstation windows11-64."
+        },
+        "cpu": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 64
+        },
+        "memoryMb": {
+          "type": "integer",
+          "minimum": 1024,
+          "maximum": 1048576,
+          "description": "Memory in MiB (the scripts convert for display; all platforms take MiB)."
+        },
+        "diskGb": {
+          "type": "integer",
+          "minimum": 8,
+          "maximum": 16384
+        },
+        "firmware": {
+          "enum": ["efi", "bios"]
+        },
+        "secureBoot": {
+          "type": "boolean",
+          "default": false,
+          "description": "Requires firmware=efi. ESXi: govc device.boot -secure. PVE: pre-enrolled EFI keys. Workstation: uefi.secureBoot.enabled."
+        },
+        "vtpm": {
+          "type": "boolean",
+          "default": false,
+          "description": "Windows 11 needs a vTPM. PVE creates tpmstate0; Workstation sets managedVM.autoAddVTPM. ESXi needs a manual vTPM step (govc cannot add one)."
+        },
+        "hardwareVersion": {
+          "type": "integer",
+          "minimum": 9,
+          "maximum": 22,
+          "default": 20,
+          "description": "Workstation only: vmx virtualHW.version."
+        },
+        "vmid": {
+          "type": "integer",
+          "minimum": 100,
+          "maximum": 999999999,
+          "description": "PVE only: the cluster-wide VM id."
+        }
+      }
+    },
+    "storage": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "datastore": {
+          "type": "string",
+          "minLength": 1,
+          "description": "ESXi datastore name, or the PVE storage id for the system disk (for example local-lvm)."
+        },
+        "diskFormat": {
+          "enum": ["thin", "thick", "eagerZeroedThick"],
+          "default": "thin",
+          "description": "ESXi only. thin is the govc default; thick/eagerZeroedThick add -disk.thick / -disk.eager."
+        },
+        "directory": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Workstation only: folder for the .vmx/.vmdk. Relative paths resolve against the plan file."
+        }
+      }
+    },
+    "network": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name"],
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "description": "ESXi port group, PVE bridge (vmbr0), or Workstation network type (nat, bridged, hostonly, custom:vmnet8)."
+        },
+        "adapter": {
+          "enum": ["e1000e", "e1000", "vmxnet3", "virtio"],
+          "default": "e1000e"
+        },
+        "mac": {
+          "type": ["string", "null"],
+          "pattern": "^([0-9A-Fa-f]{2}:){5}[0-9A-Fa-f]{2}$",
+          "description": "Optional fixed MAC. Empty or null lets the platform generate one."
+        }
+      }
+    },
+    "media": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["iso"],
+      "properties": {
+        "iso": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Installer ISO. ESXi: [datastore] path/file.iso. PVE: storage:iso/file.iso. Workstation: a local path (relative paths resolve against the plan file)."
+        },
+        "virtioIso": {
+          "type": "string",
+          "description": "PVE only: the VirtIO driver ISO volume (storage:iso/virtio-win.iso) attached as the second CD-ROM."
+        }
+      }
+    },
+    "options": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "start": {
+          "type": "boolean",
+          "default": true,
+          "description": "Power on after the VM and its media are ready."
+        },
+        "dryRun": {
+          "type": "boolean",
+          "default": false,
+          "description": "Plan-level dry run. The --dry-run / -DryRun switch also works and wins."
+        }
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "required": ["platform"],
+        "properties": { "platform": { "const": "esxi" } }
+      },
+      "then": {
+        "required": ["connection"],
+        "properties": {
+          "connection": { "required": ["host", "user"] },
+          "storage": { "required": ["datastore"] }
+        }
+      }
+    },
+    {
+      "if": {
+        "required": ["platform"],
+        "properties": { "platform": { "const": "pve" } }
+      },
+      "then": {
+        "required": ["connection"],
+        "properties": {
+          "connection": { "required": ["host", "user"] },
+          "vm": { "required": ["vmid"] },
+          "storage": { "required": ["datastore"] }
+        }
+      }
+    },
+    {
+      "if": {
+        "required": ["platform"],
+        "properties": { "platform": { "const": "workstation" } }
+      },
+      "then": {
+        "properties": {
+          "storage": { "required": ["directory"] }
+        }
+      }
+    }
+  ]
+}

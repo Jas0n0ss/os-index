@@ -1,0 +1,3 @@
+# Batch files are checked out with CRLF; keep the repository blob LF so
+# `git diff --check` does not treat every line as trailing whitespace.
+*.cmd text eol=crlf

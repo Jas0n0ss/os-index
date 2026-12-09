@@ -1,0 +1,7 @@
+.runs/
+__pycache__/
+*.pyc
+
+# Files a real Workstation run creates from the example plan.
+plans/VMs/
+plans/iso/
