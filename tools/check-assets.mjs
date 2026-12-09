@@ -72,6 +72,10 @@ await checkReferences('office.html');
 await checkReferences('404.html');
 await checkReferences('iso.html');
 await checkReferences('tools.html');
+await checkReferences('vm-builder.html');
+await checkReferences('unattend.html');
+await checkReferences('postinstall.html');
+await checkReferences('api.html');
 await checkCssUrls('css/style.css');
 await checkCssUrls('css/hub.css');
 

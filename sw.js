@@ -7,9 +7,9 @@
    The deploy workflow replaces __BUILD__ with the commit hash, which retires old caches. */
 const VERSION = 'iso-__BUILD__';
 const SHELL = [
-    '/', '/index.html', '/windows.html', '/iso.html', '/tools.html', '/office.html', '/chocolatey.html', '/activation.html', '/404.html',
+    '/', '/index.html', '/windows.html', '/iso.html', '/tools.html', '/vm-builder.html', '/unattend.html', '/postinstall.html', '/api.html', '/office.html', '/chocolatey.html', '/activation.html', '/404.html',
     '/css/style.css?v=__BUILD__', '/css/hub.css?v=__BUILD__',
-    '/js/ui.js?v=__BUILD__', '/js/i18n.js?v=__BUILD__', '/js/logos.js?v=__BUILD__', '/js/nav.js?v=__BUILD__', '/js/palette.js?v=__BUILD__', '/js/hub.js?v=__BUILD__', '/js/iso.js?v=__BUILD__', '/js/msdl.js?v=__BUILD__', '/js/choco.js?v=__BUILD__', '/js/tools.js?v=__BUILD__', '/js/sha256-worker.js?v=__BUILD__',
+    '/js/ui.js?v=__BUILD__', '/js/i18n.js?v=__BUILD__', '/js/logos.js?v=__BUILD__', '/js/nav.js?v=__BUILD__', '/js/palette.js?v=__BUILD__', '/js/hub.js?v=__BUILD__', '/js/iso.js?v=__BUILD__', '/js/msdl.js?v=__BUILD__', '/js/choco.js?v=__BUILD__', '/js/tools.js?v=__BUILD__',
     '/fonts/jetbrains-mono-latin.woff2', '/fonts/space-grotesk-latin.woff2',
     '/favicon.svg', '/manifest.webmanifest',
 ];

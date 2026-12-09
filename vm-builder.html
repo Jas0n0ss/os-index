@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="utf-8">
+    <script>try{var d=document.documentElement,t=localStorage.getItem('iso-theme');d.dataset.accent=localStorage.getItem('iso-accent')==='amber'?'amber':'green';d.dataset.theme=t==='light'||t==='dark'?t:(matchMedia('(prefers-color-scheme: light)').matches?'light':'dark')}catch(e){}</script>
+    <meta name="site-name" content="os.404x.io">
+    <meta name="site-origin" content="https://os.404x.io">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="dark">
+    <meta name="theme-color" content="#09090b">
+    <meta name="description" content="Pick an image, host, hypervisor and resources; copy a QEMU, Hyper-V, VirtualBox or virt-install create-and-boot script." data-zh-title="虚拟机搭建器 — os.404x.io">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta property="og:site_name" content="os.404x.io">
+    <meta property="og:title" content="Virtual machine builder — os.404x.io">
+    <meta property="og:type" content="website">
+    <meta property="og:description" content="Pick an image, host, hypervisor and resources; copy a QEMU, Hyper-V, VirtualBox or virt-install create-and-boot script.">
+    <meta property="og:image" content="https://os.404x.io/img/og/default.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+
+    <title>Virtual machine builder — os.404x.io</title>
+
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="alternate" type="application/atom+xml" title="os.404x.io — new OS images" href="feed.xml">
+    <link rel="manifest" href="manifest.webmanifest">
+
+    <script defer src="js/ui.js?v=__BUILD__"></script>
+    <script defer src="js/i18n.js?v=__BUILD__"></script>
+    <script defer src="js/logos.js?v=__BUILD__"></script>
+    <script defer src="js/nav.js?v=__BUILD__"></script>
+    <script defer src="js/palette.js?v=__BUILD__"></script>
+    <link rel="preload" href="fonts/jetbrains-mono-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="css/style.css?v=__BUILD__">
+    <script defer src="js/tools.js?v=__BUILD__"></script>
+</head>
+
+<body class="tool-standalone">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+        <div class="shell header-inner">
+            <a class="brand" href="index.html" aria-label="os.404x.io — home">
+                <span class="logo-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+                <span class="brand-word">os<span class="brand-dim">.404x.io</span><span class="cursor" aria-hidden="true">_</span></span>
+            </a>
+
+            <nav class="header-nav" aria-label="Primary">
+                <button class="nav-link menu-trigger" type="button" popovertarget="menu-linux" aria-expanded="false" aria-controls="menu-linux">Linux <svg class="chev" aria-hidden="true" focusable="false" viewBox="0 0 10 10"><path d="m2 3.5 3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
+                <div class="drop" id="menu-linux" popover="auto"><p class="mega-fallback"><a href="iso.html#linux">All Linux ISOs</a></p></div>
+                <button class="nav-link menu-trigger" type="button" popovertarget="menu-microsoft" aria-expanded="false" aria-controls="menu-microsoft">Microsoft <svg class="chev" aria-hidden="true" focusable="false" viewBox="0 0 10 10"><path d="m2 3.5 3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
+                <div class="drop" id="menu-microsoft" popover="auto"><p class="mega-fallback"><a href="windows.html">Windows</a><a href="office.html">Office</a></p></div>
+                <button class="nav-link menu-trigger" type="button" popovertarget="menu-database" aria-expanded="false" aria-controls="menu-database">Database <svg class="chev" aria-hidden="true" focusable="false" viewBox="0 0 10 10"><path d="m2 3.5 3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
+                <div class="drop" id="menu-database" popover="auto"><p class="mega-fallback"><a href="iso.html#database">All database downloads</a></p></div>
+                <button class="nav-link menu-trigger" type="button" popovertarget="menu-virt" aria-expanded="false" aria-controls="menu-virt">Virtualisation <svg class="chev" aria-hidden="true" focusable="false" viewBox="0 0 10 10"><path d="m2 3.5 3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
+                <div class="drop" id="menu-virt" popover="auto"><p class="mega-fallback"><a href="iso.html#virt">All virtualisation products</a></p></div>
+                <button class="nav-link menu-trigger" type="button" popovertarget="menu-router" aria-expanded="false" aria-controls="menu-router">Router <svg class="chev" aria-hidden="true" focusable="false" viewBox="0 0 10 10"><path d="m2 3.5 3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
+                <div class="drop" id="menu-router" popover="auto"><p class="mega-fallback"><a href="iso.html#router">All router firmware</a></p></div>
+                <button class="nav-link menu-trigger" type="button" popovertarget="menu-tools" aria-expanded="false" aria-controls="menu-tools">Tools <svg class="chev" aria-hidden="true" focusable="false" viewBox="0 0 10 10"><path d="m2 3.5 3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
+                <div class="drop" id="menu-tools" popover="auto"><p class="mega-fallback"><a href="iso.html#tools">All tools</a><a href="tools.html">Toolbox</a></p></div>
+                <button class="nav-link menu-trigger menu-all-trigger" type="button" popovertarget="menu-all" aria-expanded="false" aria-controls="menu-all">Menu <svg class="chev" aria-hidden="true" focusable="false" viewBox="0 0 10 10"><path d="m2 3.5 3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
+                <div class="mega" id="menu-all" popover="auto"><p class="mega-fallback"><a href="iso.html#linux">Linux</a><a href="windows.html">Microsoft</a><a href="iso.html#database">Database</a><a href="iso.html#virt">Virtualisation</a><a href="iso.html#router">Router</a><a href="iso.html#tools">Tools</a></p></div>
+            </nav>
+
+            <div class="header-tools">
+                <button class="search-pill" type="button" data-palette-open aria-label="Search everything (Command K)"><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span class="search-pill-text">Find…</span><kbd>⌘K</kbd></button>
+                <a class="icon-button" href="https://github.com/Jas0n0ss/os-index" target="_blank" rel="noreferrer noopener" aria-label="Source on GitHub" title="GitHub"><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 20 20"><path d="M10 1.8a8.3 8.3 0 0 0-2.6 16.2c.4.1.6-.2.6-.4v-1.5c-2.3.5-2.8-1.1-2.8-1.1-.4-1-.9-1.2-.9-1.2-.8-.5 0-.5 0-.5.8 0 1.3.9 1.3.9.8 1.3 2 .9 2.5.7 0-.6.3-1 .6-1.2-1.9-.2-3.8-1-3.8-4.2 0-.9.3-1.7.8-2.3 0-.2-.3-1.1.1-2.3 0 0 .7-.2 2.3.9a8 8 0 0 1 4.2 0c1.6-1.1 2.3-.9 2.3-.9.4 1.2.1 2.1.1 2.3.5.6.8 1.4.8 2.3 0 3.2-2 4-3.9 4.2.3.3.6.8.6 1.6v2.4c0 .2.2.5.6.4A8.3 8.3 0 0 0 10 1.8Z" fill="currentColor"/></svg></a>
+                <button class="icon-button" type="button" data-lang-toggle aria-label="Switch to Chinese" title="Switch to Chinese"><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="m22 22-5-10-5 10"/><path d="M14 18h6"/></svg></button>
+                <button class="icon-button" type="button" data-accent-toggle aria-label="Accent colour: Green" title="Green / Amber"><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 1 0 0 18c1.1 0 1.8-.8 1.8-1.8 0-.5-.2-.9-.5-1.2-.3-.3-.5-.7-.5-1.2 0-1 .8-1.8 1.8-1.8H17a4 4 0 0 0 4-4C21 6.6 17 3 12 3Z"/><circle cx="7.5" cy="11" r="1.2" fill="currentColor"/><circle cx="10.5" cy="7.5" r="1.2" fill="currentColor"/><circle cx="15" cy="7.5" r="1.2" fill="currentColor"/><circle class="accent-dot" cx="17.5" cy="15" r="2.6" stroke="none"/></svg></button>
+                <button class="icon-button" type="button" data-theme-toggle aria-label="Switch to light mode" title="Light / dark"><svg class="icon icon-sun" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="icon icon-moon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5Z"/></svg></button>
+            </div>
+        </div>
+    </header>
+
+    <main id="main" class="shell tools">
+        <section class="iso-hero tools-hero" aria-labelledby="tool-title">
+            <div>
+                <p class="eyebrow"><a href="tools.html">Toolbox</a></p>
+                <h1 id="tool-title">Virtual machine builder</h1>
+                <p>Pick an image, a hypervisor and the resources; get a script that creates the VM and boots the installer. Run it in the folder that holds the ISO.</p>
+            </div>
+        </section>
+        <section class="tool" id="vm-builder" aria-labelledby="tool-title"></section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="shell footer-grid">
+            <div class="footer-brand">
+                <p class="footer-name">os.404x.io</p>
+                <p class="footer-note">Each tool runs on its own page in your browser; files you check and keys you enter never leave this page. os.404x.io is not affiliated with Microsoft.</p>
+            </div>
+            <nav class="footer-cols" aria-label="Footer">
+                <div><p>Images</p><a href="iso.html#linux">Linux</a><a href="windows.html">Windows</a><a href="iso.html#virt">Virtualisation</a><a href="iso.html#tools">Tools</a></div>
+                <div><p>Set up</p><a href="office.html">Office</a><a href="chocolatey.html">Chocolatey</a><a href="activation.html">Activation</a><a href="tools.html">Toolbox</a></div>
+                <div><p>Project</p><a href="https://github.com/Jas0n0ss/os-index" target="_blank" rel="noreferrer noopener">Source on GitHub</a><a href="feed.xml" type="application/atom+xml">Atom feed</a><a href="api.html">JSON API</a><a href="https://github.com/Jas0n0ss/os-index/blob/main/LICENSE" target="_blank" rel="noreferrer noopener">AGPL-3.0 licence</a></div>
+            </nav>
+        </div>
+    </footer>
+</body>
+
+</html>

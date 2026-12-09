@@ -151,6 +151,19 @@
         'playnite': 'Playnite.Playnite',
         'itch': 'ItchIo.Itch',
     };
+    // Moved from the old Toolbox download-managers section: these are standalone
+    // apps, so they are shown as cards rather than added to the choco command.
+    const ESSENTIALS = [
+        ['Mister Download Manager', 'IDM-style multi-connection downloads, torrents and video in one list.', 'GPL-3.0', 'Windows · macOS · Linux', 'https://misterdownloadmanager.com', 'https://github.com/anefzaoui/misterdownloadmanager'],
+        ['Free Download Manager', 'Browser integration, resume and a scheduler; a long-standing free option.', 'Freeware', 'Windows · macOS · Linux', 'https://www.freedownloadmanager.org', null],
+        ['Motrix', 'Clean cross-platform client for HTTP, BitTorrent, magnet and video links.', 'MIT', 'Windows · macOS · Linux', 'https://motrix.app', 'https://github.com/agalwood/Motrix'],
+        ['Gopeed', 'Fast multi-protocol downloader with a light desktop UI and an extension API.', 'GPL-3.0', 'Windows · macOS · Linux · Android', 'https://gopeed.com', 'https://github.com/GopeedLab/gopeed'],
+        ['aria2', 'The command-line engine behind many GUIs: one file, many connections.', 'GPL-2.0', 'All platforms', 'https://aria2.github.io', 'https://github.com/aria2/aria2'],
+        ['yt-dlp', 'Video and audio from a URL, with format selection and resume.', 'Unlicense', 'All platforms', 'https://github.com/yt-dlp/yt-dlp', 'https://github.com/yt-dlp/yt-dlp'],
+        ['Persepolis', 'A Linux desktop GUI for aria2 with scheduling and browser capture.', 'GPL-3.0', 'Linux', 'https://persepolisdm.github.io', 'https://github.com/persepolisdm/persepolis'],
+        ['Xtreme Download Manager', 'Browser-aware downloader with a video grabber; Windows, Linux and macOS.', 'GPL-2.0', 'Windows · Linux · macOS', 'https://subhra74.github.io/xdm/', 'https://github.com/subhra74/xdm'],
+    ];
+
     const state = {
         data: null,
         selected: [],
@@ -181,6 +194,7 @@
 
     // Switching language re-renders the parts built from data (categories, descriptions, date).
     document.addEventListener('msdl:lang', () => {
+        renderEssentials();
         if (!state.data) return;
         if (el.catalogSize) el.catalogSize.textContent = `${state.data.packages.length} ${tr('packages')} · ${tr('updated')} ${formatDate(state.data.updated)}`;
         renderCategories();
@@ -430,6 +444,19 @@
         }, 1500);
     }
 
+    /* ----------------------------------------------------------- essentials */
+
+    function renderEssentials() {
+        if (!el.essentials) return;
+        el.essentials.innerHTML = ESSENTIALS.map(([name, note, license, platforms, site, repo]) => `
+            <article class="dm-card">
+                <h3>${escapeHtml(name)}</h3>
+                <p>${escapeHtml(tr(note))}</p>
+                <p class="dm-meta"><span>${escapeHtml(license)}</span><span>${escapeHtml(platforms)}</span></p>
+                <p class="dm-links"><a class="link-button" href="${escapeHtml(site)}" target="_blank" rel="noreferrer noopener">${escapeHtml(tr('Site'))}</a>${repo ? `<a class="link-button" href="${escapeHtml(repo)}" target="_blank" rel="noreferrer noopener">GitHub</a>` : ''}</p>
+            </article>`).join('');
+    }
+
     /* ---------------------------------------------------------------- init */
 
     function cacheElements() {
@@ -449,6 +476,7 @@
             copyCommand: document.getElementById('command-copy'),
             themeToggle: document.getElementById('theme-toggle'),
             footerStamp: document.getElementById('footer-stamp'),
+            essentials: document.getElementById('essential-downloads'),
         });
     }
 
@@ -503,6 +531,7 @@
     function init() {
         cacheElements();
         bindEvents();
+        renderEssentials();
         el.grid.innerHTML = Array.from({ length: 8 }, () => '<div class="skeleton" style="height:74px"></div>').join('');
         loadData();
     }

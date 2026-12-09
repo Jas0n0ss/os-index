@@ -4816,6 +4816,12 @@ img.mega-logo {
     display: none;
 }
 
+/* Standalone tool pages: the page hero already carries the h1 and lede. */
+.tool-standalone .tool-head,
+.tool-standalone .tool > .tool-lede {
+    display: none;
+}
+
 .tool-head {
     display: flex;
     align-items: baseline;

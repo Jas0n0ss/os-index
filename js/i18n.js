@@ -51,7 +51,7 @@
         'Install a fresh Windows machine': '让一台全新的 Windows',
         'with one command.': '用一条命令装好。',
         '1 · Install Chocolatey': '1 · 安装 Chocolatey',
-        '2 · Pick your software': '2 · 选择软件',
+        '3 · Pick your software': '3 · 选择软件',
         'Run this once in an elevated PowerShell (Run as administrator). It is the official installer from community.chocolatey.org.':
             '在管理员 PowerShell 中运行一次即可，这是 community.chocolatey.org 的官方安装脚本。',
         'After it finishes, close and reopen the terminal so choco is on your PATH.':
@@ -624,6 +624,8 @@
         "Hash a download locally and match it against the index.": "在本地计算下载文件的哈希，并与索引比对。",
         "Build an autounattend.xml that skips the setup questions.": "生成 autounattend.xml，跳过安装向导的提问。",
         "One winget, apt, dnf, pacman or zypper line for your software.": "一行 winget、apt、dnf、pacman 或 zypper 命令装好你的软件。",
+        "Four standalone tools, each on its own page. Everything runs in your browser; files you check and keys you enter stay on the page.": "四个独立工具，每个都有自己的页面。全部在浏览器中运行；你检查的文件和输入的密钥不会离开本页。",
+        "QEMU, Hyper-V, VirtualBox or virt-install: pick an image and resources, copy the script.": "QEMU、Hyper-V、VirtualBox 或 virt-install：选镜像和资源，复制脚本。",
         "The whole catalogue as static JSON for scripts.": "整个目录的静态 JSON，供脚本使用。",
         "Drop a downloaded file to compute its SHA-256 locally — nothing is uploaded. It is matched against every checksum in this index, or against one you paste.": "拖入下载好的文件，在本地计算 SHA-256，不会上传任何内容。结果会与本索引中的所有校验值比对，也可以与你粘贴的校验值比对。",
         "Drop an ISO here or choose a file": "把 ISO 拖到这里，或选择文件",
@@ -970,6 +972,8 @@
         "Video and audio from a URL, with format selection and resume.": "从链接抓视频音频，可选格式、可续传。",
         "A Linux desktop GUI for aria2 with scheduling and browser capture.": "aria2 的 Linux 图形界面，带定时与浏览器接管。",
         "Browser-aware downloader with a video grabber; Windows, Linux and macOS.": "能接管浏览器并抓视频的下载器，支持 Windows、Linux、macOS。",
+        "2 · Essential software": "2 · 必备安装软件",
+        "Download managers for large files. These are standalone apps, not Chocolatey packages; links go to the vendor or GitHub.": "大文件下载工具。它们是独立应用，不是 Chocolatey 包；链接指向厂商或 GitHub。",
         "All platforms": "全平台",
         "Site": "官网",
         "Virtual machine builder": "虚拟机搭建器",

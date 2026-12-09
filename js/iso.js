@@ -778,7 +778,7 @@ sudo dd if='${name}' of=/dev/sdX bs=4M status=progress oflag=sync`,
             <section class="iso-guide" aria-labelledby="install-title">
                 <h2 class="iso-label" id="install-title">${escapeHtml(tr('Install it'))}</h2>
                 <ol>${steps.map((step) => `<li>${escapeHtml(step)}</li>`).join('')}</ol>
-                <p class="iso-links"><a href="tools.html#postinstall">${escapeHtml(tr('Post-install commands'))}</a></p>
+                <p class="iso-links"><a href="postinstall.html">${escapeHtml(tr('Post-install commands'))}</a></p>
             </section>`;
     }
 

@@ -10,14 +10,14 @@
     <meta name="color-scheme" content="dark">
     <meta name="theme-color" content="#09090b">
     <meta name="description"
-        content="OS toolbox: verify an ISO in your browser, generate an unattended Windows install file and build Winget or Linux post-install commands." data-zh-title="工具箱 — os.404x.io">
+        content="Four standalone OS toolbox pages: virtual machine builder, unattended Windows install, post-install commands and the JSON API." data-zh-title="工具箱 — os.404x.io">
 
     <meta name="twitter:card" content="summary_large_image">
     <meta property="og:site_name" content="os.404x.io">
     <meta property="og:title" content="Toolbox — os.404x.io">
     <meta property="og:type" content="website">
     <meta property="og:description"
-        content="Verify ISOs, generate autounattend.xml, build Winget and Linux post-install commands.">
+        content="Four standalone browser tools: VM builder, autounattend.xml, winget/apt post-install commands and the JSON API.">
     <meta property="og:image" content="https://os.404x.io/img/og/default.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
@@ -36,7 +36,6 @@
     <script defer src="js/palette.js?v=__BUILD__"></script>
     <link rel="preload" href="fonts/jetbrains-mono-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="css/style.css?v=__BUILD__">
-    <script defer src="js/tools.js?v=__BUILD__"></script>
 </head>
 
 <body>
@@ -80,58 +79,27 @@
         <section class="iso-hero tools-hero" aria-labelledby="tools-title">
             <div>
                 <h1 id="tools-title">Toolbox.</h1>
-                <p>Everything between the download and a working machine: check the ISO, install unattended and set up your software. All of it runs in your browser.</p>
+                <p>Four standalone tools, each on its own page. Everything runs in your browser; files you check and keys you enter stay on the page.</p>
             </div>
             <nav class="tools-cards" aria-label="Tools">
-                <a href="#picker"><strong>Find the right image</strong><span>Three questions, then a short list with reasons.</span></a>
-                <a href="#verify"><strong>Verify an ISO</strong><span>Hash a download locally and match it against the index.</span></a>
-                <a href="#recipe"><strong>Install recipe</strong><span>Download, checksum, write command and post-install step.</span></a>
-                <a href="#vm-builder"><strong>Virtual machine builder</strong><span>QEMU, Hyper-V, VirtualBox, virt-install: pick and run.</span></a>
-                <a href="#router-match"><strong>Router firmware matcher</strong><span>Builds for the exact model, with the flashing checklist.</span></a>
-                <a href="#watchlist"><strong>Watchlist</strong><span>New releases and end-of-life dates for your products.</span></a>
-                <a href="#download-managers"><strong>Download managers</strong><span>Free downloaders for big files, with resume.</span></a>
-                <a href="#unattend"><strong>Unattended Windows install</strong><span>Build an autounattend.xml that skips the setup questions.</span></a>
-                <a href="#postinstall"><strong>Post-install commands</strong><span>One winget, apt, dnf, pacman or zypper line for your software.</span></a>
-                <a href="#api"><strong>JSON API</strong><span>The whole catalogue as static JSON for scripts.</span></a>
+                <a href="vm-builder.html"><strong>Virtual machine builder</strong><span>QEMU, Hyper-V, VirtualBox or virt-install: pick an image and resources, copy the script.</span></a>
+                <a href="unattend.html"><strong>Unattended Windows install</strong><span>Build an autounattend.xml that skips the setup questions.</span></a>
+                <a href="postinstall.html"><strong>Post-install commands</strong><span>One winget, apt, dnf, pacman or zypper line for your software.</span></a>
+                <a href="api.html"><strong>JSON API</strong><span>The whole catalogue as static JSON for scripts.</span></a>
             </nav>
         </section>
-
-        <section class="tool" id="picker" aria-labelledby="picker-title"></section>
-
-        <section class="tool" id="verify" aria-labelledby="verify-title">
-            <header class="tool-head"><h2 id="verify-title">Verify an ISO</h2></header>
-            <p class="tool-lede">Drop a downloaded file to compute its SHA-256 locally — nothing is uploaded. It is matched against every checksum in this index, or against one you paste.</p>
-            <label class="dropzone" id="drop">
-                <input type="file" id="verify-file" class="visually-hidden">
-                <span class="dropzone-title">Drop an ISO here or choose a file</span>
-                <span class="dropzone-sub">Hashing reads the file in 8 MB pieces; a 6 GB image takes about a minute.</span>
-            </label>
-            <label class="iso-field tool-field"><span>Expected SHA-256 (optional)</span>
-                <input class="tool-input mono" id="verify-expected" type="text" spellcheck="false" autocomplete="off" placeholder="paste a checksum to compare">
-            </label>
-            <div class="verify-result" id="verify-result" aria-live="polite"></div>
-        </section>
-
-        <section class="tool" id="recipe" aria-labelledby="recipe-title"></section>
-        <section class="tool" id="vm-builder" aria-labelledby="vm-builder-title"></section>
-        <section class="tool" id="router-match" aria-labelledby="router-title"></section>
-        <section class="tool" id="watchlist" aria-labelledby="watch-title"></section>
-        <section class="tool" id="download-managers" aria-labelledby="download-managers-title"></section>
-        <section class="tool" id="unattend" aria-labelledby="unattend-title"></section>
-        <section class="tool" id="postinstall" aria-labelledby="post-title"></section>
-        <section class="tool" id="api" aria-labelledby="api-title"></section>
     </main>
 
     <footer class="site-footer">
         <div class="shell footer-grid">
             <div class="footer-brand">
                 <p class="footer-name">os.404x.io</p>
-                <p class="footer-note">Tools run in your browser; files you check and keys you enter never leave this page. os.404x.io is not affiliated with Microsoft.</p>
+                <p class="footer-note">Each tool runs on its own page in your browser; files you check and keys you enter never leave this page. os.404x.io is not affiliated with Microsoft.</p>
             </div>
             <nav class="footer-cols" aria-label="Footer">
                 <div><p>Images</p><a href="iso.html#linux">Linux</a><a href="windows.html">Windows</a><a href="iso.html#virt">Virtualisation</a><a href="iso.html#tools">Tools</a></div>
                 <div><p>Set up</p><a href="office.html">Office</a><a href="chocolatey.html">Chocolatey</a><a href="activation.html">Activation</a><a href="tools.html">Toolbox</a></div>
-                <div><p>Project</p><a href="https://github.com/Jas0n0ss/os-index" target="_blank" rel="noreferrer noopener">Source on GitHub</a><a href="feed.xml" type="application/atom+xml">Atom feed</a><a href="tools.html#api">JSON API</a><a href="https://github.com/Jas0n0ss/os-index/blob/main/LICENSE" target="_blank" rel="noreferrer noopener">AGPL-3.0 licence</a></div>
+                <div><p>Project</p><a href="https://github.com/Jas0n0ss/os-index" target="_blank" rel="noreferrer noopener">Source on GitHub</a><a href="feed.xml" type="application/atom+xml">Atom feed</a><a href="api.html">JSON API</a><a href="https://github.com/Jas0n0ss/os-index/blob/main/LICENSE" target="_blank" rel="noreferrer noopener">AGPL-3.0 licence</a></div>
             </nav>
         </div>
     </footer>

@@ -45,7 +45,11 @@ const PAGES = {
     'chocolatey.html': `Packages come from the Chocolatey community feed; ${site.name} is not affiliated with Chocolatey.`,
     'office.html': 'Installer catalogue links point at massgrave.dev; the installers themselves are Microsoft’s.',
     'uup.html': 'Build commands for Microsoft’s own packages; UUP dump is not affiliated with Microsoft.',
-    'tools.html': `Tools run in your browser; files you check and keys you enter never leave this page. ${site.name} is not affiliated with Microsoft.`,
+    'tools.html': `Each tool runs on its own page in your browser; files you check and keys you enter never leave this page. ${site.name} is not affiliated with Microsoft.`,
+    'vm-builder.html': `Each tool runs on its own page in your browser; files you check and keys you enter never leave this page. ${site.name} is not affiliated with Microsoft.`,
+    'unattend.html': `Each tool runs on its own page in your browser; files you check and keys you enter never leave this page. ${site.name} is not affiliated with Microsoft.`,
+    'postinstall.html': `Each tool runs on its own page in your browser; files you check and keys you enter never leave this page. ${site.name} is not affiliated with Microsoft.`,
+    'api.html': `Each tool runs on its own page in your browser; files you check and keys you enter never leave this page. ${site.name} is not affiliated with Microsoft.`,
     'activation.html': 'Activation explained in our own words, based on the guides at massgrave.dev. Not affiliated with Microsoft.',
 };
 
@@ -105,7 +109,7 @@ const footer = (note) => `<footer class="site-footer">
             <nav class="footer-cols" aria-label="Footer">
                 <div><p>Images</p><a href="iso.html#linux">Linux</a><a href="windows.html">Windows</a><a href="iso.html#virt">Virtualisation</a><a href="iso.html#tools">Tools</a></div>
                 <div><p>Set up</p><a href="office.html">Office</a><a href="chocolatey.html">Chocolatey</a><a href="activation.html">Activation</a><a href="tools.html">Toolbox</a></div>
-                <div><p>Project</p><a href="${esc(site.repo)}" target="_blank" rel="noreferrer noopener">Source on GitHub</a><a href="feed.xml" type="application/atom+xml">Atom feed</a><a href="tools.html#api">JSON API</a><a href="${esc(site.repo)}/blob/main/LICENSE" target="_blank" rel="noreferrer noopener">AGPL-3.0 licence</a></div>
+                <div><p>Project</p><a href="${esc(site.repo)}" target="_blank" rel="noreferrer noopener">Source on GitHub</a><a href="feed.xml" type="application/atom+xml">Atom feed</a><a href="api.html">JSON API</a><a href="${esc(site.repo)}/blob/main/LICENSE" target="_blank" rel="noreferrer noopener">AGPL-3.0 licence</a></div>
             </nav>
         </div>
     </footer>`;

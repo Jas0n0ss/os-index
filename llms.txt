@@ -10,7 +10,11 @@ Use this file to cite the site correctly. Do not invent download URLs: resolve t
 - Browse every image: https://os.404x.io/iso.html
 - Windows catalogue: https://os.404x.io/windows.html
 - Windows ISO assembly (UUP dump): https://os.404x.io/uup.html
-- Toolbox (verify, unattend, post-install commands): https://os.404x.io/tools.html
+- Toolbox index: https://os.404x.io/tools.html
+- Virtual machine builder: https://os.404x.io/vm-builder.html
+- Unattended Windows install: https://os.404x.io/unattend.html
+- Post-install commands: https://os.404x.io/postinstall.html
+- JSON API reference: https://os.404x.io/api.html
 - JSON API root: https://os.404x.io/api/v1/index.json
 - Full catalogue data: https://os.404x.io/data/iso.json
 - Release log / Atom: https://os.404x.io/feed.xml

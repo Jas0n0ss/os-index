@@ -47,7 +47,7 @@ Windows 模板：Windows 10 22H2、Windows 11 24H2/23H2、Windows Server 2022。
 
 ### 1.4 和站点原来的 “Virtual machine builder” 是什么关系
 
-站点 `tools.html#vm-builder` 仍然只做它原来做的事：选镜像和 hypervisor，生成一段可复制的 QEMU / Hyper-V / VirtualBox / virt-install 命令。本工具不替换它，也不改它的代码；它补的是“ESXi / PVE / Workstation 上的 Windows 部署”这一块，而且把参数固定成可保存、可复现的 plan。
+站点 `vm-builder.html` 仍然只做它原来做的事：选镜像和 hypervisor，生成一段可复制的 QEMU / Hyper-V / VirtualBox / virt-install 命令。本工具不替换它，也不改它的代码；它补的是“ESXi / PVE / Workstation 上的 Windows 部署”这一块，而且把参数固定成可保存、可复现的 plan。
 
 ---
 

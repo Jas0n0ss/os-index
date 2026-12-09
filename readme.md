@@ -32,6 +32,11 @@ Pages
 | `office.html` | Download and install Office: ODT route, ready-made C2R images, checks |
 | `activation.html` | Step-by-step guide to the MAS one-line command for Windows and Office |
 | `uup.html` | Build a Windows ISO from Windows Update packages with UUP dump: the site flow, the scripts for Windows / Linux / macOS, and the oscdimg / mkisofs commands |
+| `tools.html` | Toolbox index: links to the four standalone browser tools |
+| `vm-builder.html` | Virtual machine builder: QEMU, Hyper-V, VirtualBox and virt-install scripts |
+| `unattend.html` | Unattended Windows install: generate `autounattend.xml` |
+| `postinstall.html` | Post-install commands: winget and Linux package-manager lines |
+| `api.html` | JSON API reference for the catalogue |
 | `404.html` | Self-contained not-found page |
 
 **Activation** explains the Microsoft Activation Scripts one-liner
@@ -257,32 +262,26 @@ into every page; CI fails when a page drifts (`node tools/sync-header.mjs --chec
 Toolbox (tools.html)
 --------------------
 
-- **Verify an ISO** — drop a file; a Web Worker (`js/sha256-worker.js`) streams it through
-  SHA-256 in 8 MB slices and matches the result against every checksum in the index.
-  Nothing is uploaded.
-- **Unattended Windows install** — builds `autounattend.xml`: edition, language, local
-  account, optional TPM/Secure Boot/RAM check bypass, no-network OOBE, optional disk wipe.
-- **Post-install commands** — winget for Windows; apt / dnf / pacman / zypper for Linux.
-- **JSON API** — `tools/build-api.mjs` writes `/api/v1/index.json` and
+The toolbox is now an index; each remaining tool has its own page.
+
+- **Virtual machine builder** (`vm-builder.html`) — pick an image, host (Windows / macOS / Linux),
+  hypervisor (QEMU, Hyper-V, VirtualBox, virt-install) and resources; the page emits the
+  create-and-boot script for that host, copyable or downloadable as `.ps1` / `.sh`.
+- **Unattended Windows install** (`unattend.html`) — builds `autounattend.xml`: edition, language,
+  local account, optional TPM/Secure Boot/RAM check bypass, no-network OOBE, optional disk wipe.
+- **Post-install commands** (`postinstall.html`) — winget for Windows; apt / dnf / pacman / zypper
+  for Linux.
+- **JSON API** (`api.html`) — `tools/build-api.mjs` writes `/api/v1/index.json` and
   `/api/v1/products/<id>.json` (releases, files, SHA-256/512, official and mirror URLs,
   support dates), CORS open.
-- **Find the right image** — three questions (job, machine, priority) narrow the catalogue
-  to a short list; every answer names the product, the release and the reason.
-- **Install recipe** — pick an image and the OS you will write it from; get a checklist with
-  the download URL, the checksum command, the right `dd`/Rufus step and the post-install link.
-- **Router firmware matcher** — the builds published for the selected model, tagged stable /
-  beta / source-only, plus the before-you-flash checklist.
-- **Watchlist** — tick the products you run; the digest reports releases and end-of-life dates
-  that are new since your last visit. Stored in `localStorage`, never sent anywhere.
-- **Download managers** — free, mostly open-source downloaders (Mister, FDM, Motrix, Gopeed,
-  aria2, yt-dlp, Persepolis, XDM) with licence, platforms and upstream links; the winget picker
-  has a matching group.
-- **Virtual machine builder** — pick an image, host (Windows / macOS / Linux), hypervisor (QEMU,
-  Hyper-V, VirtualBox, virt-install) and resources; the page emits the create-and-boot script for
-  that host, copyable or downloadable as `.ps1` / `.sh`.
 - **VM deploy wizard** — `vm-deploy/` adds a local five-step wizard and CLI for Windows guests on
   ESXi, Proxmox VE and VMware Workstation. One JSON plan drives both `deploy.sh` and `deploy.ps1`,
   with the same fields, validation and five-stage flow.
+
+Removed from the toolbox: Find the right image, Verify an ISO, Install recipe, Router firmware
+matcher and Watchlist. The download-manager cards moved to
+`chocolatey.html#essential-software` (Essential software), and the unused
+`js/sha256-worker.js` was removed with the verifier.
 
 ### Agent surface
 

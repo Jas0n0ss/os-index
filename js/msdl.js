@@ -528,7 +528,7 @@
                 <div class="detail-rail-block">
                     <h2 class="detail-rail-title">${escapeHtml(tr('After installing'))}</h2>
                     <ul class="detail-rail-list">
-                        <li><a href="tools.html#unattend"><span>${escapeHtml(tr('Unattended install file'))}</span><span>autounattend.xml</span></a></li>
+                        <li><a href="unattend.html"><span>${escapeHtml(tr('Unattended install file'))}</span><span>autounattend.xml</span></a></li>
                         <li><a href="office.html"><span>Office</span><span>LTSC 2024 · 365</span></a></li>
                         <li><a href="chocolatey.html"><span>Chocolatey</span><span>${escapeHtml(tr('one-command software setup'))}</span></a></li>
                         <li><a href="activation.html"><span>${escapeHtml(tr('Activation'))}</span><span>${escapeHtml(tr('Windows and Office'))}</span></a></li>
