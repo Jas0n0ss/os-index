@@ -824,17 +824,55 @@ ${component('Microsoft-Windows-Shell-Setup', `${account}        <OOBE>
                 <label class="iso-field"><span>${esc(tr('Disk (GB)'))}</span><input class="tool-input" id="vm-disk" type="number" min="8" max="4096" value="40"></label>
             </div>
             <div class="tool-actions">
+                <button class="button" type="button" id="vm-create" hidden>${esc(tr('Create VM now'))}</button>
                 <button class="button" type="button" id="vm-download">${esc(tr('Download script'))}</button>
                 <button class="link-button" type="button" id="vm-copy">${esc(tr('Copy'))}</button>
                 <span class="dim" id="vm-hint"></span>
             </div>
+            <p class="vm-desktop-note" id="vm-desktop-note">${esc(tr('One click? The desktop helper downloads the ISO, verifies it and opens the script in a terminal.'))} <a href="https://github.com/Jas0n0ss/os-index/releases" target="_blank" rel="noreferrer noopener">${esc(tr('Get the helper'))}</a></p>
+            <div class="vm-progress" id="vm-progress" role="status" aria-live="polite" hidden></div>
             <pre class="tool-output" id="vm-output" aria-live="polite">${esc(tr('The script appears here.'))}</pre>`;
 
         const productSelect = $('#vm-product');
         const hostSelect = $('#vm-host');
         const hyperSelect = $('#vm-hyper');
         const output = $('#vm-output');
+        const desktop = window.osDesktop;
+        const createButton = $('#vm-create');
+        const progressEl = $('#vm-progress');
+        const desktopNote = $('#vm-desktop-note');
         let iso = null;
+        let current = null;
+
+        if (desktop) {
+            desktopNote.hidden = true;
+            progressEl.hidden = false;
+            progressEl.textContent = tr('Ready.');
+            desktop.onProgress((event) => {
+                if (event.phase === 'download') {
+                    progressEl.textContent = `${tr('Downloading the ISO')} · ${event.percent ?? 0}%`;
+                } else if (event.phase === 'create') {
+                    progressEl.textContent = tr('Opening the terminal…');
+                } else if (event.phase === 'error') {
+                    progressEl.textContent = `${tr('Failed')}: ${event.text}`;
+                }
+            });
+            createButton.addEventListener('click', async () => {
+                if (!current?.iso?.url) {
+                    progressEl.textContent = tr('This image has no direct URL to download.');
+                    return;
+                }
+                createButton.disabled = true;
+                createButton.textContent = tr('Working…');
+                progressEl.textContent = tr('Starting…');
+                const result = await desktop.createVM(current);
+                createButton.disabled = false;
+                createButton.textContent = tr('Create VM now');
+                progressEl.textContent = result.ok
+                    ? `${tr('Done')}: ${result.iso}`
+                    : `${tr('Failed')}: ${result.error}`;
+            });
+        }
 
         const products = (data) => data.products.filter((product) => (product.versions ?? []).some((version) => (version.files ?? []).length));
 
@@ -870,9 +908,18 @@ ${component('Microsoft-Windows-Shell-Setup', `${account}        <OOBE>
                 disk: Math.max(8, Math.min(4096, Number($('#vm-disk').value) || 40)),
             });
             output.textContent = script;
-            $('#vm-download').dataset.filename = `${($('#vm-name').value || 'vm').replace(/[^A-Za-z0-9_-]/g, '') || 'vm'}-${hyperSelect.value}.${hostSelect.value === 'windows' ? 'ps1' : 'sh'}`;
+            const filename = `${($('#vm-name').value || 'vm').replace(/[^A-Za-z0-9_-]/g, '') || 'vm'}-${hyperSelect.value}.${hostSelect.value === 'windows' ? 'ps1' : 'sh'}`;
+            $('#vm-download').dataset.filename = filename;
             $('#vm-copy').dataset.copy = script;
             $('#vm-hint').textContent = `${product.name} ${release.label} · ${file.name}`;
+            current = {
+                script,
+                filename,
+                host: hostSelect.value,
+                hyper: hyperSelect.value,
+                iso: { url: officialUrl(product, file), name: file.name, sha256: file.sha256 ?? null },
+            };
+            createButton.hidden = !(desktop && current.iso.url);
         };
 
         hostSelect.addEventListener('change', () => { syncHypervisors(); render(); });

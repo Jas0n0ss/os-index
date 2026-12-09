@@ -294,6 +294,21 @@ Product pages also carry VM one-liners (QEMU, virt-install, Hyper-V, VirtualBox)
 install walkthrough and GPG verification for vendors that sign their checksums (Ubuntu,
 Debian, Fedora, Rocky, AlmaLinux, Kali, Arch).
 
+Desktop helper
+--------------
+
+`desktop/` is a small Electron app around the VM builder. The page keeps the form; the helper
+does what the browser cannot: downloads the ISO to `~/Downloads/os404x/` (resumable), verifies
+its SHA-256 against the catalogue, writes the generated script next to it and opens it in a real
+terminal (PowerShell on Windows, Terminal on macOS, the default terminal on Linux). Without the
+helper the page falls back to downloading the script.
+
+The preload exposes `window.osDesktop.createVM(job)` only on `https://os.404x.io`; the main
+process rejects any other origin, any non-https ISO URL, path-like file names and scripts that
+are not `*.sh` / `*.ps1`. `npm test` in `desktop/` covers the validator and the downloader
+(resume and checksum failure); `.github/workflows/desktop.yml` builds macOS, Windows and Linux
+installers on a `desktop-v*` tag or by hand.
+
 Catalogue sources
 -----------------
 

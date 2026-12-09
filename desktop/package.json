@@ -1,0 +1,43 @@
+{
+  "name": "os404x-desktop",
+  "productName": "os404x",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Download an ISO, verify it and create the VM from os.404x.io.",
+  "main": "main.js",
+  "license": "AGPL-3.0",
+  "scripts": {
+    "start": "electron .",
+    "smoke": "electron . --smoke",
+    "dist": "electron-builder",
+    "test": "node --test test/"
+  },
+  "devDependencies": {
+    "electron": "^45.6.2",
+    "electron-builder": "^26.18.0"
+  },
+  "build": {
+    "appId": "io.404x.os.desktop",
+    "productName": "os404x",
+    "files": [
+      "main.js",
+      "preload.js",
+      "lib/**",
+      "package.json"
+    ],
+    "directories": {
+      "output": "dist"
+    },
+    "mac": {
+      "target": ["dmg", "zip"],
+      "category": "public.app-category.utilities"
+    },
+    "win": {
+      "target": ["nsis", "zip"]
+    },
+    "linux": {
+      "target": ["AppImage", "deb"],
+      "category": "Utility"
+    }
+  }
+}

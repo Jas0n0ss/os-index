@@ -982,6 +982,17 @@
         "Download script": "下载脚本",
         "The script appears here.": "脚本显示在这里。",
         "QEMU, Hyper-V, VirtualBox, virt-install: pick and run.": "QEMU、Hyper-V、VirtualBox、virt-install，选参数直接跑。",
+        "Create VM now": "立即创建虚拟机",
+        "One click? The desktop helper downloads the ISO, verifies it and opens the script in a terminal.": "想一键？桌面助手会下载并校验 ISO，然后在终端里打开脚本。",
+        "Get the helper": "获取桌面助手",
+        "Ready.": "就绪。",
+        "Downloading the ISO": "正在下载 ISO",
+        "Opening the terminal…": "正在打开终端…",
+        "Failed": "失败",
+        "Working…": "处理中…",
+        "Starting…": "启动中…",
+        "Done": "完成",
+        "This image has no direct URL to download.": "这个镜像没有可直接下载的 URL。",
     };
     const DICT = { zh: ZH, en: {} };
     let lang = 'en';
