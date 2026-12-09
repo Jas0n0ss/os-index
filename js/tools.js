@@ -829,7 +829,7 @@ ${component('Microsoft-Windows-Shell-Setup', `${account}        <OOBE>
                 <button class="link-button" type="button" id="vm-copy">${esc(tr('Copy'))}</button>
                 <span class="dim" id="vm-hint"></span>
             </div>
-            <p class="vm-desktop-note" id="vm-desktop-note">${esc(tr('One click? The desktop helper downloads the ISO, verifies it and opens the script in a terminal.'))} <a href="https://github.com/Jas0n0ss/os-index/actions/workflows/desktop.yml" target="_blank" rel="noreferrer noopener">${esc(tr('Get the helper'))}</a></p>
+            <p class="vm-desktop-note" id="vm-desktop-note">${esc(tr('One click? The desktop helper downloads the ISO, verifies it and opens the script in a terminal.'))} <a href="https://github.com/Jas0n0ss/os-index/releases/latest" target="_blank" rel="noreferrer noopener">${esc(tr('Get the helper'))}</a></p>
             <div class="vm-progress" id="vm-progress" role="status" aria-live="polite" hidden></div>
             <pre class="tool-output" id="vm-output" aria-live="polite">${esc(tr('The script appears here.'))}</pre>`;
 
