@@ -47,7 +47,14 @@ jobs:
 
       - name: Build
         working-directory: desktop
-        run: npm run dist
+        shell: bash
+        run: |
+          # An empty secret still arrives as an empty environment variable, and
+          # electron-builder treats an empty CSC_LINK as a path ("... not a file").
+          for name in CSC_LINK CSC_KEY_PASSWORD WIN_CSC_LINK WIN_CSC_KEY_PASSWORD; do
+            if [ -z "${!name}" ]; then unset "$name"; fi
+          done
+          npm run dist
 
       - name: Upload the installers
         uses: actions/upload-artifact@v4
