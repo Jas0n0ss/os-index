@@ -307,10 +307,11 @@ ${component('Microsoft-Windows-Shell-Setup', `${account}        <OOBE>
 
     const WINGET = [
         ['Browsers', [['Google.Chrome', 'Chrome'], ['Mozilla.Firefox', 'Firefox'], ['Brave.Brave', 'Brave'], ['Microsoft.Edge', 'Edge']]],
-        ['Essentials', [['7zip.7zip', '7-Zip'], ['RARLab.WinRAR', 'WinRAR'], ['M2Team.NanaZip', 'NanaZip'], ['voidtools.Everything', 'Everything'], ['SoftDeluxe.FreeDownloadManager', 'Free Download Manager'], ['Microsoft.PowerToys', 'PowerToys'], ['FilesCommunity.Files', 'Files app'], ['QL-Win.QuickLook', 'QuickLook'], ['Notepad++.Notepad++', 'Notepad++'], ['ShareX.ShareX', 'ShareX'], ['Adobe.Acrobat.Reader.64-bit', 'Acrobat Reader']]],
+        ['Essentials', [['7zip.7zip', '7-Zip'], ['RARLab.WinRAR', 'WinRAR'], ['M2Team.NanaZip', 'NanaZip'], ['voidtools.Everything', 'Everything'], ['Microsoft.PowerToys', 'PowerToys'], ['FilesCommunity.Files', 'Files app'], ['QL-Win.QuickLook', 'QuickLook'], ['Notepad++.Notepad++', 'Notepad++'], ['ShareX.ShareX', 'ShareX'], ['Adobe.Acrobat.Reader.64-bit', 'Acrobat Reader']]],
         ['Development', [['Microsoft.VisualStudioCode', 'VS Code'], ['Git.Git', 'Git'], ['Microsoft.WindowsTerminal', 'Windows Terminal'], ['Microsoft.PowerShell', 'PowerShell 7'], ['Python.Python.3.12', 'Python 3.12'], ['OpenJS.NodeJS.LTS', 'Node.js LTS'], ['GoLang.Go', 'Go'], ['Rustlang.Rustup', 'Rust'], ['Docker.DockerDesktop', 'Docker Desktop'], ['JetBrains.Toolbox', 'JetBrains Toolbox'], ['WiresharkFoundation.Wireshark', 'Wireshark'], ['Postman.Postman', 'Postman'], ['dbeaver.dbeaver', 'DBeaver'], ['PuTTY.PuTTY', 'PuTTY'], ['WinSCP.WinSCP', 'WinSCP']]],
         ['Communication', [['Discord.Discord', 'Discord'], ['Telegram.TelegramDesktop', 'Telegram'], ['OpenWhisperSystems.Signal', 'Signal'], ['Microsoft.Teams', 'Teams'], ['Tencent.WeChat', 'WeChat'], ['Zoom.Zoom', 'Zoom'], ['SlackTechnologies.Slack', 'Slack']]],
         ['Media', [['VideoLAN.VLC', 'VLC'], ['OBSProject.OBSStudio', 'OBS Studio'], ['Spotify.Spotify', 'Spotify'], ['GIMP.GIMP', 'GIMP'], ['KDE.Krita', 'Krita'], ['BlenderFoundation.Blender', 'Blender'], ['HandBrake.HandBrake', 'HandBrake'], ['Audacity.Audacity', 'Audacity']]],
+        ['Download managers', [['SoftDeluxe.FreeDownloadManager', 'Free Download Manager'], ['agalwood.Motrix', 'Motrix'], ['GopeedLab.Gopeed', 'Gopeed'], ['aria2.aria2', 'aria2'], ['yt-dlp.yt-dlp', 'yt-dlp']]],
         ['System', [['CPUID.CPU-Z', 'CPU-Z'], ['REALiX.HWiNFO', 'HWiNFO'], ['CrystalDewWorld.CrystalDiskInfo', 'CrystalDiskInfo'], ['Microsoft.Sysinternals.ProcessExplorer', 'Process Explorer'], ['WinMerge.WinMerge', 'WinMerge'], ['Rufus.Rufus', 'Rufus'], ['Ventoy.Ventoy', 'Ventoy'], ['KeePassXC.KeePassXC', 'KeePassXC'], ['Bitwarden.Bitwarden', 'Bitwarden'], ['Valve.Steam', 'Steam']]],
     ];
 
@@ -329,6 +330,8 @@ ${component('Microsoft-Windows-Shell-Setup', `${account}        <OOBE>
         ['Flatpak', 'flatpak', 'flatpak', 'flatpak', 'flatpak'],
         ['ffmpeg', 'ffmpeg', 'ffmpeg-free', 'ffmpeg', 'ffmpeg-7'],
         ['Firefox', 'firefox-esr', 'firefox', 'firefox', 'MozillaFirefox'],
+        ['aria2 (CLI)', 'aria2', 'aria2', 'aria2', 'aria2'],
+        ['yt-dlp', 'yt-dlp', 'yt-dlp', 'yt-dlp', 'yt-dlp'],
         ['Network tools', 'net-tools dnsutils', 'net-tools bind-utils', 'net-tools bind', 'net-tools-deprecated bind-utils'],
         ['neovim', 'neovim', 'neovim', 'neovim', 'neovim'],
         ['ripgrep', 'ripgrep', 'ripgrep', 'ripgrep', 'ripgrep'],
@@ -738,7 +741,168 @@ ${component('Microsoft-Windows-Shell-Setup', `${account}        <OOBE>
         });
     }
 
-    sections.push(picker, recipe, routerMatch, watchlist, unattend, postinstall, api);
+    /* ------------------------------------------------- download managers */
+
+    const DOWNLOAD_MANAGERS = [
+        ['Mister Download Manager', 'IDM-style multi-connection downloads, torrents and video in one list.', 'GPL-3.0', 'Windows · macOS · Linux', 'https://misterdownloadmanager.com', 'https://github.com/anefzaoui/misterdownloadmanager'],
+        ['Free Download Manager', 'Browser integration, resume and a scheduler; a long-standing free option.', 'Freeware', 'Windows · macOS · Linux', 'https://www.freedownloadmanager.org', null],
+        ['Motrix', 'Clean cross-platform client for HTTP, BitTorrent, magnet and video links.', 'MIT', 'Windows · macOS · Linux', 'https://motrix.app', 'https://github.com/agalwood/Motrix'],
+        ['Gopeed', 'Fast multi-protocol downloader with a light desktop UI and an extension API.', 'GPL-3.0', 'Windows · macOS · Linux · Android', 'https://gopeed.com', 'https://github.com/GopeedLab/gopeed'],
+        ['aria2', 'The command-line engine behind many GUIs: one file, many connections.', 'GPL-2.0', 'All platforms', 'https://aria2.github.io', 'https://github.com/aria2/aria2'],
+        ['yt-dlp', 'Video and audio from a URL, with format selection and resume.', 'Unlicense', 'All platforms', 'https://github.com/yt-dlp/yt-dlp', 'https://github.com/yt-dlp/yt-dlp'],
+        ['Persepolis', 'A Linux desktop GUI for aria2 with scheduling and browser capture.', 'GPL-3.0', 'Linux', 'https://persepolisdm.github.io', 'https://github.com/persepolisdm/persepolis'],
+        ['Xtreme Download Manager', 'Browser-aware downloader with a video grabber; Windows, Linux and macOS.', 'GPL-2.0', 'Windows · Linux · macOS', 'https://subhra74.github.io/xdm/', 'https://github.com/subhra74/xdm'],
+    ];
+
+    function downloadManagers() {
+        const root = $('#download-managers');
+        if (!root) return;
+        root.innerHTML = `
+            <header class="tool-head"><h2 id="download-managers-title">${esc(tr('Download managers'))}</h2></header>
+            <p class="tool-lede">${esc(tr('Free tools for files a browser tab gives up on: resume, queues and several connections per file. The first five also have a winget id in the picker above.'))}</p>
+            <div class="dm-grid">
+                ${DOWNLOAD_MANAGERS.map(([name, note, license, platforms, site, repo]) => `
+                    <article class="dm-card">
+                        <h3>${esc(name)}</h3>
+                        <p>${esc(tr(note))}</p>
+                        <p class="dm-meta"><span>${esc(license)}</span><span>${esc(platforms)}</span></p>
+                        <p class="dm-links"><a class="link-button" href="${esc(site)}" target="_blank" rel="noreferrer noopener">${esc(tr('Site'))}</a>${repo ? `<a class="link-button" href="${esc(repo)}" target="_blank" rel="noreferrer noopener">GitHub</a>` : ''}</p>
+                    </article>`).join('')}
+            </div>`;
+    }
+
+    /* ------------------------------------------------------- VM builder */
+
+    const HYPERVISORS = {
+        qemu: { label: 'QEMU', hosts: ['windows', 'macos', 'linux'] },
+        hyperv: { label: 'Hyper-V', hosts: ['windows'] },
+        vbox: { label: 'VirtualBox', hosts: ['windows', 'macos', 'linux'] },
+        virt: { label: 'virt-install (KVM)', hosts: ['linux'] },
+    };
+
+    const hostName = { windows: 'Windows', macos: 'macOS', linux: 'Linux' };
+
+    function vmScript({ product, file, host, hyper, name, cpu, ram, disk }) {
+        const iso = file.name;
+        const qemuArch = /arm64|aarch64/.test(file.arch) ? 'aarch64' : 'x86_64';
+        const safe = name.replace(/[^A-Za-z0-9_-]/g, '') || 'vm';
+        if (hyper === 'qemu') {
+            const accel = host === 'windows' ? 'whpx' : host === 'macos' ? 'hvf' : 'kvm';
+            const head = host === 'windows'
+                ? `qemu-img create -f qcow2 "${safe}.qcow2" ${disk}G\nqemu-system-${qemuArch} -accel ${accel} -m ${ram * 1024} -smp ${cpu} -drive file="${safe}.qcow2",if=virtio -cdrom "${iso}" -boot d -nic user,model=virtio-net-pci -display default`
+                : `qemu-img create -f qcow2 '${safe}.qcow2' ${disk}G\nqemu-system-${qemuArch} -accel ${accel} -m ${ram * 1024} -smp ${cpu} \\\n  -drive file='${safe}.qcow2',if=virtio -cdrom '${iso}' -boot d \\\n  -nic user,model=virtio-net-pci -display default`;
+            return `# QEMU on ${hostName[host]} — run in the folder with ${iso}\n${head}`;
+        }
+        if (hyper === 'hyperv') {
+            return `# Hyper-V on Windows — run as Administrator in the folder with ${iso}\n$vm = "${safe}"\nNew-VM -Name $vm -Generation 2 -MemoryStartupBytes ${ram}GB -NewVHDPath "$PWD\\${safe}.vhdx" -NewVHDSizeBytes ${disk}GB\nSet-VMProcessor $vm -Count ${cpu}\nSet-VMMemory $vm -StartupBytes ${ram}GB -DynamicMemoryEnabled $true\nAdd-VMDvdDrive -VMName $vm -Path "$PWD\\${iso}"\nSet-VMFirmware $vm -FirstBootDevice (Get-VMDvdDrive -VMName $vm) -SecureBootTemplate MicrosoftUEFICertificateAuthority\nStart-VM $vm`;
+        }
+        if (hyper === 'vbox') {
+            const ostype = product.platform === 'windows' || /windows/i.test(iso) ? 'Windows11_64' : 'Linux_64';
+            return `# VirtualBox on ${hostName[host]} — run in the folder with ${iso}\nVBoxManage createvm --name "${safe}" --ostype ${ostype} --register\nVBoxManage modifyvm "${safe}" --memory ${ram * 1024} --cpus ${cpu} --firmware efi --nic1 nat\nVBoxManage createmedium disk --filename "${safe}.vdi" --size ${disk * 1024}\nVBoxManage storagectl "${safe}" --name SATA --add sata --controller IntelAhci\nVBoxManage storageattach "${safe}" --storagectl SATA --port 0 --type hdd --medium "${safe}.vdi"\nVBoxManage storageattach "${safe}" --storagectl SATA --port 1 --type dvddrive --medium "${iso}"\nVBoxManage startvm "${safe}"`;
+        }
+        return `# virt-install on Linux — run in the folder with ${iso}\nsudo virt-install --name "${safe}" --memory ${ram * 1024} --vcpus ${cpu} \\\n  --disk size=${disk},format=qcow2 --cdrom "$PWD/${iso}" \\\n  --os-variant detect=on,require=off --graphics spice --boot uefi`;
+    }
+
+    function vmBuilder() {
+        const root = $('#vm-builder');
+        if (!root) return;
+        root.innerHTML = `
+            <header class="tool-head"><h2 id="vm-builder-title">${esc(tr('Virtual machine builder'))}</h2></header>
+            <p class="tool-lede">${esc(tr('Pick an image, a hypervisor and the resources; get a script that creates the VM and boots the installer. Run it in the folder that holds the ISO.'))}</p>
+            <div class="wizard">
+                <label class="iso-field"><span>${esc(tr('Image'))}</span><select class="tool-input" id="vm-product"></select></label>
+                <label class="iso-field"><span>${esc(tr('Host'))}</span>
+                    <select class="tool-input" id="vm-host">
+                        <option value="windows">Windows</option>
+                        <option value="macos">macOS</option>
+                        <option value="linux">Linux</option>
+                    </select></label>
+                <label class="iso-field"><span>${esc(tr('Hypervisor'))}</span><select class="tool-input" id="vm-hyper"></select></label>
+                <label class="iso-field"><span>${esc(tr('Name'))}</span><input class="tool-input" id="vm-name" value="lab" spellcheck="false"></label>
+                <label class="iso-field"><span>${esc(tr('vCPUs'))}</span><input class="tool-input" id="vm-cpu" type="number" min="1" max="64" value="4"></label>
+                <label class="iso-field"><span>${esc(tr('RAM (GB)'))}</span><input class="tool-input" id="vm-ram" type="number" min="1" max="512" value="4"></label>
+                <label class="iso-field"><span>${esc(tr('Disk (GB)'))}</span><input class="tool-input" id="vm-disk" type="number" min="8" max="4096" value="40"></label>
+            </div>
+            <div class="tool-actions">
+                <button class="button" type="button" id="vm-download">${esc(tr('Download script'))}</button>
+                <button class="link-button" type="button" id="vm-copy">${esc(tr('Copy'))}</button>
+                <span class="dim" id="vm-hint"></span>
+            </div>
+            <pre class="tool-output" id="vm-output" aria-live="polite">${esc(tr('The script appears here.'))}</pre>`;
+
+        const productSelect = $('#vm-product');
+        const hostSelect = $('#vm-host');
+        const hyperSelect = $('#vm-hyper');
+        const output = $('#vm-output');
+        let iso = null;
+
+        const products = (data) => data.products.filter((product) => (product.versions ?? []).some((version) => (version.files ?? []).length));
+
+        catalogue().then((data) => {
+            if (!data) return;
+            iso = data;
+            const groups = {};
+            for (const product of products(data)) (groups[product.platform] ??= []).push(product);
+            productSelect.innerHTML = Object.entries(groups).map(([platform, items]) => `<optgroup label="${esc(tr(platformLabel[platform]))}">${items.map((product) => `<option value="${esc(product.id)}">${esc(tr(product.name))}</option>`).join('')}</optgroup>`).join('');
+            syncHypervisors();
+            render();
+        });
+
+        const syncHypervisors = () => {
+            const host = hostSelect.value;
+            const available = Object.entries(HYPERVISORS).filter(([, entry]) => entry.hosts.includes(host));
+            hyperSelect.innerHTML = available.map(([id, entry]) => `<option value="${id}">${esc(entry.label)}</option>`).join('');
+        };
+
+        const render = () => {
+            const product = iso?.products.find((entry) => entry.id === productSelect.value);
+            const release = product?.versions?.[0];
+            const file = release?.files?.[0];
+            if (!product || !file) return;
+            const script = vmScript({
+                product,
+                file,
+                host: hostSelect.value,
+                hyper: hyperSelect.value,
+                name: $('#vm-name').value,
+                cpu: Math.max(1, Math.min(64, Number($('#vm-cpu').value) || 4)),
+                ram: Math.max(1, Math.min(512, Number($('#vm-ram').value) || 4)),
+                disk: Math.max(8, Math.min(4096, Number($('#vm-disk').value) || 40)),
+            });
+            output.textContent = script;
+            $('#vm-download').dataset.filename = `${($('#vm-name').value || 'vm').replace(/[^A-Za-z0-9_-]/g, '') || 'vm'}-${hyperSelect.value}.${hostSelect.value === 'windows' ? 'ps1' : 'sh'}`;
+            $('#vm-copy').dataset.copy = script;
+            $('#vm-hint').textContent = `${product.name} ${release.label} · ${file.name}`;
+        };
+
+        hostSelect.addEventListener('change', () => { syncHypervisors(); render(); });
+        for (const id of ['#vm-hyper', '#vm-product', '#vm-name', '#vm-cpu', '#vm-ram', '#vm-disk']) {
+            $(id).addEventListener('input', render);
+            $(id).addEventListener('change', render);
+        }
+
+        $('#vm-copy').addEventListener('click', async () => {
+            try {
+                await navigator.clipboard.writeText(output.textContent);
+                $('#vm-copy').textContent = tr('Copied');
+                setTimeout(() => { $('#vm-copy').textContent = tr('Copy'); }, 1600);
+            } catch { /* the download button still works */ }
+        });
+
+        $('#vm-download').addEventListener('click', () => {
+            const filename = $('#vm-download').dataset.filename ?? 'vm.sh';
+            const blob = new Blob([output.textContent], { type: 'text/plain;charset=utf-8' });
+            const link = document.createElement('a');
+            link.href = URL.createObjectURL(blob);
+            link.download = filename;
+            document.body.appendChild(link);
+            link.click();
+            link.remove();
+            setTimeout(() => URL.revokeObjectURL(link.href), 4000);
+        });
+    }
+
+    sections.push(picker, recipe, routerMatch, watchlist, downloadManagers, vmBuilder, unattend, postinstall, api);
 
 
     function boot() {

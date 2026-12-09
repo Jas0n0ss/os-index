@@ -719,12 +719,12 @@ sudo dd if='${name}' of=/dev/sdX bs=4M status=progress oflag=sync`,
 
     /* ---- virtual machine one-liners for the selected ISO ---- */
     const VM_TOOLS = {
-        qemu: { label: 'QEMU', cmd: (name, vm, arm) => arm
+        qemu: { label: 'QEMU (Win/macOS/Linux)', cmd: (name, vm, arm) => arm
             ? `qemu-img create -f qcow2 ${vm}.qcow2 40G\nqemu-system-aarch64 -M virt -accel hvf:kvm:tcg -cpu host -m 4096 -smp 4 \\\n  -bios QEMU_EFI.fd -drive file=${vm}.qcow2,if=virtio -cdrom '${name}' -device virtio-gpu-pci -display default`
             : `qemu-img create -f qcow2 ${vm}.qcow2 40G\nqemu-system-x86_64 -accel kvm:hvf:whpx:tcg -m 4096 -smp 4 \\\n  -drive file=${vm}.qcow2,if=virtio -cdrom '${name}' -boot d -nic user,model=virtio` },
-        virt: { label: 'virt-install (KVM)', cmd: (name, vm) => `sudo virt-install --name ${vm} --memory 4096 --vcpus 4 \\\n  --disk size=40,format=qcow2 --cdrom "$PWD/${name}" \\\n  --os-variant detect=on,require=off --graphics spice --boot uefi` },
-        hyperv: { label: 'Hyper-V', cmd: (name, vm) => `New-VM -Name ${vm} -Generation 2 -MemoryStartupBytes 4GB -NewVHDPath "$PWD\\${vm}.vhdx" -NewVHDSizeBytes 40GB\nSet-VMProcessor ${vm} -Count 4\nAdd-VMDvdDrive -VMName ${vm} -Path "$PWD\\${name}"\nSet-VMFirmware ${vm} -FirstBootDevice (Get-VMDvdDrive -VMName ${vm}) -SecureBootTemplate MicrosoftUEFICertificateAuthority\nStart-VM ${vm}` },
-        vbox: { label: 'VirtualBox', cmd: (name, vm) => `VBoxManage createvm --name ${vm} --ostype Linux_64 --register\nVBoxManage modifyvm ${vm} --memory 4096 --cpus 4 --firmware efi --nic1 nat\nVBoxManage createmedium disk --filename ${vm}.vdi --size 40960\nVBoxManage storagectl ${vm} --name SATA --add sata --controller IntelAhci\nVBoxManage storageattach ${vm} --storagectl SATA --port 0 --type hdd --medium ${vm}.vdi\nVBoxManage storageattach ${vm} --storagectl SATA --port 1 --type dvddrive --medium '${name}'\nVBoxManage startvm ${vm}` },
+        virt: { label: 'virt-install (Linux)', cmd: (name, vm) => `sudo virt-install --name ${vm} --memory 4096 --vcpus 4 \\\n  --disk size=40,format=qcow2 --cdrom "$PWD/${name}" \\\n  --os-variant detect=on,require=off --graphics spice --boot uefi` },
+        hyperv: { label: 'Hyper-V (Windows)', cmd: (name, vm) => `New-VM -Name ${vm} -Generation 2 -MemoryStartupBytes 4GB -NewVHDPath "$PWD\\${vm}.vhdx" -NewVHDSizeBytes 40GB\nSet-VMProcessor ${vm} -Count 4\nAdd-VMDvdDrive -VMName ${vm} -Path "$PWD\\${name}"\nSet-VMFirmware ${vm} -FirstBootDevice (Get-VMDvdDrive -VMName ${vm}) -SecureBootTemplate MicrosoftUEFICertificateAuthority\nStart-VM ${vm}` },
+        vbox: { label: 'VirtualBox (all)', cmd: (name, vm) => `VBoxManage createvm --name ${vm} --ostype Linux_64 --register\nVBoxManage modifyvm ${vm} --memory 4096 --cpus 4 --firmware efi --nic1 nat\nVBoxManage createmedium disk --filename ${vm}.vdi --size 40960\nVBoxManage storagectl ${vm} --name SATA --add sata --controller IntelAhci\nVBoxManage storageattach ${vm} --storagectl SATA --port 0 --type hdd --medium ${vm}.vdi\nVBoxManage storageattach ${vm} --storagectl SATA --port 1 --type dvddrive --medium '${name}'\nVBoxManage startvm ${vm}` },
     };
 
     function vmPane(product, file) {

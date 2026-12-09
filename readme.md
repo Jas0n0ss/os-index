@@ -28,7 +28,7 @@ Pages
 | `index.html` | Home hub: mirror finder, new releases and a web terminal (`help`, `ls`, `info <id>`, `mirrors`, `theme`) |
 | `windows.html` | Browse and download Windows, pick a product from the picker, copy a download link (`?family=windows-11` opens one family; old `/#<id>` links are forwarded here) |
 | `iso.html` | Every ISO by platform; `iso.html?id=ubuntu` shows a product's last three releases per architecture, served from the nearest mirror |
-| `chocolatey.html` | Install Chocolatey and build a `choco install` command from 150+ packages |
+| `chocolatey.html` | Install Chocolatey and build a `choco install` command — with the equivalent `winget` lines — from 150+ packages |
 | `office.html` | Download and install Office: ODT route, ready-made C2R images, checks |
 | `activation.html` | Step-by-step guide to the MAS one-line command for Windows and Office |
 | `uup.html` | Build a Windows ISO from Windows Update packages with UUP dump: the site flow, the scripts for Windows / Linux / macOS, and the oscdimg / mkisofs commands |
@@ -274,6 +274,12 @@ Toolbox (tools.html)
   beta / source-only, plus the before-you-flash checklist.
 - **Watchlist** — tick the products you run; the digest reports releases and end-of-life dates
   that are new since your last visit. Stored in `localStorage`, never sent anywhere.
+- **Download managers** — free, mostly open-source downloaders (Mister, FDM, Motrix, Gopeed,
+  aria2, yt-dlp, Persepolis, XDM) with licence, platforms and upstream links; the winget picker
+  has a matching group.
+- **Virtual machine builder** — pick an image, host (Windows / macOS / Linux), hypervisor (QEMU,
+  Hyper-V, VirtualBox, virt-install) and resources; the page emits the create-and-boot script for
+  that host, copyable or downloadable as `.ps1` / `.sh`.
 
 ### Agent surface
 
@@ -358,7 +364,9 @@ Chocolatey builder
 `chocolatey.html` explains how to install Chocolatey and builds a `choco install` command from
 156 verified packages, grouped by category and searchable. The selection is stored in
 `localStorage` and mirrored into the URL (`chocolatey.html#git,vscode,7zip`), so a setup can be
-shared.
+shared. Each selected package that has a winget counterpart is also rendered as its own
+`winget install --id …` line (mapped in `js/choco.js`); packages without one are called out, so
+the choco line stays the complete fallback.
 
 `data/chocolatey.json` is generated from the Chocolatey community feed:
 

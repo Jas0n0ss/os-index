@@ -7,6 +7,150 @@
     'use strict';
 
     const STORAGE_KEY = 'msdl-choco';
+
+    // Common Chocolatey ids and their winget counterparts. Anything missing falls back to choco.
+    const WINGET_IDS = {
+        'googlechrome': 'Google.Chrome',
+        'firefox': 'Mozilla.Firefox',
+        'microsoft-edge': 'Microsoft.Edge',
+        'brave': 'Brave.Brave',
+        'chromium': 'Chromium.Chromium',
+        'opera': 'Opera.Opera',
+        'librewolf': 'LibreWolf.LibreWolf',
+        'zoom': 'Zoom.Zoom',
+        'microsoft-teams': 'Microsoft.Teams',
+        'slack': 'SlackTechnologies.Slack',
+        'skype': 'Microsoft.Skype',
+        'thunderbird': 'Mozilla.Thunderbird',
+        'signal': 'OpenWhisperSystems.Signal',
+        'telegram': 'Telegram.TelegramDesktop',
+        'discord': 'Discord.Discord',
+        'hexchat': 'HexChat.HexChat',
+        'vlc': 'VideoLAN.VLC',
+        'spotify': 'Spotify.Spotify',
+        'gimp': 'GIMP.GIMP',
+        'ffmpeg': 'Gyan.FFmpeg',
+        'audacity': 'Audacity.Audacity',
+        'blender': 'BlenderFoundation.Blender',
+        'obs-studio': 'OBSProject.OBSStudio',
+        'imagemagick': 'ImageMagick.ImageMagick',
+        'handbrake': 'HandBrake.HandBrake',
+        'foobar2000': 'PeterPawlowski.foobar2000',
+        'shotcut': 'Meltytech.Shotcut',
+        'krita': 'KDE.Krita',
+        'potplayer': 'Daum.PotPlayer',
+        'kdenlive': 'KDE.Kdenlive',
+        'kodi': 'XBMCFoundation.Kodi',
+        'adobereader': 'Adobe.Acrobat.Reader.64-bit',
+        'notepadplusplus': 'Notepad++.Notepad++',
+        'libreoffice-fresh': 'TheDocumentFoundation.LibreOffice',
+        'pdf24': 'geeksoftwareGmbH.PDF24Creator',
+        'wps-office-free': 'Kingsoft.WPSOffice',
+        'evernote': 'Evernote.Evernote',
+        'notion': 'Notion.Notion',
+        'sumatrapdf': 'SumatraPDF.SumatraPDF',
+        'obsidian': 'Obsidian.Obsidian',
+        'onlyoffice': 'ONLYOFFICE.DesktopEditors',
+        'typora': 'Typora.Typora',
+        'teamviewer': 'TeamViewer.TeamViewer',
+        '7zip': '7zip.7zip',
+        'winrar': 'RARLab.WinRAR',
+        'sysinternals': 'Microsoft.Sysinternals',
+        'ccleaner': 'Piriform.CCleaner',
+        'wireshark': 'WiresharkFoundation.Wireshark',
+        'filezilla': 'TimKoszegi.FileZilla',
+        'advanced-ip-scanner': 'Famatech.AdvancedIPScanner',
+        'windirstat': 'WinDirStat.WinDirStat',
+        'putty': 'PuTTY.PuTTY',
+        'keepass': 'DominikReichl.KeePass',
+        'greenshot': 'Greenshot.Greenshot',
+        'powertoys': 'Microsoft.PowerToys',
+        'winscp': 'WinSCP.WinSCP',
+        'bitwarden': 'Bitwarden.Bitwarden',
+        'crystaldiskinfo': 'CrystalDewWorld.CrystalDiskInfo',
+        'anydesk': 'AnyDeskSoftwareGmbH.AnyDesk',
+        '1password': 'AgileBits.1Password',
+        'nmap': 'Insecure.Nmap',
+        'rufus': 'Rufus.Rufus',
+        'revo-uninstaller': 'RevoUninstaller.RevoUninstaller',
+        'cpu-z': 'CPUID.CPU-Z',
+        'sharex': 'ShareX.ShareX',
+        'hwinfo': 'REALiX.HWiNFO',
+        'gpu-z': 'TechPowerUp.GPU-Z',
+        'rustdesk': 'RustDesk.RustDesk',
+        'bleachbit': 'BleachBit.BleachBit',
+        'veracrypt': 'IDRIX.VeraCrypt',
+        'ventoy': 'Ventoy.Ventoy',
+        'quicklook': 'QL-Win.QuickLook',
+        'flow-launcher': 'Flow-Launcher.Flow-Launcher',
+        'python3': 'Python.Python.3.12',
+        'python': 'Python.Python.3.12',
+        'git.install': 'Git.Git',
+        'git': 'Git.Git',
+        'vscode.install': 'Microsoft.VisualStudioCode',
+        'vscode': 'Microsoft.VisualStudioCode',
+        'powershell-core': 'Microsoft.PowerShell',
+        'microsoft-windows-terminal': 'Microsoft.WindowsTerminal',
+        'awscli': 'Amazon.AWSCLI',
+        'nodejs': 'OpenJS.NodeJS',
+        'nodejs-lts': 'OpenJS.NodeJS.LTS',
+        'curl': 'cURL.cURL',
+        'jq': 'jqlang.jq',
+        'vim': 'vim.vim',
+        'jdk8': 'EclipseAdoptium.Temurin.8.JDK',
+        'cmake': 'Kitware.CMake',
+        'azure-cli': 'Microsoft.AzureCLI',
+        'visualstudio2022buildtools': 'Microsoft.VisualStudio.2022.BuildTools',
+        'llvm': 'LLVM.LLVM',
+        'postman': 'Postman.Postman',
+        'terraform': 'Hashicorp.Terraform',
+        'kubernetes-cli': 'Kubernetes.kubectl',
+        'php': 'PHP.PHP',
+        'docker-desktop': 'Docker.DockerDesktop',
+        'golang': 'GoLang.Go',
+        'gradle': 'Gradle.Gradle',
+        'ruby': 'RubyInstallerTeam.Ruby',
+        'yarn': 'Yarn.Yarn',
+        'maven': 'Apache.Maven',
+        'wsl2': 'Microsoft.WSL',
+        'dbeaver': 'DBeaver.DBeaver',
+        'gh': 'GitHub.cli',
+        'protoc': 'ProtocolBuffers.Protoc',
+        'dotnet-sdk': 'Microsoft.DotNet.SDK',
+        'dotnet-8.0-sdk': 'Microsoft.DotNet.SDK.8',
+        'intellijidea-community': 'JetBrains.IntelliJIDEA.Community',
+        'nvm': 'CoreyButler.NVMforWindows',
+        'neovim': 'Neovim.Neovim',
+        'mysql.workbench': 'Oracle.MySQLWorkbench',
+        'minikube': 'Kubernetes.minikube',
+        'sqlite': 'SQLite.SQLite',
+        'visualstudio2022community': 'Microsoft.VisualStudio.2022.Community',
+        'composer': 'Composer.Composer',
+        'k6': 'k6.k6',
+        'k9s': 'Derailed.k9s',
+        'rust': 'Rustlang.Rustup',
+        'deno': 'DenoLand.Deno',
+        'pnpm': 'pnpm.pnpm',
+        'julia': 'Julialang.Julia',
+        'mongodb-compass': 'MongoDB.Compass.Community',
+        'kustomize': 'Kubernetes.kustomize',
+        'sublimetext4': 'SublimeHQ.SublimeText.4',
+        'skaffold': 'Google.Skaffold',
+        'argocd-cli': 'ArgoCD.ArgoCD',
+        'flux': 'FluxCD.Flux',
+        'bun': 'Oven-sh.Bun',
+        'golangci-lint': 'golangci-lint.golangci-lint',
+        'openssl': 'ShiningLight.OpenSSL',
+        'dotnet-8.0-runtime': 'Microsoft.DotNet.Runtime.8',
+        'discord.install': 'Discord.Discord',
+        'steam': 'Valve.Steam',
+        'epicgameslauncher': 'EpicGames.EpicGamesLauncher',
+        'ubisoft-connect': 'Ubisoft.Connect',
+        'goggalaxy': 'GOG.Galaxy',
+        'ea-app': 'ElectronicArts.EADesktop',
+        'playnite': 'Playnite.Playnite',
+        'itch': 'ItchIo.Itch',
+    };
     const state = {
         data: null,
         selected: [],
@@ -214,6 +358,13 @@
         return `choco install -y ${state.selected.join(' ')}`;
     }
 
+    function wingetCommand() {
+        const ids = state.selected.map((id) => WINGET_IDS[id]).filter(Boolean);
+        const missing = state.selected.filter((id) => !WINGET_IDS[id]);
+        const lines = ids.map((id) => `winget install --id ${id} --accept-package-agreements --accept-source-agreements`);
+        return { text: lines.join('\n'), missing };
+    }
+
     function renderCommand() {
         const command = commandText();
         el.bar.hidden = command === '';
@@ -222,6 +373,16 @@
                 ? ''
                 : `${String(state.selected.length).padStart(2, '0')} ${tr('selected')}`;
         if (command) el.output.textContent = command;
+
+        const winget = wingetCommand();
+        if (el.wingetOutput) {
+            el.wingetOutput.textContent = winget.text || tr('No winget id for this selection.');
+            el.wingetNote.hidden = winget.missing.length === 0;
+            el.wingetNote.textContent = winget.missing.length
+                ? `${winget.missing.length} ${tr('of these packages have no winget id; use the choco command for them.')}`
+                : '';
+            el.copyWinget.hidden = !winget.text;
+        }
     }
 
     /* --------------------------------------------------------------- copy */
@@ -274,6 +435,9 @@
     function cacheElements() {
         Object.assign(el, {
             installCommand: document.getElementById('install-command'),
+            wingetOutput: document.getElementById('command-winget'),
+            wingetNote: document.getElementById('winget-note'),
+            copyWinget: document.getElementById('command-copy-winget'),
             catalogSize: document.getElementById('catalog-size'),
             categories: document.getElementById('choco-cats'),
             grid: document.getElementById('choco-grid'),
@@ -320,6 +484,7 @@
         });
 
         el.copyCommand.addEventListener('click', () => handleCopy(el.copyCommand, commandText()));
+        el.copyWinget?.addEventListener('click', () => handleCopy(el.copyWinget, wingetCommand().text));
 
         document.querySelectorAll('[data-copy-target]').forEach((button) => {
             const target = document.getElementById(button.dataset.copyTarget);

@@ -185,11 +185,15 @@
 
                 <div class="command-bar" id="command-bar" hidden>
                     <div class="command-text">
-                        <span class="command-label">Your command</span>
+                        <span class="command-label">Chocolatey</span>
                         <code id="command-output"></code>
+                        <span class="command-label command-label-follow">winget</span>
+                        <code id="command-winget"></code>
+                        <span class="command-hint" id="winget-note" hidden></span>
                     </div>
                     <div class="command-actions">
                         <button class="button button-secondary" type="button" id="command-reset">Clear</button>
+                        <button class="button button-secondary" type="button" id="command-copy-winget" hidden>Copy winget</button>
                         <button class="button" type="button" id="command-copy">Copy command</button>
                     </div>
                 </div>
