@@ -61,7 +61,7 @@
             { group: 'Microsoft', logo: 'chocolatey', title: 'Chocolatey', hint: 'post-install', href: 'chocolatey.html', keys: 'chocolatey choco packages software' },
             { group: 'Microsoft', logo: 'activation', title: 'Activation', hint: 'MAS', href: 'activation.html', keys: 'activation activate mas kms hwid' },
             { group: 'Actions', title: 'Open the terminal', hint: '$', href: 'index.html#console', keys: 'terminal console shell cli' },
-            { group: 'Toolbox', title: 'Virtual machine builder (QEMU, Hyper-V, VirtualBox)', hint: 'tool', href: 'vm-builder.html', keys: 'vm virtual machine qemu hyperv virtualbox virt-install' },
+            { group: 'Toolbox', title: 'Virtual machine builder (ESXi, PVE, Workstation, VirtualBox)', hint: 'tool', href: 'vm-builder.html', keys: 'vm virtual machine esxi pve proxmox workstation virtualbox' },
             { group: 'Toolbox', title: 'Unattended Windows install (autounattend.xml)', hint: 'tool', href: 'unattend.html', keys: 'autounattend unattend answer file tpm bypass local account' },
             { group: 'Toolbox', title: 'Post-install commands (winget, apt, dnf…)', hint: 'tool', href: 'postinstall.html', keys: 'winget apt dnf pacman zypper post install software' },
             { group: 'Toolbox', title: 'JSON API', hint: 'api', href: 'api.html', keys: 'api json automation' },

@@ -106,7 +106,7 @@
         // The toolbox page's own utilities, which run in the browser.
         const browserTools = [
             item({ href: 'tools.html', name: 'Toolbox', version: 'index', sub: 'Every browser tool, one page each', logo: null }),
-            item({ href: 'vm-builder.html', name: 'Virtual machine builder', version: 'QEMU · Hyper-V', sub: 'Create-and-boot script for your hypervisor', logo: null }),
+            item({ href: 'vm-builder.html', name: 'Virtual machine builder', version: 'ESXi · PVE · Workstation', sub: 'Create-and-boot script for your hypervisor', logo: null }),
             item({ href: 'unattend.html', name: 'Unattended Windows install', version: 'XML', sub: 'Generate autounattend.xml', logo: null }),
             item({ href: 'postinstall.html', name: 'Post-install commands', version: 'winget · apt', sub: 'One command for your usual software', logo: null }),
             item({ href: 'api.html', name: 'JSON API', version: 'v1', sub: 'The whole catalogue for scripts', logo: null }),

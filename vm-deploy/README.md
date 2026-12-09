@@ -23,7 +23,7 @@ Windows 模板：Windows 10 22H2、Windows 11 24H2/23H2、Windows Server 2022。
 - 不下载、不上传 ISO。ESXi 的 `[datastore] path` 和 PVE 的 `storage:iso/file` 必须已经存在；Workstation 的 ISO 必须是本机可读路径。
 - 不做无人值守安装、不注入驱动、不做首次启动后的系统配置、不装软件。脚本只负责“创建 VM + 挂安装介质 + 启动安装程序”。
 - 不做删除、快照、克隆、迁移、清理等运维动作。
-- 不改动站点现有的页面、接口，也不改动 `js/tools.js` 里已有的 QEMU / virt-install / Hyper-V / VirtualBox 脚本生成逻辑。本工具是新增的 `vm-deploy/` 目录。
+- 不改动站点现有的页面、接口。本工具是新增的 `vm-deploy/` 目录；站点 `js/tools.js` 里的 VM builder 是另一套并列实现。
 
 ### 1.3 技术栈与理由
 
@@ -47,7 +47,7 @@ Windows 模板：Windows 10 22H2、Windows 11 24H2/23H2、Windows Server 2022。
 
 ### 1.4 和站点原来的 “Virtual machine builder” 是什么关系
 
-站点 `vm-builder.html` 仍然只做它原来做的事：选镜像和 hypervisor，生成一段可复制的 QEMU / Hyper-V / VirtualBox / virt-install 命令。本工具不替换它，也不改它的代码；它补的是“ESXi / PVE / Workstation 上的 Windows 部署”这一块，而且把参数固定成可保存、可复现的 plan。
+站点 `vm-builder.html` 仍然只做它原来做的事：选镜像和 hypervisor，生成一段可复制的 ESXi / PVE / Workstation / VirtualBox 命令。本工具不替换它；它补的是“ESXi / PVE / Workstation 上的 Windows 部署”这一块，而且把参数固定成可保存、可复现的 plan。
 
 ---
 
@@ -350,7 +350,7 @@ Python 桥在把 plan 交给脚本之前还会做一次结构检查和“无换�
 
 ### 6.4 关于“不改动现有 Linux 脚本逻辑”
 
-仓库里原有的 Linux 相关逻辑是 `js/tools.js` 中的 QEMU / virt-install / Hyper-V / VirtualBox 命令生成器。它没有被动过。本工具新增的 `scripts/platforms/*.sh` 是 ESXi/PVE/Workstation 的 Linux 参考实现；`scripts/platforms/*.ps1` 是它的 Windows 孪生实现。两边是并列新增，不是改写旧脚本。
+仓库里原有的 Linux 相关逻辑是 `js/tools.js` 中的 VM builder。本工具新增的 `scripts/platforms/*.sh` 是 ESXi/PVE/Workstation 的 Linux 参考实现；`scripts/platforms/*.ps1` 是它的 Windows 孪生实现。站点 VM builder 是另一套并列实现，本次按站点需求调整了它的平台列表；本工具的部署脚本未改。
 
 ### 6.5 测试怎么证明
 

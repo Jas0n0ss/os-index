@@ -333,33 +333,196 @@ ${component('Microsoft-Windows-Shell-Setup', `${account}        <OOBE>
     /* ------------------------------------------------------- VM builder */
 
     const HYPERVISORS = {
-        qemu: { label: 'QEMU', hosts: ['windows', 'macos', 'linux'] },
-        hyperv: { label: 'Hyper-V', hosts: ['windows'] },
+        esxi: { label: 'VMware ESXi', hosts: ['windows', 'macos', 'linux'] },
+        pve: { label: 'Proxmox VE', hosts: ['windows', 'macos', 'linux'] },
+        workstation: { label: 'VMware Workstation', hosts: ['windows', 'macos', 'linux'] },
         vbox: { label: 'VirtualBox', hosts: ['windows', 'macos', 'linux'] },
-        virt: { label: 'virt-install (KVM)', hosts: ['linux'] },
     };
 
     const hostName = { windows: 'Windows', macos: 'macOS', linux: 'Linux' };
+    const safeName = (name) => name.replace(/[^A-Za-z0-9_-]/g, '') || 'vm';
+    const windowsImage = (product, file) => product.platform === 'windows' || /windows/i.test(`${product.name} ${file.name}`);
+    const windows11 = (product, file) => /windows\s*11/i.test(`${product.name} ${file.name}`);
+    const serverImage = (product, file) => /server/i.test(`${product.name} ${file.name}`);
+    const server2022 = (product, file) => /server\s*202[2-9]/i.test(`${product.name} ${file.name}`);
 
-    function vmScript({ product, file, host, hyper, name, cpu, ram, disk }) {
+    // Platform-native guest OS ids. The builder has no edition picker, so the
+    // product name is the best hint; the generated script says where to adjust it.
+    const guestOsFor = (hyper, product, file) => {
+        const win = windowsImage(product, file);
+        if (!win) {
+            if (hyper === 'esxi') return 'otherGuest64';
+            if (hyper === 'pve') return 'l26';
+            if (hyper === 'workstation') return 'other-64';
+            return 'Linux_64';
+        }
+        if (hyper === 'esxi') {
+            if (server2022(product, file)) return 'windows2022srvNext_64Guest';
+            if (serverImage(product, file)) return 'windows2019srv_64Guest';
+            return windows11(product, file) ? 'windows11_64Guest' : 'windows9_64Guest';
+        }
+        if (hyper === 'pve') {
+            return windows11(product, file) || server2022(product, file) ? 'win11' : 'win10';
+        }
+        if (hyper === 'workstation') {
+            if (server2022(product, file)) return 'windows2019srvnext-64';
+            if (serverImage(product, file)) return 'windows2019srv-64';
+            return windows11(product, file) ? 'windows11-64' : 'windows9-64';
+        }
+        return windows11(product, file) ? 'Windows11_64' : 'Windows10_64';
+    };
+
+    const scriptExtension = (hyper, host) => (hyper === 'pve' || host !== 'windows' ? 'sh' : 'ps1');
+    const vmrunType = (host) => (host === 'macos' ? 'fusion' : 'ws');
+
+    function esxiScript({ product, file, host, name, cpu, ram, disk }) {
+        const safe = safeName(name);
+        const guest = guestOsFor('esxi', product, file);
         const iso = file.name;
-        const qemuArch = /arm64|aarch64/.test(file.arch) ? 'aarch64' : 'x86_64';
-        const safe = name.replace(/[^A-Za-z0-9_-]/g, '') || 'vm';
-        if (hyper === 'qemu') {
-            const accel = host === 'windows' ? 'whpx' : host === 'macos' ? 'hvf' : 'kvm';
-            const head = host === 'windows'
-                ? `qemu-img create -f qcow2 "${safe}.qcow2" ${disk}G\nqemu-system-${qemuArch} -accel ${accel} -m ${ram * 1024} -smp ${cpu} -drive file="${safe}.qcow2",if=virtio -cdrom "${iso}" -boot d -nic user,model=virtio-net-pci -display default`
-                : `qemu-img create -f qcow2 '${safe}.qcow2' ${disk}G\nqemu-system-${qemuArch} -accel ${accel} -m ${ram * 1024} -smp ${cpu} \\\n  -drive file='${safe}.qcow2',if=virtio -cdrom '${iso}' -boot d \\\n  -nic user,model=virtio-net-pci -display default`;
-            return `# QEMU on ${hostName[host]} — run in the folder with ${iso}\n${head}`;
+        const win11 = windows11(product, file);
+        const vtpms = win11
+            ? '\n# govc cannot add a vTPM; add one in the vSphere Client before powering on Windows 11.'
+            : '';
+        if (host === 'windows') {
+            const secure = win11 ? '\ngovc device.boot -vm $VM -firmware efi -secure=true' : '';
+            return `# VMware ESXi — run in PowerShell where govc is on PATH.
+# The ISO must already be on the datastore; edit datastore1 and "VM Network" below.
+$env:GOVC_URL = "https://esxi.example.com/sdk"
+$env:GOVC_USERNAME = "root"
+$env:GOVC_PASSWORD = "change-me"
+$env:GOVC_INSECURE = "1"
+
+$VM = "${safe}"
+$ISO = "[datastore1] ISO/${iso}"
+govc vm.create -on=false -g ${guest} -c ${cpu} -m ${ram * 1024} -disk ${disk}GB -disk-datastore datastore1 -net "VM Network" -net.adapter e1000e -firmware efi -iso $ISO $VM
+govc device.boot -vm $VM -order "cdrom,disk"${secure}
+govc vm.power -on $VM${vtpms}`;
         }
-        if (hyper === 'hyperv') {
-            return `# Hyper-V on Windows — run as Administrator in the folder with ${iso}\n$vm = "${safe}"\nNew-VM -Name $vm -Generation 2 -MemoryStartupBytes ${ram}GB -NewVHDPath "$PWD\\${safe}.vhdx" -NewVHDSizeBytes ${disk}GB\nSet-VMProcessor $vm -Count ${cpu}\nSet-VMMemory $vm -StartupBytes ${ram}GB -DynamicMemoryEnabled $true\nAdd-VMDvdDrive -VMName $vm -Path "$PWD\\${iso}"\nSet-VMFirmware $vm -FirstBootDevice (Get-VMDvdDrive -VMName $vm) -SecureBootTemplate MicrosoftUEFICertificateAuthority\nStart-VM $vm`;
+        const secure = win11 ? '\ngovc device.boot -vm "$VM" -firmware efi -secure=true' : '';
+        return `# VMware ESXi — run where govc is installed.
+# The ISO must already be on the datastore; edit datastore1 and "VM Network" below.
+export GOVC_URL="https://esxi.example.com/sdk"
+export GOVC_USERNAME="root"
+export GOVC_PASSWORD="change-me"
+export GOVC_INSECURE=1
+
+VM="${safe}"
+ISO="[datastore1] ISO/${iso}"
+govc vm.create -on=false -g ${guest} -c ${cpu} -m ${ram * 1024} -disk ${disk}GB \\
+  -disk-datastore datastore1 -net "VM Network" -net.adapter e1000e \\
+  -firmware efi -iso "$ISO" "$VM"
+govc device.boot -vm "$VM" -order "cdrom,disk"${secure}
+govc vm.power -on "$VM"${vtpms}`;
+    }
+
+    function pveScript({ product, file, name, cpu, ram, disk }) {
+        const safe = safeName(name);
+        const guest = guestOsFor('pve', product, file);
+        const win = windowsImage(product, file);
+        const win11 = windows11(product, file) || server2022(product, file);
+        const options = [
+            `--name "${safe}"`,
+            `--ostype ${guest}`,
+            `--cores ${cpu}`,
+            `--memory ${ram * 1024}`,
+            '--scsihw virtio-scsi-single',
+            `--scsi0 "local-lvm:${disk}"`,
+            '--net0 "virtio,bridge=vmbr0"',
+            '--agent enabled=1',
+            '--ide2 "$ISO,media=cdrom"',
+            '--boot order=ide2',
+        ];
+        if (win) {
+            options.push('--ide0 "local:iso/virtio-win.iso,media=cdrom"');
+            options.push('--machine q35 --bios ovmf --efidisk0 "local-lvm:1,efitype=4m,pre-enrolled-keys=1"');
+            if (win11) options.push('--tpmstate0 "local-lvm:1,version=v2.0"');
         }
-        if (hyper === 'vbox') {
-            const ostype = product.platform === 'windows' || /windows/i.test(iso) ? 'Windows11_64' : 'Linux_64';
-            return `# VirtualBox on ${hostName[host]} — run in the folder with ${iso}\nVBoxManage createvm --name "${safe}" --ostype ${ostype} --register\nVBoxManage modifyvm "${safe}" --memory ${ram * 1024} --cpus ${cpu} --firmware efi --nic1 nat\nVBoxManage createmedium disk --filename "${safe}.vdi" --size ${disk * 1024}\nVBoxManage storagectl "${safe}" --name SATA --add sata --controller IntelAhci\nVBoxManage storageattach "${safe}" --storagectl SATA --port 0 --type hdd --medium "${safe}.vdi"\nVBoxManage storageattach "${safe}" --storagectl SATA --port 1 --type dvddrive --medium "${iso}"\nVBoxManage startvm "${safe}"`;
+        return [
+            '# Proxmox VE — run on the PVE node.',
+            '# Or prefix each qm line with: ssh root@pve-node',
+            '# Edit VMID, local-lvm and vmbr0 to match your node; the ISO must be in local:iso/.',
+            'VMID=200',
+            `ISO="local:iso/${file.name}"`,
+            '# The second CD (ide0) is the VirtIO driver ISO for Windows.',
+            `qm create "$VMID" ${options.join(' ')}`,
+            'qm start "$VMID"',
+        ].join('\n');
+    }
+
+    function workstationScript({ product, file, host, name, cpu, ram, disk }) {
+        const safe = safeName(name);
+        const guest = guestOsFor('workstation', product, file);
+        const win11 = windows11(product, file);
+        const vmx = [
+            '.encoding = "UTF-8"',
+            'config.version = "8"',
+            'virtualHW.version = "20"',
+            `displayName = "${safe}"`,
+            `guestOS = "${guest}"`,
+            `memsize = "${ram * 1024}"`,
+            `numvcpus = "${cpu}"`,
+            `cpuid.coresPerSocket = "${cpu}"`,
+            'firmware = "efi"',
+            ...(win11 ? ['uefi.secureBoot.enabled = "TRUE"', 'managedVM.autoAddVTPM = "software"'] : []),
+            `nvram = "${safe}.nvram"`,
+            'bios.bootDelay = "3000"',
+            'bios.bootOrder = "cdrom,hdd"',
+            'scsi0.present = "TRUE"',
+            'scsi0.virtualDev = "lsisas1068"',
+            'scsi0:0.present = "TRUE"',
+            `scsi0:0.fileName = "${safe}.vmdk"`,
+            'ide1:0.present = "TRUE"',
+            'ide1:0.fileName = "$ISO"',
+            'ide1:0.deviceType = "cdrom-image"',
+            'ide1:0.startConnected = "TRUE"',
+            'ethernet0.present = "TRUE"',
+            'ethernet0.virtualDev = "e1000e"',
+            'ethernet0.connectionType = "nat"',
+            'ethernet0.addressType = "generated"',
+            'ethernet0.startConnected = "TRUE"',
+        ];
+        const note = win11 ? '\n# Windows 11: Workstation auto-adds a software vTPM (managedVM.autoAddVTPM).' : '';
+        if (host === 'windows') {
+            return `# VMware Workstation — run in PowerShell in the folder with the ISO.
+$Name = "${safe}"
+$Iso = (Join-Path (Get-Location) "${file.name}")
+vmware-vdiskmanager.exe -c -s ${disk}GB -a lsilogic -t 0 "$Name.vmdk"
+$vmx = @"
+${vmx.join('\n')}
+"@
+$utf8 = New-Object System.Text.UTF8Encoding($false)
+[IO.File]::WriteAllText((Join-Path (Get-Location) "$Name.vmx"), $vmx, $utf8)
+vmrun.exe -T ws start "$Name.vmx"${note}`;
         }
-        return `# virt-install on Linux — run in the folder with ${iso}\nsudo virt-install --name "${safe}" --memory ${ram * 1024} --vcpus ${cpu} \\\n  --disk size=${disk},format=qcow2 --cdrom "$PWD/${iso}" \\\n  --os-variant detect=on,require=off --graphics spice --boot uefi`;
+        return `# VMware Workstation/Fusion — run in the folder with the ISO.
+NAME="${safe}"
+ISO="$PWD/${file.name}"
+vmware-vdiskmanager -c -s ${disk}GB -a lsilogic -t 0 "$NAME.vmdk"
+cat > "$NAME.vmx" <<EOF
+${vmx.join('\n')}
+EOF
+vmrun -T ${vmrunType(host)} start "$NAME.vmx"${note}`;
+    }
+
+    function virtualBoxScript({ product, file, host, name, cpu, ram, disk }) {
+        const safe = safeName(name);
+        const iso = file.name;
+        const ostype = guestOsFor('vbox', product, file);
+        return `# VirtualBox on ${hostName[host]} — run in the folder with ${iso}
+VBoxManage createvm --name "${safe}" --ostype ${ostype} --register
+VBoxManage modifyvm "${safe}" --memory ${ram * 1024} --cpus ${cpu} --firmware efi --nic1 nat
+VBoxManage createmedium disk --filename "${safe}.vdi" --size ${disk * 1024}
+VBoxManage storagectl "${safe}" --name SATA --add sata --controller IntelAhci
+VBoxManage storageattach "${safe}" --storagectl SATA --port 0 --type hdd --medium "${safe}.vdi"
+VBoxManage storageattach "${safe}" --storagectl SATA --port 1 --type dvddrive --medium "${iso}"
+VBoxManage startvm "${safe}"`;
+    }
+
+    function vmScript(context) {
+        if (context.hyper === 'esxi') return esxiScript(context);
+        if (context.hyper === 'pve') return pveScript(context);
+        if (context.hyper === 'workstation') return workstationScript(context);
+        return virtualBoxScript(context);
     }
 
     function vmBuilder() {
@@ -367,7 +530,7 @@ ${component('Microsoft-Windows-Shell-Setup', `${account}        <OOBE>
         if (!root) return;
         root.innerHTML = `
             <header class="tool-head"><h2 id="vm-builder-title">${esc(tr('Virtual machine builder'))}</h2></header>
-            <p class="tool-lede">${esc(tr('Pick an image, a hypervisor and the resources; get a script that creates the VM and boots the installer. Run it in the folder that holds the ISO.'))}</p>
+            <p class="tool-lede">${esc(tr('Pick an image, a hypervisor and the resources; get a create-and-boot script for that platform.'))}</p>
             <div class="wizard">
                 <label class="iso-field"><span>${esc(tr('Image'))}</span><select class="tool-input" id="vm-product"></select></label>
                 <label class="iso-field"><span>${esc(tr('Host'))}</span>
@@ -417,6 +580,10 @@ ${component('Microsoft-Windows-Shell-Setup', `${account}        <OOBE>
                 }
             });
             createButton.addEventListener('click', async () => {
+                if (current?.hyper === 'esxi' || current?.hyper === 'pve') {
+                    progressEl.textContent = tr('ESXi and Proxmox VE need the ISO on the target storage; use Download script.');
+                    return;
+                }
                 if (!current?.iso?.url) {
                     progressEl.textContent = tr('This image has no direct URL to download.');
                     return;
@@ -467,18 +634,26 @@ ${component('Microsoft-Windows-Shell-Setup', `${account}        <OOBE>
                 disk: Math.max(8, Math.min(4096, Number($('#vm-disk').value) || 40)),
             });
             output.textContent = script;
-            const filename = `${($('#vm-name').value || 'vm').replace(/[^A-Za-z0-9_-]/g, '') || 'vm'}-${hyperSelect.value}.${hostSelect.value === 'windows' ? 'ps1' : 'sh'}`;
+            const hyper = hyperSelect.value;
+            const remote = hyper === 'esxi' || hyper === 'pve';
+            const filename = `${($('#vm-name').value || 'vm').replace(/[^A-Za-z0-9_-]/g, '') || 'vm'}-${hyper}.${scriptExtension(hyper, hostSelect.value)}`;
             $('#vm-download').dataset.filename = filename;
             $('#vm-copy').dataset.copy = script;
-            $('#vm-hint').textContent = `${product.name} ${release.label} · ${file.name}`;
+            const targetHint = hyper === 'pve'
+                ? ' · shell script for the PVE node; ISO must be in its ISO storage'
+                : hyper === 'esxi'
+                    ? ' · ISO must be on the datastore'
+                    : '';
+            $('#vm-hint').textContent = `${product.name} ${release.label} · ${file.name}${targetHint}`;
+            if (!desktop) desktopNote.hidden = remote;
             current = {
                 script,
                 filename,
                 host: hostSelect.value,
-                hyper: hyperSelect.value,
+                hyper,
                 iso: { url: officialUrl(product, file), name: file.name, sha256: file.sha256 ?? null },
             };
-            createButton.hidden = !(desktop && current.iso.url);
+            createButton.hidden = !(desktop && current.iso.url && !remote);
         };
 
         hostSelect.addEventListener('change', () => { syncHypervisors(); render(); });

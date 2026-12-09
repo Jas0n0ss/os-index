@@ -33,7 +33,7 @@ Pages
 | `activation.html` | Step-by-step guide to the MAS one-line command for Windows and Office |
 | `uup.html` | Build a Windows ISO from Windows Update packages with UUP dump: the site flow, the scripts for Windows / Linux / macOS, and the oscdimg / mkisofs commands |
 | `tools.html` | Toolbox index: links to the four standalone browser tools |
-| `vm-builder.html` | Virtual machine builder: QEMU, Hyper-V, VirtualBox and virt-install scripts |
+| `vm-builder.html` | Virtual machine builder: ESXi, Proxmox VE, Workstation and VirtualBox scripts |
 | `unattend.html` | Unattended Windows install: generate `autounattend.xml` |
 | `postinstall.html` | Post-install commands: winget and Linux package-manager lines |
 | `api.html` | JSON API reference for the catalogue |
@@ -265,7 +265,7 @@ Toolbox (tools.html)
 The toolbox is now an index; each remaining tool has its own page.
 
 - **Virtual machine builder** (`vm-builder.html`) — pick an image, host (Windows / macOS / Linux),
-  hypervisor (QEMU, Hyper-V, VirtualBox, virt-install) and resources; the page emits the
+  hypervisor (ESXi, Proxmox VE, VMware Workstation, VirtualBox) and resources; the page emits the
   create-and-boot script for that host, copyable or downloadable as `.ps1` / `.sh`.
 - **Unattended Windows install** (`unattend.html`) — builds `autounattend.xml`: edition, language,
   local account, optional TPM/Secure Boot/RAM check bypass, no-network OOBE, optional disk wipe.
