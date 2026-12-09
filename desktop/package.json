@@ -9,7 +9,7 @@
   "scripts": {
     "start": "electron .",
     "smoke": "electron . --smoke",
-    "dist": "electron-builder --publish never",
+    "dist": "electron-builder --config electron-builder.config.cjs --publish never",
     "test": "node --test test/validate.test.js test/download.test.js"
   },
   "devDependencies": {

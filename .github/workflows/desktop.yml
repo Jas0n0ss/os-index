@@ -28,6 +28,14 @@ jobs:
       APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
       WIN_CSC_LINK: ${{ secrets.WIN_CSC_LINK }}
       WIN_CSC_KEY_PASSWORD: ${{ secrets.WIN_CSC_KEY_PASSWORD }}
+      # Azure Trusted Signing. AZURE_SIGNING_ENDPOINT decides whether it is used.
+      AZURE_TENANT_ID: ${{ secrets.AZURE_TENANT_ID }}
+      AZURE_CLIENT_ID: ${{ secrets.AZURE_CLIENT_ID }}
+      AZURE_CLIENT_SECRET: ${{ secrets.AZURE_CLIENT_SECRET }}
+      AZURE_SIGNING_ENDPOINT: ${{ secrets.AZURE_SIGNING_ENDPOINT }}
+      AZURE_SIGNING_ACCOUNT: ${{ secrets.AZURE_SIGNING_ACCOUNT }}
+      AZURE_SIGNING_PROFILE: ${{ secrets.AZURE_SIGNING_PROFILE }}
+      AZURE_SIGNING_PUBLISHER: ${{ secrets.AZURE_SIGNING_PUBLISHER }}
     steps:
       - name: Check out the repository
         uses: actions/checkout@v4
@@ -55,9 +63,9 @@ jobs:
             if [ -z "${!name}" ]; then unset "$name"; fi
           done
           case "${{ matrix.os }}" in
-            macos-latest) npx electron-builder --mac --universal --publish never ;;
-            windows-latest) npx electron-builder --win --x64 --publish never ;;
-            *) npx electron-builder --linux --x64 --publish never ;;
+            macos-latest) npx electron-builder --config electron-builder.config.cjs --mac --universal --publish never ;;
+            windows-latest) npx electron-builder --config electron-builder.config.cjs --win --x64 --publish never ;;
+            *) npx electron-builder --config electron-builder.config.cjs --linux --x64 --publish never ;;
           esac
 
       - name: Upload the installers

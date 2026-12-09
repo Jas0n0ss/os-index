@@ -36,33 +36,68 @@ uploads them as artifacts; code signing is deliberately left off.
 
 ## Signing and notarization
 
-The build signs and notarizes when the repository has the matching secrets, and stays
-unsigned otherwise (local builds, forks, pull requests). Nothing is hard-coded, so a release
-built today is reproducible without the keys — it just shows the Gatekeeper/SmartScreen warning.
+Both ecosystems are optional. When the secrets are missing the build is unsigned and still
+succeeds — that is the development path described at the end of this section.
 
-| Secret | What it is |
+### Windows — Azure Trusted Signing (recommended)
+
+Trusted Signing is a Microsoft service: no USB token, works on hosted runners, about
+$9.99/month after a free trial, and the certificate is issued after an identity validation.
+
+1. In the Azure portal create a **Trusted Signing** account (e.g. region East US) and complete
+   **Identity validation** (individual or organization; business documents, a few days).
+2. Create a **Certificate profile** of type *Public Trust*. Note its **publisher name** and the
+   account endpoint, `https://<region>.codesigning.azure.net/`.
+3. Create an Entra ID **app registration**, add a client secret, then assign the service
+   principal the role **Trusted Signing Certificate Profile Signer** on the Trusted Signing
+   account (Access control → Add role assignment).
+4. Add these repository secrets:
+
+| Secret | Value |
 | --- | --- |
-| `MAC_CSC_LINK` | base64 of the Developer ID Application `.p12`, or a file URL |
-| `MAC_CSC_KEY_PASSWORD` | password of that `.p12` |
-| `APPLE_ID` | Apple ID used for notarization |
-| `APPLE_APP_SPECIFIC_PASSWORD` | app-specific password for that Apple ID |
-| `APPLE_TEAM_ID` | the 10-character team id |
-| `WIN_CSC_LINK` | base64 of the Windows code-signing `.pfx`, or a file URL |
-| `WIN_CSC_KEY_PASSWORD` | password of that `.pfx` |
+| `AZURE_TENANT_ID` | Entra tenant id |
+| `AZURE_CLIENT_ID` | app registration client id |
+| `AZURE_CLIENT_SECRET` | client secret value |
+| `AZURE_SIGNING_ENDPOINT` | `https://<region>.codesigning.azure.net/` |
+| `AZURE_SIGNING_ACCOUNT` | Trusted Signing account name |
+| `AZURE_SIGNING_PROFILE` | certificate profile name |
+| `AZURE_SIGNING_PUBLISHER` | publisher name from the certificate profile |
 
-`build/notarize.js` runs as electron-builder's `afterSign` hook, checks the three `APPLE_*`
-variables and skips (with a log line) when they are missing. `hardenedRuntime` and the
-entitlements in `build/entitlements.mac.plist` are always applied to signed builds.
+`electron-builder.config.cjs` only adds `win.azureSignOptions` when `AZURE_SIGNING_ENDPOINT` is
+set; electron-builder then installs the `TrustedSigning` PowerShell module on the runner and
+signs both the app executable and the installer. The old `.pfx` route (`WIN_CSC_LINK`,
+`WIN_CSC_KEY_PASSWORD`) still works but is only practical with a cloud-HSM certificate.
 
-Export the macOS certificate from Keychain as `.p12` and base64 it:
+### macOS — Developer ID
+
+Needs the paid Apple Developer Program ($99/year): a **Developer ID Application** certificate
+exported as `.p12`, the Team ID, and an app-specific password. Add `MAC_CSC_LINK`,
+`MAC_CSC_KEY_PASSWORD`, `APPLE_ID`, `APPLE_APP_SPECIFIC_PASSWORD`, `APPLE_TEAM_ID`.
+
+`build/notarize.js` runs as electron-builder's `afterSign` hook and notarizes only when the three
+`APPLE_*` variables exist; otherwise it logs one line and continues. `hardenedRuntime` and the
+entitlements in `build/entitlements.mac.plist` are applied to signed builds.
 
 ```bash
 base64 -i DeveloperID.p12 | pbcopy   # paste into MAC_CSC_LINK
 ```
 
-For Windows, export the certificate as `.pfx` and base64 it the same way into `WIN_CSC_LINK`.
-EV certificates and Azure Trusted Signing need extra configuration; the plain `.pfx` path is
-what this workflow covers.
+### Developing without an Apple account
+
+You do not need the $99 program while testing. The macOS build is unsigned (and not notarized),
+so Gatekeeper blocks a plain double-click on another Mac. Either:
+
+```bash
+xattr -dr com.apple.quarantine "/Applications/os404x VM Builder.app"
+open "/Applications/os404x VM Builder.app"
+```
+
+or right-click the app → **Open** → **Open** once. Running from source (`npm start`) never goes
+through Gatekeeper at all, because Electron itself is signed by the Electron project.
+
+A self-signed certificate or `codesign -s -` does **not** remove the warning on other machines;
+only a Developer ID + notarization does. The workflow is already wired for that, so buying the
+program later needs no code change.
 
 ## Releases
 
