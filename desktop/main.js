@@ -41,7 +41,7 @@ function createWindow() {
         },
     });
 
-    win.loadURL(`${SITE}/tools.html#vm-builder`);
+    win.loadURL(`${SITE}/vm-builder.html`);
 
     win.webContents.setWindowOpenHandler(({ url }) => {
         if (url.startsWith('https://')) shell.openExternal(url);
@@ -88,7 +88,7 @@ app.whenReady().then(() => {
         }
 
         const win = BrowserWindow.fromWebContents(event.sender);
-        const dir = path.join(app.getPath('downloads'), 'os404x-vm-builder');
+        const dir = path.join(app.getPath('downloads'), 'virtual-machine-deploy-selector');
         try {
             send(win, { phase: 'download', percent: 0, text: job.iso.name });
             const iso = await downloadIso({

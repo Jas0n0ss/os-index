@@ -1,9 +1,9 @@
-# os.404x.io VM Builder (desktop helper)
+# Virtual Machine Deploy Selector (desktop helper)
 
-A small Electron window around the VM builder on <https://os.404x.io/tools.html#vm-builder>.
+A small Electron window around the VM builder on <https://os.404x.io/vm-builder.html>.
 The page still does the choosing; the helper does what a browser cannot:
 
-1. downloads the ISO to `~/Downloads/os404x-vm-builder/` (resumable, with a progress bar in the page),
+1. downloads the ISO to `~/Downloads/virtual-machine-deploy-selector/` (resumable, with a progress bar in the page),
 2. verifies the SHA-256 against the catalogue before using it,
 3. writes the generated script next to the ISO and opens it in a real terminal
    (PowerShell on Windows, Terminal on macOS, the default terminal on Linux).
@@ -30,16 +30,44 @@ npm run dist
 ```
 
 `electron-builder` writes `dist/` with a `.dmg`/`.zip` on macOS, an NSIS installer and `.zip`
-on Windows, and an AppImage/`.deb` on Linux. The GitHub workflow
-`.github/workflows/desktop.yml` builds all three on a tag `desktop-v*` (or by hand) and
-uploads them as artifacts; code signing is deliberately left off.
+on Windows, and an AppImage/`.deb` on Linux, all named
+`virtual-machine-deploy-selector-<version>-…`. The GitHub workflow
+`.github/workflows/desktop.yml` builds all three on a tag `desktop-v*` (or by hand), uploads
+them as artifacts and creates a release; signing is optional and explained below.
 
 ## Signing and notarization
 
 Both ecosystems are optional. When the secrets are missing the build is unsigned and still
 succeeds — that is the development path described at the end of this section.
 
-### Windows — Azure Trusted Signing (recommended)
+### Windows — SSL.com eSigner (recommended)
+
+SSL.com issues a code-signing certificate whose private key stays in their cloud HSM, so the
+runner never holds a `.pfx` and no USB token is involved. After buying the certificate and
+enabling eSigner:
+
+1. In the SSL.com portal open **eSigner → Code Signing**, and note the **credential ID** of the
+   certificate and the **TOTP secret** (the base32 seed used for 2FA automation).
+2. Add these repository secrets:
+
+| Secret | Value |
+| --- | --- |
+| `SSLCOM_USERNAME` | SSL.com account e-mail |
+| `SSLCOM_PASSWORD` | account password |
+| `SSLCOM_CREDENTIAL_ID` | eSigner credential id |
+| `SSLCOM_TOTP_SECRET` | eSigner TOTP secret (base32) |
+| `SSLCOM_ENVIRONMENT` | `PROD`, or `TEST` for the demo account |
+
+The workflow downloads CodeSignTool 1.3.0 on the Windows runner and sets `SSLCOM_JAR`. Two
+hooks in `build/` sign with `java -jar code_sign_tool-1.3.0.jar sign …`:
+
+- `after-pack.js` signs the app executable **before** NSIS embeds it, so the installed app is
+  signed too;
+- `after-all-artifacts.js` signs the setup `.exe` that the user downloads.
+
+If `AZURE_SIGNING_ENDPOINT` is also set, Azure wins and the SSL.com hooks stay off.
+
+### Windows — Azure Trusted Signing (alternative)
 
 Trusted Signing is a Microsoft service: no USB token, works on hosted runners, about
 $9.99/month after a free trial, and the certificate is issued after an identity validation.
@@ -88,8 +116,8 @@ You do not need the $99 program while testing. The macOS build is unsigned (and 
 so Gatekeeper blocks a plain double-click on another Mac. Either:
 
 ```bash
-xattr -dr com.apple.quarantine "/Applications/os404x VM Builder.app"
-open "/Applications/os404x VM Builder.app"
+xattr -dr com.apple.quarantine "/Applications/Virtual Machine Deploy Selector.app"
+open "/Applications/Virtual Machine Deploy Selector.app"
 ```
 
 or right-click the app → **Open** → **Open** once. Running from source (`npm start`) never goes

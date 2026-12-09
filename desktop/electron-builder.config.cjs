@@ -32,4 +32,9 @@ if (endpoint) {
     };
 }
 
-module.exports = { ...pkg.build, win };
+module.exports = {
+    ...pkg.build,
+    win,
+    afterPack: 'build/after-pack.js',
+    afterAllArtifactBuild: 'build/after-all-artifacts.js',
+};

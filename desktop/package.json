@@ -1,6 +1,6 @@
 {
   "name": "os404x-desktop",
-  "productName": "os404x VM Builder",
+  "productName": "Virtual Machine Deploy Selector",
   "version": "0.1.2",
   "private": true,
   "description": "Download an ISO, verify it and create the VM from os.404x.io.",
@@ -18,8 +18,8 @@
     "electron-builder": "^26.18.0"
   },
   "build": {
-    "appId": "io.404x.os.vmbuilder",
-    "productName": "os404x VM Builder",
+    "appId": "io.404x.vm-deploy-selector",
+    "productName": "Virtual Machine Deploy Selector",
     "files": [
       "main.js",
       "preload.js",
@@ -49,7 +49,7 @@
       "gatekeeperAssess": false,
       "entitlements": "build/entitlements.mac.plist",
       "entitlementsInherit": "build/entitlements.mac.plist",
-      "artifactName": "os404x-vm-builder-${version}-${arch}.${ext}"
+      "artifactName": "virtual-machine-deploy-selector-${version}-${arch}.${ext}"
     },
     "win": {
       "target": [
@@ -66,7 +66,7 @@
           ]
         }
       ],
-      "artifactName": "os404x-vm-builder-${version}-win-${arch}.${ext}"
+      "artifactName": "virtual-machine-deploy-selector-${version}-win-${arch}.${ext}"
     },
     "linux": {
       "target": [
@@ -85,8 +85,8 @@
       ],
       "category": "Utility",
       "maintainer": "os.404x.io <noreply@404x.io>",
-      "syncDesktopName": true,
-      "artifactName": "os404x-vm-builder-${version}-linux-${arch}.${ext}"
+      "artifactName": "virtual-machine-deploy-selector-${version}-linux-${arch}.${ext}",
+      "syncDesktopName": true
     },
     "afterSign": "build/notarize.js"
   },
@@ -95,5 +95,5 @@
     "name": "os.404x.io",
     "email": "noreply@404x.io"
   },
-  "desktopName": "os404x-vm-builder.desktop"
+  "desktopName": "virtual-machine-deploy-selector.desktop"
 }

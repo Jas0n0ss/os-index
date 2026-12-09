@@ -36,6 +36,12 @@ jobs:
       AZURE_SIGNING_ACCOUNT: ${{ secrets.AZURE_SIGNING_ACCOUNT }}
       AZURE_SIGNING_PROFILE: ${{ secrets.AZURE_SIGNING_PROFILE }}
       AZURE_SIGNING_PUBLISHER: ${{ secrets.AZURE_SIGNING_PUBLISHER }}
+      # SSL.com eSigner (CodeSignTool). Azure takes precedence when configured.
+      SSLCOM_USERNAME: ${{ secrets.SSLCOM_USERNAME }}
+      SSLCOM_PASSWORD: ${{ secrets.SSLCOM_PASSWORD }}
+      SSLCOM_CREDENTIAL_ID: ${{ secrets.SSLCOM_CREDENTIAL_ID }}
+      SSLCOM_TOTP_SECRET: ${{ secrets.SSLCOM_TOTP_SECRET }}
+      SSLCOM_ENVIRONMENT: ${{ secrets.SSLCOM_ENVIRONMENT }}
     steps:
       - name: Check out the repository
         uses: actions/checkout@v4
@@ -52,6 +58,18 @@ jobs:
       - name: Test
         working-directory: desktop
         run: npm test
+
+      - name: Install SSL.com CodeSignTool
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: |
+          if (-not $env:SSLCOM_USERNAME) {
+            Write-Host "SSL.com secrets are not set; the Windows build stays unsigned."
+            exit 0
+          }
+          Invoke-WebRequest "https://github.com/SSLcom/CodeSignTool/releases/download/v1.3.0/CodeSignTool-v1.3.0-windows.zip" -OutFile CodeSignTool.zip
+          Expand-Archive CodeSignTool.zip -DestinationPath .
+          "SSLCOM_JAR=$PWD\CodeSignTool-v1.3.0\jar\code_sign_tool-1.3.0.jar" | Out-File -FilePath $env:GITHUB_ENV -Append
 
       - name: Build
         working-directory: desktop
