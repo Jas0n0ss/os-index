@@ -40,7 +40,34 @@ them as artifacts and creates a release; signing is optional and explained below
 Both ecosystems are optional. When the secrets are missing the build is unsigned and still
 succeeds — that is the development path described at the end of this section.
 
-### Windows — SSL.com eSigner (recommended)
+### Windows — SignPath.io (free for open source)
+
+SignPath signs in their cloud and returns the signed files; nothing secret lands on the runner.
+The free [SignPath Foundation](https://signpath.org/) programme covers open-source projects
+(public repository, OSI licence, GitHub-hosted runners). Paid plans exist for private repos.
+
+1. Install the [SignPath GitHub App](https://github.com/apps/signpath) and link the repository.
+2. Create an organization and a project; note the project slug and create a signing policy
+   (for example `release-signing`).
+3. Add an artifact configuration with slug `windows-exe` and the body from
+   `signpath/windows-exe.xml`.
+4. Create an API token with submitter permission for that project.
+5. Add the secrets:
+
+| Secret | Value |
+| --- | --- |
+| `SIGNPATH_API_TOKEN` | API token |
+| `SIGNPATH_ORGANIZATION_ID` | organization id |
+| `SIGNPATH_PROJECT_SLUG` | project slug |
+| `SIGNPATH_POLICY_SLUG` | signing policy slug |
+| `SIGNPATH_CONFIG_SLUG` | artifact configuration slug (`windows-exe`) |
+
+When the token is present the Windows job builds the app once, signs the executable, rebuilds
+the NSIS installer from the signed `win-unpacked` (`--prepackaged`), then signs the installer —
+so both the installed app and the download are signed. SignPath takes precedence over Azure and
+SSL.com.
+
+### Windows — SSL.com eSigner
 
 SSL.com issues a code-signing certificate whose private key stays in their cloud HSM, so the
 runner never holds a `.pfx` and no USB token is involved. After buying the certificate and
@@ -65,9 +92,9 @@ hooks in `build/` sign with `java -jar code_sign_tool-1.3.0.jar sign …`:
   signed too;
 - `after-all-artifacts.js` signs the setup `.exe` that the user downloads.
 
-If `AZURE_SIGNING_ENDPOINT` is also set, Azure wins and the SSL.com hooks stay off.
+If `AZURE_SIGNING_ENDPOINT` is also set, Azure wins over SSL.com; SignPath wins over both when its token is present.
 
-### Windows — Azure Trusted Signing (alternative)
+### Windows — Azure Trusted Signing
 
 Trusted Signing is a Microsoft service: no USB token, works on hosted runners, about
 $9.99/month after a free trial, and the certificate is issued after an identity validation.
@@ -158,11 +185,14 @@ PowerShell/bash script and can do what the user can do. Read it before running i
 
 ## Requirements on the host
 
-| Hypervisor | Windows | macOS | Linux |
+| Platform | Windows | macOS | Linux |
 | --- | --- | --- | --- |
-| QEMU | QEMU for Windows (WHPX) | `brew install qemu` | `qemu-system-x86` / `qemu-kvm` |
-| Hyper-V | Windows Pro/Enterprise, admin prompt | — | — |
+| ESXi | `govc` | `govc` | `govc` |
+| VMware Workstation | `vmrun` + `vmware-vdiskmanager` | Fusion 13 `vmrun` + `vmware-vdiskmanager` | Workstation 17 `vmrun` + `vmware-vdiskmanager` |
+| Proxmox VE | script only | script only | script only |
 | VirtualBox | VirtualBox 7 | VirtualBox 7 | VirtualBox 7 |
-| virt-install | — | — | `virt-install` and `libvirtd` (sudo) |
+
+ESXi and Proxmox VE are remote targets: the helper downloads the script but does not offer
+"Create VM now". Run the downloaded script where `govc` or the PVE `qm` tool can reach the target.
 
 The script runs in the download folder, so the ISO path in it is just the file name.

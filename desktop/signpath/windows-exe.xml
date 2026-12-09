@@ -1,0 +1,16 @@
+<!--
+  SignPath artifact configuration for the Windows builds.
+
+  The GitHub upload-artifact action stores the uploaded files in a ZIP archive,
+  so the root element is <zip-file>. Both signing requests (the app executable
+  first, the installer second) upload *.exe at the archive root, hence the
+  wildcard with unbounded matches.
+
+  Create a configuration with this body in SignPath (Project → Artifact
+  Configurations) and use its slug as SIGNPATH_CONFIG_SLUG.
+-->
+<zip-file>
+  <pe-file path="*.exe" max-matches="unbounded">
+    <authenticode-sign/>
+  </pe-file>
+</zip-file>

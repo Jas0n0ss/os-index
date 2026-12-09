@@ -8,6 +8,7 @@ on:
 
 permissions:
   contents: write
+  actions: read
 
 jobs:
   build:
@@ -42,6 +43,13 @@ jobs:
       SSLCOM_CREDENTIAL_ID: ${{ secrets.SSLCOM_CREDENTIAL_ID }}
       SSLCOM_TOTP_SECRET: ${{ secrets.SSLCOM_TOTP_SECRET }}
       SSLCOM_ENVIRONMENT: ${{ secrets.SSLCOM_ENVIRONMENT }}
+      # SignPath.io. When set, it wins over Azure and SSL.com and signs the
+      # executable first and the installer second.
+      SIGNPATH_API_TOKEN: ${{ secrets.SIGNPATH_API_TOKEN }}
+      SIGNPATH_ORGANIZATION_ID: ${{ secrets.SIGNPATH_ORGANIZATION_ID }}
+      SIGNPATH_PROJECT_SLUG: ${{ secrets.SIGNPATH_PROJECT_SLUG }}
+      SIGNPATH_POLICY_SLUG: ${{ secrets.SIGNPATH_POLICY_SLUG }}
+      SIGNPATH_CONFIG_SLUG: ${{ secrets.SIGNPATH_CONFIG_SLUG }}
     steps:
       - name: Check out the repository
         uses: actions/checkout@v4
@@ -60,7 +68,7 @@ jobs:
         run: npm test
 
       - name: Install SSL.com CodeSignTool
-        if: runner.os == 'Windows'
+        if: runner.os == 'Windows' && env.SIGNPATH_API_TOKEN == ''
         shell: pwsh
         run: |
           if (-not $env:SSLCOM_USERNAME) {
@@ -82,9 +90,74 @@ jobs:
           done
           case "${{ matrix.os }}" in
             macos-latest) npx electron-builder --config electron-builder.config.cjs --mac --universal --publish never ;;
-            windows-latest) npx electron-builder --config electron-builder.config.cjs --win --x64 --publish never ;;
+            windows-latest)
+              if [ -n "$SIGNPATH_API_TOKEN" ]; then
+                npx electron-builder --config electron-builder.config.cjs --win --x64 --dir --publish never
+              else
+                npx electron-builder --config electron-builder.config.cjs --win --x64 --publish never
+              fi ;;
             *) npx electron-builder --config electron-builder.config.cjs --linux --x64 --publish never ;;
           esac
+
+      - name: Upload the app executable for SignPath
+        if: runner.os == 'Windows' && env.SIGNPATH_API_TOKEN != ''
+        id: signpath-app-upload
+        uses: actions/upload-artifact@v4
+        with:
+          name: signpath-app-unsigned
+          path: desktop/dist/win-unpacked/*.exe
+          if-no-files-found: error
+
+      - name: Sign the app executable with SignPath
+        if: runner.os == 'Windows' && env.SIGNPATH_API_TOKEN != ''
+        uses: signpath/github-action-submit-signing-request@v3
+        with:
+          api-token: ${{ secrets.SIGNPATH_API_TOKEN }}
+          organization-id: ${{ secrets.SIGNPATH_ORGANIZATION_ID }}
+          project-slug: ${{ secrets.SIGNPATH_PROJECT_SLUG }}
+          signing-policy-slug: ${{ secrets.SIGNPATH_POLICY_SLUG }}
+          artifact-configuration-slug: ${{ secrets.SIGNPATH_CONFIG_SLUG }}
+          github-artifact-id: ${{ steps.signpath-app-upload.outputs.artifact-id }}
+          wait-for-completion: true
+          output-artifact-directory: desktop/dist/signed-app
+
+      - name: Put the signed executable in win-unpacked
+        if: runner.os == 'Windows' && env.SIGNPATH_API_TOKEN != ''
+        shell: bash
+        run: cp -f desktop/dist/signed-app/*.exe desktop/dist/win-unpacked/
+
+      - name: Build the installer from the signed app
+        if: runner.os == 'Windows' && env.SIGNPATH_API_TOKEN != ''
+        working-directory: desktop
+        shell: bash
+        run: npx electron-builder --config electron-builder.config.cjs --win nsis zip --x64 --prepackaged dist/win-unpacked --publish never
+
+      - name: Upload the installer for SignPath
+        if: runner.os == 'Windows' && env.SIGNPATH_API_TOKEN != ''
+        id: signpath-installer-upload
+        uses: actions/upload-artifact@v4
+        with:
+          name: signpath-installer-unsigned
+          path: desktop/dist/*.exe
+          if-no-files-found: error
+
+      - name: Sign the installer with SignPath
+        if: runner.os == 'Windows' && env.SIGNPATH_API_TOKEN != ''
+        uses: signpath/github-action-submit-signing-request@v3
+        with:
+          api-token: ${{ secrets.SIGNPATH_API_TOKEN }}
+          organization-id: ${{ secrets.SIGNPATH_ORGANIZATION_ID }}
+          project-slug: ${{ secrets.SIGNPATH_PROJECT_SLUG }}
+          signing-policy-slug: ${{ secrets.SIGNPATH_POLICY_SLUG }}
+          artifact-configuration-slug: ${{ secrets.SIGNPATH_CONFIG_SLUG }}
+          github-artifact-id: ${{ steps.signpath-installer-upload.outputs.artifact-id }}
+          wait-for-completion: true
+          output-artifact-directory: desktop/dist/signed-installer
+
+      - name: Put the signed installer in dist
+        if: runner.os == 'Windows' && env.SIGNPATH_API_TOKEN != ''
+        shell: bash
+        run: cp -f desktop/dist/signed-installer/*.exe desktop/dist/
 
       - name: Upload the installers
         uses: actions/upload-artifact@v4

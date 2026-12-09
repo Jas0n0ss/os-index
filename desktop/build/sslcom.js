@@ -13,7 +13,8 @@ function enabled() {
         && process.env.SSLCOM_TOTP_SECRET
         && process.env.SSLCOM_JAR
         // Azure Trusted Signing takes precedence when it is configured.
-        && !process.env.AZURE_SIGNING_ENDPOINT,
+        && !process.env.AZURE_SIGNING_ENDPOINT
+        && !process.env.SIGNPATH_API_TOKEN,
     );
 }
 

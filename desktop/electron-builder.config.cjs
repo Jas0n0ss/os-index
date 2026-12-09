@@ -10,7 +10,7 @@ const pkg = require('./package.json');
 const endpoint = process.env.AZURE_SIGNING_ENDPOINT;
 const win = { ...pkg.build.win };
 
-if (endpoint) {
+if (endpoint && !process.env.SIGNPATH_API_TOKEN) {
     const required = {
         AZURE_SIGNING_ACCOUNT: process.env.AZURE_SIGNING_ACCOUNT,
         AZURE_SIGNING_PROFILE: process.env.AZURE_SIGNING_PROFILE,
