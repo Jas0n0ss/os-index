@@ -9,7 +9,7 @@
   "scripts": {
     "start": "electron .",
     "smoke": "electron . --smoke",
-    "dist": "electron-builder",
+    "dist": "electron-builder --publish never",
     "test": "node --test test/validate.test.js test/download.test.js"
   },
   "devDependencies": {
@@ -48,12 +48,13 @@
       ],
       "category": "Utility",
       "maintainer": "os.404x.io <noreply@404x.io>",
-      "desktopName": "os404x.desktop"
+      "syncDesktopName": true
     }
   },
   "homepage": "https://os.404x.io",
   "author": {
     "name": "os.404x.io",
     "email": "noreply@404x.io"
-  }
+  },
+  "desktopName": "os404x.desktop"
 }
