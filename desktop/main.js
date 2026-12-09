@@ -88,7 +88,7 @@ app.whenReady().then(() => {
         }
 
         const win = BrowserWindow.fromWebContents(event.sender);
-        const dir = path.join(app.getPath('downloads'), 'os404x');
+        const dir = path.join(app.getPath('downloads'), 'os404x-vm-builder');
         try {
             send(win, { phase: 'download', percent: 0, text: job.iso.name });
             const iso = await downloadIso({

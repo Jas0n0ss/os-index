@@ -54,7 +54,11 @@ jobs:
           for name in CSC_LINK CSC_KEY_PASSWORD WIN_CSC_LINK WIN_CSC_KEY_PASSWORD; do
             if [ -z "${!name}" ]; then unset "$name"; fi
           done
-          npm run dist
+          case "${{ matrix.os }}" in
+            macos-latest) npx electron-builder --mac --universal --publish never ;;
+            windows-latest) npx electron-builder --win --x64 --publish never ;;
+            *) npx electron-builder --linux --x64 --publish never ;;
+          esac
 
       - name: Upload the installers
         uses: actions/upload-artifact@v4

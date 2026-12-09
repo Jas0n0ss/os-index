@@ -1,9 +1,9 @@
-# os.404x.io desktop helper
+# os.404x.io VM Builder (desktop helper)
 
 A small Electron window around the VM builder on <https://os.404x.io/tools.html#vm-builder>.
 The page still does the choosing; the helper does what a browser cannot:
 
-1. downloads the ISO to `~/Downloads/os404x/` (resumable, with a progress bar in the page),
+1. downloads the ISO to `~/Downloads/os404x-vm-builder/` (resumable, with a progress bar in the page),
 2. verifies the SHA-256 against the catalogue before using it,
 3. writes the generated script next to the ISO and opens it in a real terminal
    (PowerShell on Windows, Terminal on macOS, the default terminal on Linux).
