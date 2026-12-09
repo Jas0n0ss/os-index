@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-08T05:04:24.780Z",
-  "updated": "2026-12-08T05:04:24.651Z",
+  "generated": "2026-12-09T01:54:36.606Z",
+  "updated": "2026-12-09T01:54:36.401Z",
   "id": "clonezilla",
   "name": "Clonezilla Live",
   "platform": "tools",
@@ -11,8 +11,8 @@
   "summary": "Disk and partition imaging and cloning, from a single machine or many at once over the network.",
   "releases": [
     {
-      "id": "3.3.5-3",
-      "label": "3.3.5-3",
+      "id": "3.3.5-7",
+      "label": "3.3.5-7",
       "lts": false,
       "released": null,
       "eol": null,
@@ -21,8 +21,8 @@
       "links": [
         {
           "label": "amd64 ISO",
-          "url": "https://downloads.sourceforge.net/project/clonezilla/clonezilla_live_stable/3.3.5-3/clonezilla-live-3.3.5-3-amd64.iso",
-          "sha256": "3231a6bfd259b635a2bbf82e694f1bd3a3ab36b6b7f6c115d2a81a16f2ec8abb",
+          "url": "https://downloads.sourceforge.net/project/clonezilla/clonezilla_live_stable/3.3.5-7/clonezilla-live-3.3.5-7-amd64.iso",
+          "sha256": "6b5502710b051b72f9d768bc3df09dddda8a0b01e301c9bca49b9c130ae198ef",
           "direct": true
         },
         {

@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-08T05:04:24.780Z",
-  "updated": "2026-12-08T05:04:24.651Z",
+  "generated": "2026-12-09T01:54:36.606Z",
+  "updated": "2026-12-09T01:54:36.401Z",
   "id": "ubuntu",
   "name": "Ubuntu",
   "platform": "linux",
@@ -308,6 +308,12 @@
               "url": "https://mirror.init7.net/ubuntu-releases/26.04/ubuntu-26.04.1-desktop-amd64.iso"
             },
             {
+              "id": "dotsrc",
+              "label": "dotsrc.org Denmark",
+              "region": "europe",
+              "url": "https://mirrors.dotsrc.org/ubuntu-releases/26.04/ubuntu-26.04.1-desktop-amd64.iso"
+            },
+            {
               "id": "xtom-us",
               "label": "xTom United States",
               "region": "americas",
@@ -407,6 +413,12 @@
               "label": "Init7 Switzerland",
               "region": "europe",
               "url": "https://mirror.init7.net/ubuntu-releases/26.04/ubuntu-26.04.1-live-server-amd64.iso"
+            },
+            {
+              "id": "dotsrc",
+              "label": "dotsrc.org Denmark",
+              "region": "europe",
+              "url": "https://mirrors.dotsrc.org/ubuntu-releases/26.04/ubuntu-26.04.1-live-server-amd64.iso"
             },
             {
               "id": "xtom-us",

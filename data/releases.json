@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-08T05:04:24.751Z",
+  "updated": "2026-12-09T01:54:36.555Z",
   "entries": [
+    {
+      "key": "clonezilla@3.3.5-7",
+      "product": "clonezilla",
+      "name": "Clonezilla Live",
+      "version": "3.3.5-7",
+      "url": "https://os.404x.io/iso.html?id=clonezilla&v=3.3.5-7",
+      "released": null,
+      "eol": null,
+      "seen": "2026-12-09T01:54:36.555Z"
+    },
     {
       "key": "etcher@v2.1.12",
       "product": "etcher",

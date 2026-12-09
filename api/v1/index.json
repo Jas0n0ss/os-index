@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T05:04:24.780Z",
+  "generated": "2026-12-09T01:54:36.606Z",
   "site": "https://os.404x.io",
   "products": [
     {
@@ -307,7 +307,7 @@
       "signIn": null,
       "homepage": "https://clonezilla.org/downloads.php",
       "page": "https://os.404x.io/iso.html?id=clonezilla",
-      "latest": "3.3.5-3",
+      "latest": "3.3.5-7",
       "api": "https://os.404x.io/api/v1/products/clonezilla.json"
     },
     {

@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-08T05:04:24.780Z",
-  "updated": "2026-12-08T05:04:24.651Z",
+  "generated": "2026-12-09T01:54:36.606Z",
+  "updated": "2026-12-09T01:54:36.401Z",
   "id": "rocky",
   "name": "Rocky Linux",
   "platform": "linux",
@@ -99,12 +99,6 @@
               "label": "xTom United States",
               "region": "americas",
               "url": "https://mirrors.xtom.com/rocky/10/isos/x86_64/Rocky-10.3-x86_64-dvd1.iso"
-            },
-            {
-              "id": "kernel",
-              "label": "kernel.org",
-              "region": "americas",
-              "url": "https://mirrors.edge.kernel.org/rocky/10/isos/x86_64/Rocky-10.3-x86_64-dvd1.iso"
             }
           ]
         },
@@ -189,12 +183,6 @@
               "label": "xTom United States",
               "region": "americas",
               "url": "https://mirrors.xtom.com/rocky/10/isos/aarch64/Rocky-10.3-aarch64-dvd1.iso"
-            },
-            {
-              "id": "kernel",
-              "label": "kernel.org",
-              "region": "americas",
-              "url": "https://mirrors.edge.kernel.org/rocky/10/isos/aarch64/Rocky-10.3-aarch64-dvd1.iso"
             }
           ]
         },
@@ -279,12 +267,6 @@
               "label": "xTom United States",
               "region": "americas",
               "url": "https://mirrors.xtom.com/rocky/10/isos/x86_64/Rocky-10.3-x86_64-minimal.iso"
-            },
-            {
-              "id": "kernel",
-              "label": "kernel.org",
-              "region": "americas",
-              "url": "https://mirrors.edge.kernel.org/rocky/10/isos/x86_64/Rocky-10.3-x86_64-minimal.iso"
             }
           ]
         },
@@ -369,12 +351,6 @@
               "label": "xTom United States",
               "region": "americas",
               "url": "https://mirrors.xtom.com/rocky/10/isos/aarch64/Rocky-10.3-aarch64-minimal.iso"
-            },
-            {
-              "id": "kernel",
-              "label": "kernel.org",
-              "region": "americas",
-              "url": "https://mirrors.edge.kernel.org/rocky/10/isos/aarch64/Rocky-10.3-aarch64-minimal.iso"
             }
           ]
         },
@@ -459,12 +435,6 @@
               "label": "xTom United States",
               "region": "americas",
               "url": "https://mirrors.xtom.com/rocky/10/isos/x86_64/Rocky-10.3-x86_64-boot.iso"
-            },
-            {
-              "id": "kernel",
-              "label": "kernel.org",
-              "region": "americas",
-              "url": "https://mirrors.edge.kernel.org/rocky/10/isos/x86_64/Rocky-10.3-x86_64-boot.iso"
             }
           ]
         },
@@ -549,12 +519,6 @@
               "label": "xTom United States",
               "region": "americas",
               "url": "https://mirrors.xtom.com/rocky/10/isos/aarch64/Rocky-10.3-aarch64-boot.iso"
-            },
-            {
-              "id": "kernel",
-              "label": "kernel.org",
-              "region": "americas",
-              "url": "https://mirrors.edge.kernel.org/rocky/10/isos/aarch64/Rocky-10.3-aarch64-boot.iso"
             }
           ]
         }
@@ -579,6 +543,12 @@
           "md5": null,
           "url": "https://download.rockylinux.org/pub/rocky/9/isos/x86_64/Rocky-9.9-x86_64-dvd.iso",
           "mirrors": [
+            {
+              "id": "tuna",
+              "label": "Tsinghua University TUNA",
+              "region": "cn",
+              "url": "https://mirrors.tuna.tsinghua.edu.cn/rocky/9/isos/x86_64/Rocky-9.9-x86_64-dvd.iso"
+            },
             {
               "id": "ustc",
               "label": "USTC",
@@ -644,6 +614,12 @@
               "label": "xTom United States",
               "region": "americas",
               "url": "https://mirrors.xtom.com/rocky/9/isos/x86_64/Rocky-9.9-x86_64-dvd.iso"
+            },
+            {
+              "id": "kernel",
+              "label": "kernel.org",
+              "region": "americas",
+              "url": "https://mirrors.edge.kernel.org/rocky/9/isos/x86_64/Rocky-9.9-x86_64-dvd.iso"
             }
           ]
         },
@@ -657,6 +633,12 @@
           "md5": null,
           "url": "https://download.rockylinux.org/pub/rocky/9/isos/aarch64/Rocky-9.9-aarch64-dvd.iso",
           "mirrors": [
+            {
+              "id": "tuna",
+              "label": "Tsinghua University TUNA",
+              "region": "cn",
+              "url": "https://mirrors.tuna.tsinghua.edu.cn/rocky/9/isos/aarch64/Rocky-9.9-aarch64-dvd.iso"
+            },
             {
               "id": "ustc",
               "label": "USTC",
@@ -722,6 +704,12 @@
               "label": "xTom United States",
               "region": "americas",
               "url": "https://mirrors.xtom.com/rocky/9/isos/aarch64/Rocky-9.9-aarch64-dvd.iso"
+            },
+            {
+              "id": "kernel",
+              "label": "kernel.org",
+              "region": "americas",
+              "url": "https://mirrors.edge.kernel.org/rocky/9/isos/aarch64/Rocky-9.9-aarch64-dvd.iso"
             }
           ]
         },
@@ -735,6 +723,12 @@
           "md5": null,
           "url": "https://download.rockylinux.org/pub/rocky/9/isos/x86_64/Rocky-9.9-x86_64-minimal.iso",
           "mirrors": [
+            {
+              "id": "tuna",
+              "label": "Tsinghua University TUNA",
+              "region": "cn",
+              "url": "https://mirrors.tuna.tsinghua.edu.cn/rocky/9/isos/x86_64/Rocky-9.9-x86_64-minimal.iso"
+            },
             {
               "id": "ustc",
               "label": "USTC",
@@ -800,6 +794,12 @@
               "label": "xTom United States",
               "region": "americas",
               "url": "https://mirrors.xtom.com/rocky/9/isos/x86_64/Rocky-9.9-x86_64-minimal.iso"
+            },
+            {
+              "id": "kernel",
+              "label": "kernel.org",
+              "region": "americas",
+              "url": "https://mirrors.edge.kernel.org/rocky/9/isos/x86_64/Rocky-9.9-x86_64-minimal.iso"
             }
           ]
         },
@@ -813,6 +813,12 @@
           "md5": null,
           "url": "https://download.rockylinux.org/pub/rocky/9/isos/aarch64/Rocky-9.9-aarch64-minimal.iso",
           "mirrors": [
+            {
+              "id": "tuna",
+              "label": "Tsinghua University TUNA",
+              "region": "cn",
+              "url": "https://mirrors.tuna.tsinghua.edu.cn/rocky/9/isos/aarch64/Rocky-9.9-aarch64-minimal.iso"
+            },
             {
               "id": "ustc",
               "label": "USTC",
@@ -878,6 +884,12 @@
               "label": "xTom United States",
               "region": "americas",
               "url": "https://mirrors.xtom.com/rocky/9/isos/aarch64/Rocky-9.9-aarch64-minimal.iso"
+            },
+            {
+              "id": "kernel",
+              "label": "kernel.org",
+              "region": "americas",
+              "url": "https://mirrors.edge.kernel.org/rocky/9/isos/aarch64/Rocky-9.9-aarch64-minimal.iso"
             }
           ]
         },
@@ -891,6 +903,12 @@
           "md5": null,
           "url": "https://download.rockylinux.org/pub/rocky/9/isos/x86_64/Rocky-9.9-x86_64-boot.iso",
           "mirrors": [
+            {
+              "id": "tuna",
+              "label": "Tsinghua University TUNA",
+              "region": "cn",
+              "url": "https://mirrors.tuna.tsinghua.edu.cn/rocky/9/isos/x86_64/Rocky-9.9-x86_64-boot.iso"
+            },
             {
               "id": "ustc",
               "label": "USTC",
@@ -956,6 +974,12 @@
               "label": "xTom United States",
               "region": "americas",
               "url": "https://mirrors.xtom.com/rocky/9/isos/x86_64/Rocky-9.9-x86_64-boot.iso"
+            },
+            {
+              "id": "kernel",
+              "label": "kernel.org",
+              "region": "americas",
+              "url": "https://mirrors.edge.kernel.org/rocky/9/isos/x86_64/Rocky-9.9-x86_64-boot.iso"
             }
           ]
         },
@@ -969,6 +993,12 @@
           "md5": null,
           "url": "https://download.rockylinux.org/pub/rocky/9/isos/aarch64/Rocky-9.9-aarch64-boot.iso",
           "mirrors": [
+            {
+              "id": "tuna",
+              "label": "Tsinghua University TUNA",
+              "region": "cn",
+              "url": "https://mirrors.tuna.tsinghua.edu.cn/rocky/9/isos/aarch64/Rocky-9.9-aarch64-boot.iso"
+            },
             {
               "id": "ustc",
               "label": "USTC",
@@ -1034,6 +1064,12 @@
               "label": "xTom United States",
               "region": "americas",
               "url": "https://mirrors.xtom.com/rocky/9/isos/aarch64/Rocky-9.9-aarch64-boot.iso"
+            },
+            {
+              "id": "kernel",
+              "label": "kernel.org",
+              "region": "americas",
+              "url": "https://mirrors.edge.kernel.org/rocky/9/isos/aarch64/Rocky-9.9-aarch64-boot.iso"
             }
           ]
         }

@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-08T05:04:24.780Z",
-  "updated": "2026-12-08T05:04:24.651Z",
+  "generated": "2026-12-09T01:54:36.606Z",
+  "updated": "2026-12-09T01:54:36.401Z",
   "id": "openeuler",
   "name": "openEuler",
   "platform": "linux",
@@ -47,12 +47,6 @@
               "url": "https://mirrors.aliyun.com/openeuler/openEuler-26.09/ISO/x86_64/openEuler-26.09-x86_64-dvd.iso"
             },
             {
-              "id": "dotsrc",
-              "label": "dotsrc.org Denmark",
-              "region": "europe",
-              "url": "https://mirrors.dotsrc.org/openeuler/openEuler-26.09/ISO/x86_64/openEuler-26.09-x86_64-dvd.iso"
-            },
-            {
               "id": "kernel",
               "label": "kernel.org",
               "region": "americas",
@@ -87,12 +81,6 @@
               "label": "Alibaba Cloud",
               "region": "cn",
               "url": "https://mirrors.aliyun.com/openeuler/openEuler-26.09/ISO/aarch64/openEuler-26.09-aarch64-dvd.iso"
-            },
-            {
-              "id": "dotsrc",
-              "label": "dotsrc.org Denmark",
-              "region": "europe",
-              "url": "https://mirrors.dotsrc.org/openeuler/openEuler-26.09/ISO/aarch64/openEuler-26.09-aarch64-dvd.iso"
             },
             {
               "id": "kernel",
@@ -131,12 +119,6 @@
               "url": "https://mirrors.aliyun.com/openeuler/openEuler-26.09/ISO/x86_64/openEuler-26.09-netinst-x86_64-dvd.iso"
             },
             {
-              "id": "dotsrc",
-              "label": "dotsrc.org Denmark",
-              "region": "europe",
-              "url": "https://mirrors.dotsrc.org/openeuler/openEuler-26.09/ISO/x86_64/openEuler-26.09-netinst-x86_64-dvd.iso"
-            },
-            {
               "id": "kernel",
               "label": "kernel.org",
               "region": "americas",
@@ -171,12 +153,6 @@
               "label": "Alibaba Cloud",
               "region": "cn",
               "url": "https://mirrors.aliyun.com/openeuler/openEuler-26.09/ISO/aarch64/openEuler-26.09-netinst-aarch64-dvd.iso"
-            },
-            {
-              "id": "dotsrc",
-              "label": "dotsrc.org Denmark",
-              "region": "europe",
-              "url": "https://mirrors.dotsrc.org/openeuler/openEuler-26.09/ISO/aarch64/openEuler-26.09-netinst-aarch64-dvd.iso"
             },
             {
               "id": "kernel",

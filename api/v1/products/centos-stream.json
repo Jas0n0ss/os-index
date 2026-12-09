@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-08T05:04:24.780Z",
-  "updated": "2026-12-08T05:04:24.651Z",
+  "generated": "2026-12-09T01:54:36.606Z",
+  "updated": "2026-12-09T01:54:36.401Z",
   "id": "centos-stream",
   "name": "CentOS Stream",
   "platform": "linux",
@@ -262,12 +262,6 @@
               "url": "https://mirrors.xtom.jp/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261130.0-x86_64-dvd1.iso"
             },
             {
-              "id": "aarnet",
-              "label": "AARNet",
-              "region": "oceania",
-              "url": "https://mirror.aarnet.edu.au/pub/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261130.0-x86_64-dvd1.iso"
-            },
-            {
               "id": "xtom-de",
               "label": "xTom Germany",
               "region": "europe",
@@ -278,12 +272,6 @@
               "label": "xTom Netherlands",
               "region": "europe",
               "url": "https://mirrors.xtom.nl/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261130.0-x86_64-dvd1.iso"
-            },
-            {
-              "id": "dotsrc",
-              "label": "dotsrc.org Denmark",
-              "region": "europe",
-              "url": "https://mirrors.dotsrc.org/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261130.0-x86_64-dvd1.iso"
             },
             {
               "id": "xtom-us",
@@ -340,12 +328,6 @@
               "url": "https://mirrors.xtom.jp/centos-stream/9-stream/BaseOS/aarch64/iso/CentOS-Stream-9-20261130.0-aarch64-dvd1.iso"
             },
             {
-              "id": "aarnet",
-              "label": "AARNet",
-              "region": "oceania",
-              "url": "https://mirror.aarnet.edu.au/pub/centos-stream/9-stream/BaseOS/aarch64/iso/CentOS-Stream-9-20261130.0-aarch64-dvd1.iso"
-            },
-            {
               "id": "xtom-de",
               "label": "xTom Germany",
               "region": "europe",
@@ -356,12 +338,6 @@
               "label": "xTom Netherlands",
               "region": "europe",
               "url": "https://mirrors.xtom.nl/centos-stream/9-stream/BaseOS/aarch64/iso/CentOS-Stream-9-20261130.0-aarch64-dvd1.iso"
-            },
-            {
-              "id": "dotsrc",
-              "label": "dotsrc.org Denmark",
-              "region": "europe",
-              "url": "https://mirrors.dotsrc.org/centos-stream/9-stream/BaseOS/aarch64/iso/CentOS-Stream-9-20261130.0-aarch64-dvd1.iso"
             },
             {
               "id": "xtom-us",
@@ -418,12 +394,6 @@
               "url": "https://mirrors.xtom.jp/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261130.0-x86_64-boot.iso"
             },
             {
-              "id": "aarnet",
-              "label": "AARNet",
-              "region": "oceania",
-              "url": "https://mirror.aarnet.edu.au/pub/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261130.0-x86_64-boot.iso"
-            },
-            {
               "id": "xtom-de",
               "label": "xTom Germany",
               "region": "europe",
@@ -434,12 +404,6 @@
               "label": "xTom Netherlands",
               "region": "europe",
               "url": "https://mirrors.xtom.nl/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261130.0-x86_64-boot.iso"
-            },
-            {
-              "id": "dotsrc",
-              "label": "dotsrc.org Denmark",
-              "region": "europe",
-              "url": "https://mirrors.dotsrc.org/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261130.0-x86_64-boot.iso"
             },
             {
               "id": "xtom-us",
@@ -496,12 +460,6 @@
               "url": "https://mirrors.xtom.jp/centos-stream/9-stream/BaseOS/aarch64/iso/CentOS-Stream-9-20261130.0-aarch64-boot.iso"
             },
             {
-              "id": "aarnet",
-              "label": "AARNet",
-              "region": "oceania",
-              "url": "https://mirror.aarnet.edu.au/pub/centos-stream/9-stream/BaseOS/aarch64/iso/CentOS-Stream-9-20261130.0-aarch64-boot.iso"
-            },
-            {
               "id": "xtom-de",
               "label": "xTom Germany",
               "region": "europe",
@@ -512,12 +470,6 @@
               "label": "xTom Netherlands",
               "region": "europe",
               "url": "https://mirrors.xtom.nl/centos-stream/9-stream/BaseOS/aarch64/iso/CentOS-Stream-9-20261130.0-aarch64-boot.iso"
-            },
-            {
-              "id": "dotsrc",
-              "label": "dotsrc.org Denmark",
-              "region": "europe",
-              "url": "https://mirrors.dotsrc.org/centos-stream/9-stream/BaseOS/aarch64/iso/CentOS-Stream-9-20261130.0-aarch64-boot.iso"
             },
             {
               "id": "xtom-us",

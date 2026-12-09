@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T05:00:33.430Z",
+  "updated": "2026-12-09T01:50:51.959Z",
   "source": "community.chocolatey.org",
   "installCommand": "Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://community.chocolatey.org/install.ps1'))",
   "categories": [
@@ -49,7 +49,7 @@
       "name": "Mozilla Firefox",
       "summary": "Bringing together all kinds of awesomeness to make browsing better for you",
       "category": "browsers",
-      "downloads": 111775592
+      "downloads": 111789338
     },
     {
       "id": "microsoft-edge",
@@ -105,7 +105,7 @@
       "name": "Slack for Windows",
       "summary": "Slack for Windows",
       "category": "communication",
-      "downloads": 9918208
+      "downloads": 9919229
     },
     {
       "id": "skype",
@@ -119,7 +119,7 @@
       "name": "Thunderbird (Release)",
       "summary": "A free email client from Mozilla",
       "category": "communication",
-      "downloads": 5206413
+      "downloads": 5215378
     },
     {
       "id": "signal",
@@ -133,14 +133,14 @@
       "name": "Telegram",
       "summary": "Cloud-based synchronized messaging app with a focus on speed and security",
       "category": "communication",
-      "downloads": 956656
+      "downloads": 957886
     },
     {
       "id": "discord",
       "name": "Discord",
       "summary": "Discord is an all-in-one voice and text chat for gamers that's free, secure, and works on both your desktop and phone.",
       "category": "communication",
-      "downloads": 892378
+      "downloads": 893807
     },
     {
       "id": "hexchat",
@@ -301,7 +301,7 @@
       "name": "Evernote",
       "summary": "A cross-platform, freemium app designed for note taking, organizing, and archiving.",
       "category": "office",
-      "downloads": 912147
+      "downloads": 913338
     },
     {
       "id": "notion",
@@ -560,14 +560,14 @@
       "name": "Python 3.x",
       "summary": "Python 3.x is a programming language that lets you work more quickly and integrate your systems more effectively. You can learn to use Python 3.x and see almost immediate gains in productivity and lower maintenance costs.",
       "category": "developer",
-      "downloads": 48948876
+      "downloads": 49117259
     },
     {
       "id": "python",
       "name": "Python",
       "summary": "Python is a programming language that lets you work more quickly and integrate your systems more effectively. You can learn to use Python and see almost immediate gains in productivity and lower maintenance costs.",
       "category": "developer",
-      "downloads": 44944858
+      "downloads": 45104710
     },
     {
       "id": "git.install",
@@ -588,14 +588,14 @@
       "name": "Visual Studio Code (Install)",
       "summary": "Visual Studio Code",
       "category": "developer",
-      "downloads": 10520815
+      "downloads": 10528714
     },
     {
       "id": "vscode",
       "name": "Visual Studio Code",
       "summary": "Visual Studio Code",
       "category": "developer",
-      "downloads": 10423345
+      "downloads": 10430571
     },
     {
       "id": "powershell-core",
@@ -651,7 +651,7 @@
       "name": "Vim",
       "summary": "Vim is an advanced text editor that seeks to provide the power of the de-facto Unix editor 'Vi', with a more complete feature set. It's useful whether you're already using vi or using a different editor.",
       "category": "developer",
-      "downloads": 4975040
+      "downloads": 4976471
     },
     {
       "id": "jdk8",
@@ -700,7 +700,7 @@
       "name": "Postman for Windows",
       "summary": "Postman for Windows",
       "category": "developer",
-      "downloads": 2710175
+      "downloads": 2711115
     },
     {
       "id": "terraform",
@@ -742,7 +742,7 @@
       "name": "Go Programming Language",
       "summary": "The Go programming language is an open source project to make programmers more productive.",
       "category": "developer",
-      "downloads": 2118558
+      "downloads": 2130417
     },
     {
       "id": "gradle",
@@ -805,7 +805,7 @@
       "name": "Microsoft .NET SDK",
       "summary": "The SDK includes the runtime and command line tools for creating .NET applications.",
       "category": "developer",
-      "downloads": 1084094
+      "downloads": 1096885
     },
     {
       "id": "dotnet-8.0-sdk",

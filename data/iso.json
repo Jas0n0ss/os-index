@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T05:04:24.651Z",
+  "updated": "2026-12-09T01:54:36.401Z",
   "keep": 3,
   "platforms": [
     {
@@ -141,7 +141,7 @@
       "health": {
         "ok": false,
         "ms": null,
-        "checked": "2026-12-08T05:04:21.922Z"
+        "checked": "2026-12-09T01:54:32.286Z"
       }
     },
     {
@@ -153,7 +153,7 @@
       "health": {
         "ok": false,
         "ms": null,
-        "checked": "2026-12-08T05:04:21.922Z"
+        "checked": "2026-12-09T01:54:32.286Z"
       }
     },
     {
@@ -164,8 +164,8 @@
       "base": "https://mirrors.aliyun.com/",
       "health": {
         "ok": true,
-        "ms": 2728,
-        "checked": "2026-12-08T05:04:21.922Z"
+        "ms": 4113,
+        "checked": "2026-12-09T01:54:32.286Z"
       }
     },
     {
@@ -176,8 +176,8 @@
       "base": "https://mirror.xtom.com.hk/",
       "health": {
         "ok": true,
-        "ms": 1407,
-        "checked": "2026-12-08T05:04:21.922Z"
+        "ms": 2091,
+        "checked": "2026-12-09T01:54:32.286Z"
       }
     },
     {
@@ -188,8 +188,8 @@
       "base": "https://mirrors.xtom.jp/",
       "health": {
         "ok": true,
-        "ms": 506,
-        "checked": "2026-12-08T05:04:21.922Z"
+        "ms": 714,
+        "checked": "2026-12-09T01:54:32.286Z"
       }
     },
     {
@@ -200,8 +200,8 @@
       "base": "https://ftp.jaist.ac.jp/pub/Linux/",
       "health": {
         "ok": true,
-        "ms": 663,
-        "checked": "2026-12-08T05:04:21.922Z"
+        "ms": 905,
+        "checked": "2026-12-09T01:54:32.286Z"
       }
     },
     {
@@ -212,8 +212,8 @@
       "base": "https://mirror.freedif.org/",
       "health": {
         "ok": true,
-        "ms": 691,
-        "checked": "2026-12-08T05:04:21.922Z"
+        "ms": 870,
+        "checked": "2026-12-09T01:54:32.286Z"
       }
     },
     {
@@ -224,8 +224,8 @@
       "base": "https://mirrors.xtom.au/",
       "health": {
         "ok": true,
-        "ms": 617,
-        "checked": "2026-12-08T05:04:21.922Z"
+        "ms": 816,
+        "checked": "2026-12-09T01:54:32.286Z"
       }
     },
     {
@@ -236,8 +236,8 @@
       "base": "https://mirror.aarnet.edu.au/pub/",
       "health": {
         "ok": true,
-        "ms": 545,
-        "checked": "2026-12-08T05:04:21.922Z"
+        "ms": 610,
+        "checked": "2026-12-09T01:54:32.286Z"
       }
     },
     {
@@ -248,8 +248,8 @@
       "base": "https://mirrors.xtom.de/",
       "health": {
         "ok": true,
-        "ms": 342,
-        "checked": "2026-12-08T05:04:21.922Z"
+        "ms": 286,
+        "checked": "2026-12-09T01:54:32.286Z"
       }
     },
     {
@@ -260,8 +260,8 @@
       "base": "https://mirrors.xtom.nl/",
       "health": {
         "ok": true,
-        "ms": 352,
-        "checked": "2026-12-08T05:04:21.922Z"
+        "ms": 279,
+        "checked": "2026-12-09T01:54:32.286Z"
       }
     },
     {
@@ -272,8 +272,8 @@
       "base": "https://mirror.init7.net/",
       "health": {
         "ok": true,
-        "ms": 335,
-        "checked": "2026-12-08T05:04:21.922Z"
+        "ms": 284,
+        "checked": "2026-12-09T01:54:32.286Z"
       }
     },
     {
@@ -283,9 +283,9 @@
       "region": "europe",
       "base": "https://mirrors.dotsrc.org/",
       "health": {
-        "ok": false,
-        "ms": null,
-        "checked": "2026-12-08T05:04:21.922Z"
+        "ok": true,
+        "ms": 288,
+        "checked": "2026-12-09T01:54:32.286Z"
       }
     },
     {
@@ -296,8 +296,8 @@
       "base": "https://mirrors.xtom.com/",
       "health": {
         "ok": true,
-        "ms": 123,
-        "checked": "2026-12-08T05:04:21.922Z"
+        "ms": 194,
+        "checked": "2026-12-09T01:54:32.286Z"
       }
     },
     {
@@ -307,9 +307,9 @@
       "region": "americas",
       "base": "https://mirrors.edge.kernel.org/",
       "health": {
-        "ok": false,
-        "ms": null,
-        "checked": "2026-12-08T05:04:21.922Z"
+        "ok": true,
+        "ms": 471,
+        "checked": "2026-12-09T01:54:32.286Z"
       }
     }
   ],
@@ -361,6 +361,9 @@
         },
         "init7": {
           "releases": "https://mirror.init7.net/ubuntu-releases/"
+        },
+        "dotsrc": {
+          "releases": "https://mirrors.dotsrc.org/ubuntu-releases/"
         },
         "xtom-us": {
           "releases": "https://mirrors.xtom.com/ubuntu-releases/"
@@ -447,6 +450,7 @@
             "xtom-de",
             "xtom-nl",
             "init7",
+            "dotsrc",
             "xtom-us",
             "kernel"
           ],
@@ -1324,8 +1328,7 @@
             "aarnet",
             "xtom-de",
             "xtom-nl",
-            "dotsrc",
-            "kernel"
+            "dotsrc"
           ],
           "files": [
             {
@@ -1671,17 +1674,11 @@
         "xtom-jp": {
           "main": "https://mirrors.xtom.jp/centos-stream/"
         },
-        "aarnet": {
-          "main": "https://mirror.aarnet.edu.au/pub/centos-stream/"
-        },
         "xtom-de": {
           "main": "https://mirrors.xtom.de/centos-stream/"
         },
         "xtom-nl": {
           "main": "https://mirrors.xtom.nl/centos-stream/"
-        },
-        "dotsrc": {
-          "main": "https://mirrors.dotsrc.org/centos-stream/"
         },
         "xtom-us": {
           "main": "https://mirrors.xtom.com/centos-stream/"
@@ -1755,10 +1752,8 @@
             "aliyun",
             "xtom-hk",
             "xtom-jp",
-            "aarnet",
             "xtom-de",
             "xtom-nl",
-            "dotsrc",
             "xtom-us",
             "kernel"
           ],
@@ -1876,8 +1871,7 @@
             "aarnet",
             "xtom-de",
             "xtom-nl",
-            "xtom-us",
-            "kernel"
+            "xtom-us"
           ],
           "files": [
             {
@@ -1944,6 +1938,7 @@
           "id": "9",
           "label": "9.9",
           "mirrors": [
+            "tuna",
             "ustc",
             "aliyun",
             "xtom-hk",
@@ -1954,7 +1949,8 @@
             "aarnet",
             "xtom-de",
             "xtom-nl",
-            "xtom-us"
+            "xtom-us",
+            "kernel"
           ],
           "files": [
             {
@@ -2663,9 +2659,6 @@
         },
         "dotsrc": {
           "main": "https://mirrors.dotsrc.org/kali-images/"
-        },
-        "kernel": {
-          "main": "https://mirrors.edge.kernel.org/kali-images/"
         }
       },
       "versions": [
@@ -2682,8 +2675,7 @@
             "freedif",
             "xtom-au",
             "init7",
-            "dotsrc",
-            "kernel"
+            "dotsrc"
           ],
           "files": [
             {
@@ -2719,8 +2711,7 @@
             "freedif",
             "xtom-au",
             "init7",
-            "dotsrc",
-            "kernel"
+            "dotsrc"
           ],
           "files": [
             {
@@ -2750,20 +2741,11 @@
           "files": [
             {
               "edition": "Installer",
-              "arch": "amd64",
-              "name": "kali-linux-2026.1-installer-amd64.iso",
-              "tree": "old",
-              "path": "kali-2026.1/kali-linux-2026.1-installer-amd64.iso",
-              "size": 4728471552,
-              "sha256": "271477ad6ea2676c7346576971b9acc2d32fabd9c2bbaf0e6302397626149306"
-            },
-            {
-              "edition": "Installer",
               "arch": "arm64",
               "name": "kali-linux-2026.1-installer-arm64.iso",
               "tree": "old",
               "path": "kali-2026.1/kali-linux-2026.1-installer-arm64.iso",
-              "size": null,
+              "size": 3967463424,
               "sha256": "c92c79d7267c93245962cf696c9da8105bf40855744513fbaaec41db17d307e1"
             }
           ]
@@ -3057,9 +3039,6 @@
         "xtom-de": {
           "main": "https://mirrors.xtom.de/openeuler/"
         },
-        "dotsrc": {
-          "main": "https://mirrors.dotsrc.org/openeuler/"
-        },
         "kernel": {
           "main": "https://mirrors.edge.kernel.org/openeuler/"
         }
@@ -3072,7 +3051,6 @@
             "tuna",
             "ustc",
             "aliyun",
-            "dotsrc",
             "kernel"
           ],
           "files": [
@@ -3593,9 +3571,6 @@
         },
         "xtom-us": {
           "main": "https://mirrors.xtom.com/proxmox/iso/"
-        },
-        "kernel": {
-          "main": "https://mirrors.edge.kernel.org/proxmox/iso/"
         }
       },
       "versions": [
@@ -3611,8 +3586,7 @@
             "xtom-au",
             "xtom-de",
             "xtom-nl",
-            "xtom-us",
-            "kernel"
+            "xtom-us"
           ],
           "files": [
             {
@@ -3670,8 +3644,7 @@
             "xtom-au",
             "xtom-de",
             "xtom-nl",
-            "xtom-us",
-            "kernel"
+            "xtom-us"
           ],
           "files": [
             {
@@ -4388,13 +4361,13 @@
       "linksOnly": true,
       "versions": [
         {
-          "id": "3.3.5-3",
-          "label": "3.3.5-3",
+          "id": "3.3.5-7",
+          "label": "3.3.5-7",
           "links": [
             {
               "label": "amd64 ISO",
-              "url": "https://downloads.sourceforge.net/project/clonezilla/clonezilla_live_stable/3.3.5-3/clonezilla-live-3.3.5-3-amd64.iso",
-              "sha256": "3231a6bfd259b635a2bbf82e694f1bd3a3ab36b6b7f6c115d2a81a16f2ec8abb",
+              "url": "https://downloads.sourceforge.net/project/clonezilla/clonezilla_live_stable/3.3.5-7/clonezilla-live-3.3.5-7-amd64.iso",
+              "sha256": "6b5502710b051b72f9d768bc3df09dddda8a0b01e301c9bca49b9c130ae198ef",
               "direct": true
             },
             {
@@ -5473,62 +5446,62 @@
         {
           "id": "4.4",
           "label": "4.4",
-          "build": "20260625.4",
+          "build": "20261103.0",
           "mirrors": [],
           "files": [
             {
               "edition": "everything",
               "arch": "x86_64",
-              "name": "TencentOS-Server-4.4-20260625.4-x86_64-everything.iso",
+              "name": "TencentOS-Server-4.4-20261103.0-x86_64-everything.iso",
               "tree": "main",
-              "path": "4.4/isos/x86_64/20260625.4/TencentOS-Server-4.4-20260625.4-x86_64-everything.iso",
-              "size": 12258398208,
-              "sha256": "8d4635e334c164e6f8e12c93b38b0565d44c4f94dd98b388b5380adaa1ef0041"
+              "path": "4.4/isos/x86_64/20261103.0/TencentOS-Server-4.4-20261103.0-x86_64-everything.iso",
+              "size": 12535367680,
+              "sha256": "fede522d0a6ca9b2cb581f0baaa2fb7fe436f0c9de0ff4a15eca32355304a89c"
             },
             {
               "edition": "everything",
               "arch": "aarch64",
-              "name": "TencentOS-Server-4.4-20260625.4-aarch64-everything.iso",
+              "name": "TencentOS-Server-4.4-20261103.0-aarch64-everything.iso",
               "tree": "main",
-              "path": "4.4/isos/aarch64/20260625.4/TencentOS-Server-4.4-20260625.4-aarch64-everything.iso",
-              "size": 11699197952,
-              "sha256": "521929c501e4c78606e88c6b61616b3cd60f8d9e46c5be6e380f7c10dcb18f99"
+              "path": "4.4/isos/aarch64/20261103.0/TencentOS-Server-4.4-20261103.0-aarch64-everything.iso",
+              "size": 11647549440,
+              "sha256": "79c1b68bfdcbc133ea4a33ea3204bf4e04ec57f2cd7b3a94134f892e5cdbc708"
             },
             {
               "edition": "Minimal",
               "arch": "x86_64",
-              "name": "TencentOS-Server-4.4-20260625.4-x86_64-minimal.iso",
+              "name": "TencentOS-Server-4.4-20261103.0-x86_64-minimal.iso",
               "tree": "main",
-              "path": "4.4/isos/x86_64/20260625.4/TencentOS-Server-4.4-20260625.4-x86_64-minimal.iso",
-              "size": 1695186944,
-              "sha256": "813c4130b03c857f7a078ed6cd5e12eca10515b96c999f270a60b79af7e4dd43"
+              "path": "4.4/isos/x86_64/20261103.0/TencentOS-Server-4.4-20261103.0-x86_64-minimal.iso",
+              "size": 1755648000,
+              "sha256": "bcbd2ec193faca7f1690355630e07d88d6640c0cb182f7675ad1b4fd8e4a3cdc"
             },
             {
               "edition": "Minimal",
               "arch": "aarch64",
-              "name": "TencentOS-Server-4.4-20260625.4-aarch64-minimal.iso",
+              "name": "TencentOS-Server-4.4-20261103.0-aarch64-minimal.iso",
               "tree": "main",
-              "path": "4.4/isos/aarch64/20260625.4/TencentOS-Server-4.4-20260625.4-aarch64-minimal.iso",
-              "size": 1603700736,
-              "sha256": "f9e056ac798ccec567ee200e70211998a9a6a003c2435ed55c29d4cdc60cc47f"
+              "path": "4.4/isos/aarch64/20261103.0/TencentOS-Server-4.4-20261103.0-aarch64-minimal.iso",
+              "size": 1644584960,
+              "sha256": "eb71f4cc82d4f900bd1ba0ce80165266d55c1553afe6e15cb76677b10b96e35c"
             },
             {
               "edition": "Boot",
               "arch": "x86_64",
-              "name": "TencentOS-Server-4.4-20260625.4-x86_64-boot.iso",
+              "name": "TencentOS-Server-4.4-20261103.0-x86_64-boot.iso",
               "tree": "main",
-              "path": "4.4/isos/x86_64/20260625.4/TencentOS-Server-4.4-20260625.4-x86_64-boot.iso",
-              "size": 1074964480,
-              "sha256": "b7a369658292660aad46aa680022456c27a86beb9994b75b5f95121664e8b14b"
+              "path": "4.4/isos/x86_64/20261103.0/TencentOS-Server-4.4-20261103.0-x86_64-boot.iso",
+              "size": 1076766720,
+              "sha256": "c26224ef9c3b69d6d2cb495cb54008c287aa50e7427f07d4deab532a45a64b2a"
             },
             {
               "edition": "Boot",
               "arch": "aarch64",
-              "name": "TencentOS-Server-4.4-20260625.4-aarch64-boot.iso",
+              "name": "TencentOS-Server-4.4-20261103.0-aarch64-boot.iso",
               "tree": "main",
-              "path": "4.4/isos/aarch64/20260625.4/TencentOS-Server-4.4-20260625.4-aarch64-boot.iso",
-              "size": 1051060224,
-              "sha256": "14e16077b80cc2ce437c5ede6db8dc2a85c5a17b4d659c2ef837051af35781a4"
+              "path": "4.4/isos/aarch64/20261103.0/TencentOS-Server-4.4-20261103.0-aarch64-boot.iso",
+              "size": 1048086528,
+              "sha256": "345209df7740763407725963533898b542f6f0ad841aaffbb886be1732a79cf3"
             }
           ]
         },

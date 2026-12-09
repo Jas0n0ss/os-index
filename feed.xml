@@ -5,8 +5,16 @@
   <subtitle>New Windows, Linux and virtualisation releases as they reach the index.</subtitle>
   <link rel="self" href="https://os.404x.io/feed.xml"/>
   <link rel="alternate" href="https://os.404x.io/"/>
-  <updated>2026-12-08T05:04:24.751Z</updated>
+  <updated>2026-12-09T01:54:36.555Z</updated>
   <author><name>os.404x.io</name></author>
+  <entry>
+    <id>tag:os.404x.io,2026:clonezilla@3.3.5-7</id>
+    <title>Clonezilla Live 3.3.5-7 is available</title>
+    <link href="https://os.404x.io/iso.html?id=clonezilla&amp;v=3.3.5-7"/>
+    <updated>2026-12-09T01:54:36.555Z</updated>
+    <category term="clonezilla"/>
+    <summary>Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
   <entry>
     <id>tag:os.404x.io,2026:etcher@v2.1.12</id>
     <title>balenaEtcher 2.1.12 is available</title>
@@ -315,14 +323,6 @@
     <id>tag:os.404x.io,2026:postgresql@17</id>
     <title>PostgreSQL 17 is available</title>
     <link href="https://os.404x.io/iso.html?id=postgresql&amp;v=17"/>
-    <updated>2026-12-02T13:55:08.867Z</updated>
-    <category term="postgresql"/>
-    <summary>Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:os.404x.io,2026:postgresql@18</id>
-    <title>PostgreSQL 18 is available</title>
-    <link href="https://os.404x.io/iso.html?id=postgresql&amp;v=18"/>
     <updated>2026-12-02T13:55:08.867Z</updated>
     <category term="postgresql"/>
     <summary>Checksums and the nearest download mirror are on the product page.</summary>
