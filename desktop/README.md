@@ -34,6 +34,42 @@ on Windows, and an AppImage/`.deb` on Linux. The GitHub workflow
 `.github/workflows/desktop.yml` builds all three on a tag `desktop-v*` (or by hand) and
 uploads them as artifacts; code signing is deliberately left off.
 
+## Signing and notarization
+
+The build signs and notarizes when the repository has the matching secrets, and stays
+unsigned otherwise (local builds, forks, pull requests). Nothing is hard-coded, so a release
+built today is reproducible without the keys — it just shows the Gatekeeper/SmartScreen warning.
+
+| Secret | What it is |
+| --- | --- |
+| `MAC_CSC_LINK` | base64 of the Developer ID Application `.p12`, or a file URL |
+| `MAC_CSC_KEY_PASSWORD` | password of that `.p12` |
+| `APPLE_ID` | Apple ID used for notarization |
+| `APPLE_APP_SPECIFIC_PASSWORD` | app-specific password for that Apple ID |
+| `APPLE_TEAM_ID` | the 10-character team id |
+| `WIN_CSC_LINK` | base64 of the Windows code-signing `.pfx`, or a file URL |
+| `WIN_CSC_KEY_PASSWORD` | password of that `.pfx` |
+
+`build/notarize.js` runs as electron-builder's `afterSign` hook, checks the three `APPLE_*`
+variables and skips (with a log line) when they are missing. `hardenedRuntime` and the
+entitlements in `build/entitlements.mac.plist` are always applied to signed builds.
+
+Export the macOS certificate from Keychain as `.p12` and base64 it:
+
+```bash
+base64 -i DeveloperID.p12 | pbcopy   # paste into MAC_CSC_LINK
+```
+
+For Windows, export the certificate as `.pfx` and base64 it the same way into `WIN_CSC_LINK`.
+EV certificates and Azure Trusted Signing need extra configuration; the plain `.pfx` path is
+what this workflow covers.
+
+## Releases
+
+Pushing a tag `desktop-v<version>` builds all three platforms and then creates a GitHub release
+with every installer attached (`softprops/action-gh-release`, notes generated from the commits).
+Run the workflow by hand to get the artifacts without a release.
+
 ## How the page talks to it
 
 The preload script exposes one object on the os.404x.io origin:

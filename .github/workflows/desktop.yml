@@ -7,7 +7,7 @@ on:
       - 'desktop-v*'
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   build:
@@ -17,6 +17,17 @@ jobs:
       fail-fast: false
       matrix:
         os: [macos-latest, windows-latest, ubuntu-latest]
+    env:
+      # Signing and notarization are optional: empty secrets produce an
+      # unsigned build, then the release job still publishes it.
+      CSC_IDENTITY_AUTO_DISCOVERY: 'false'
+      CSC_LINK: ${{ secrets.MAC_CSC_LINK }}
+      CSC_KEY_PASSWORD: ${{ secrets.MAC_CSC_KEY_PASSWORD }}
+      APPLE_ID: ${{ secrets.APPLE_ID }}
+      APPLE_APP_SPECIFIC_PASSWORD: ${{ secrets.APPLE_APP_SPECIFIC_PASSWORD }}
+      APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+      WIN_CSC_LINK: ${{ secrets.WIN_CSC_LINK }}
+      WIN_CSC_KEY_PASSWORD: ${{ secrets.WIN_CSC_KEY_PASSWORD }}
     steps:
       - name: Check out the repository
         uses: actions/checkout@v4
@@ -37,8 +48,6 @@ jobs:
       - name: Build
         working-directory: desktop
         run: npm run dist
-        env:
-          CSC_IDENTITY_AUTO_DISCOVERY: 'false'
 
       - name: Upload the installers
         uses: actions/upload-artifact@v4
@@ -46,3 +55,23 @@ jobs:
           name: os404x-desktop-${{ matrix.os }}
           path: desktop/dist/*
           if-no-files-found: error
+
+  release:
+    name: Publish the release
+    needs: build
+    if: startsWith(github.ref, 'refs/tags/desktop-v')
+    runs-on: ubuntu-latest
+    steps:
+      - name: Collect the installers
+        uses: actions/download-artifact@v4
+        with:
+          path: release
+          pattern: os404x-desktop-*
+          merge-multiple: true
+
+      - name: Create the GitHub release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: release/*
+          generate_release_notes: true
+          fail_on_unmatched_files: true

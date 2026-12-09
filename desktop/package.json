@@ -1,7 +1,7 @@
 {
   "name": "os404x-desktop",
   "productName": "os404x",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": true,
   "description": "Download an ISO, verify it and create the VM from os.404x.io.",
   "main": "main.js",
@@ -13,6 +13,7 @@
     "test": "node --test test/validate.test.js test/download.test.js"
   },
   "devDependencies": {
+    "@electron/notarize": "^3.1.2",
     "electron": "^45.6.2",
     "electron-builder": "^26.18.0"
   },
@@ -33,7 +34,11 @@
         "dmg",
         "zip"
       ],
-      "category": "public.app-category.utilities"
+      "category": "public.app-category.utilities",
+      "hardenedRuntime": true,
+      "gatekeeperAssess": false,
+      "entitlements": "build/entitlements.mac.plist",
+      "entitlementsInherit": "build/entitlements.mac.plist"
     },
     "win": {
       "target": [
@@ -49,7 +54,8 @@
       "category": "Utility",
       "maintainer": "os.404x.io <noreply@404x.io>",
       "syncDesktopName": true
-    }
+    },
+    "afterSign": "build/notarize.js"
   },
   "homepage": "https://os.404x.io",
   "author": {
