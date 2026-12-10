@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-09T01:54:36.606Z",
-  "updated": "2026-12-09T01:54:36.401Z",
+  "generated": "2026-12-10T06:20:40.549Z",
+  "updated": "2026-12-10T06:20:40.362Z",
   "id": "centos-stream",
   "name": "CentOS Stream",
   "platform": "linux",
@@ -19,50 +19,74 @@
       "supported": true,
       "files": [
         {
-          "name": "CentOS-Stream-10-20261130.0-x86_64-dvd1.iso",
+          "name": "CentOS-Stream-10-20261207.0-x86_64-dvd1.iso",
           "edition": "DVD",
           "arch": "x86_64",
-          "size": 10969153536,
-          "sha256": "de83f1cd4a1b14df20cc649b08356091c40d15815f3f30276ca0f3b320a28a7d",
+          "size": 10988158976,
+          "sha256": "108b8940f2dd2fb307237b74da3f27e293714c3a1147f41728fad9f6a334640c",
           "sha512": null,
           "md5": null,
-          "url": "https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261130.0-x86_64-dvd1.iso",
+          "url": "https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261207.0-x86_64-dvd1.iso",
           "mirrors": [
             {
               "id": "tuna",
               "label": "Tsinghua University TUNA",
               "region": "cn",
-              "url": "https://mirrors.tuna.tsinghua.edu.cn/centos-stream/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261130.0-x86_64-dvd1.iso"
+              "url": "https://mirrors.tuna.tsinghua.edu.cn/centos-stream/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261207.0-x86_64-dvd1.iso"
             },
             {
               "id": "ustc",
               "label": "USTC",
               "region": "cn",
-              "url": "https://mirrors.ustc.edu.cn/centos-stream/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261130.0-x86_64-dvd1.iso"
+              "url": "https://mirrors.ustc.edu.cn/centos-stream/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261207.0-x86_64-dvd1.iso"
             },
             {
               "id": "aliyun",
               "label": "Alibaba Cloud",
               "region": "cn",
-              "url": "https://mirrors.aliyun.com/centos-stream/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261130.0-x86_64-dvd1.iso"
+              "url": "https://mirrors.aliyun.com/centos-stream/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261207.0-x86_64-dvd1.iso"
+            },
+            {
+              "id": "xtom-hk",
+              "label": "xTom Hong Kong",
+              "region": "asia",
+              "url": "https://mirror.xtom.com.hk/centos-stream/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261207.0-x86_64-dvd1.iso"
+            },
+            {
+              "id": "xtom-jp",
+              "label": "xTom Japan",
+              "region": "asia",
+              "url": "https://mirrors.xtom.jp/centos-stream/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261207.0-x86_64-dvd1.iso"
+            },
+            {
+              "id": "aarnet",
+              "label": "AARNet",
+              "region": "oceania",
+              "url": "https://mirror.aarnet.edu.au/pub/centos-stream/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261207.0-x86_64-dvd1.iso"
+            },
+            {
+              "id": "xtom-de",
+              "label": "xTom Germany",
+              "region": "europe",
+              "url": "https://mirrors.xtom.de/centos-stream/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261207.0-x86_64-dvd1.iso"
             },
             {
               "id": "xtom-nl",
               "label": "xTom Netherlands",
               "region": "europe",
-              "url": "https://mirrors.xtom.nl/centos-stream/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261130.0-x86_64-dvd1.iso"
+              "url": "https://mirrors.xtom.nl/centos-stream/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261207.0-x86_64-dvd1.iso"
+            },
+            {
+              "id": "dotsrc",
+              "label": "dotsrc.org Denmark",
+              "region": "europe",
+              "url": "https://mirrors.dotsrc.org/centos-stream/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261207.0-x86_64-dvd1.iso"
             },
             {
               "id": "xtom-us",
               "label": "xTom United States",
               "region": "americas",
-              "url": "https://mirrors.xtom.com/centos-stream/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261130.0-x86_64-dvd1.iso"
-            },
-            {
-              "id": "kernel",
-              "label": "kernel.org",
-              "region": "americas",
-              "url": "https://mirrors.edge.kernel.org/centos-stream/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261130.0-x86_64-dvd1.iso"
+              "url": "https://mirrors.xtom.com/centos-stream/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261207.0-x86_64-dvd1.iso"
             }
           ]
         },
@@ -95,70 +119,118 @@
               "url": "https://mirrors.aliyun.com/centos-stream/10-stream/BaseOS/aarch64/iso/CentOS-Stream-10-20261130.0-aarch64-dvd1.iso"
             },
             {
+              "id": "xtom-hk",
+              "label": "xTom Hong Kong",
+              "region": "asia",
+              "url": "https://mirror.xtom.com.hk/centos-stream/10-stream/BaseOS/aarch64/iso/CentOS-Stream-10-20261130.0-aarch64-dvd1.iso"
+            },
+            {
+              "id": "xtom-jp",
+              "label": "xTom Japan",
+              "region": "asia",
+              "url": "https://mirrors.xtom.jp/centos-stream/10-stream/BaseOS/aarch64/iso/CentOS-Stream-10-20261130.0-aarch64-dvd1.iso"
+            },
+            {
+              "id": "aarnet",
+              "label": "AARNet",
+              "region": "oceania",
+              "url": "https://mirror.aarnet.edu.au/pub/centos-stream/10-stream/BaseOS/aarch64/iso/CentOS-Stream-10-20261130.0-aarch64-dvd1.iso"
+            },
+            {
+              "id": "xtom-de",
+              "label": "xTom Germany",
+              "region": "europe",
+              "url": "https://mirrors.xtom.de/centos-stream/10-stream/BaseOS/aarch64/iso/CentOS-Stream-10-20261130.0-aarch64-dvd1.iso"
+            },
+            {
               "id": "xtom-nl",
               "label": "xTom Netherlands",
               "region": "europe",
               "url": "https://mirrors.xtom.nl/centos-stream/10-stream/BaseOS/aarch64/iso/CentOS-Stream-10-20261130.0-aarch64-dvd1.iso"
             },
             {
+              "id": "dotsrc",
+              "label": "dotsrc.org Denmark",
+              "region": "europe",
+              "url": "https://mirrors.dotsrc.org/centos-stream/10-stream/BaseOS/aarch64/iso/CentOS-Stream-10-20261130.0-aarch64-dvd1.iso"
+            },
+            {
               "id": "xtom-us",
               "label": "xTom United States",
               "region": "americas",
               "url": "https://mirrors.xtom.com/centos-stream/10-stream/BaseOS/aarch64/iso/CentOS-Stream-10-20261130.0-aarch64-dvd1.iso"
-            },
-            {
-              "id": "kernel",
-              "label": "kernel.org",
-              "region": "americas",
-              "url": "https://mirrors.edge.kernel.org/centos-stream/10-stream/BaseOS/aarch64/iso/CentOS-Stream-10-20261130.0-aarch64-dvd1.iso"
             }
           ]
         },
         {
-          "name": "CentOS-Stream-10-20261130.0-x86_64-boot.iso",
+          "name": "CentOS-Stream-10-20261207.0-x86_64-boot.iso",
           "edition": "Boot",
           "arch": "x86_64",
-          "size": 988053504,
-          "sha256": "fe2723173be54a30dbae1158645490638a962bafa396d6d206657c0f6d1c91ee",
+          "size": 989370368,
+          "sha256": "8e5039139c0021ee8397bde9b232571acc648a8243360ee156cfdec846235a34",
           "sha512": null,
           "md5": null,
-          "url": "https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261130.0-x86_64-boot.iso",
+          "url": "https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261207.0-x86_64-boot.iso",
           "mirrors": [
             {
               "id": "tuna",
               "label": "Tsinghua University TUNA",
               "region": "cn",
-              "url": "https://mirrors.tuna.tsinghua.edu.cn/centos-stream/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261130.0-x86_64-boot.iso"
+              "url": "https://mirrors.tuna.tsinghua.edu.cn/centos-stream/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261207.0-x86_64-boot.iso"
             },
             {
               "id": "ustc",
               "label": "USTC",
               "region": "cn",
-              "url": "https://mirrors.ustc.edu.cn/centos-stream/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261130.0-x86_64-boot.iso"
+              "url": "https://mirrors.ustc.edu.cn/centos-stream/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261207.0-x86_64-boot.iso"
             },
             {
               "id": "aliyun",
               "label": "Alibaba Cloud",
               "region": "cn",
-              "url": "https://mirrors.aliyun.com/centos-stream/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261130.0-x86_64-boot.iso"
+              "url": "https://mirrors.aliyun.com/centos-stream/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261207.0-x86_64-boot.iso"
+            },
+            {
+              "id": "xtom-hk",
+              "label": "xTom Hong Kong",
+              "region": "asia",
+              "url": "https://mirror.xtom.com.hk/centos-stream/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261207.0-x86_64-boot.iso"
+            },
+            {
+              "id": "xtom-jp",
+              "label": "xTom Japan",
+              "region": "asia",
+              "url": "https://mirrors.xtom.jp/centos-stream/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261207.0-x86_64-boot.iso"
+            },
+            {
+              "id": "aarnet",
+              "label": "AARNet",
+              "region": "oceania",
+              "url": "https://mirror.aarnet.edu.au/pub/centos-stream/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261207.0-x86_64-boot.iso"
+            },
+            {
+              "id": "xtom-de",
+              "label": "xTom Germany",
+              "region": "europe",
+              "url": "https://mirrors.xtom.de/centos-stream/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261207.0-x86_64-boot.iso"
             },
             {
               "id": "xtom-nl",
               "label": "xTom Netherlands",
               "region": "europe",
-              "url": "https://mirrors.xtom.nl/centos-stream/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261130.0-x86_64-boot.iso"
+              "url": "https://mirrors.xtom.nl/centos-stream/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261207.0-x86_64-boot.iso"
+            },
+            {
+              "id": "dotsrc",
+              "label": "dotsrc.org Denmark",
+              "region": "europe",
+              "url": "https://mirrors.dotsrc.org/centos-stream/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261207.0-x86_64-boot.iso"
             },
             {
               "id": "xtom-us",
               "label": "xTom United States",
               "region": "americas",
-              "url": "https://mirrors.xtom.com/centos-stream/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261130.0-x86_64-boot.iso"
-            },
-            {
-              "id": "kernel",
-              "label": "kernel.org",
-              "region": "americas",
-              "url": "https://mirrors.edge.kernel.org/centos-stream/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261130.0-x86_64-boot.iso"
+              "url": "https://mirrors.xtom.com/centos-stream/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261207.0-x86_64-boot.iso"
             }
           ]
         },
@@ -191,22 +263,46 @@
               "url": "https://mirrors.aliyun.com/centos-stream/10-stream/BaseOS/aarch64/iso/CentOS-Stream-10-20261130.0-aarch64-boot.iso"
             },
             {
+              "id": "xtom-hk",
+              "label": "xTom Hong Kong",
+              "region": "asia",
+              "url": "https://mirror.xtom.com.hk/centos-stream/10-stream/BaseOS/aarch64/iso/CentOS-Stream-10-20261130.0-aarch64-boot.iso"
+            },
+            {
+              "id": "xtom-jp",
+              "label": "xTom Japan",
+              "region": "asia",
+              "url": "https://mirrors.xtom.jp/centos-stream/10-stream/BaseOS/aarch64/iso/CentOS-Stream-10-20261130.0-aarch64-boot.iso"
+            },
+            {
+              "id": "aarnet",
+              "label": "AARNet",
+              "region": "oceania",
+              "url": "https://mirror.aarnet.edu.au/pub/centos-stream/10-stream/BaseOS/aarch64/iso/CentOS-Stream-10-20261130.0-aarch64-boot.iso"
+            },
+            {
+              "id": "xtom-de",
+              "label": "xTom Germany",
+              "region": "europe",
+              "url": "https://mirrors.xtom.de/centos-stream/10-stream/BaseOS/aarch64/iso/CentOS-Stream-10-20261130.0-aarch64-boot.iso"
+            },
+            {
               "id": "xtom-nl",
               "label": "xTom Netherlands",
               "region": "europe",
               "url": "https://mirrors.xtom.nl/centos-stream/10-stream/BaseOS/aarch64/iso/CentOS-Stream-10-20261130.0-aarch64-boot.iso"
             },
             {
+              "id": "dotsrc",
+              "label": "dotsrc.org Denmark",
+              "region": "europe",
+              "url": "https://mirrors.dotsrc.org/centos-stream/10-stream/BaseOS/aarch64/iso/CentOS-Stream-10-20261130.0-aarch64-boot.iso"
+            },
+            {
               "id": "xtom-us",
               "label": "xTom United States",
               "region": "americas",
               "url": "https://mirrors.xtom.com/centos-stream/10-stream/BaseOS/aarch64/iso/CentOS-Stream-10-20261130.0-aarch64-boot.iso"
-            },
-            {
-              "id": "kernel",
-              "label": "kernel.org",
-              "region": "americas",
-              "url": "https://mirrors.edge.kernel.org/centos-stream/10-stream/BaseOS/aarch64/iso/CentOS-Stream-10-20261130.0-aarch64-boot.iso"
             }
           ]
         }
@@ -222,266 +318,290 @@
       "supported": true,
       "files": [
         {
-          "name": "CentOS-Stream-9-20261130.0-x86_64-dvd1.iso",
+          "name": "CentOS-Stream-9-20261208.0-x86_64-dvd1.iso",
           "edition": "DVD",
           "arch": "x86_64",
-          "size": 15993208832,
-          "sha256": "4a3c0b0c6da386907cac3ab0a5d334a9d954aa24177101fafa21d5f5e8a50269",
+          "size": 15996157952,
+          "sha256": "018cdb7598f40d74238ff5d85e1a2cc4a37baa3e116ad2848da099b52acbbf36",
           "sha512": null,
           "md5": null,
-          "url": "https://mirror.stream.centos.org/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261130.0-x86_64-dvd1.iso",
+          "url": "https://mirror.stream.centos.org/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261208.0-x86_64-dvd1.iso",
           "mirrors": [
             {
               "id": "tuna",
               "label": "Tsinghua University TUNA",
               "region": "cn",
-              "url": "https://mirrors.tuna.tsinghua.edu.cn/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261130.0-x86_64-dvd1.iso"
+              "url": "https://mirrors.tuna.tsinghua.edu.cn/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261208.0-x86_64-dvd1.iso"
             },
             {
               "id": "ustc",
               "label": "USTC",
               "region": "cn",
-              "url": "https://mirrors.ustc.edu.cn/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261130.0-x86_64-dvd1.iso"
+              "url": "https://mirrors.ustc.edu.cn/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261208.0-x86_64-dvd1.iso"
             },
             {
               "id": "aliyun",
               "label": "Alibaba Cloud",
               "region": "cn",
-              "url": "https://mirrors.aliyun.com/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261130.0-x86_64-dvd1.iso"
+              "url": "https://mirrors.aliyun.com/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261208.0-x86_64-dvd1.iso"
             },
             {
               "id": "xtom-hk",
               "label": "xTom Hong Kong",
               "region": "asia",
-              "url": "https://mirror.xtom.com.hk/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261130.0-x86_64-dvd1.iso"
+              "url": "https://mirror.xtom.com.hk/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261208.0-x86_64-dvd1.iso"
             },
             {
               "id": "xtom-jp",
               "label": "xTom Japan",
               "region": "asia",
-              "url": "https://mirrors.xtom.jp/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261130.0-x86_64-dvd1.iso"
+              "url": "https://mirrors.xtom.jp/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261208.0-x86_64-dvd1.iso"
+            },
+            {
+              "id": "aarnet",
+              "label": "AARNet",
+              "region": "oceania",
+              "url": "https://mirror.aarnet.edu.au/pub/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261208.0-x86_64-dvd1.iso"
             },
             {
               "id": "xtom-de",
               "label": "xTom Germany",
               "region": "europe",
-              "url": "https://mirrors.xtom.de/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261130.0-x86_64-dvd1.iso"
+              "url": "https://mirrors.xtom.de/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261208.0-x86_64-dvd1.iso"
             },
             {
               "id": "xtom-nl",
               "label": "xTom Netherlands",
               "region": "europe",
-              "url": "https://mirrors.xtom.nl/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261130.0-x86_64-dvd1.iso"
+              "url": "https://mirrors.xtom.nl/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261208.0-x86_64-dvd1.iso"
+            },
+            {
+              "id": "dotsrc",
+              "label": "dotsrc.org Denmark",
+              "region": "europe",
+              "url": "https://mirrors.dotsrc.org/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261208.0-x86_64-dvd1.iso"
             },
             {
               "id": "xtom-us",
               "label": "xTom United States",
               "region": "americas",
-              "url": "https://mirrors.xtom.com/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261130.0-x86_64-dvd1.iso"
-            },
-            {
-              "id": "kernel",
-              "label": "kernel.org",
-              "region": "americas",
-              "url": "https://mirrors.edge.kernel.org/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261130.0-x86_64-dvd1.iso"
+              "url": "https://mirrors.xtom.com/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261208.0-x86_64-dvd1.iso"
             }
           ]
         },
         {
-          "name": "CentOS-Stream-9-20261130.0-aarch64-dvd1.iso",
+          "name": "CentOS-Stream-9-20261208.0-aarch64-dvd1.iso",
           "edition": "DVD",
           "arch": "aarch64",
-          "size": 13826785280,
-          "sha256": "3a2ad45f816193538459f1a5fabcf6a041347ffb43d3df27677eb1297bec62b0",
+          "size": 13829799936,
+          "sha256": "fcd6669d9ba8108739dc4102b5bb0fe5178dedfdaeeb83c530af8c3af7e31237",
           "sha512": null,
           "md5": null,
-          "url": "https://mirror.stream.centos.org/9-stream/BaseOS/aarch64/iso/CentOS-Stream-9-20261130.0-aarch64-dvd1.iso",
+          "url": "https://mirror.stream.centos.org/9-stream/BaseOS/aarch64/iso/CentOS-Stream-9-20261208.0-aarch64-dvd1.iso",
           "mirrors": [
             {
               "id": "tuna",
               "label": "Tsinghua University TUNA",
               "region": "cn",
-              "url": "https://mirrors.tuna.tsinghua.edu.cn/centos-stream/9-stream/BaseOS/aarch64/iso/CentOS-Stream-9-20261130.0-aarch64-dvd1.iso"
+              "url": "https://mirrors.tuna.tsinghua.edu.cn/centos-stream/9-stream/BaseOS/aarch64/iso/CentOS-Stream-9-20261208.0-aarch64-dvd1.iso"
             },
             {
               "id": "ustc",
               "label": "USTC",
               "region": "cn",
-              "url": "https://mirrors.ustc.edu.cn/centos-stream/9-stream/BaseOS/aarch64/iso/CentOS-Stream-9-20261130.0-aarch64-dvd1.iso"
+              "url": "https://mirrors.ustc.edu.cn/centos-stream/9-stream/BaseOS/aarch64/iso/CentOS-Stream-9-20261208.0-aarch64-dvd1.iso"
             },
             {
               "id": "aliyun",
               "label": "Alibaba Cloud",
               "region": "cn",
-              "url": "https://mirrors.aliyun.com/centos-stream/9-stream/BaseOS/aarch64/iso/CentOS-Stream-9-20261130.0-aarch64-dvd1.iso"
+              "url": "https://mirrors.aliyun.com/centos-stream/9-stream/BaseOS/aarch64/iso/CentOS-Stream-9-20261208.0-aarch64-dvd1.iso"
             },
             {
               "id": "xtom-hk",
               "label": "xTom Hong Kong",
               "region": "asia",
-              "url": "https://mirror.xtom.com.hk/centos-stream/9-stream/BaseOS/aarch64/iso/CentOS-Stream-9-20261130.0-aarch64-dvd1.iso"
+              "url": "https://mirror.xtom.com.hk/centos-stream/9-stream/BaseOS/aarch64/iso/CentOS-Stream-9-20261208.0-aarch64-dvd1.iso"
             },
             {
               "id": "xtom-jp",
               "label": "xTom Japan",
               "region": "asia",
-              "url": "https://mirrors.xtom.jp/centos-stream/9-stream/BaseOS/aarch64/iso/CentOS-Stream-9-20261130.0-aarch64-dvd1.iso"
+              "url": "https://mirrors.xtom.jp/centos-stream/9-stream/BaseOS/aarch64/iso/CentOS-Stream-9-20261208.0-aarch64-dvd1.iso"
+            },
+            {
+              "id": "aarnet",
+              "label": "AARNet",
+              "region": "oceania",
+              "url": "https://mirror.aarnet.edu.au/pub/centos-stream/9-stream/BaseOS/aarch64/iso/CentOS-Stream-9-20261208.0-aarch64-dvd1.iso"
             },
             {
               "id": "xtom-de",
               "label": "xTom Germany",
               "region": "europe",
-              "url": "https://mirrors.xtom.de/centos-stream/9-stream/BaseOS/aarch64/iso/CentOS-Stream-9-20261130.0-aarch64-dvd1.iso"
+              "url": "https://mirrors.xtom.de/centos-stream/9-stream/BaseOS/aarch64/iso/CentOS-Stream-9-20261208.0-aarch64-dvd1.iso"
             },
             {
               "id": "xtom-nl",
               "label": "xTom Netherlands",
               "region": "europe",
-              "url": "https://mirrors.xtom.nl/centos-stream/9-stream/BaseOS/aarch64/iso/CentOS-Stream-9-20261130.0-aarch64-dvd1.iso"
+              "url": "https://mirrors.xtom.nl/centos-stream/9-stream/BaseOS/aarch64/iso/CentOS-Stream-9-20261208.0-aarch64-dvd1.iso"
+            },
+            {
+              "id": "dotsrc",
+              "label": "dotsrc.org Denmark",
+              "region": "europe",
+              "url": "https://mirrors.dotsrc.org/centos-stream/9-stream/BaseOS/aarch64/iso/CentOS-Stream-9-20261208.0-aarch64-dvd1.iso"
             },
             {
               "id": "xtom-us",
               "label": "xTom United States",
               "region": "americas",
-              "url": "https://mirrors.xtom.com/centos-stream/9-stream/BaseOS/aarch64/iso/CentOS-Stream-9-20261130.0-aarch64-dvd1.iso"
-            },
-            {
-              "id": "kernel",
-              "label": "kernel.org",
-              "region": "americas",
-              "url": "https://mirrors.edge.kernel.org/centos-stream/9-stream/BaseOS/aarch64/iso/CentOS-Stream-9-20261130.0-aarch64-dvd1.iso"
+              "url": "https://mirrors.xtom.com/centos-stream/9-stream/BaseOS/aarch64/iso/CentOS-Stream-9-20261208.0-aarch64-dvd1.iso"
             }
           ]
         },
         {
-          "name": "CentOS-Stream-9-20261130.0-x86_64-boot.iso",
+          "name": "CentOS-Stream-9-20261208.0-x86_64-boot.iso",
           "edition": "Boot",
           "arch": "x86_64",
           "size": 1607467008,
-          "sha256": "a59d3e5f6c8ceb1fb077e7deb7b5daf1965d3981100ba47e9ab622a6bd36f8cc",
+          "sha256": "f137820dc32f1227c107d426ca26012d60b50ed46273a45e6638204face0986d",
           "sha512": null,
           "md5": null,
-          "url": "https://mirror.stream.centos.org/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261130.0-x86_64-boot.iso",
+          "url": "https://mirror.stream.centos.org/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261208.0-x86_64-boot.iso",
           "mirrors": [
             {
               "id": "tuna",
               "label": "Tsinghua University TUNA",
               "region": "cn",
-              "url": "https://mirrors.tuna.tsinghua.edu.cn/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261130.0-x86_64-boot.iso"
+              "url": "https://mirrors.tuna.tsinghua.edu.cn/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261208.0-x86_64-boot.iso"
             },
             {
               "id": "ustc",
               "label": "USTC",
               "region": "cn",
-              "url": "https://mirrors.ustc.edu.cn/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261130.0-x86_64-boot.iso"
+              "url": "https://mirrors.ustc.edu.cn/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261208.0-x86_64-boot.iso"
             },
             {
               "id": "aliyun",
               "label": "Alibaba Cloud",
               "region": "cn",
-              "url": "https://mirrors.aliyun.com/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261130.0-x86_64-boot.iso"
+              "url": "https://mirrors.aliyun.com/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261208.0-x86_64-boot.iso"
             },
             {
               "id": "xtom-hk",
               "label": "xTom Hong Kong",
               "region": "asia",
-              "url": "https://mirror.xtom.com.hk/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261130.0-x86_64-boot.iso"
+              "url": "https://mirror.xtom.com.hk/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261208.0-x86_64-boot.iso"
             },
             {
               "id": "xtom-jp",
               "label": "xTom Japan",
               "region": "asia",
-              "url": "https://mirrors.xtom.jp/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261130.0-x86_64-boot.iso"
+              "url": "https://mirrors.xtom.jp/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261208.0-x86_64-boot.iso"
+            },
+            {
+              "id": "aarnet",
+              "label": "AARNet",
+              "region": "oceania",
+              "url": "https://mirror.aarnet.edu.au/pub/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261208.0-x86_64-boot.iso"
             },
             {
               "id": "xtom-de",
               "label": "xTom Germany",
               "region": "europe",
-              "url": "https://mirrors.xtom.de/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261130.0-x86_64-boot.iso"
+              "url": "https://mirrors.xtom.de/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261208.0-x86_64-boot.iso"
             },
             {
               "id": "xtom-nl",
               "label": "xTom Netherlands",
               "region": "europe",
-              "url": "https://mirrors.xtom.nl/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261130.0-x86_64-boot.iso"
+              "url": "https://mirrors.xtom.nl/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261208.0-x86_64-boot.iso"
+            },
+            {
+              "id": "dotsrc",
+              "label": "dotsrc.org Denmark",
+              "region": "europe",
+              "url": "https://mirrors.dotsrc.org/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261208.0-x86_64-boot.iso"
             },
             {
               "id": "xtom-us",
               "label": "xTom United States",
               "region": "americas",
-              "url": "https://mirrors.xtom.com/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261130.0-x86_64-boot.iso"
-            },
-            {
-              "id": "kernel",
-              "label": "kernel.org",
-              "region": "americas",
-              "url": "https://mirrors.edge.kernel.org/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261130.0-x86_64-boot.iso"
+              "url": "https://mirrors.xtom.com/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261208.0-x86_64-boot.iso"
             }
           ]
         },
         {
-          "name": "CentOS-Stream-9-20261130.0-aarch64-boot.iso",
+          "name": "CentOS-Stream-9-20261208.0-aarch64-boot.iso",
           "edition": "Boot",
           "arch": "aarch64",
-          "size": 1539661824,
-          "sha256": "5fc4dde5a0013e8c9d7e6eec8b92601437f3374aad8adf36f6d8f4af3ff2594d",
+          "size": 1539641344,
+          "sha256": "2e56e266db3b5bb63f26b99b5f073ab5b31303b5970144ea9a811b1f7726ef05",
           "sha512": null,
           "md5": null,
-          "url": "https://mirror.stream.centos.org/9-stream/BaseOS/aarch64/iso/CentOS-Stream-9-20261130.0-aarch64-boot.iso",
+          "url": "https://mirror.stream.centos.org/9-stream/BaseOS/aarch64/iso/CentOS-Stream-9-20261208.0-aarch64-boot.iso",
           "mirrors": [
             {
               "id": "tuna",
               "label": "Tsinghua University TUNA",
               "region": "cn",
-              "url": "https://mirrors.tuna.tsinghua.edu.cn/centos-stream/9-stream/BaseOS/aarch64/iso/CentOS-Stream-9-20261130.0-aarch64-boot.iso"
+              "url": "https://mirrors.tuna.tsinghua.edu.cn/centos-stream/9-stream/BaseOS/aarch64/iso/CentOS-Stream-9-20261208.0-aarch64-boot.iso"
             },
             {
               "id": "ustc",
               "label": "USTC",
               "region": "cn",
-              "url": "https://mirrors.ustc.edu.cn/centos-stream/9-stream/BaseOS/aarch64/iso/CentOS-Stream-9-20261130.0-aarch64-boot.iso"
+              "url": "https://mirrors.ustc.edu.cn/centos-stream/9-stream/BaseOS/aarch64/iso/CentOS-Stream-9-20261208.0-aarch64-boot.iso"
             },
             {
               "id": "aliyun",
               "label": "Alibaba Cloud",
               "region": "cn",
-              "url": "https://mirrors.aliyun.com/centos-stream/9-stream/BaseOS/aarch64/iso/CentOS-Stream-9-20261130.0-aarch64-boot.iso"
+              "url": "https://mirrors.aliyun.com/centos-stream/9-stream/BaseOS/aarch64/iso/CentOS-Stream-9-20261208.0-aarch64-boot.iso"
             },
             {
               "id": "xtom-hk",
               "label": "xTom Hong Kong",
               "region": "asia",
-              "url": "https://mirror.xtom.com.hk/centos-stream/9-stream/BaseOS/aarch64/iso/CentOS-Stream-9-20261130.0-aarch64-boot.iso"
+              "url": "https://mirror.xtom.com.hk/centos-stream/9-stream/BaseOS/aarch64/iso/CentOS-Stream-9-20261208.0-aarch64-boot.iso"
             },
             {
               "id": "xtom-jp",
               "label": "xTom Japan",
               "region": "asia",
-              "url": "https://mirrors.xtom.jp/centos-stream/9-stream/BaseOS/aarch64/iso/CentOS-Stream-9-20261130.0-aarch64-boot.iso"
+              "url": "https://mirrors.xtom.jp/centos-stream/9-stream/BaseOS/aarch64/iso/CentOS-Stream-9-20261208.0-aarch64-boot.iso"
+            },
+            {
+              "id": "aarnet",
+              "label": "AARNet",
+              "region": "oceania",
+              "url": "https://mirror.aarnet.edu.au/pub/centos-stream/9-stream/BaseOS/aarch64/iso/CentOS-Stream-9-20261208.0-aarch64-boot.iso"
             },
             {
               "id": "xtom-de",
               "label": "xTom Germany",
               "region": "europe",
-              "url": "https://mirrors.xtom.de/centos-stream/9-stream/BaseOS/aarch64/iso/CentOS-Stream-9-20261130.0-aarch64-boot.iso"
+              "url": "https://mirrors.xtom.de/centos-stream/9-stream/BaseOS/aarch64/iso/CentOS-Stream-9-20261208.0-aarch64-boot.iso"
             },
             {
               "id": "xtom-nl",
               "label": "xTom Netherlands",
               "region": "europe",
-              "url": "https://mirrors.xtom.nl/centos-stream/9-stream/BaseOS/aarch64/iso/CentOS-Stream-9-20261130.0-aarch64-boot.iso"
+              "url": "https://mirrors.xtom.nl/centos-stream/9-stream/BaseOS/aarch64/iso/CentOS-Stream-9-20261208.0-aarch64-boot.iso"
+            },
+            {
+              "id": "dotsrc",
+              "label": "dotsrc.org Denmark",
+              "region": "europe",
+              "url": "https://mirrors.dotsrc.org/centos-stream/9-stream/BaseOS/aarch64/iso/CentOS-Stream-9-20261208.0-aarch64-boot.iso"
             },
             {
               "id": "xtom-us",
               "label": "xTom United States",
               "region": "americas",
-              "url": "https://mirrors.xtom.com/centos-stream/9-stream/BaseOS/aarch64/iso/CentOS-Stream-9-20261130.0-aarch64-boot.iso"
-            },
-            {
-              "id": "kernel",
-              "label": "kernel.org",
-              "region": "americas",
-              "url": "https://mirrors.edge.kernel.org/centos-stream/9-stream/BaseOS/aarch64/iso/CentOS-Stream-9-20261130.0-aarch64-boot.iso"
+              "url": "https://mirrors.xtom.com/centos-stream/9-stream/BaseOS/aarch64/iso/CentOS-Stream-9-20261208.0-aarch64-boot.iso"
             }
           ]
         }

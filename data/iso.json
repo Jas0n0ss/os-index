@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T01:54:36.401Z",
+  "updated": "2026-12-10T06:20:40.362Z",
   "keep": 3,
   "platforms": [
     {
@@ -141,7 +141,7 @@
       "health": {
         "ok": false,
         "ms": null,
-        "checked": "2026-12-09T01:54:32.286Z"
+        "checked": "2026-12-10T06:20:37.423Z"
       }
     },
     {
@@ -153,7 +153,7 @@
       "health": {
         "ok": false,
         "ms": null,
-        "checked": "2026-12-09T01:54:32.286Z"
+        "checked": "2026-12-10T06:20:37.423Z"
       }
     },
     {
@@ -164,8 +164,8 @@
       "base": "https://mirrors.aliyun.com/",
       "health": {
         "ok": true,
-        "ms": 4113,
-        "checked": "2026-12-09T01:54:32.286Z"
+        "ms": 2938,
+        "checked": "2026-12-10T06:20:37.423Z"
       }
     },
     {
@@ -176,8 +176,8 @@
       "base": "https://mirror.xtom.com.hk/",
       "health": {
         "ok": true,
-        "ms": 2091,
-        "checked": "2026-12-09T01:54:32.286Z"
+        "ms": 827,
+        "checked": "2026-12-10T06:20:37.423Z"
       }
     },
     {
@@ -188,8 +188,8 @@
       "base": "https://mirrors.xtom.jp/",
       "health": {
         "ok": true,
-        "ms": 714,
-        "checked": "2026-12-09T01:54:32.286Z"
+        "ms": 503,
+        "checked": "2026-12-10T06:20:37.423Z"
       }
     },
     {
@@ -200,8 +200,8 @@
       "base": "https://ftp.jaist.ac.jp/pub/Linux/",
       "health": {
         "ok": true,
-        "ms": 905,
-        "checked": "2026-12-09T01:54:32.286Z"
+        "ms": 677,
+        "checked": "2026-12-10T06:20:37.423Z"
       }
     },
     {
@@ -212,8 +212,8 @@
       "base": "https://mirror.freedif.org/",
       "health": {
         "ok": true,
-        "ms": 870,
-        "checked": "2026-12-09T01:54:32.286Z"
+        "ms": 697,
+        "checked": "2026-12-10T06:20:37.423Z"
       }
     },
     {
@@ -224,8 +224,8 @@
       "base": "https://mirrors.xtom.au/",
       "health": {
         "ok": true,
-        "ms": 816,
-        "checked": "2026-12-09T01:54:32.286Z"
+        "ms": 608,
+        "checked": "2026-12-10T06:20:37.423Z"
       }
     },
     {
@@ -236,8 +236,8 @@
       "base": "https://mirror.aarnet.edu.au/pub/",
       "health": {
         "ok": true,
-        "ms": 610,
-        "checked": "2026-12-09T01:54:32.286Z"
+        "ms": 535,
+        "checked": "2026-12-10T06:20:37.423Z"
       }
     },
     {
@@ -248,8 +248,8 @@
       "base": "https://mirrors.xtom.de/",
       "health": {
         "ok": true,
-        "ms": 286,
-        "checked": "2026-12-09T01:54:32.286Z"
+        "ms": 435,
+        "checked": "2026-12-10T06:20:37.423Z"
       }
     },
     {
@@ -260,8 +260,8 @@
       "base": "https://mirrors.xtom.nl/",
       "health": {
         "ok": true,
-        "ms": 279,
-        "checked": "2026-12-09T01:54:32.286Z"
+        "ms": 368,
+        "checked": "2026-12-10T06:20:37.423Z"
       }
     },
     {
@@ -272,8 +272,8 @@
       "base": "https://mirror.init7.net/",
       "health": {
         "ok": true,
-        "ms": 284,
-        "checked": "2026-12-09T01:54:32.286Z"
+        "ms": 362,
+        "checked": "2026-12-10T06:20:37.423Z"
       }
     },
     {
@@ -284,8 +284,8 @@
       "base": "https://mirrors.dotsrc.org/",
       "health": {
         "ok": true,
-        "ms": 288,
-        "checked": "2026-12-09T01:54:32.286Z"
+        "ms": 419,
+        "checked": "2026-12-10T06:20:37.423Z"
       }
     },
     {
@@ -296,8 +296,8 @@
       "base": "https://mirrors.xtom.com/",
       "health": {
         "ok": true,
-        "ms": 194,
-        "checked": "2026-12-09T01:54:32.286Z"
+        "ms": 123,
+        "checked": "2026-12-10T06:20:37.423Z"
       }
     },
     {
@@ -308,8 +308,8 @@
       "base": "https://mirrors.edge.kernel.org/",
       "health": {
         "ok": true,
-        "ms": 471,
-        "checked": "2026-12-09T01:54:32.286Z"
+        "ms": 49,
+        "checked": "2026-12-10T06:20:37.423Z"
       }
     }
   ],
@@ -361,9 +361,6 @@
         },
         "init7": {
           "releases": "https://mirror.init7.net/ubuntu-releases/"
-        },
-        "dotsrc": {
-          "releases": "https://mirrors.dotsrc.org/ubuntu-releases/"
         },
         "xtom-us": {
           "releases": "https://mirrors.xtom.com/ubuntu-releases/"
@@ -450,7 +447,6 @@
             "xtom-de",
             "xtom-nl",
             "init7",
-            "dotsrc",
             "xtom-us",
             "kernel"
           ],
@@ -1008,9 +1004,6 @@
         },
         "dotsrc": {
           "main": "https://mirrors.dotsrc.org/opensuse/distribution/leap/"
-        },
-        "kernel": {
-          "main": "https://mirrors.edge.kernel.org/opensuse/distribution/leap/"
         }
       },
       "versions": [
@@ -1055,8 +1048,7 @@
             "aliyun",
             "freedif",
             "aarnet",
-            "dotsrc",
-            "kernel"
+            "dotsrc"
           ],
           "files": [
             {
@@ -1090,8 +1082,7 @@
             "ustc",
             "aliyun",
             "freedif",
-            "dotsrc",
-            "kernel"
+            "dotsrc"
           ],
           "files": [
             {
@@ -1674,41 +1665,48 @@
         "xtom-jp": {
           "main": "https://mirrors.xtom.jp/centos-stream/"
         },
+        "aarnet": {
+          "main": "https://mirror.aarnet.edu.au/pub/centos-stream/"
+        },
         "xtom-de": {
           "main": "https://mirrors.xtom.de/centos-stream/"
         },
         "xtom-nl": {
           "main": "https://mirrors.xtom.nl/centos-stream/"
         },
+        "dotsrc": {
+          "main": "https://mirrors.dotsrc.org/centos-stream/"
+        },
         "xtom-us": {
           "main": "https://mirrors.xtom.com/centos-stream/"
-        },
-        "kernel": {
-          "main": "https://mirrors.edge.kernel.org/centos-stream/"
         }
       },
       "versions": [
         {
           "id": "10",
           "label": "10",
-          "build": "20261130.0",
+          "build": "20261207.0",
           "mirrors": [
             "tuna",
             "ustc",
             "aliyun",
+            "xtom-hk",
+            "xtom-jp",
+            "aarnet",
+            "xtom-de",
             "xtom-nl",
-            "xtom-us",
-            "kernel"
+            "dotsrc",
+            "xtom-us"
           ],
           "files": [
             {
               "edition": "DVD",
               "arch": "x86_64",
-              "name": "CentOS-Stream-10-20261130.0-x86_64-dvd1.iso",
+              "name": "CentOS-Stream-10-20261207.0-x86_64-dvd1.iso",
               "tree": "main",
-              "path": "10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261130.0-x86_64-dvd1.iso",
-              "size": 10969153536,
-              "sha256": "de83f1cd4a1b14df20cc649b08356091c40d15815f3f30276ca0f3b320a28a7d"
+              "path": "10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261207.0-x86_64-dvd1.iso",
+              "size": 10988158976,
+              "sha256": "108b8940f2dd2fb307237b74da3f27e293714c3a1147f41728fad9f6a334640c"
             },
             {
               "edition": "DVD",
@@ -1722,11 +1720,11 @@
             {
               "edition": "Boot",
               "arch": "x86_64",
-              "name": "CentOS-Stream-10-20261130.0-x86_64-boot.iso",
+              "name": "CentOS-Stream-10-20261207.0-x86_64-boot.iso",
               "tree": "main",
-              "path": "10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261130.0-x86_64-boot.iso",
-              "size": 988053504,
-              "sha256": "fe2723173be54a30dbae1158645490638a962bafa396d6d206657c0f6d1c91ee"
+              "path": "10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261207.0-x86_64-boot.iso",
+              "size": 989370368,
+              "sha256": "8e5039139c0021ee8397bde9b232571acc648a8243360ee156cfdec846235a34"
             },
             {
               "edition": "Boot",
@@ -1745,54 +1743,55 @@
         {
           "id": "9",
           "label": "9",
-          "build": "20261130.0",
+          "build": "20261208.0",
           "mirrors": [
             "tuna",
             "ustc",
             "aliyun",
             "xtom-hk",
             "xtom-jp",
+            "aarnet",
             "xtom-de",
             "xtom-nl",
-            "xtom-us",
-            "kernel"
+            "dotsrc",
+            "xtom-us"
           ],
           "files": [
             {
               "edition": "DVD",
               "arch": "x86_64",
-              "name": "CentOS-Stream-9-20261130.0-x86_64-dvd1.iso",
+              "name": "CentOS-Stream-9-20261208.0-x86_64-dvd1.iso",
               "tree": "main",
-              "path": "9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261130.0-x86_64-dvd1.iso",
-              "size": 15993208832,
-              "sha256": "4a3c0b0c6da386907cac3ab0a5d334a9d954aa24177101fafa21d5f5e8a50269"
+              "path": "9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261208.0-x86_64-dvd1.iso",
+              "size": 15996157952,
+              "sha256": "018cdb7598f40d74238ff5d85e1a2cc4a37baa3e116ad2848da099b52acbbf36"
             },
             {
               "edition": "DVD",
               "arch": "aarch64",
-              "name": "CentOS-Stream-9-20261130.0-aarch64-dvd1.iso",
+              "name": "CentOS-Stream-9-20261208.0-aarch64-dvd1.iso",
               "tree": "main",
-              "path": "9-stream/BaseOS/aarch64/iso/CentOS-Stream-9-20261130.0-aarch64-dvd1.iso",
-              "size": 13826785280,
-              "sha256": "3a2ad45f816193538459f1a5fabcf6a041347ffb43d3df27677eb1297bec62b0"
+              "path": "9-stream/BaseOS/aarch64/iso/CentOS-Stream-9-20261208.0-aarch64-dvd1.iso",
+              "size": 13829799936,
+              "sha256": "fcd6669d9ba8108739dc4102b5bb0fe5178dedfdaeeb83c530af8c3af7e31237"
             },
             {
               "edition": "Boot",
               "arch": "x86_64",
-              "name": "CentOS-Stream-9-20261130.0-x86_64-boot.iso",
+              "name": "CentOS-Stream-9-20261208.0-x86_64-boot.iso",
               "tree": "main",
-              "path": "9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261130.0-x86_64-boot.iso",
+              "path": "9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261208.0-x86_64-boot.iso",
               "size": 1607467008,
-              "sha256": "a59d3e5f6c8ceb1fb077e7deb7b5daf1965d3981100ba47e9ab622a6bd36f8cc"
+              "sha256": "f137820dc32f1227c107d426ca26012d60b50ed46273a45e6638204face0986d"
             },
             {
               "edition": "Boot",
               "arch": "aarch64",
-              "name": "CentOS-Stream-9-20261130.0-aarch64-boot.iso",
+              "name": "CentOS-Stream-9-20261208.0-aarch64-boot.iso",
               "tree": "main",
-              "path": "9-stream/BaseOS/aarch64/iso/CentOS-Stream-9-20261130.0-aarch64-boot.iso",
-              "size": 1539661824,
-              "sha256": "5fc4dde5a0013e8c9d7e6eec8b92601437f3374aad8adf36f6d8f4af3ff2594d"
+              "path": "9-stream/BaseOS/aarch64/iso/CentOS-Stream-9-20261208.0-aarch64-boot.iso",
+              "size": 1539641344,
+              "sha256": "2e56e266db3b5bb63f26b99b5f073ab5b31303b5970144ea9a811b1f7726ef05"
             }
           ],
           "released": "2021-09-15",
@@ -1850,9 +1849,6 @@
         },
         "xtom-us": {
           "main": "https://mirrors.xtom.com/rocky/"
-        },
-        "kernel": {
-          "main": "https://mirrors.edge.kernel.org/rocky/"
         }
       },
       "versions": [
@@ -1949,8 +1945,7 @@
             "aarnet",
             "xtom-de",
             "xtom-nl",
-            "xtom-us",
-            "kernel"
+            "xtom-us"
           ],
           "files": [
             {
@@ -2028,8 +2023,7 @@
             "aarnet",
             "xtom-de",
             "xtom-nl",
-            "xtom-us",
-            "kernel"
+            "xtom-us"
           ],
           "files": [
             {
@@ -2741,11 +2735,20 @@
           "files": [
             {
               "edition": "Installer",
+              "arch": "amd64",
+              "name": "kali-linux-2026.1-installer-amd64.iso",
+              "tree": "old",
+              "path": "kali-2026.1/kali-linux-2026.1-installer-amd64.iso",
+              "size": null,
+              "sha256": "271477ad6ea2676c7346576971b9acc2d32fabd9c2bbaf0e6302397626149306"
+            },
+            {
+              "edition": "Installer",
               "arch": "arm64",
               "name": "kali-linux-2026.1-installer-arm64.iso",
               "tree": "old",
               "path": "kali-2026.1/kali-linux-2026.1-installer-arm64.iso",
-              "size": 3967463424,
+              "size": null,
               "sha256": "c92c79d7267c93245962cf696c9da8105bf40855744513fbaaec41db17d307e1"
             }
           ]
@@ -3167,7 +3170,7 @@
               "name": "openEuler-25.03-aarch64-dvd.iso",
               "tree": "main",
               "path": "openEuler-25.03/ISO/aarch64/openEuler-25.03-aarch64-dvd.iso",
-              "size": 4190214144,
+              "size": null,
               "sha256": "e3534295932b5c3ef9932ad6ca579ce90849344a16f766edd06bb1cb98128583"
             },
             {
@@ -3447,7 +3450,7 @@
           ],
           "released": "2025-11-18",
           "eol": "2036-01-06",
-          "latest": "17.0.5065.9 CU11",
+          "latest": "17.0.5075.4 CU11+GDR",
           "supported": true
         },
         {
@@ -3483,7 +3486,7 @@
           ],
           "released": "2022-11-16",
           "eol": "2033-01-11",
-          "latest": "16.0.4325.4 CU28",
+          "latest": "16.0.4335.5 CU28+GDR",
           "supported": true
         },
         {
@@ -3526,7 +3529,7 @@
           ],
           "released": "2019-11-04",
           "eol": "2030-01-08",
-          "latest": "15.0.4510.2 CU32+GDR",
+          "latest": "15.0.4520.7 CU32+GDR",
           "supported": true
         }
       ]
@@ -4942,8 +4945,8 @@
       },
       "versions": [
         {
-          "id": "1.0.8",
-          "label": "1.0.8",
+          "id": "1.5.1004",
+          "label": "1.5.1004",
           "mirrors": [],
           "files": [
             {
@@ -4952,8 +4955,8 @@
               "name": "HBCD_PE_x64.iso",
               "tree": "main",
               "path": "HBCD_PE_x64.iso",
-              "size": 3291686912,
-              "sha256": "8c4c670c9c84d6c4b5a9c32e0aa5a55d8c23de851d259207d54679ea774c2498"
+              "size": 4146921472,
+              "sha256": "16403cdecbb4450452fca4eb6e3aecd3ca5299a430bbac0c31df2e68a990e07c"
             }
           ]
         }
@@ -6000,6 +6003,32 @@
       },
       "versions": [
         {
+          "id": "v1.14.8",
+          "label": "1.14.8",
+          "released": "2026-12-09",
+          "mirrors": [],
+          "files": [
+            {
+              "edition": "metal",
+              "arch": "x64",
+              "name": "metal-amd64.iso",
+              "tree": "main",
+              "path": "v1.14.8/metal-amd64.iso",
+              "size": 364195840,
+              "sha256": "78a6ded30a72cad468edbe53d624c26a9eb64ebf72012f3b8077fd6b215d08bd"
+            },
+            {
+              "edition": "metal",
+              "arch": "arm64",
+              "name": "metal-arm64.iso",
+              "tree": "main",
+              "path": "v1.14.8/metal-arm64.iso",
+              "size": 226799616,
+              "sha256": "7f96d728a9e37932a6f12ddeb677c9c6e36de34fa873ee754303a206c74422f6"
+            }
+          ]
+        },
+        {
           "id": "v1.14.7",
           "label": "1.14.7",
           "released": "2026-11-24",
@@ -6048,32 +6077,6 @@
               "path": "v1.14.6/metal-arm64.iso",
               "size": 227848192,
               "sha256": "40f54686eda7d208164d8eb6c65961bee3542a4820cb52084cfc5eea1c3b193a"
-            }
-          ]
-        },
-        {
-          "id": "v1.14.5",
-          "label": "1.14.5",
-          "released": "2026-10-26",
-          "mirrors": [],
-          "files": [
-            {
-              "edition": "metal",
-              "arch": "x64",
-              "name": "metal-amd64.iso",
-              "tree": "main",
-              "path": "v1.14.5/metal-amd64.iso",
-              "size": 364195840,
-              "sha256": "1505108d78e6260e2a586ced144b928478d70e2424b45f890f5f18a82d30f754"
-            },
-            {
-              "edition": "metal",
-              "arch": "arm64",
-              "name": "metal-arm64.iso",
-              "tree": "main",
-              "path": "v1.14.5/metal-arm64.iso",
-              "size": 226799616,
-              "sha256": "1b1d3b3d49d326da941cab967ffb92e927fa11c2893f5e5da8224dff255306cc"
             }
           ]
         }

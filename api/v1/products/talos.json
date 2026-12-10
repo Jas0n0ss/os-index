@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-09T01:54:36.606Z",
-  "updated": "2026-12-09T01:54:36.401Z",
+  "generated": "2026-12-10T06:20:40.549Z",
+  "updated": "2026-12-10T06:20:40.362Z",
   "id": "talos",
   "name": "Talos Linux",
   "platform": "linux",
@@ -10,6 +10,39 @@
   "page": "https://os.404x.io/iso.html?id=talos",
   "summary": "An immutable, API-driven Linux for Kubernetes: no SSH, no shell, every change goes through the machine API. Sidero Labs ships metal images, ISOs and cloud images with every release.",
   "releases": [
+    {
+      "id": "v1.14.8",
+      "label": "1.14.8",
+      "lts": false,
+      "released": "2026-12-09",
+      "eol": null,
+      "supported": null,
+      "files": [
+        {
+          "name": "metal-amd64.iso",
+          "edition": "metal",
+          "arch": "x64",
+          "size": 364195840,
+          "sha256": "78a6ded30a72cad468edbe53d624c26a9eb64ebf72012f3b8077fd6b215d08bd",
+          "sha512": null,
+          "md5": null,
+          "url": "https://github.com/siderolabs/talos/releases/download/v1.14.8/metal-amd64.iso",
+          "mirrors": []
+        },
+        {
+          "name": "metal-arm64.iso",
+          "edition": "metal",
+          "arch": "arm64",
+          "size": 226799616,
+          "sha256": "7f96d728a9e37932a6f12ddeb677c9c6e36de34fa873ee754303a206c74422f6",
+          "sha512": null,
+          "md5": null,
+          "url": "https://github.com/siderolabs/talos/releases/download/v1.14.8/metal-arm64.iso",
+          "mirrors": []
+        }
+      ],
+      "links": []
+    },
     {
       "id": "v1.14.7",
       "label": "1.14.7",
@@ -71,39 +104,6 @@
           "sha512": null,
           "md5": null,
           "url": "https://github.com/siderolabs/talos/releases/download/v1.14.6/metal-arm64.iso",
-          "mirrors": []
-        }
-      ],
-      "links": []
-    },
-    {
-      "id": "v1.14.5",
-      "label": "1.14.5",
-      "lts": false,
-      "released": "2026-10-26",
-      "eol": null,
-      "supported": null,
-      "files": [
-        {
-          "name": "metal-amd64.iso",
-          "edition": "metal",
-          "arch": "x64",
-          "size": 364195840,
-          "sha256": "1505108d78e6260e2a586ced144b928478d70e2424b45f890f5f18a82d30f754",
-          "sha512": null,
-          "md5": null,
-          "url": "https://github.com/siderolabs/talos/releases/download/v1.14.5/metal-amd64.iso",
-          "mirrors": []
-        },
-        {
-          "name": "metal-arm64.iso",
-          "edition": "metal",
-          "arch": "arm64",
-          "size": 226799616,
-          "sha256": "1b1d3b3d49d326da941cab967ffb92e927fa11c2893f5e5da8224dff255306cc",
-          "sha512": null,
-          "md5": null,
-          "url": "https://github.com/siderolabs/talos/releases/download/v1.14.5/metal-arm64.iso",
           "mirrors": []
         }
       ],

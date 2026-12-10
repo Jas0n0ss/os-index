@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T01:54:36.606Z",
+  "generated": "2026-12-10T06:20:40.549Z",
   "site": "https://os.404x.io",
   "products": [
     {
@@ -373,7 +373,7 @@
       "signIn": null,
       "homepage": "https://www.hirensbootcd.org/download/",
       "page": "https://os.404x.io/iso.html?id=hirens",
-      "latest": "1.0.8",
+      "latest": "1.5.1004",
       "api": "https://os.404x.io/api/v1/products/hirens.json"
     },
     {
@@ -505,7 +505,7 @@
       "signIn": null,
       "homepage": "https://www.talos.dev/",
       "page": "https://os.404x.io/iso.html?id=talos",
-      "latest": "1.14.7",
+      "latest": "1.14.8",
       "api": "https://os.404x.io/api/v1/products/talos.json"
     },
     {

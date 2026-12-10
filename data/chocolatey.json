@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T01:50:51.959Z",
+  "updated": "2026-12-10T06:15:55.352Z",
   "source": "community.chocolatey.org",
   "installCommand": "Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://community.chocolatey.org/install.ps1'))",
   "categories": [
@@ -42,7 +42,7 @@
       "name": "Google Chrome",
       "summary": "",
       "category": "browsers",
-      "downloads": 394541638
+      "downloads": 394578822
     },
     {
       "id": "firefox",
@@ -63,7 +63,7 @@
       "name": "Brave Browser",
       "summary": "A browser that lets you browse safer and faster by blocking ads and trackers.",
       "category": "browsers",
-      "downloads": 4964042
+      "downloads": 4971084
     },
     {
       "id": "chromium",
@@ -84,7 +84,7 @@
       "name": "LibreWolf",
       "summary": "A fork of Firefox, focused on privacy, security and freedom.",
       "category": "browsers",
-      "downloads": 472325
+      "downloads": 473256
     },
     {
       "id": "zoom",
@@ -119,7 +119,7 @@
       "name": "Thunderbird (Release)",
       "summary": "A free email client from Mozilla",
       "category": "communication",
-      "downloads": 5215378
+      "downloads": 5215803
     },
     {
       "id": "signal",
@@ -133,7 +133,7 @@
       "name": "Telegram",
       "summary": "Cloud-based synchronized messaging app with a focus on speed and security",
       "category": "communication",
-      "downloads": 957886
+      "downloads": 958061
     },
     {
       "id": "discord",
@@ -161,7 +161,7 @@
       "name": "Spotify",
       "summary": "Spotify is a new way to listen to music",
       "category": "media",
-      "downloads": 5483317
+      "downloads": 5488101
     },
     {
       "id": "gimp",
@@ -217,7 +217,7 @@
       "name": "foobar2000",
       "summary": "foobar2000 is an advanced freeware audio player.",
       "category": "media",
-      "downloads": 415788
+      "downloads": 417307
     },
     {
       "id": "shotcut",
@@ -266,7 +266,7 @@
       "name": "Adobe Acrobat Reader DC",
       "summary": "View, print, sign, and annotate PDF files.",
       "category": "office",
-      "downloads": 694943089
+      "downloads": 695102776
     },
     {
       "id": "notepadplusplus",
@@ -301,7 +301,7 @@
       "name": "Evernote",
       "summary": "A cross-platform, freemium app designed for note taking, organizing, and archiving.",
       "category": "office",
-      "downloads": 913338
+      "downloads": 913504
     },
     {
       "id": "notion",
@@ -364,7 +364,7 @@
       "name": "Sysinternals",
       "summary": "Sysinternals - utilities to help you manage, troubleshoot and diagnose your Windows systems and applications.",
       "category": "utilities",
-      "downloads": 11193072
+      "downloads": 11232824
     },
     {
       "id": "ccleaner",
@@ -518,7 +518,7 @@
       "name": "RustDesk",
       "summary": "Open source virtual / remote desktop infrastructure for everyone! The open source TeamViewer alternative. Display and control your PC and Android devices.",
       "category": "utilities",
-      "downloads": 343006
+      "downloads": 344220
     },
     {
       "id": "bleachbit",
@@ -588,21 +588,21 @@
       "name": "Visual Studio Code (Install)",
       "summary": "Visual Studio Code",
       "category": "developer",
-      "downloads": 10528714
+      "downloads": 10530503
     },
     {
       "id": "vscode",
       "name": "Visual Studio Code",
       "summary": "Visual Studio Code",
       "category": "developer",
-      "downloads": 10430571
+      "downloads": 10432524
     },
     {
       "id": "powershell-core",
       "name": "powershell-core (Install)",
       "summary": "PowerShell Core is the open source multiplatform version of PowerShell",
       "category": "developer",
-      "downloads": 9930174
+      "downloads": 9972154
     },
     {
       "id": "microsoft-windows-terminal",
@@ -616,21 +616,21 @@
       "name": "AWS Command Line Interface v2 (Install)",
       "summary": "The AWS CLI is an open source tool built on top of the AWS SDK for Python (Boto) that provides commands for interacting with AWS services.",
       "category": "developer",
-      "downloads": 7502592
+      "downloads": 7505758
     },
     {
       "id": "nodejs",
       "name": "Node JS",
       "summary": "Node JS - Evented I/O for v8 JavaScript.",
       "category": "developer",
-      "downloads": 7184228
+      "downloads": 7201497
     },
     {
       "id": "curl",
       "name": "cURL",
       "summary": "cUrL is a command line tool and library for transferring data with URLs",
       "category": "developer",
-      "downloads": 5868853
+      "downloads": 5909089
     },
     {
       "id": "jq",
@@ -644,14 +644,14 @@
       "name": "Node.js LTS (Install)",
       "summary": "Node.js is a JavaScript runtime built on Chrome's V8 JavaScript engine",
       "category": "developer",
-      "downloads": 4986768
+      "downloads": 4997644
     },
     {
       "id": "vim",
       "name": "Vim",
       "summary": "Vim is an advanced text editor that seeks to provide the power of the de-facto Unix editor 'Vi', with a more complete feature set. It's useful whether you're already using vi or using a different editor.",
       "category": "developer",
-      "downloads": 4976471
+      "downloads": 4977970
     },
     {
       "id": "jdk8",
@@ -672,7 +672,7 @@
       "name": "CMake",
       "summary": "Cross-platform, open-source build system including CMake, CTest, CPack, and CMake-GUI",
       "category": "developer",
-      "downloads": 3679296
+      "downloads": 3699515
     },
     {
       "id": "azure-cli",
@@ -700,7 +700,7 @@
       "name": "Postman for Windows",
       "summary": "Postman for Windows",
       "category": "developer",
-      "downloads": 2711115
+      "downloads": 2712248
     },
     {
       "id": "terraform",
@@ -721,7 +721,7 @@
       "name": "Kubernetes Command Line Interface (CLI)",
       "summary": "Kubernetes is an open source system for managing containerized applications across multiple hosts, providing basic mechanisms for deployment, maintenance, and scaling of applications.",
       "category": "developer",
-      "downloads": 2374230
+      "downloads": 2381274
     },
     {
       "id": "php",
@@ -787,6 +787,13 @@
       "downloads": 1410640
     },
     {
+      "id": "protoc",
+      "name": "Protocol Buffers",
+      "summary": "Google's data interchange format",
+      "category": "developer",
+      "downloads": 1176266
+    },
+    {
       "id": "gh",
       "name": "GitHub CLI",
       "summary": "Command line wrapper for git that makes you better at GitHub.",
@@ -794,18 +801,11 @@
       "downloads": 1133047
     },
     {
-      "id": "protoc",
-      "name": "Protocol Buffers",
-      "summary": "Google's data interchange format",
-      "category": "developer",
-      "downloads": 1126142
-    },
-    {
       "id": "dotnet-sdk",
       "name": "Microsoft .NET SDK",
       "summary": "The SDK includes the runtime and command line tools for creating .NET applications.",
       "category": "developer",
-      "downloads": 1096885
+      "downloads": 1096993
     },
     {
       "id": "dotnet-8.0-sdk",
@@ -903,14 +903,14 @@
       "name": "Deno",
       "summary": "A secure runtime for JavaScript and TypeScript built with V8, Rust, and Tokio.",
       "category": "developer",
-      "downloads": 249674
+      "downloads": 257224
     },
     {
       "id": "pnpm",
       "name": "pnpm",
       "summary": "Fast, disk space efficient package manager for Node-based projects.",
       "category": "developer",
-      "downloads": 229660
+      "downloads": 230294
     },
     {
       "id": "julia",
@@ -1099,7 +1099,7 @@
       "name": "Ubisoft Connect",
       "summary": "Ubisoft Connect is a cross-platform service available in more than 50 games. It enables actions, rewards and social interactions.",
       "category": "gaming",
-      "downloads": 242124
+      "downloads": 243922
     },
     {
       "id": "goggalaxy",
@@ -1120,7 +1120,7 @@
       "name": "Playnite",
       "summary": "Open source video game library manager and launcher with support for 3rd party libraries like Steam, GOG, Origin, Battle.net and Uplay. Including game emulation support, providing one unified interface for your games.",
       "category": "gaming",
-      "downloads": 93542
+      "downloads": 94510
     },
     {
       "id": "itch",

@@ -5,8 +5,24 @@
   <subtitle>New Windows, Linux and virtualisation releases as they reach the index.</subtitle>
   <link rel="self" href="https://os.404x.io/feed.xml"/>
   <link rel="alternate" href="https://os.404x.io/"/>
-  <updated>2026-12-09T01:54:36.555Z</updated>
+  <updated>2026-12-10T06:20:40.504Z</updated>
   <author><name>os.404x.io</name></author>
+  <entry>
+    <id>tag:os.404x.io,2026:hirens@1.5.1004</id>
+    <title>Hiren’s BootCD PE 1.5.1004 is available</title>
+    <link href="https://os.404x.io/iso.html?id=hirens&amp;v=1.5.1004"/>
+    <updated>2026-12-10T06:20:40.504Z</updated>
+    <category term="hirens"/>
+    <summary>Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
+  <entry>
+    <id>tag:os.404x.io,2026:talos@v1.14.8</id>
+    <title>Talos Linux 1.14.8 is available</title>
+    <link href="https://os.404x.io/iso.html?id=talos&amp;v=v1.14.8"/>
+    <updated>2026-12-10T06:20:40.504Z</updated>
+    <category term="talos"/>
+    <summary>Released 2026-12-09. Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
   <entry>
     <id>tag:os.404x.io,2026:clonezilla@3.3.5-7</id>
     <title>Clonezilla Live 3.3.5-7 is available</title>
@@ -309,22 +325,6 @@
     <link href="https://os.404x.io/iso.html?id=oracle-jdk&amp;v=21"/>
     <updated>2026-12-02T13:55:08.867Z</updated>
     <category term="oracle-jdk"/>
-    <summary>Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:os.404x.io,2026:oracle-jdk@25</id>
-    <title>Oracle JDK 25 LTS is available</title>
-    <link href="https://os.404x.io/iso.html?id=oracle-jdk&amp;v=25"/>
-    <updated>2026-12-02T13:55:08.867Z</updated>
-    <category term="oracle-jdk"/>
-    <summary>Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:os.404x.io,2026:postgresql@17</id>
-    <title>PostgreSQL 17 is available</title>
-    <link href="https://os.404x.io/iso.html?id=postgresql&amp;v=17"/>
-    <updated>2026-12-02T13:55:08.867Z</updated>
-    <category term="postgresql"/>
     <summary>Checksums and the nearest download mirror are on the product page.</summary>
   </entry>
 </feed>
