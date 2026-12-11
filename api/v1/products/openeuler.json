@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-10T06:20:40.549Z",
-  "updated": "2026-12-10T06:20:40.362Z",
+  "generated": "2026-12-11T08:08:18.372Z",
+  "updated": "2026-12-11T08:08:18.178Z",
   "id": "openeuler",
   "name": "openEuler",
   "platform": "linux",
@@ -45,12 +45,6 @@
               "label": "Alibaba Cloud",
               "region": "cn",
               "url": "https://mirrors.aliyun.com/openeuler/openEuler-26.09/ISO/x86_64/openEuler-26.09-x86_64-dvd.iso"
-            },
-            {
-              "id": "kernel",
-              "label": "kernel.org",
-              "region": "americas",
-              "url": "https://mirrors.edge.kernel.org/openeuler/openEuler-26.09/ISO/x86_64/openEuler-26.09-x86_64-dvd.iso"
             }
           ]
         },
@@ -81,12 +75,6 @@
               "label": "Alibaba Cloud",
               "region": "cn",
               "url": "https://mirrors.aliyun.com/openeuler/openEuler-26.09/ISO/aarch64/openEuler-26.09-aarch64-dvd.iso"
-            },
-            {
-              "id": "kernel",
-              "label": "kernel.org",
-              "region": "americas",
-              "url": "https://mirrors.edge.kernel.org/openeuler/openEuler-26.09/ISO/aarch64/openEuler-26.09-aarch64-dvd.iso"
             }
           ]
         },
@@ -117,12 +105,6 @@
               "label": "Alibaba Cloud",
               "region": "cn",
               "url": "https://mirrors.aliyun.com/openeuler/openEuler-26.09/ISO/x86_64/openEuler-26.09-netinst-x86_64-dvd.iso"
-            },
-            {
-              "id": "kernel",
-              "label": "kernel.org",
-              "region": "americas",
-              "url": "https://mirrors.edge.kernel.org/openeuler/openEuler-26.09/ISO/x86_64/openEuler-26.09-netinst-x86_64-dvd.iso"
             }
           ]
         },
@@ -153,12 +135,6 @@
               "label": "Alibaba Cloud",
               "region": "cn",
               "url": "https://mirrors.aliyun.com/openeuler/openEuler-26.09/ISO/aarch64/openEuler-26.09-netinst-aarch64-dvd.iso"
-            },
-            {
-              "id": "kernel",
-              "label": "kernel.org",
-              "region": "americas",
-              "url": "https://mirrors.edge.kernel.org/openeuler/openEuler-26.09/ISO/aarch64/openEuler-26.09-netinst-aarch64-dvd.iso"
             }
           ]
         }
@@ -206,12 +182,6 @@
               "label": "xTom Germany",
               "region": "europe",
               "url": "https://mirrors.xtom.de/openeuler/openEuler-25.09/ISO/x86_64/openEuler-25.09-x86_64-dvd.iso"
-            },
-            {
-              "id": "kernel",
-              "label": "kernel.org",
-              "region": "americas",
-              "url": "https://mirrors.edge.kernel.org/openeuler/openEuler-25.09/ISO/x86_64/openEuler-25.09-x86_64-dvd.iso"
             }
           ]
         },
@@ -248,12 +218,6 @@
               "label": "xTom Germany",
               "region": "europe",
               "url": "https://mirrors.xtom.de/openeuler/openEuler-25.09/ISO/aarch64/openEuler-25.09-aarch64-dvd.iso"
-            },
-            {
-              "id": "kernel",
-              "label": "kernel.org",
-              "region": "americas",
-              "url": "https://mirrors.edge.kernel.org/openeuler/openEuler-25.09/ISO/aarch64/openEuler-25.09-aarch64-dvd.iso"
             }
           ]
         },
@@ -290,12 +254,6 @@
               "label": "xTom Germany",
               "region": "europe",
               "url": "https://mirrors.xtom.de/openeuler/openEuler-25.09/ISO/x86_64/openEuler-25.09-netinst-x86_64-dvd.iso"
-            },
-            {
-              "id": "kernel",
-              "label": "kernel.org",
-              "region": "americas",
-              "url": "https://mirrors.edge.kernel.org/openeuler/openEuler-25.09/ISO/x86_64/openEuler-25.09-netinst-x86_64-dvd.iso"
             }
           ]
         },
@@ -332,12 +290,6 @@
               "label": "xTom Germany",
               "region": "europe",
               "url": "https://mirrors.xtom.de/openeuler/openEuler-25.09/ISO/aarch64/openEuler-25.09-netinst-aarch64-dvd.iso"
-            },
-            {
-              "id": "kernel",
-              "label": "kernel.org",
-              "region": "americas",
-              "url": "https://mirrors.edge.kernel.org/openeuler/openEuler-25.09/ISO/aarch64/openEuler-25.09-netinst-aarch64-dvd.iso"
             }
           ]
         }
@@ -385,12 +337,6 @@
               "label": "xTom Germany",
               "region": "europe",
               "url": "https://mirrors.xtom.de/openeuler/openEuler-25.03/ISO/x86_64/openEuler-25.03-x86_64-dvd.iso"
-            },
-            {
-              "id": "kernel",
-              "label": "kernel.org",
-              "region": "americas",
-              "url": "https://mirrors.edge.kernel.org/openeuler/openEuler-25.03/ISO/x86_64/openEuler-25.03-x86_64-dvd.iso"
             }
           ]
         },
@@ -398,7 +344,7 @@
           "name": "openEuler-25.03-aarch64-dvd.iso",
           "edition": "DVD",
           "arch": "aarch64",
-          "size": null,
+          "size": 4190214144,
           "sha256": "e3534295932b5c3ef9932ad6ca579ce90849344a16f766edd06bb1cb98128583",
           "sha512": null,
           "md5": null,
@@ -427,12 +373,6 @@
               "label": "xTom Germany",
               "region": "europe",
               "url": "https://mirrors.xtom.de/openeuler/openEuler-25.03/ISO/aarch64/openEuler-25.03-aarch64-dvd.iso"
-            },
-            {
-              "id": "kernel",
-              "label": "kernel.org",
-              "region": "americas",
-              "url": "https://mirrors.edge.kernel.org/openeuler/openEuler-25.03/ISO/aarch64/openEuler-25.03-aarch64-dvd.iso"
             }
           ]
         },
@@ -469,12 +409,6 @@
               "label": "xTom Germany",
               "region": "europe",
               "url": "https://mirrors.xtom.de/openeuler/openEuler-25.03/ISO/x86_64/openEuler-25.03-netinst-x86_64-dvd.iso"
-            },
-            {
-              "id": "kernel",
-              "label": "kernel.org",
-              "region": "americas",
-              "url": "https://mirrors.edge.kernel.org/openeuler/openEuler-25.03/ISO/x86_64/openEuler-25.03-netinst-x86_64-dvd.iso"
             }
           ]
         },
@@ -511,12 +445,6 @@
               "label": "xTom Germany",
               "region": "europe",
               "url": "https://mirrors.xtom.de/openeuler/openEuler-25.03/ISO/aarch64/openEuler-25.03-netinst-aarch64-dvd.iso"
-            },
-            {
-              "id": "kernel",
-              "label": "kernel.org",
-              "region": "americas",
-              "url": "https://mirrors.edge.kernel.org/openeuler/openEuler-25.03/ISO/aarch64/openEuler-25.03-netinst-aarch64-dvd.iso"
             }
           ]
         }

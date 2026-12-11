@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T06:20:40.362Z",
+  "updated": "2026-12-11T08:08:18.178Z",
   "keep": 3,
   "platforms": [
     {
@@ -141,7 +141,7 @@
       "health": {
         "ok": false,
         "ms": null,
-        "checked": "2026-12-10T06:20:37.423Z"
+        "checked": "2026-12-11T08:08:14.774Z"
       }
     },
     {
@@ -153,7 +153,7 @@
       "health": {
         "ok": false,
         "ms": null,
-        "checked": "2026-12-10T06:20:37.423Z"
+        "checked": "2026-12-11T08:08:14.774Z"
       }
     },
     {
@@ -164,8 +164,8 @@
       "base": "https://mirrors.aliyun.com/",
       "health": {
         "ok": true,
-        "ms": 2938,
-        "checked": "2026-12-10T06:20:37.423Z"
+        "ms": 3403,
+        "checked": "2026-12-11T08:08:14.774Z"
       }
     },
     {
@@ -176,8 +176,8 @@
       "base": "https://mirror.xtom.com.hk/",
       "health": {
         "ok": true,
-        "ms": 827,
-        "checked": "2026-12-10T06:20:37.423Z"
+        "ms": 678,
+        "checked": "2026-12-11T08:08:14.774Z"
       }
     },
     {
@@ -188,8 +188,8 @@
       "base": "https://mirrors.xtom.jp/",
       "health": {
         "ok": true,
-        "ms": 503,
-        "checked": "2026-12-10T06:20:37.423Z"
+        "ms": 595,
+        "checked": "2026-12-11T08:08:14.774Z"
       }
     },
     {
@@ -200,8 +200,8 @@
       "base": "https://ftp.jaist.ac.jp/pub/Linux/",
       "health": {
         "ok": true,
-        "ms": 677,
-        "checked": "2026-12-10T06:20:37.423Z"
+        "ms": 733,
+        "checked": "2026-12-11T08:08:14.774Z"
       }
     },
     {
@@ -212,8 +212,8 @@
       "base": "https://mirror.freedif.org/",
       "health": {
         "ok": true,
-        "ms": 697,
-        "checked": "2026-12-10T06:20:37.423Z"
+        "ms": 757,
+        "checked": "2026-12-11T08:08:14.774Z"
       }
     },
     {
@@ -224,8 +224,8 @@
       "base": "https://mirrors.xtom.au/",
       "health": {
         "ok": true,
-        "ms": 608,
-        "checked": "2026-12-10T06:20:37.423Z"
+        "ms": 696,
+        "checked": "2026-12-11T08:08:14.774Z"
       }
     },
     {
@@ -236,8 +236,8 @@
       "base": "https://mirror.aarnet.edu.au/pub/",
       "health": {
         "ok": true,
-        "ms": 535,
-        "checked": "2026-12-10T06:20:37.423Z"
+        "ms": 528,
+        "checked": "2026-12-11T08:08:14.774Z"
       }
     },
     {
@@ -248,8 +248,8 @@
       "base": "https://mirrors.xtom.de/",
       "health": {
         "ok": true,
-        "ms": 435,
-        "checked": "2026-12-10T06:20:37.423Z"
+        "ms": 380,
+        "checked": "2026-12-11T08:08:14.774Z"
       }
     },
     {
@@ -260,8 +260,8 @@
       "base": "https://mirrors.xtom.nl/",
       "health": {
         "ok": true,
-        "ms": 368,
-        "checked": "2026-12-10T06:20:37.423Z"
+        "ms": 367,
+        "checked": "2026-12-11T08:08:14.774Z"
       }
     },
     {
@@ -273,7 +273,7 @@
       "health": {
         "ok": true,
         "ms": 362,
-        "checked": "2026-12-10T06:20:37.423Z"
+        "checked": "2026-12-11T08:08:14.774Z"
       }
     },
     {
@@ -284,8 +284,8 @@
       "base": "https://mirrors.dotsrc.org/",
       "health": {
         "ok": true,
-        "ms": 419,
-        "checked": "2026-12-10T06:20:37.423Z"
+        "ms": 402,
+        "checked": "2026-12-11T08:08:14.774Z"
       }
     },
     {
@@ -296,8 +296,8 @@
       "base": "https://mirrors.xtom.com/",
       "health": {
         "ok": true,
-        "ms": 123,
-        "checked": "2026-12-10T06:20:37.423Z"
+        "ms": 126,
+        "checked": "2026-12-11T08:08:14.774Z"
       }
     },
     {
@@ -308,8 +308,8 @@
       "base": "https://mirrors.edge.kernel.org/",
       "health": {
         "ok": true,
-        "ms": 49,
-        "checked": "2026-12-10T06:20:37.423Z"
+        "ms": 87,
+        "checked": "2026-12-11T08:08:14.774Z"
       }
     }
   ],
@@ -966,7 +966,7 @@
             }
           ],
           "released": "2025-10-28",
-          "eol": "2026-12-01",
+          "eol": "2026-12-02",
           "latest": "43",
           "supported": false
         }
@@ -2965,7 +2965,7 @@
               "name": "uos-desktop-20-professional-1070-arm64-202610-fix.iso",
               "tree": "main",
               "path": "desktop-professional/1076/release/uos-desktop-20-professional-1070-arm64-202610-fix.iso",
-              "size": 4912238592,
+              "size": 4912271360,
               "sha256": "50049a062f67144e794495248f3ce9b1b2159087f03ec6efe6f1497ea85357ed"
             },
             {
@@ -2974,7 +2974,7 @@
               "name": "uos-desktop-20-professional-1070-loongarch64-202610-fix.iso",
               "tree": "main",
               "path": "desktop-professional/1076/release/uos-desktop-20-professional-1070-loongarch64-202610-fix.iso",
-              "size": 4137699328,
+              "size": 4137723904,
               "sha256": "db4a83633eaf12c28629eeaefddcaf860c03ea1edacba79bd2595d19c1ff8df4"
             }
           ]
@@ -3041,9 +3041,6 @@
         },
         "xtom-de": {
           "main": "https://mirrors.xtom.de/openeuler/"
-        },
-        "kernel": {
-          "main": "https://mirrors.edge.kernel.org/openeuler/"
         }
       },
       "versions": [
@@ -3053,8 +3050,7 @@
           "mirrors": [
             "tuna",
             "ustc",
-            "aliyun",
-            "kernel"
+            "aliyun"
           ],
           "files": [
             {
@@ -3102,8 +3098,7 @@
             "tuna",
             "ustc",
             "aliyun",
-            "xtom-de",
-            "kernel"
+            "xtom-de"
           ],
           "files": [
             {
@@ -3151,8 +3146,7 @@
             "tuna",
             "ustc",
             "aliyun",
-            "xtom-de",
-            "kernel"
+            "xtom-de"
           ],
           "files": [
             {
@@ -3170,7 +3164,7 @@
               "name": "openEuler-25.03-aarch64-dvd.iso",
               "tree": "main",
               "path": "openEuler-25.03/ISO/aarch64/openEuler-25.03-aarch64-dvd.iso",
-              "size": null,
+              "size": 4190214144,
               "sha256": "e3534295932b5c3ef9932ad6ca579ce90849344a16f766edd06bb1cb98128583"
             },
             {

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T06:15:55.352Z",
+  "updated": "2026-12-11T08:04:41.155Z",
   "source": "community.chocolatey.org",
   "installCommand": "Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://community.chocolatey.org/install.ps1'))",
   "categories": [
@@ -42,7 +42,7 @@
       "name": "Google Chrome",
       "summary": "",
       "category": "browsers",
-      "downloads": 394578822
+      "downloads": 394582955
     },
     {
       "id": "firefox",
@@ -56,14 +56,14 @@
       "name": "Microsoft Edge",
       "summary": "Microsoft Edge browser, based on the Chromium open source browser.",
       "category": "browsers",
-      "downloads": 102767708
+      "downloads": 102784712
     },
     {
       "id": "brave",
       "name": "Brave Browser",
       "summary": "A browser that lets you browse safer and faster by blocking ads and trackers.",
       "category": "browsers",
-      "downloads": 4971084
+      "downloads": 4972377
     },
     {
       "id": "chromium",
@@ -77,7 +77,7 @@
       "name": "Opera",
       "summary": "The Opera web browser makes the Web fast and fun, giving you a better web browser experience on any computer.",
       "category": "browsers",
-      "downloads": 1856733
+      "downloads": 1857989
     },
     {
       "id": "librewolf",
@@ -126,7 +126,7 @@
       "name": "Signal (Desktop)",
       "summary": "Fast, simple, secure. Privacy that fits in your pocket",
       "category": "communication",
-      "downloads": 3422564
+      "downloads": 3429083
     },
     {
       "id": "telegram",
@@ -140,7 +140,7 @@
       "name": "Discord",
       "summary": "Discord is an all-in-one voice and text chat for gamers that's free, secure, and works on both your desktop and phone.",
       "category": "communication",
-      "downloads": 893807
+      "downloads": 894336
     },
     {
       "id": "hexchat",
@@ -266,7 +266,7 @@
       "name": "Adobe Acrobat Reader DC",
       "summary": "View, print, sign, and annotate PDF files.",
       "category": "office",
-      "downloads": 695102776
+      "downloads": 695104414
     },
     {
       "id": "notepadplusplus",
@@ -301,7 +301,7 @@
       "name": "Evernote",
       "summary": "A cross-platform, freemium app designed for note taking, organizing, and archiving.",
       "category": "office",
-      "downloads": 913504
+      "downloads": 913594
     },
     {
       "id": "notion",
@@ -343,7 +343,7 @@
       "name": "Teamviewer (Install)",
       "summary": "Empowering secure remote desktop access and support.",
       "category": "utilities",
-      "downloads": 50607294
+      "downloads": 50614335
     },
     {
       "id": "7zip",
@@ -364,7 +364,7 @@
       "name": "Sysinternals",
       "summary": "Sysinternals - utilities to help you manage, troubleshoot and diagnose your Windows systems and applications.",
       "category": "utilities",
-      "downloads": 11232824
+      "downloads": 11233569
     },
     {
       "id": "ccleaner",
@@ -434,14 +434,14 @@
       "name": "WinSCP",
       "summary": "Open source free SFTP client, SCP client, FTPS client and FTP client",
       "category": "utilities",
-      "downloads": 3490876
+      "downloads": 3507680
     },
     {
       "id": "bitwarden",
       "name": "Bitwarden",
       "summary": "A secure and free password manager for all of your devices.",
       "category": "utilities",
-      "downloads": 2291337
+      "downloads": 2294538
     },
     {
       "id": "crystaldiskinfo",
@@ -595,7 +595,7 @@
       "name": "Visual Studio Code",
       "summary": "Visual Studio Code",
       "category": "developer",
-      "downloads": 10432524
+      "downloads": 10434272
     },
     {
       "id": "powershell-core",
@@ -616,7 +616,7 @@
       "name": "AWS Command Line Interface v2 (Install)",
       "summary": "The AWS CLI is an open source tool built on top of the AWS SDK for Python (Boto) that provides commands for interacting with AWS services.",
       "category": "developer",
-      "downloads": 7505758
+      "downloads": 7507750
     },
     {
       "id": "nodejs",
@@ -644,14 +644,14 @@
       "name": "Node.js LTS (Install)",
       "summary": "Node.js is a JavaScript runtime built on Chrome's V8 JavaScript engine",
       "category": "developer",
-      "downloads": 4997644
+      "downloads": 4998022
     },
     {
       "id": "vim",
       "name": "Vim",
       "summary": "Vim is an advanced text editor that seeks to provide the power of the de-facto Unix editor 'Vi', with a more complete feature set. It's useful whether you're already using vi or using a different editor.",
       "category": "developer",
-      "downloads": 4977970
+      "downloads": 4978431
     },
     {
       "id": "jdk8",
@@ -672,7 +672,7 @@
       "name": "CMake",
       "summary": "Cross-platform, open-source build system including CMake, CTest, CPack, and CMake-GUI",
       "category": "developer",
-      "downloads": 3699515
+      "downloads": 3700681
     },
     {
       "id": "azure-cli",
@@ -700,7 +700,7 @@
       "name": "Postman for Windows",
       "summary": "Postman for Windows",
       "category": "developer",
-      "downloads": 2712248
+      "downloads": 2713182
     },
     {
       "id": "terraform",
@@ -735,7 +735,7 @@
       "name": "Docker Desktop",
       "summary": "The fastest way to containerize applications on your desktop",
       "category": "developer",
-      "downloads": 2253814
+      "downloads": 2258579
     },
     {
       "id": "golang",
@@ -770,7 +770,7 @@
       "name": "Maven",
       "summary": "Apache Maven is a software project management and comprehension tool. Based on the concept of a project object \n\tmodel (POM), Maven can manage a project's build, reporting and documentation from a central piece of information",
       "category": "developer",
-      "downloads": 1830003
+      "downloads": 1841265
     },
     {
       "id": "wsl2",
@@ -791,14 +791,14 @@
       "name": "Protocol Buffers",
       "summary": "Google's data interchange format",
       "category": "developer",
-      "downloads": 1176266
+      "downloads": 1176443
     },
     {
       "id": "gh",
       "name": "GitHub CLI",
       "summary": "Command line wrapper for git that makes you better at GitHub.",
       "category": "developer",
-      "downloads": 1133047
+      "downloads": 1137114
     },
     {
       "id": "dotnet-sdk",
@@ -833,7 +833,7 @@
       "name": "Neovim",
       "summary": "Vim-fork focused on extensibility and usability.",
       "category": "developer",
-      "downloads": 753513
+      "downloads": 755505
     },
     {
       "id": "sqlite",
@@ -903,7 +903,7 @@
       "name": "Deno",
       "summary": "A secure runtime for JavaScript and TypeScript built with V8, Rust, and Tokio.",
       "category": "developer",
-      "downloads": 257224
+      "downloads": 257236
     },
     {
       "id": "pnpm",
@@ -952,14 +952,14 @@
       "name": "Argo CD CLI",
       "summary": "Argo CD is a declarative, GitOps continuous delivery tool for Kubernetes.",
       "category": "developer",
-      "downloads": 70782
+      "downloads": 71410
     },
     {
       "id": "flux",
       "name": "Flux CLI",
       "summary": "An optional command line interface to be used with Flux",
       "category": "developer",
-      "downloads": 61637
+      "downloads": 62665
     },
     {
       "id": "bun",
@@ -1078,7 +1078,7 @@
       "name": "Discord (Install)",
       "summary": "Discord is an all-in-one voice and text chat for gamers that's free, secure, and works on both your desktop and phone.",
       "category": "gaming",
-      "downloads": 1169752
+      "downloads": 1172789
     },
     {
       "id": "steam",
@@ -1120,7 +1120,7 @@
       "name": "Playnite",
       "summary": "Open source video game library manager and launcher with support for 3rd party libraries like Steam, GOG, Origin, Battle.net and Uplay. Including game emulation support, providing one unified interface for your games.",
       "category": "gaming",
-      "downloads": 94510
+      "downloads": 94523
     },
     {
       "id": "itch",
