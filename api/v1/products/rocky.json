@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-11T08:08:18.372Z",
-  "updated": "2026-12-11T08:08:18.178Z",
+  "generated": "2026-12-12T08:17:29.872Z",
+  "updated": "2026-12-12T08:17:29.712Z",
   "id": "rocky",
   "name": "Rocky Linux",
   "platform": "linux",
@@ -99,6 +99,12 @@
               "label": "xTom United States",
               "region": "americas",
               "url": "https://mirrors.xtom.com/rocky/10/isos/x86_64/Rocky-10.3-x86_64-dvd1.iso"
+            },
+            {
+              "id": "kernel",
+              "label": "kernel.org",
+              "region": "americas",
+              "url": "https://mirrors.edge.kernel.org/rocky/10/isos/x86_64/Rocky-10.3-x86_64-dvd1.iso"
             }
           ]
         },
@@ -183,6 +189,12 @@
               "label": "xTom United States",
               "region": "americas",
               "url": "https://mirrors.xtom.com/rocky/10/isos/aarch64/Rocky-10.3-aarch64-dvd1.iso"
+            },
+            {
+              "id": "kernel",
+              "label": "kernel.org",
+              "region": "americas",
+              "url": "https://mirrors.edge.kernel.org/rocky/10/isos/aarch64/Rocky-10.3-aarch64-dvd1.iso"
             }
           ]
         },
@@ -267,6 +279,12 @@
               "label": "xTom United States",
               "region": "americas",
               "url": "https://mirrors.xtom.com/rocky/10/isos/x86_64/Rocky-10.3-x86_64-minimal.iso"
+            },
+            {
+              "id": "kernel",
+              "label": "kernel.org",
+              "region": "americas",
+              "url": "https://mirrors.edge.kernel.org/rocky/10/isos/x86_64/Rocky-10.3-x86_64-minimal.iso"
             }
           ]
         },
@@ -351,6 +369,12 @@
               "label": "xTom United States",
               "region": "americas",
               "url": "https://mirrors.xtom.com/rocky/10/isos/aarch64/Rocky-10.3-aarch64-minimal.iso"
+            },
+            {
+              "id": "kernel",
+              "label": "kernel.org",
+              "region": "americas",
+              "url": "https://mirrors.edge.kernel.org/rocky/10/isos/aarch64/Rocky-10.3-aarch64-minimal.iso"
             }
           ]
         },
@@ -435,6 +459,12 @@
               "label": "xTom United States",
               "region": "americas",
               "url": "https://mirrors.xtom.com/rocky/10/isos/x86_64/Rocky-10.3-x86_64-boot.iso"
+            },
+            {
+              "id": "kernel",
+              "label": "kernel.org",
+              "region": "americas",
+              "url": "https://mirrors.edge.kernel.org/rocky/10/isos/x86_64/Rocky-10.3-x86_64-boot.iso"
             }
           ]
         },
@@ -519,6 +549,12 @@
               "label": "xTom United States",
               "region": "americas",
               "url": "https://mirrors.xtom.com/rocky/10/isos/aarch64/Rocky-10.3-aarch64-boot.iso"
+            },
+            {
+              "id": "kernel",
+              "label": "kernel.org",
+              "region": "americas",
+              "url": "https://mirrors.edge.kernel.org/rocky/10/isos/aarch64/Rocky-10.3-aarch64-boot.iso"
             }
           ]
         }
