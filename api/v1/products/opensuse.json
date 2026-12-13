@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-12T08:17:29.872Z",
-  "updated": "2026-12-12T08:17:29.712Z",
+  "generated": "2026-12-13T06:29:39.251Z",
+  "updated": "2026-12-13T06:29:39.113Z",
   "id": "opensuse",
   "name": "openSUSE Leap",
   "platform": "linux",
@@ -14,9 +14,9 @@
       "id": "16.1",
       "label": "Leap 16.1",
       "lts": false,
-      "released": null,
-      "eol": null,
-      "supported": null,
+      "released": "2026-11-03",
+      "eol": "2028-11-30",
+      "supported": true,
       "files": [
         {
           "name": "Leap-16.1-offline-installer-x86_64-Build60.2.install.iso",
@@ -63,12 +63,6 @@
               "label": "dotsrc.org Denmark",
               "region": "europe",
               "url": "https://mirrors.dotsrc.org/opensuse/distribution/leap/16.1/offline/Leap-16.1-offline-installer-x86_64-Build60.2.install.iso"
-            },
-            {
-              "id": "kernel",
-              "label": "kernel.org",
-              "region": "americas",
-              "url": "https://mirrors.edge.kernel.org/opensuse/distribution/leap/16.1/offline/Leap-16.1-offline-installer-x86_64-Build60.2.install.iso"
             }
           ]
         },
@@ -117,12 +111,6 @@
               "label": "dotsrc.org Denmark",
               "region": "europe",
               "url": "https://mirrors.dotsrc.org/opensuse/distribution/leap/16.1/offline/Leap-16.1-offline-installer-aarch64-Build60.2.install.iso"
-            },
-            {
-              "id": "kernel",
-              "label": "kernel.org",
-              "region": "americas",
-              "url": "https://mirrors.edge.kernel.org/opensuse/distribution/leap/16.1/offline/Leap-16.1-offline-installer-aarch64-Build60.2.install.iso"
             }
           ]
         }
@@ -182,12 +170,6 @@
               "label": "dotsrc.org Denmark",
               "region": "europe",
               "url": "https://mirrors.dotsrc.org/opensuse/distribution/leap/16.0/offline/Leap-16.0-offline-installer-x86_64-Build178.27.install.iso"
-            },
-            {
-              "id": "kernel",
-              "label": "kernel.org",
-              "region": "americas",
-              "url": "https://mirrors.edge.kernel.org/opensuse/distribution/leap/16.0/offline/Leap-16.0-offline-installer-x86_64-Build178.27.install.iso"
             }
           ]
         },
@@ -236,12 +218,6 @@
               "label": "dotsrc.org Denmark",
               "region": "europe",
               "url": "https://mirrors.dotsrc.org/opensuse/distribution/leap/16.0/offline/Leap-16.0-offline-installer-aarch64-Build178.27.install.iso"
-            },
-            {
-              "id": "kernel",
-              "label": "kernel.org",
-              "region": "americas",
-              "url": "https://mirrors.edge.kernel.org/opensuse/distribution/leap/16.0/offline/Leap-16.0-offline-installer-aarch64-Build178.27.install.iso"
             }
           ]
         }
@@ -285,22 +261,10 @@
               "url": "https://mirrors.aliyun.com/opensuse/distribution/leap/15.6/iso/openSUSE-Leap-15.6-DVD-x86_64-Media.iso"
             },
             {
-              "id": "freedif",
-              "label": "Freedif Singapore",
-              "region": "asia",
-              "url": "https://mirror.freedif.org/opensuse/distribution/leap/15.6/iso/openSUSE-Leap-15.6-DVD-x86_64-Media.iso"
-            },
-            {
               "id": "dotsrc",
               "label": "dotsrc.org Denmark",
               "region": "europe",
               "url": "https://mirrors.dotsrc.org/opensuse/distribution/leap/15.6/iso/openSUSE-Leap-15.6-DVD-x86_64-Media.iso"
-            },
-            {
-              "id": "kernel",
-              "label": "kernel.org",
-              "region": "americas",
-              "url": "https://mirrors.edge.kernel.org/opensuse/distribution/leap/15.6/iso/openSUSE-Leap-15.6-DVD-x86_64-Media.iso"
             }
           ]
         }

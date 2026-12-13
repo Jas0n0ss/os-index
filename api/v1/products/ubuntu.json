@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-12T08:17:29.872Z",
-  "updated": "2026-12-12T08:17:29.712Z",
+  "generated": "2026-12-13T06:29:39.251Z",
+  "updated": "2026-12-13T06:29:39.113Z",
   "id": "ubuntu",
   "name": "Ubuntu",
   "platform": "linux",
@@ -441,7 +441,7 @@
       "label": "25.10",
       "lts": false,
       "released": "2025-10-09",
-      "eol": "2026-07-01",
+      "eol": "2026-07-09",
       "supported": false,
       "files": [
         {

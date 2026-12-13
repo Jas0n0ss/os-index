@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T08:13:04.543Z",
+  "updated": "2026-12-13T06:25:27.525Z",
   "source": "community.chocolatey.org",
   "installCommand": "Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://community.chocolatey.org/install.ps1'))",
   "categories": [
@@ -56,7 +56,7 @@
       "name": "Microsoft Edge",
       "summary": "Microsoft Edge browser, based on the Chromium open source browser.",
       "category": "browsers",
-      "downloads": 102786658
+      "downloads": 102786777
     },
     {
       "id": "brave",
@@ -126,7 +126,7 @@
       "name": "Signal (Desktop)",
       "summary": "Fast, simple, secure. Privacy that fits in your pocket",
       "category": "communication",
-      "downloads": 3429740
+      "downloads": 3429775
     },
     {
       "id": "telegram",
@@ -140,7 +140,7 @@
       "name": "Discord",
       "summary": "Discord is an all-in-one voice and text chat for gamers that's free, secure, and works on both your desktop and phone.",
       "category": "communication",
-      "downloads": 894558
+      "downloads": 894591
     },
     {
       "id": "hexchat",
@@ -364,7 +364,7 @@
       "name": "Sysinternals",
       "summary": "Sysinternals - utilities to help you manage, troubleshoot and diagnose your Windows systems and applications.",
       "category": "utilities",
-      "downloads": 11235308
+      "downloads": 11235385
     },
     {
       "id": "ccleaner",
@@ -595,7 +595,7 @@
       "name": "Visual Studio Code",
       "summary": "Visual Studio Code",
       "category": "developer",
-      "downloads": 10435658
+      "downloads": 10436615
     },
     {
       "id": "powershell-core",
@@ -616,7 +616,7 @@
       "name": "AWS Command Line Interface v2 (Install)",
       "summary": "The AWS CLI is an open source tool built on top of the AWS SDK for Python (Boto) that provides commands for interacting with AWS services.",
       "category": "developer",
-      "downloads": 7508643
+      "downloads": 7510160
     },
     {
       "id": "nodejs",
@@ -651,7 +651,7 @@
       "name": "Vim",
       "summary": "Vim is an advanced text editor that seeks to provide the power of the de-facto Unix editor 'Vi', with a more complete feature set. It's useful whether you're already using vi or using a different editor.",
       "category": "developer",
-      "downloads": 4979496
+      "downloads": 4980115
     },
     {
       "id": "jdk8",
@@ -672,7 +672,7 @@
       "name": "CMake",
       "summary": "Cross-platform, open-source build system including CMake, CTest, CPack, and CMake-GUI",
       "category": "developer",
-      "downloads": 3701754
+      "downloads": 3702485
     },
     {
       "id": "azure-cli",
@@ -686,7 +686,7 @@
       "name": "Visual Studio 2022 Build Tools",
       "summary": "Build Tools allow you to build native and managed MSBuild-based applications without requiring the Visual Studio IDE.",
       "category": "developer",
-      "downloads": 3296595
+      "downloads": 3322760
     },
     {
       "id": "llvm",
@@ -700,7 +700,7 @@
       "name": "Postman for Windows",
       "summary": "Postman for Windows",
       "category": "developer",
-      "downloads": 2713927
+      "downloads": 2714275
     },
     {
       "id": "terraform",
@@ -861,7 +861,7 @@
       "name": "Visual Studio 2022 Community",
       "summary": "Free, full-featured and extensible tool for students, open-source and individual developers",
       "category": "developer",
-      "downloads": 596780
+      "downloads": 604598
     },
     {
       "id": "redis-64",
@@ -910,7 +910,7 @@
       "name": "pnpm",
       "summary": "Fast, disk space efficient package manager for Node-based projects.",
       "category": "developer",
-      "downloads": 230627
+      "downloads": 230723
     },
     {
       "id": "julia",
@@ -1078,7 +1078,7 @@
       "name": "Discord (Install)",
       "summary": "Discord is an all-in-one voice and text chat for gamers that's free, secure, and works on both your desktop and phone.",
       "category": "gaming",
-      "downloads": 1173144
+      "downloads": 1173176
     },
     {
       "id": "steam",

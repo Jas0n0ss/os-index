@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-12T08:17:29.872Z",
-  "updated": "2026-12-12T08:17:29.712Z",
+  "generated": "2026-12-13T06:29:39.251Z",
+  "updated": "2026-12-13T06:29:39.113Z",
   "id": "almalinux",
   "name": "AlmaLinux",
   "platform": "linux",
@@ -33,12 +33,6 @@
               "label": "Tsinghua University TUNA",
               "region": "cn",
               "url": "https://mirrors.tuna.tsinghua.edu.cn/almalinux/10/isos/x86_64/AlmaLinux-10.3-x86_64-dvd.iso"
-            },
-            {
-              "id": "ustc",
-              "label": "USTC",
-              "region": "cn",
-              "url": "https://mirrors.ustc.edu.cn/almalinux/10/isos/x86_64/AlmaLinux-10.3-x86_64-dvd.iso"
             },
             {
               "id": "aliyun",
@@ -137,12 +131,6 @@
               "url": "https://mirrors.tuna.tsinghua.edu.cn/almalinux/10/isos/aarch64/AlmaLinux-10.3-aarch64-dvd.iso"
             },
             {
-              "id": "ustc",
-              "label": "USTC",
-              "region": "cn",
-              "url": "https://mirrors.ustc.edu.cn/almalinux/10/isos/aarch64/AlmaLinux-10.3-aarch64-dvd.iso"
-            },
-            {
               "id": "aliyun",
               "label": "Alibaba Cloud",
               "region": "cn",
@@ -237,12 +225,6 @@
               "label": "Tsinghua University TUNA",
               "region": "cn",
               "url": "https://mirrors.tuna.tsinghua.edu.cn/almalinux/10/isos/x86_64/AlmaLinux-10.3-x86_64-minimal.iso"
-            },
-            {
-              "id": "ustc",
-              "label": "USTC",
-              "region": "cn",
-              "url": "https://mirrors.ustc.edu.cn/almalinux/10/isos/x86_64/AlmaLinux-10.3-x86_64-minimal.iso"
             },
             {
               "id": "aliyun",
@@ -341,12 +323,6 @@
               "url": "https://mirrors.tuna.tsinghua.edu.cn/almalinux/10/isos/aarch64/AlmaLinux-10.3-aarch64-minimal.iso"
             },
             {
-              "id": "ustc",
-              "label": "USTC",
-              "region": "cn",
-              "url": "https://mirrors.ustc.edu.cn/almalinux/10/isos/aarch64/AlmaLinux-10.3-aarch64-minimal.iso"
-            },
-            {
               "id": "aliyun",
               "label": "Alibaba Cloud",
               "region": "cn",
@@ -443,12 +419,6 @@
               "url": "https://mirrors.tuna.tsinghua.edu.cn/almalinux/10/isos/x86_64/AlmaLinux-10.3-x86_64-boot.iso"
             },
             {
-              "id": "ustc",
-              "label": "USTC",
-              "region": "cn",
-              "url": "https://mirrors.ustc.edu.cn/almalinux/10/isos/x86_64/AlmaLinux-10.3-x86_64-boot.iso"
-            },
-            {
               "id": "aliyun",
               "label": "Alibaba Cloud",
               "region": "cn",
@@ -543,12 +513,6 @@
               "label": "Tsinghua University TUNA",
               "region": "cn",
               "url": "https://mirrors.tuna.tsinghua.edu.cn/almalinux/10/isos/aarch64/AlmaLinux-10.3-aarch64-boot.iso"
-            },
-            {
-              "id": "ustc",
-              "label": "USTC",
-              "region": "cn",
-              "url": "https://mirrors.ustc.edu.cn/almalinux/10/isos/aarch64/AlmaLinux-10.3-aarch64-boot.iso"
             },
             {
               "id": "aliyun",
@@ -652,12 +616,6 @@
           "url": "https://repo.almalinux.org/almalinux/9/isos/x86_64/AlmaLinux-9.9-x86_64-dvd.iso",
           "mirrors": [
             {
-              "id": "tuna",
-              "label": "Tsinghua University TUNA",
-              "region": "cn",
-              "url": "https://mirrors.tuna.tsinghua.edu.cn/almalinux/9/isos/x86_64/AlmaLinux-9.9-x86_64-dvd.iso"
-            },
-            {
               "id": "ustc",
               "label": "USTC",
               "region": "cn",
@@ -753,12 +711,6 @@
           "md5": null,
           "url": "https://repo.almalinux.org/almalinux/9/isos/aarch64/AlmaLinux-9.9-aarch64-dvd.iso",
           "mirrors": [
-            {
-              "id": "tuna",
-              "label": "Tsinghua University TUNA",
-              "region": "cn",
-              "url": "https://mirrors.tuna.tsinghua.edu.cn/almalinux/9/isos/aarch64/AlmaLinux-9.9-aarch64-dvd.iso"
-            },
             {
               "id": "ustc",
               "label": "USTC",
@@ -856,12 +808,6 @@
           "url": "https://repo.almalinux.org/almalinux/9/isos/x86_64/AlmaLinux-9.9-x86_64-minimal.iso",
           "mirrors": [
             {
-              "id": "tuna",
-              "label": "Tsinghua University TUNA",
-              "region": "cn",
-              "url": "https://mirrors.tuna.tsinghua.edu.cn/almalinux/9/isos/x86_64/AlmaLinux-9.9-x86_64-minimal.iso"
-            },
-            {
               "id": "ustc",
               "label": "USTC",
               "region": "cn",
@@ -957,12 +903,6 @@
           "md5": null,
           "url": "https://repo.almalinux.org/almalinux/9/isos/aarch64/AlmaLinux-9.9-aarch64-minimal.iso",
           "mirrors": [
-            {
-              "id": "tuna",
-              "label": "Tsinghua University TUNA",
-              "region": "cn",
-              "url": "https://mirrors.tuna.tsinghua.edu.cn/almalinux/9/isos/aarch64/AlmaLinux-9.9-aarch64-minimal.iso"
-            },
             {
               "id": "ustc",
               "label": "USTC",
@@ -1060,12 +1000,6 @@
           "url": "https://repo.almalinux.org/almalinux/9/isos/x86_64/AlmaLinux-9.9-x86_64-boot.iso",
           "mirrors": [
             {
-              "id": "tuna",
-              "label": "Tsinghua University TUNA",
-              "region": "cn",
-              "url": "https://mirrors.tuna.tsinghua.edu.cn/almalinux/9/isos/x86_64/AlmaLinux-9.9-x86_64-boot.iso"
-            },
-            {
               "id": "ustc",
               "label": "USTC",
               "region": "cn",
@@ -1161,12 +1095,6 @@
           "md5": null,
           "url": "https://repo.almalinux.org/almalinux/9/isos/aarch64/AlmaLinux-9.9-aarch64-boot.iso",
           "mirrors": [
-            {
-              "id": "tuna",
-              "label": "Tsinghua University TUNA",
-              "region": "cn",
-              "url": "https://mirrors.tuna.tsinghua.edu.cn/almalinux/9/isos/aarch64/AlmaLinux-9.9-aarch64-boot.iso"
-            },
             {
               "id": "ustc",
               "label": "USTC",
