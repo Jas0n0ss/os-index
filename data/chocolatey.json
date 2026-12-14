@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T06:25:27.525Z",
+  "updated": "2026-12-14T06:25:43.195Z",
   "source": "community.chocolatey.org",
   "installCommand": "Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://community.chocolatey.org/install.ps1'))",
   "categories": [
@@ -133,7 +133,7 @@
       "name": "Telegram",
       "summary": "Cloud-based synchronized messaging app with a focus on speed and security",
       "category": "communication",
-      "downloads": 958061
+      "downloads": 959289
     },
     {
       "id": "discord",
@@ -595,7 +595,7 @@
       "name": "Visual Studio Code",
       "summary": "Visual Studio Code",
       "category": "developer",
-      "downloads": 10436615
+      "downloads": 10437706
     },
     {
       "id": "powershell-core",
@@ -672,7 +672,7 @@
       "name": "CMake",
       "summary": "Cross-platform, open-source build system including CMake, CTest, CPack, and CMake-GUI",
       "category": "developer",
-      "downloads": 3702485
+      "downloads": 3703104
     },
     {
       "id": "azure-cli",

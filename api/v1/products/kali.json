@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-13T06:29:39.251Z",
-  "updated": "2026-12-13T06:29:39.113Z",
+  "generated": "2026-12-14T06:30:21.420Z",
+  "updated": "2026-12-14T06:30:21.281Z",
   "id": "kali",
   "name": "Kali Linux",
   "platform": "linux",
@@ -87,12 +87,6 @@
               "label": "dotsrc.org Denmark",
               "region": "europe",
               "url": "https://mirrors.dotsrc.org/kali-images/kali-2026.3/kali-linux-2026.3-installer-amd64.iso"
-            },
-            {
-              "id": "kernel",
-              "label": "kernel.org",
-              "region": "americas",
-              "url": "https://mirrors.edge.kernel.org/kali-images/kali-2026.3/kali-linux-2026.3-installer-amd64.iso"
             }
           ]
         },
@@ -165,12 +159,6 @@
               "label": "dotsrc.org Denmark",
               "region": "europe",
               "url": "https://mirrors.dotsrc.org/kali-images/kali-2026.3/kali-linux-2026.3-installer-arm64.iso"
-            },
-            {
-              "id": "kernel",
-              "label": "kernel.org",
-              "region": "americas",
-              "url": "https://mirrors.edge.kernel.org/kali-images/kali-2026.3/kali-linux-2026.3-installer-arm64.iso"
             }
           ]
         }
@@ -254,12 +242,6 @@
               "label": "dotsrc.org Denmark",
               "region": "europe",
               "url": "https://mirrors.dotsrc.org/kali-images/kali-2026.2/kali-linux-2026.2-installer-amd64.iso"
-            },
-            {
-              "id": "kernel",
-              "label": "kernel.org",
-              "region": "americas",
-              "url": "https://mirrors.edge.kernel.org/kali-images/kali-2026.2/kali-linux-2026.2-installer-amd64.iso"
             }
           ]
         },
@@ -332,12 +314,6 @@
               "label": "dotsrc.org Denmark",
               "region": "europe",
               "url": "https://mirrors.dotsrc.org/kali-images/kali-2026.2/kali-linux-2026.2-installer-arm64.iso"
-            },
-            {
-              "id": "kernel",
-              "label": "kernel.org",
-              "region": "americas",
-              "url": "https://mirrors.edge.kernel.org/kali-images/kali-2026.2/kali-linux-2026.2-installer-arm64.iso"
             }
           ]
         }
@@ -367,7 +343,7 @@
           "name": "kali-linux-2026.1-installer-arm64.iso",
           "edition": "Installer",
           "arch": "arm64",
-          "size": null,
+          "size": 3967463424,
           "sha256": "c92c79d7267c93245962cf696c9da8105bf40855744513fbaaec41db17d307e1",
           "sha512": null,
           "md5": null,

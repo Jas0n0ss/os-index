@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-13T06:29:39.251Z",
-  "updated": "2026-12-13T06:29:39.113Z",
+  "generated": "2026-12-14T06:30:21.420Z",
+  "updated": "2026-12-14T06:30:21.281Z",
   "id": "tencentos-server",
   "name": "TencentOS Server",
   "platform": "linux",
@@ -30,6 +30,17 @@
           "mirrors": []
         },
         {
+          "name": "TencentOS-Server-4.6-20261102.0-aarch64-everything.iso",
+          "edition": "everything",
+          "arch": "aarch64",
+          "size": 11652929536,
+          "sha256": "38e5bbb18776c437e59231a1e82c2a6a6dcab4bff3cb4ad7dc32bb0276db8b4b",
+          "sha512": null,
+          "md5": null,
+          "url": "https://mirrors.tencent.com/tlinux/4.6/isos/aarch64/20261102.0/TencentOS-Server-4.6-20261102.0-aarch64-everything.iso",
+          "mirrors": []
+        },
+        {
           "name": "TencentOS-Server-4.6-20261102.0-x86_64-minimal.iso",
           "edition": "Minimal",
           "arch": "x86_64",
@@ -41,6 +52,17 @@
           "mirrors": []
         },
         {
+          "name": "TencentOS-Server-4.6-20261102.0-aarch64-minimal.iso",
+          "edition": "Minimal",
+          "arch": "aarch64",
+          "size": 1648021504,
+          "sha256": "3641f108b6015d3bdb53d1761f3e369a3516536fa043360bbbfed97372c6c4b4",
+          "sha512": null,
+          "md5": null,
+          "url": "https://mirrors.tencent.com/tlinux/4.6/isos/aarch64/20261102.0/TencentOS-Server-4.6-20261102.0-aarch64-minimal.iso",
+          "mirrors": []
+        },
+        {
           "name": "TencentOS-Server-4.6-20261102.0-x86_64-boot.iso",
           "edition": "Boot",
           "arch": "x86_64",
@@ -49,6 +71,17 @@
           "sha512": null,
           "md5": null,
           "url": "https://mirrors.tencent.com/tlinux/4.6/isos/x86_64/20261102.0/TencentOS-Server-4.6-20261102.0-x86_64-boot.iso",
+          "mirrors": []
+        },
+        {
+          "name": "TencentOS-Server-4.6-20261102.0-aarch64-boot.iso",
+          "edition": "Boot",
+          "arch": "aarch64",
+          "size": 1050624000,
+          "sha256": "d12cdc5ae4d392c0006f8c0f526149f8e7afe0ad907fb44b4cd249cceb098ec4",
+          "sha512": null,
+          "md5": null,
+          "url": "https://mirrors.tencent.com/tlinux/4.6/isos/aarch64/20261102.0/TencentOS-Server-4.6-20261102.0-aarch64-boot.iso",
           "mirrors": []
         }
       ],
