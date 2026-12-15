@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-14T06:30:21.420Z",
-  "updated": "2026-12-14T06:30:21.281Z",
+  "generated": "2026-12-15T12:44:11.828Z",
+  "updated": "2026-12-15T12:44:11.680Z",
   "id": "rpi-imager",
   "name": "Raspberry Pi Imager",
   "platform": "tools",
@@ -10,6 +10,28 @@
   "page": "https://os.404x.io/iso.html?id=rpi-imager",
   "summary": "Official tool for writing Raspberry Pi OS and other images to SD cards and USB drives.",
   "releases": [
+    {
+      "id": "v2.1.0",
+      "label": "2.1.0",
+      "lts": false,
+      "released": "2026-12-14",
+      "eol": null,
+      "supported": null,
+      "files": [
+        {
+          "name": "imager_2.1.0.dmg",
+          "edition": "macOS package",
+          "arch": "x64",
+          "size": 26551298,
+          "sha256": "3632c03a55bf31a3d061ce344a70f4bdd5a86104e01605fae4ec2e6a8001a8b8",
+          "sha512": null,
+          "md5": null,
+          "url": "https://github.com/raspberrypi/rpi-imager/releases/download/v2.1.0/imager_2.1.0.dmg",
+          "mirrors": []
+        }
+      ],
+      "links": []
+    },
     {
       "id": "v2.0.12",
       "label": "2.0.12",
@@ -82,50 +104,6 @@
           "sha512": null,
           "md5": null,
           "url": "https://github.com/raspberrypi/rpi-imager/releases/download/v2.0.11.1/imager-v2.0.11.1.exe",
-          "mirrors": []
-        }
-      ],
-      "links": []
-    },
-    {
-      "id": "v2.0.11",
-      "label": "2.0.11",
-      "lts": false,
-      "released": "2026-08-14",
-      "eol": null,
-      "supported": null,
-      "files": [
-        {
-          "name": "Raspberry_Pi_Imager-v2.0.11-desktop-x86_64.AppImage",
-          "edition": "AppImage",
-          "arch": "x64",
-          "size": 34023928,
-          "sha256": "d7338d88440c04f8114d2a5cb526e5ba604250b78b267c3bb2f58b1df04cbda7",
-          "sha512": null,
-          "md5": null,
-          "url": "https://github.com/raspberrypi/rpi-imager/releases/download/v2.0.11/Raspberry_Pi_Imager-v2.0.11-desktop-x86_64.AppImage",
-          "mirrors": []
-        },
-        {
-          "name": "rpi-imager-v2.0.11.dmg",
-          "edition": "macOS package",
-          "arch": "x64",
-          "size": 51896529,
-          "sha256": "7af0c2c3038c69d1bbc565daf4bfb8830bbf8413a1634ac31b89f90700a7add7",
-          "sha512": null,
-          "md5": null,
-          "url": "https://github.com/raspberrypi/rpi-imager/releases/download/v2.0.11/rpi-imager-v2.0.11.dmg",
-          "mirrors": []
-        },
-        {
-          "name": "imager-v2.0.11.exe",
-          "edition": "Windows package",
-          "arch": "x64",
-          "size": 22485216,
-          "sha256": "1b24af0818973a91f2f6998c6fd6c2fd1d3ccdf3884928c498a84591bb8b9518",
-          "sha512": null,
-          "md5": null,
-          "url": "https://github.com/raspberrypi/rpi-imager/releases/download/v2.0.11/imager-v2.0.11.exe",
           "mirrors": []
         }
       ],

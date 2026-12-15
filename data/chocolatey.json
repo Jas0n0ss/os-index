@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T06:25:43.195Z",
+  "updated": "2026-12-15T12:40:16.985Z",
   "source": "community.chocolatey.org",
   "installCommand": "Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://community.chocolatey.org/install.ps1'))",
   "categories": [
@@ -63,7 +63,7 @@
       "name": "Brave Browser",
       "summary": "A browser that lets you browse safer and faster by blocking ads and trackers.",
       "category": "browsers",
-      "downloads": 4973283
+      "downloads": 4976641
     },
     {
       "id": "chromium",
@@ -133,7 +133,7 @@
       "name": "Telegram",
       "summary": "Cloud-based synchronized messaging app with a focus on speed and security",
       "category": "communication",
-      "downloads": 959289
+      "downloads": 959499
     },
     {
       "id": "discord",
@@ -196,7 +196,7 @@
       "name": "ImageMagick",
       "summary": "ImageMagick® is a software suite to create, edit, compose, or convert bitmap images",
       "category": "media",
-      "downloads": 814978
+      "downloads": 816804
     },
     {
       "id": "obs-studio",
@@ -308,7 +308,7 @@
       "name": "Notion",
       "summary": "Your connected workspace for wiki, docs and projects.",
       "category": "office",
-      "downloads": 478591
+      "downloads": 480255
     },
     {
       "id": "sumatrapdf",
@@ -504,7 +504,7 @@
       "name": "HWiNFO",
       "summary": "Comprehensive Hardware Analysis, Monitoring and Reporting for Windows and DOS",
       "category": "utilities",
-      "downloads": 451523
+      "downloads": 452439
     },
     {
       "id": "gpu-z",
@@ -595,7 +595,7 @@
       "name": "Visual Studio Code",
       "summary": "Visual Studio Code",
       "category": "developer",
-      "downloads": 10437706
+      "downloads": 10438881
     },
     {
       "id": "powershell-core",
@@ -651,7 +651,7 @@
       "name": "Vim",
       "summary": "Vim is an advanced text editor that seeks to provide the power of the de-facto Unix editor 'Vi', with a more complete feature set. It's useful whether you're already using vi or using a different editor.",
       "category": "developer",
-      "downloads": 4980115
+      "downloads": 4981433
     },
     {
       "id": "jdk8",
@@ -672,7 +672,7 @@
       "name": "CMake",
       "summary": "Cross-platform, open-source build system including CMake, CTest, CPack, and CMake-GUI",
       "category": "developer",
-      "downloads": 3703104
+      "downloads": 3704043
     },
     {
       "id": "azure-cli",
@@ -700,7 +700,7 @@
       "name": "Postman for Windows",
       "summary": "Postman for Windows",
       "category": "developer",
-      "downloads": 2714275
+      "downloads": 2715988
     },
     {
       "id": "terraform",

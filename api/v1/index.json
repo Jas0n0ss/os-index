@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T06:30:21.420Z",
+  "generated": "2026-12-15T12:44:11.828Z",
   "site": "https://os.404x.io",
   "products": [
     {
@@ -65,7 +65,7 @@
       "signIn": null,
       "homepage": "https://alpinelinux.org/downloads/",
       "page": "https://os.404x.io/iso.html?id=alpine",
-      "latest": "3.25.0",
+      "latest": "3.25.1",
       "api": "https://os.404x.io/api/v1/products/alpine.json"
     },
     {
@@ -285,7 +285,7 @@
       "signIn": null,
       "homepage": "https://www.raspberrypi.com/software/",
       "page": "https://os.404x.io/iso.html?id=rpi-imager",
-      "latest": "2.0.12",
+      "latest": "2.1.0",
       "api": "https://os.404x.io/api/v1/products/rpi-imager.json"
     },
     {
