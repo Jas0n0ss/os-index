@@ -5,8 +5,24 @@
   <subtitle>New Windows, Linux and virtualisation releases as they reach the index.</subtitle>
   <link rel="self" href="https://os.404x.io/feed.xml"/>
   <link rel="alternate" href="https://os.404x.io/"/>
-  <updated>2026-12-16T07:46:27.921Z</updated>
+  <updated>2026-12-16T23:05:57.304Z</updated>
   <author><name>os.404x.io</name></author>
+  <entry>
+    <id>tag:os.404x.io,2026:linuxmint@27</id>
+    <title>Linux Mint 27 is available</title>
+    <link href="https://os.404x.io/iso.html?id=linuxmint&amp;v=27"/>
+    <updated>2026-12-16T23:05:57.304Z</updated>
+    <category term="linuxmint"/>
+    <summary>Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
+  <entry>
+    <id>tag:os.404x.io,2026:memtest86plus@9.20</id>
+    <title>Memtest86+ 9.20 is available</title>
+    <link href="https://os.404x.io/iso.html?id=memtest86plus&amp;v=9.20"/>
+    <updated>2026-12-16T23:05:57.304Z</updated>
+    <category term="memtest86plus"/>
+    <summary>Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
   <entry>
     <id>tag:os.404x.io,2026:truenas@25.10.9</id>
     <title>TrueNAS Community Edition 25.10.9 (Goldeye) is available</title>
@@ -309,22 +325,6 @@
     <link href="https://os.404x.io/iso.html?id=openwrt-x86&amp;v=istoreos-25.12.6"/>
     <updated>2026-12-02T13:55:08.867Z</updated>
     <category term="openwrt-x86"/>
-    <summary>Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:os.404x.io,2026:openwrt-x86@openwrt-25.12.6</id>
-    <title>x86 soft router OpenWrt 25.12.6 is available</title>
-    <link href="https://os.404x.io/iso.html?id=openwrt-x86&amp;v=openwrt-25.12.6"/>
-    <updated>2026-12-02T13:55:08.867Z</updated>
-    <category term="openwrt-x86"/>
-    <summary>Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:os.404x.io,2026:oracle-database@19</id>
-    <title>Oracle Database 19c is available</title>
-    <link href="https://os.404x.io/iso.html?id=oracle-database&amp;v=19"/>
-    <updated>2026-12-02T13:55:08.867Z</updated>
-    <category term="oracle-database"/>
     <summary>Checksums and the nearest download mirror are on the product page.</summary>
   </entry>
 </feed>

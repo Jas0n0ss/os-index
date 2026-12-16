@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-16T07:46:27.921Z",
+  "updated": "2026-12-16T23:05:57.304Z",
   "entries": [
+    {
+      "key": "linuxmint@27",
+      "product": "linuxmint",
+      "name": "Linux Mint",
+      "version": "27",
+      "url": "https://os.404x.io/iso.html?id=linuxmint&v=27",
+      "released": null,
+      "eol": null,
+      "seen": "2026-12-16T23:05:57.304Z"
+    },
+    {
+      "key": "memtest86plus@9.20",
+      "product": "memtest86plus",
+      "name": "Memtest86+",
+      "version": "9.20",
+      "url": "https://os.404x.io/iso.html?id=memtest86plus&v=9.20",
+      "released": null,
+      "eol": null,
+      "seen": "2026-12-16T23:05:57.304Z"
+    },
     {
       "key": "truenas@25.10.9",
       "product": "truenas",

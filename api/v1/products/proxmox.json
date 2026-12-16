@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-16T07:46:27.967Z",
-  "updated": "2026-12-16T07:46:27.772Z",
+  "generated": "2026-12-16T23:05:57.336Z",
+  "updated": "2026-12-16T23:05:57.198Z",
   "id": "proxmox",
   "name": "Proxmox VE",
   "platform": "virt",
@@ -81,6 +81,12 @@
               "label": "xTom United States",
               "region": "americas",
               "url": "https://mirrors.xtom.com/proxmox/iso/proxmox-ve_9.3-1.iso"
+            },
+            {
+              "id": "kernel",
+              "label": "kernel.org",
+              "region": "americas",
+              "url": "https://mirrors.edge.kernel.org/proxmox/iso/proxmox-ve_9.3-1.iso"
             }
           ]
         }
@@ -158,6 +164,12 @@
               "label": "xTom United States",
               "region": "americas",
               "url": "https://mirrors.xtom.com/proxmox/iso/proxmox-ve_9.2-1.iso"
+            },
+            {
+              "id": "kernel",
+              "label": "kernel.org",
+              "region": "americas",
+              "url": "https://mirrors.edge.kernel.org/proxmox/iso/proxmox-ve_9.2-1.iso"
             }
           ]
         }
@@ -235,6 +247,12 @@
               "label": "xTom United States",
               "region": "americas",
               "url": "https://mirrors.xtom.com/proxmox/iso/proxmox-ve_9.1-1.iso"
+            },
+            {
+              "id": "kernel",
+              "label": "kernel.org",
+              "region": "americas",
+              "url": "https://mirrors.edge.kernel.org/proxmox/iso/proxmox-ve_9.1-1.iso"
             }
           ]
         }

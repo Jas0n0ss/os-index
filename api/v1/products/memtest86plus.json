@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-16T07:46:27.967Z",
-  "updated": "2026-12-16T07:46:27.772Z",
+  "generated": "2026-12-16T23:05:57.336Z",
+  "updated": "2026-12-16T23:05:57.198Z",
   "id": "memtest86plus",
   "name": "Memtest86+",
   "platform": "tools",
@@ -11,44 +11,44 @@
   "summary": "Bootable memory tester for x86-64, ARM64 and LoongArch, with a Windows USB installer.",
   "releases": [
     {
-      "id": "9.10",
-      "label": "9.10",
+      "id": "9.20",
+      "label": "9.20",
       "lts": false,
       "released": null,
       "eol": null,
       "supported": null,
       "files": [
         {
-          "name": "mt86plus_9.10_arm64.iso.zip",
+          "name": "mt86plus_9.20_arm64.iso.zip",
           "edition": "ISO image",
           "arch": "arm64",
-          "size": 188594,
-          "sha256": "f50a00a6b451d2c09b4c4d30a0e247a6be1b89e0380444ba65822734ee204522",
+          "size": 188639,
+          "sha256": "7103d07face562516f7cf7610f051ba0a5bb206500f4e1e60be8fce1e932fd4d",
           "sha512": null,
           "md5": null,
-          "url": "https://memtest.org/download/v9.10/mt86plus_9.10_arm64.iso.zip",
+          "url": "https://memtest.org/download/v9.20/mt86plus_9.20_arm64.iso.zip",
           "mirrors": []
         },
         {
-          "name": "mt86plus_9.10_x86_64.iso.zip",
+          "name": "mt86plus_9.20_x86_64.iso.zip",
           "edition": "ISO image",
           "arch": "x64",
-          "size": 333370,
-          "sha256": "cdac22082bda1ad1514fe1b0c102c96acde9c7d6f19228bbddd0edf5652af88c",
+          "size": 335265,
+          "sha256": "a2565c81c1303fe46d30558ee406c45cf921f92a127cca3ed1ea54d2da89bfeb",
           "sha512": null,
           "md5": null,
-          "url": "https://memtest.org/download/v9.10/mt86plus_9.10_x86_64.iso.zip",
+          "url": "https://memtest.org/download/v9.20/mt86plus_9.20_x86_64.iso.zip",
           "mirrors": []
         },
         {
-          "name": "mt86plus_9.10_USB_Installer.exe",
+          "name": "mt86plus_9.20_USB_Installer.exe",
           "edition": "Windows package",
           "arch": "x64",
-          "size": 551416,
-          "sha256": "c929d3db6ebbb1e46ebb60f6d8c5fb17ac96e63b80a297c98792f93830793a24",
+          "size": 552064,
+          "sha256": "02c2153296bcb85f8b63850d2ab79a498aa992a3d2cdfc5eb6465f8d25bb6a6f",
           "sha512": null,
           "md5": null,
-          "url": "https://memtest.org/download/v9.10/mt86plus_9.10_USB_Installer.exe",
+          "url": "https://memtest.org/download/v9.20/mt86plus_9.20_USB_Installer.exe",
           "mirrors": []
         }
       ],

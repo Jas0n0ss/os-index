@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-16T07:46:27.967Z",
-  "updated": "2026-12-16T07:46:27.772Z",
+  "generated": "2026-12-16T23:05:57.336Z",
+  "updated": "2026-12-16T23:05:57.198Z",
   "id": "linuxmint",
   "name": "Linux Mint",
   "platform": "linux",
@@ -10,6 +10,125 @@
   "page": "https://os.404x.io/iso.html?id=linuxmint",
   "summary": "Friendly Ubuntu-based desktop with Cinnamon, MATE or Xfce; a common first Linux for people coming from Windows.",
   "releases": [
+    {
+      "id": "27",
+      "label": "27",
+      "lts": false,
+      "released": null,
+      "eol": null,
+      "supported": null,
+      "files": [
+        {
+          "name": "linuxmint-27-cinnamon-64bit.iso",
+          "edition": "Cinnamon",
+          "arch": "x64",
+          "size": 3322363904,
+          "sha256": "ec7a7bf20016d2fcc571f3ab677a153086d190c2a956fd15d85e822f48aabbec",
+          "sha512": null,
+          "md5": null,
+          "url": "https://pub.linuxmint.io/stable/27/linuxmint-27-cinnamon-64bit.iso",
+          "mirrors": [
+            {
+              "id": "ustc",
+              "label": "USTC",
+              "region": "cn",
+              "url": "https://mirrors.ustc.edu.cn/linuxmint-cd/stable/27/linuxmint-27-cinnamon-64bit.iso"
+            },
+            {
+              "id": "aliyun",
+              "label": "Alibaba Cloud",
+              "region": "cn",
+              "url": "https://mirrors.aliyun.com/linuxmint-cd/stable/27/linuxmint-27-cinnamon-64bit.iso"
+            },
+            {
+              "id": "dotsrc",
+              "label": "dotsrc.org Denmark",
+              "region": "europe",
+              "url": "https://mirrors.dotsrc.org/linuxmint-cd/stable/27/linuxmint-27-cinnamon-64bit.iso"
+            },
+            {
+              "id": "kernel",
+              "label": "kernel.org",
+              "region": "americas",
+              "url": "https://mirrors.edge.kernel.org/linuxmint/stable/27/linuxmint-27-cinnamon-64bit.iso"
+            }
+          ]
+        },
+        {
+          "name": "linuxmint-27-mate-64bit.iso",
+          "edition": "MATE",
+          "arch": "x64",
+          "size": 3399122944,
+          "sha256": "0c15e6846a78485f371829cbe106545bd4fe76f5e7bfffa42323f04c17abbe18",
+          "sha512": null,
+          "md5": null,
+          "url": "https://pub.linuxmint.io/stable/27/linuxmint-27-mate-64bit.iso",
+          "mirrors": [
+            {
+              "id": "ustc",
+              "label": "USTC",
+              "region": "cn",
+              "url": "https://mirrors.ustc.edu.cn/linuxmint-cd/stable/27/linuxmint-27-mate-64bit.iso"
+            },
+            {
+              "id": "aliyun",
+              "label": "Alibaba Cloud",
+              "region": "cn",
+              "url": "https://mirrors.aliyun.com/linuxmint-cd/stable/27/linuxmint-27-mate-64bit.iso"
+            },
+            {
+              "id": "dotsrc",
+              "label": "dotsrc.org Denmark",
+              "region": "europe",
+              "url": "https://mirrors.dotsrc.org/linuxmint-cd/stable/27/linuxmint-27-mate-64bit.iso"
+            },
+            {
+              "id": "kernel",
+              "label": "kernel.org",
+              "region": "americas",
+              "url": "https://mirrors.edge.kernel.org/linuxmint/stable/27/linuxmint-27-mate-64bit.iso"
+            }
+          ]
+        },
+        {
+          "name": "linuxmint-27-xfce-64bit.iso",
+          "edition": "Xfce",
+          "arch": "x64",
+          "size": 3271557120,
+          "sha256": "fe25a1fd43be35ca11634d9c4f351900d5dabc31599d89924eada674b9b8ff25",
+          "sha512": null,
+          "md5": null,
+          "url": "https://pub.linuxmint.io/stable/27/linuxmint-27-xfce-64bit.iso",
+          "mirrors": [
+            {
+              "id": "ustc",
+              "label": "USTC",
+              "region": "cn",
+              "url": "https://mirrors.ustc.edu.cn/linuxmint-cd/stable/27/linuxmint-27-xfce-64bit.iso"
+            },
+            {
+              "id": "aliyun",
+              "label": "Alibaba Cloud",
+              "region": "cn",
+              "url": "https://mirrors.aliyun.com/linuxmint-cd/stable/27/linuxmint-27-xfce-64bit.iso"
+            },
+            {
+              "id": "dotsrc",
+              "label": "dotsrc.org Denmark",
+              "region": "europe",
+              "url": "https://mirrors.dotsrc.org/linuxmint-cd/stable/27/linuxmint-27-xfce-64bit.iso"
+            },
+            {
+              "id": "kernel",
+              "label": "kernel.org",
+              "region": "americas",
+              "url": "https://mirrors.edge.kernel.org/linuxmint/stable/27/linuxmint-27-xfce-64bit.iso"
+            }
+          ]
+        }
+      ],
+      "links": []
+    },
     {
       "id": "22.3",
       "label": "22.3",
@@ -278,143 +397,6 @@
               "label": "kernel.org",
               "region": "americas",
               "url": "https://mirrors.edge.kernel.org/linuxmint/stable/22.2/linuxmint-22.2-xfce-64bit.iso"
-            }
-          ]
-        }
-      ],
-      "links": []
-    },
-    {
-      "id": "22.1",
-      "label": "22.1",
-      "lts": false,
-      "released": "2025-01-16",
-      "eol": "2029-04-30",
-      "supported": true,
-      "files": [
-        {
-          "name": "linuxmint-22.1-cinnamon-64bit.iso",
-          "edition": "Cinnamon",
-          "arch": "x64",
-          "size": 2980511744,
-          "sha256": "ccf482436df954c0ad6d41123a49fde79352ca71f7a684a97d5e0a0c39d7f39f",
-          "sha512": null,
-          "md5": null,
-          "url": "https://pub.linuxmint.io/stable/22.1/linuxmint-22.1-cinnamon-64bit.iso",
-          "mirrors": [
-            {
-              "id": "tuna",
-              "label": "Tsinghua University TUNA",
-              "region": "cn",
-              "url": "https://mirrors.tuna.tsinghua.edu.cn/linuxmint-cd/stable/22.1/linuxmint-22.1-cinnamon-64bit.iso"
-            },
-            {
-              "id": "ustc",
-              "label": "USTC",
-              "region": "cn",
-              "url": "https://mirrors.ustc.edu.cn/linuxmint-cd/stable/22.1/linuxmint-22.1-cinnamon-64bit.iso"
-            },
-            {
-              "id": "aliyun",
-              "label": "Alibaba Cloud",
-              "region": "cn",
-              "url": "https://mirrors.aliyun.com/linuxmint-cd/stable/22.1/linuxmint-22.1-cinnamon-64bit.iso"
-            },
-            {
-              "id": "dotsrc",
-              "label": "dotsrc.org Denmark",
-              "region": "europe",
-              "url": "https://mirrors.dotsrc.org/linuxmint-cd/stable/22.1/linuxmint-22.1-cinnamon-64bit.iso"
-            },
-            {
-              "id": "kernel",
-              "label": "kernel.org",
-              "region": "americas",
-              "url": "https://mirrors.edge.kernel.org/linuxmint/stable/22.1/linuxmint-22.1-cinnamon-64bit.iso"
-            }
-          ]
-        },
-        {
-          "name": "linuxmint-22.1-mate-64bit.iso",
-          "edition": "MATE",
-          "arch": "x64",
-          "size": 2983428096,
-          "sha256": "d286306d0f40bd7268f08c523ece5fba87c0369a27a72465a19447e3606c5fa0",
-          "sha512": null,
-          "md5": null,
-          "url": "https://pub.linuxmint.io/stable/22.1/linuxmint-22.1-mate-64bit.iso",
-          "mirrors": [
-            {
-              "id": "tuna",
-              "label": "Tsinghua University TUNA",
-              "region": "cn",
-              "url": "https://mirrors.tuna.tsinghua.edu.cn/linuxmint-cd/stable/22.1/linuxmint-22.1-mate-64bit.iso"
-            },
-            {
-              "id": "ustc",
-              "label": "USTC",
-              "region": "cn",
-              "url": "https://mirrors.ustc.edu.cn/linuxmint-cd/stable/22.1/linuxmint-22.1-mate-64bit.iso"
-            },
-            {
-              "id": "aliyun",
-              "label": "Alibaba Cloud",
-              "region": "cn",
-              "url": "https://mirrors.aliyun.com/linuxmint-cd/stable/22.1/linuxmint-22.1-mate-64bit.iso"
-            },
-            {
-              "id": "dotsrc",
-              "label": "dotsrc.org Denmark",
-              "region": "europe",
-              "url": "https://mirrors.dotsrc.org/linuxmint-cd/stable/22.1/linuxmint-22.1-mate-64bit.iso"
-            },
-            {
-              "id": "kernel",
-              "label": "kernel.org",
-              "region": "americas",
-              "url": "https://mirrors.edge.kernel.org/linuxmint/stable/22.1/linuxmint-22.1-mate-64bit.iso"
-            }
-          ]
-        },
-        {
-          "name": "linuxmint-22.1-xfce-64bit.iso",
-          "edition": "Xfce",
-          "arch": "x64",
-          "size": 2885681152,
-          "sha256": "6451496af35e6855ffe1454f061993ea9cb884d2b4bc8bf17e7d5925ae2ae86d",
-          "sha512": null,
-          "md5": null,
-          "url": "https://pub.linuxmint.io/stable/22.1/linuxmint-22.1-xfce-64bit.iso",
-          "mirrors": [
-            {
-              "id": "tuna",
-              "label": "Tsinghua University TUNA",
-              "region": "cn",
-              "url": "https://mirrors.tuna.tsinghua.edu.cn/linuxmint-cd/stable/22.1/linuxmint-22.1-xfce-64bit.iso"
-            },
-            {
-              "id": "ustc",
-              "label": "USTC",
-              "region": "cn",
-              "url": "https://mirrors.ustc.edu.cn/linuxmint-cd/stable/22.1/linuxmint-22.1-xfce-64bit.iso"
-            },
-            {
-              "id": "aliyun",
-              "label": "Alibaba Cloud",
-              "region": "cn",
-              "url": "https://mirrors.aliyun.com/linuxmint-cd/stable/22.1/linuxmint-22.1-xfce-64bit.iso"
-            },
-            {
-              "id": "dotsrc",
-              "label": "dotsrc.org Denmark",
-              "region": "europe",
-              "url": "https://mirrors.dotsrc.org/linuxmint-cd/stable/22.1/linuxmint-22.1-xfce-64bit.iso"
-            },
-            {
-              "id": "kernel",
-              "label": "kernel.org",
-              "region": "americas",
-              "url": "https://mirrors.edge.kernel.org/linuxmint/stable/22.1/linuxmint-22.1-xfce-64bit.iso"
             }
           ]
         }
