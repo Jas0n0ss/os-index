@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T12:40:16.985Z",
+  "updated": "2026-12-16T07:42:28.104Z",
   "source": "community.chocolatey.org",
   "installCommand": "Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://community.chocolatey.org/install.ps1'))",
   "categories": [
@@ -49,7 +49,7 @@
       "name": "Mozilla Firefox",
       "summary": "Bringing together all kinds of awesomeness to make browsing better for you",
       "category": "browsers",
-      "downloads": 111789338
+      "downloads": 111804141
     },
     {
       "id": "microsoft-edge",
@@ -63,7 +63,7 @@
       "name": "Brave Browser",
       "summary": "A browser that lets you browse safer and faster by blocking ads and trackers.",
       "category": "browsers",
-      "downloads": 4976641
+      "downloads": 4976686
     },
     {
       "id": "chromium",
@@ -84,7 +84,7 @@
       "name": "LibreWolf",
       "summary": "A fork of Firefox, focused on privacy, security and freedom.",
       "category": "browsers",
-      "downloads": 473256
+      "downloads": 474632
     },
     {
       "id": "zoom",
@@ -133,7 +133,7 @@
       "name": "Telegram",
       "summary": "Cloud-based synchronized messaging app with a focus on speed and security",
       "category": "communication",
-      "downloads": 959499
+      "downloads": 959745
     },
     {
       "id": "discord",
@@ -217,7 +217,7 @@
       "name": "foobar2000",
       "summary": "foobar2000 is an advanced freeware audio player.",
       "category": "media",
-      "downloads": 417307
+      "downloads": 417767
     },
     {
       "id": "shotcut",
@@ -343,7 +343,7 @@
       "name": "Teamviewer (Install)",
       "summary": "Empowering secure remote desktop access and support.",
       "category": "utilities",
-      "downloads": 50615886
+      "downloads": 50623680
     },
     {
       "id": "7zip",
@@ -364,7 +364,7 @@
       "name": "Sysinternals",
       "summary": "Sysinternals - utilities to help you manage, troubleshoot and diagnose your Windows systems and applications.",
       "category": "utilities",
-      "downloads": 11235385
+      "downloads": 11239466
     },
     {
       "id": "ccleaner",
@@ -462,7 +462,7 @@
       "name": "1Password",
       "summary": "1Password - Have you ever forgotten a password?",
       "category": "utilities",
-      "downloads": 1230419
+      "downloads": 1233249
     },
     {
       "id": "nmap",
@@ -588,14 +588,14 @@
       "name": "Visual Studio Code (Install)",
       "summary": "Visual Studio Code",
       "category": "developer",
-      "downloads": 10530503
+      "downloads": 10538415
     },
     {
       "id": "vscode",
       "name": "Visual Studio Code",
       "summary": "Visual Studio Code",
       "category": "developer",
-      "downloads": 10438881
+      "downloads": 10439844
     },
     {
       "id": "powershell-core",
@@ -616,7 +616,7 @@
       "name": "AWS Command Line Interface v2 (Install)",
       "summary": "The AWS CLI is an open source tool built on top of the AWS SDK for Python (Boto) that provides commands for interacting with AWS services.",
       "category": "developer",
-      "downloads": 7510160
+      "downloads": 7515467
     },
     {
       "id": "nodejs",
@@ -651,7 +651,7 @@
       "name": "Vim",
       "summary": "Vim is an advanced text editor that seeks to provide the power of the de-facto Unix editor 'Vi', with a more complete feature set. It's useful whether you're already using vi or using a different editor.",
       "category": "developer",
-      "downloads": 4981433
+      "downloads": 4982414
     },
     {
       "id": "jdk8",
@@ -672,7 +672,7 @@
       "name": "CMake",
       "summary": "Cross-platform, open-source build system including CMake, CTest, CPack, and CMake-GUI",
       "category": "developer",
-      "downloads": 3704043
+      "downloads": 3705123
     },
     {
       "id": "azure-cli",
@@ -700,7 +700,7 @@
       "name": "Postman for Windows",
       "summary": "Postman for Windows",
       "category": "developer",
-      "downloads": 2715988
+      "downloads": 2716906
     },
     {
       "id": "terraform",
@@ -721,7 +721,7 @@
       "name": "Kubernetes Command Line Interface (CLI)",
       "summary": "Kubernetes is an open source system for managing containerized applications across multiple hosts, providing basic mechanisms for deployment, maintenance, and scaling of applications.",
       "category": "developer",
-      "downloads": 2381274
+      "downloads": 2385014
     },
     {
       "id": "php",
@@ -952,7 +952,7 @@
       "name": "Argo CD CLI",
       "summary": "Argo CD is a declarative, GitOps continuous delivery tool for Kubernetes.",
       "category": "developer",
-      "downloads": 71499
+      "downloads": 71747
     },
     {
       "id": "flux",

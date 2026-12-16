@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-15T12:44:11.828Z",
-  "updated": "2026-12-15T12:44:11.680Z",
+  "generated": "2026-12-16T07:46:27.967Z",
+  "updated": "2026-12-16T07:46:27.772Z",
   "id": "truenas",
   "name": "TrueNAS Community Edition",
   "platform": "linux",
@@ -11,22 +11,22 @@
   "summary": "ZFS storage operating system for NAS builds, with apps and virtual machines.",
   "releases": [
     {
-      "id": "25.10.8",
-      "label": "25.10.8 (Goldeye)",
+      "id": "25.10.9",
+      "label": "25.10.9 (Goldeye)",
       "lts": false,
       "released": null,
       "eol": null,
       "supported": null,
       "files": [
         {
-          "name": "TrueNAS-SCALE-25.10.8.iso",
+          "name": "TrueNAS-SCALE-25.10.9.iso",
           "edition": "Installer",
           "arch": "amd64",
-          "size": 2340974592,
-          "sha256": "af5c8cea73d6258429aa0cad4b1a30732bd85db36b1ce9ce14a55be8f419d7bc",
+          "size": 2341746688,
+          "sha256": "bd23a34e05c8f43966fb06a0bf304229938b0a60abd20f19301363adb43fcb35",
           "sha512": null,
           "md5": null,
-          "url": "https://download.truenas.com/TrueNAS-SCALE-Goldeye/25.10.8/TrueNAS-SCALE-25.10.8.iso",
+          "url": "https://download.truenas.com/TrueNAS-SCALE-Goldeye/25.10.9/TrueNAS-SCALE-25.10.9.iso",
           "mirrors": []
         }
       ],

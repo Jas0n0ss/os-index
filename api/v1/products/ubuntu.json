@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-15T12:44:11.828Z",
-  "updated": "2026-12-15T12:44:11.680Z",
+  "generated": "2026-12-16T07:46:27.967Z",
+  "updated": "2026-12-16T07:46:27.772Z",
   "id": "ubuntu",
   "name": "Ubuntu",
   "platform": "linux",
@@ -93,12 +93,6 @@
               "label": "Init7 Switzerland",
               "region": "europe",
               "url": "https://mirror.init7.net/ubuntu-releases/26.10/ubuntu-26.10-desktop-amd64.iso"
-            },
-            {
-              "id": "dotsrc",
-              "label": "dotsrc.org Denmark",
-              "region": "europe",
-              "url": "https://mirrors.dotsrc.org/ubuntu-releases/26.10/ubuntu-26.10-desktop-amd64.iso"
             },
             {
               "id": "xtom-us",
@@ -200,12 +194,6 @@
               "label": "Init7 Switzerland",
               "region": "europe",
               "url": "https://mirror.init7.net/ubuntu-releases/26.10/ubuntu-26.10-live-server-amd64.iso"
-            },
-            {
-              "id": "dotsrc",
-              "label": "dotsrc.org Denmark",
-              "region": "europe",
-              "url": "https://mirrors.dotsrc.org/ubuntu-releases/26.10/ubuntu-26.10-live-server-amd64.iso"
             },
             {
               "id": "xtom-us",

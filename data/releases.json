@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-15T12:44:11.794Z",
+  "updated": "2026-12-16T07:46:27.921Z",
   "entries": [
+    {
+      "key": "truenas@25.10.9",
+      "product": "truenas",
+      "name": "TrueNAS Community Edition",
+      "version": "25.10.9 (Goldeye)",
+      "url": "https://os.404x.io/iso.html?id=truenas&v=25.10.9",
+      "released": null,
+      "eol": null,
+      "seen": "2026-12-16T07:46:27.921Z"
+    },
     {
       "key": "rpi-imager@v2.1.0",
       "product": "rpi-imager",

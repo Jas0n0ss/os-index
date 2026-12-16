@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-15T12:44:11.828Z",
-  "updated": "2026-12-15T12:44:11.680Z",
+  "generated": "2026-12-16T07:46:27.967Z",
+  "updated": "2026-12-16T07:46:27.772Z",
   "id": "alpine",
   "name": "Alpine Linux",
   "platform": "linux",
@@ -45,6 +45,54 @@
               "label": "Alibaba Cloud",
               "region": "cn",
               "url": "https://mirrors.aliyun.com/alpine/v3.25/releases/x86_64/alpine-standard-3.25.1-x86_64.iso"
+            },
+            {
+              "id": "xtom-hk",
+              "label": "xTom Hong Kong",
+              "region": "asia",
+              "url": "https://mirror.xtom.com.hk/alpine/v3.25/releases/x86_64/alpine-standard-3.25.1-x86_64.iso"
+            },
+            {
+              "id": "xtom-jp",
+              "label": "xTom Japan",
+              "region": "asia",
+              "url": "https://mirrors.xtom.jp/alpine/v3.25/releases/x86_64/alpine-standard-3.25.1-x86_64.iso"
+            },
+            {
+              "id": "freedif",
+              "label": "Freedif Singapore",
+              "region": "asia",
+              "url": "https://mirror.freedif.org/alpine/v3.25/releases/x86_64/alpine-standard-3.25.1-x86_64.iso"
+            },
+            {
+              "id": "xtom-au",
+              "label": "xTom Australia",
+              "region": "oceania",
+              "url": "https://mirrors.xtom.au/alpine/v3.25/releases/x86_64/alpine-standard-3.25.1-x86_64.iso"
+            },
+            {
+              "id": "aarnet",
+              "label": "AARNet",
+              "region": "oceania",
+              "url": "https://mirror.aarnet.edu.au/pub/alpine/v3.25/releases/x86_64/alpine-standard-3.25.1-x86_64.iso"
+            },
+            {
+              "id": "xtom-de",
+              "label": "xTom Germany",
+              "region": "europe",
+              "url": "https://mirrors.xtom.de/alpine/v3.25/releases/x86_64/alpine-standard-3.25.1-x86_64.iso"
+            },
+            {
+              "id": "xtom-nl",
+              "label": "xTom Netherlands",
+              "region": "europe",
+              "url": "https://mirrors.xtom.nl/alpine/v3.25/releases/x86_64/alpine-standard-3.25.1-x86_64.iso"
+            },
+            {
+              "id": "dotsrc",
+              "label": "dotsrc.org Denmark",
+              "region": "europe",
+              "url": "https://mirrors.dotsrc.org/alpine/v3.25/releases/x86_64/alpine-standard-3.25.1-x86_64.iso"
             }
           ]
         },
@@ -75,6 +123,54 @@
               "label": "Alibaba Cloud",
               "region": "cn",
               "url": "https://mirrors.aliyun.com/alpine/v3.25/releases/aarch64/alpine-standard-3.25.1-aarch64.iso"
+            },
+            {
+              "id": "xtom-hk",
+              "label": "xTom Hong Kong",
+              "region": "asia",
+              "url": "https://mirror.xtom.com.hk/alpine/v3.25/releases/aarch64/alpine-standard-3.25.1-aarch64.iso"
+            },
+            {
+              "id": "xtom-jp",
+              "label": "xTom Japan",
+              "region": "asia",
+              "url": "https://mirrors.xtom.jp/alpine/v3.25/releases/aarch64/alpine-standard-3.25.1-aarch64.iso"
+            },
+            {
+              "id": "freedif",
+              "label": "Freedif Singapore",
+              "region": "asia",
+              "url": "https://mirror.freedif.org/alpine/v3.25/releases/aarch64/alpine-standard-3.25.1-aarch64.iso"
+            },
+            {
+              "id": "xtom-au",
+              "label": "xTom Australia",
+              "region": "oceania",
+              "url": "https://mirrors.xtom.au/alpine/v3.25/releases/aarch64/alpine-standard-3.25.1-aarch64.iso"
+            },
+            {
+              "id": "aarnet",
+              "label": "AARNet",
+              "region": "oceania",
+              "url": "https://mirror.aarnet.edu.au/pub/alpine/v3.25/releases/aarch64/alpine-standard-3.25.1-aarch64.iso"
+            },
+            {
+              "id": "xtom-de",
+              "label": "xTom Germany",
+              "region": "europe",
+              "url": "https://mirrors.xtom.de/alpine/v3.25/releases/aarch64/alpine-standard-3.25.1-aarch64.iso"
+            },
+            {
+              "id": "xtom-nl",
+              "label": "xTom Netherlands",
+              "region": "europe",
+              "url": "https://mirrors.xtom.nl/alpine/v3.25/releases/aarch64/alpine-standard-3.25.1-aarch64.iso"
+            },
+            {
+              "id": "dotsrc",
+              "label": "dotsrc.org Denmark",
+              "region": "europe",
+              "url": "https://mirrors.dotsrc.org/alpine/v3.25/releases/aarch64/alpine-standard-3.25.1-aarch64.iso"
             }
           ]
         },
@@ -105,6 +201,54 @@
               "label": "Alibaba Cloud",
               "region": "cn",
               "url": "https://mirrors.aliyun.com/alpine/v3.25/releases/x86_64/alpine-extended-3.25.1-x86_64.iso"
+            },
+            {
+              "id": "xtom-hk",
+              "label": "xTom Hong Kong",
+              "region": "asia",
+              "url": "https://mirror.xtom.com.hk/alpine/v3.25/releases/x86_64/alpine-extended-3.25.1-x86_64.iso"
+            },
+            {
+              "id": "xtom-jp",
+              "label": "xTom Japan",
+              "region": "asia",
+              "url": "https://mirrors.xtom.jp/alpine/v3.25/releases/x86_64/alpine-extended-3.25.1-x86_64.iso"
+            },
+            {
+              "id": "freedif",
+              "label": "Freedif Singapore",
+              "region": "asia",
+              "url": "https://mirror.freedif.org/alpine/v3.25/releases/x86_64/alpine-extended-3.25.1-x86_64.iso"
+            },
+            {
+              "id": "xtom-au",
+              "label": "xTom Australia",
+              "region": "oceania",
+              "url": "https://mirrors.xtom.au/alpine/v3.25/releases/x86_64/alpine-extended-3.25.1-x86_64.iso"
+            },
+            {
+              "id": "aarnet",
+              "label": "AARNet",
+              "region": "oceania",
+              "url": "https://mirror.aarnet.edu.au/pub/alpine/v3.25/releases/x86_64/alpine-extended-3.25.1-x86_64.iso"
+            },
+            {
+              "id": "xtom-de",
+              "label": "xTom Germany",
+              "region": "europe",
+              "url": "https://mirrors.xtom.de/alpine/v3.25/releases/x86_64/alpine-extended-3.25.1-x86_64.iso"
+            },
+            {
+              "id": "xtom-nl",
+              "label": "xTom Netherlands",
+              "region": "europe",
+              "url": "https://mirrors.xtom.nl/alpine/v3.25/releases/x86_64/alpine-extended-3.25.1-x86_64.iso"
+            },
+            {
+              "id": "dotsrc",
+              "label": "dotsrc.org Denmark",
+              "region": "europe",
+              "url": "https://mirrors.dotsrc.org/alpine/v3.25/releases/x86_64/alpine-extended-3.25.1-x86_64.iso"
             }
           ]
         },
@@ -135,6 +279,54 @@
               "label": "Alibaba Cloud",
               "region": "cn",
               "url": "https://mirrors.aliyun.com/alpine/v3.25/releases/x86_64/alpine-virt-3.25.1-x86_64.iso"
+            },
+            {
+              "id": "xtom-hk",
+              "label": "xTom Hong Kong",
+              "region": "asia",
+              "url": "https://mirror.xtom.com.hk/alpine/v3.25/releases/x86_64/alpine-virt-3.25.1-x86_64.iso"
+            },
+            {
+              "id": "xtom-jp",
+              "label": "xTom Japan",
+              "region": "asia",
+              "url": "https://mirrors.xtom.jp/alpine/v3.25/releases/x86_64/alpine-virt-3.25.1-x86_64.iso"
+            },
+            {
+              "id": "freedif",
+              "label": "Freedif Singapore",
+              "region": "asia",
+              "url": "https://mirror.freedif.org/alpine/v3.25/releases/x86_64/alpine-virt-3.25.1-x86_64.iso"
+            },
+            {
+              "id": "xtom-au",
+              "label": "xTom Australia",
+              "region": "oceania",
+              "url": "https://mirrors.xtom.au/alpine/v3.25/releases/x86_64/alpine-virt-3.25.1-x86_64.iso"
+            },
+            {
+              "id": "aarnet",
+              "label": "AARNet",
+              "region": "oceania",
+              "url": "https://mirror.aarnet.edu.au/pub/alpine/v3.25/releases/x86_64/alpine-virt-3.25.1-x86_64.iso"
+            },
+            {
+              "id": "xtom-de",
+              "label": "xTom Germany",
+              "region": "europe",
+              "url": "https://mirrors.xtom.de/alpine/v3.25/releases/x86_64/alpine-virt-3.25.1-x86_64.iso"
+            },
+            {
+              "id": "xtom-nl",
+              "label": "xTom Netherlands",
+              "region": "europe",
+              "url": "https://mirrors.xtom.nl/alpine/v3.25/releases/x86_64/alpine-virt-3.25.1-x86_64.iso"
+            },
+            {
+              "id": "dotsrc",
+              "label": "dotsrc.org Denmark",
+              "region": "europe",
+              "url": "https://mirrors.dotsrc.org/alpine/v3.25/releases/x86_64/alpine-virt-3.25.1-x86_64.iso"
             }
           ]
         },
@@ -165,6 +357,54 @@
               "label": "Alibaba Cloud",
               "region": "cn",
               "url": "https://mirrors.aliyun.com/alpine/v3.25/releases/aarch64/alpine-virt-3.25.1-aarch64.iso"
+            },
+            {
+              "id": "xtom-hk",
+              "label": "xTom Hong Kong",
+              "region": "asia",
+              "url": "https://mirror.xtom.com.hk/alpine/v3.25/releases/aarch64/alpine-virt-3.25.1-aarch64.iso"
+            },
+            {
+              "id": "xtom-jp",
+              "label": "xTom Japan",
+              "region": "asia",
+              "url": "https://mirrors.xtom.jp/alpine/v3.25/releases/aarch64/alpine-virt-3.25.1-aarch64.iso"
+            },
+            {
+              "id": "freedif",
+              "label": "Freedif Singapore",
+              "region": "asia",
+              "url": "https://mirror.freedif.org/alpine/v3.25/releases/aarch64/alpine-virt-3.25.1-aarch64.iso"
+            },
+            {
+              "id": "xtom-au",
+              "label": "xTom Australia",
+              "region": "oceania",
+              "url": "https://mirrors.xtom.au/alpine/v3.25/releases/aarch64/alpine-virt-3.25.1-aarch64.iso"
+            },
+            {
+              "id": "aarnet",
+              "label": "AARNet",
+              "region": "oceania",
+              "url": "https://mirror.aarnet.edu.au/pub/alpine/v3.25/releases/aarch64/alpine-virt-3.25.1-aarch64.iso"
+            },
+            {
+              "id": "xtom-de",
+              "label": "xTom Germany",
+              "region": "europe",
+              "url": "https://mirrors.xtom.de/alpine/v3.25/releases/aarch64/alpine-virt-3.25.1-aarch64.iso"
+            },
+            {
+              "id": "xtom-nl",
+              "label": "xTom Netherlands",
+              "region": "europe",
+              "url": "https://mirrors.xtom.nl/alpine/v3.25/releases/aarch64/alpine-virt-3.25.1-aarch64.iso"
+            },
+            {
+              "id": "dotsrc",
+              "label": "dotsrc.org Denmark",
+              "region": "europe",
+              "url": "https://mirrors.dotsrc.org/alpine/v3.25/releases/aarch64/alpine-virt-3.25.1-aarch64.iso"
             }
           ]
         }
