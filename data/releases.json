@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-16T23:05:57.304Z",
+  "updated": "2026-12-17T20:37:45.566Z",
   "entries": [
+    {
+      "key": "clonezilla@3.3.5-11",
+      "product": "clonezilla",
+      "name": "Clonezilla Live",
+      "version": "3.3.5-11",
+      "url": "https://os.404x.io/iso.html?id=clonezilla&v=3.3.5-11",
+      "released": null,
+      "eol": null,
+      "seen": "2026-12-17T20:37:45.566Z"
+    },
     {
       "key": "linuxmint@27",
       "product": "linuxmint",

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T23:02:30.128Z",
+  "updated": "2026-12-17T20:33:36.649Z",
   "source": "community.chocolatey.org",
   "installCommand": "Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://community.chocolatey.org/install.ps1'))",
   "categories": [
@@ -42,7 +42,7 @@
       "name": "Google Chrome",
       "summary": "",
       "category": "browsers",
-      "downloads": 394582955
+      "downloads": 394604406
     },
     {
       "id": "firefox",
@@ -63,7 +63,7 @@
       "name": "Brave Browser",
       "summary": "A browser that lets you browse safer and faster by blocking ads and trackers.",
       "category": "browsers",
-      "downloads": 4976686
+      "downloads": 4978884
     },
     {
       "id": "chromium",
@@ -126,14 +126,14 @@
       "name": "Signal (Desktop)",
       "summary": "Fast, simple, secure. Privacy that fits in your pocket",
       "category": "communication",
-      "downloads": 3429775
+      "downloads": 3433580
     },
     {
       "id": "telegram",
       "name": "Telegram",
       "summary": "Cloud-based synchronized messaging app with a focus on speed and security",
       "category": "communication",
-      "downloads": 960175
+      "downloads": 960430
     },
     {
       "id": "discord",
@@ -161,7 +161,7 @@
       "name": "Spotify",
       "summary": "Spotify is a new way to listen to music",
       "category": "media",
-      "downloads": 5488101
+      "downloads": 5492302
     },
     {
       "id": "gimp",
@@ -378,7 +378,7 @@
       "name": "Wireshark",
       "summary": "Wireshark",
       "category": "utilities",
-      "downloads": 6656997
+      "downloads": 6663326
     },
     {
       "id": "filezilla",
@@ -616,14 +616,14 @@
       "name": "AWS Command Line Interface v2 (Install)",
       "summary": "The AWS CLI is an open source tool built on top of the AWS SDK for Python (Boto) that provides commands for interacting with AWS services.",
       "category": "developer",
-      "downloads": 7515467
+      "downloads": 7518420
     },
     {
       "id": "nodejs",
       "name": "Node JS",
       "summary": "Node JS - Evented I/O for v8 JavaScript.",
       "category": "developer",
-      "downloads": 7201497
+      "downloads": 7214177
     },
     {
       "id": "curl",
@@ -644,14 +644,14 @@
       "name": "Node.js LTS (Install)",
       "summary": "Node.js is a JavaScript runtime built on Chrome's V8 JavaScript engine",
       "category": "developer",
-      "downloads": 4998022
+      "downloads": 5007359
     },
     {
       "id": "vim",
       "name": "Vim",
       "summary": "Vim is an advanced text editor that seeks to provide the power of the de-facto Unix editor 'Vi', with a more complete feature set. It's useful whether you're already using vi or using a different editor.",
       "category": "developer",
-      "downloads": 4982982
+      "downloads": 4983806
     },
     {
       "id": "jdk8",
@@ -672,7 +672,7 @@
       "name": "CMake",
       "summary": "Cross-platform, open-source build system including CMake, CTest, CPack, and CMake-GUI",
       "category": "developer",
-      "downloads": 3706198
+      "downloads": 3707137
     },
     {
       "id": "azure-cli",
@@ -686,7 +686,7 @@
       "name": "Visual Studio 2022 Build Tools",
       "summary": "Build Tools allow you to build native and managed MSBuild-based applications without requiring the Visual Studio IDE.",
       "category": "developer",
-      "downloads": 3326591
+      "downloads": 3327108
     },
     {
       "id": "llvm",
@@ -700,7 +700,7 @@
       "name": "Postman for Windows",
       "summary": "Postman for Windows",
       "category": "developer",
-      "downloads": 2717427
+      "downloads": 2718188
     },
     {
       "id": "terraform",
@@ -721,14 +721,14 @@
       "name": "Kubernetes Command Line Interface (CLI)",
       "summary": "Kubernetes is an open source system for managing containerized applications across multiple hosts, providing basic mechanisms for deployment, maintenance, and scaling of applications.",
       "category": "developer",
-      "downloads": 2385647
+      "downloads": 2385890
     },
     {
       "id": "php",
       "name": "PHP (Hypertext Preprocessor)",
       "summary": "PHP – widely-used general-purpose scripting language that is especially suited for Web development and can be embedded into HTML.",
       "category": "developer",
-      "downloads": 2331012
+      "downloads": 2342450
     },
     {
       "id": "docker-desktop",
@@ -742,7 +742,7 @@
       "name": "Go Programming Language",
       "summary": "The Go programming language is an open source project to make programmers more productive.",
       "category": "developer",
-      "downloads": 2130417
+      "downloads": 2133731
     },
     {
       "id": "gradle",
@@ -798,7 +798,7 @@
       "name": "GitHub CLI",
       "summary": "Command line wrapper for git that makes you better at GitHub.",
       "category": "developer",
-      "downloads": 1137737
+      "downloads": 1141141
     },
     {
       "id": "dotnet-sdk",
@@ -861,7 +861,7 @@
       "name": "Visual Studio 2022 Community",
       "summary": "Free, full-featured and extensible tool for students, open-source and individual developers",
       "category": "developer",
-      "downloads": 605834
+      "downloads": 605984
     },
     {
       "id": "redis-64",
@@ -924,7 +924,7 @@
       "name": "MongoDB Compass (Install)",
       "summary": "",
       "category": "developer",
-      "downloads": 163103
+      "downloads": 163388
     },
     {
       "id": "kustomize",

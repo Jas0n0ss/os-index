@@ -5,8 +5,16 @@
   <subtitle>New Windows, Linux and virtualisation releases as they reach the index.</subtitle>
   <link rel="self" href="https://os.404x.io/feed.xml"/>
   <link rel="alternate" href="https://os.404x.io/"/>
-  <updated>2026-12-16T23:05:57.304Z</updated>
+  <updated>2026-12-17T20:37:45.566Z</updated>
   <author><name>os.404x.io</name></author>
+  <entry>
+    <id>tag:os.404x.io,2026:clonezilla@3.3.5-11</id>
+    <title>Clonezilla Live 3.3.5-11 is available</title>
+    <link href="https://os.404x.io/iso.html?id=clonezilla&amp;v=3.3.5-11"/>
+    <updated>2026-12-17T20:37:45.566Z</updated>
+    <category term="clonezilla"/>
+    <summary>Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
   <entry>
     <id>tag:os.404x.io,2026:linuxmint@27</id>
     <title>Linux Mint 27 is available</title>
@@ -317,14 +325,6 @@
     <link href="https://os.404x.io/iso.html?id=openjdk&amp;v=25"/>
     <updated>2026-12-02T13:55:08.867Z</updated>
     <category term="openjdk"/>
-    <summary>Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:os.404x.io,2026:openwrt-x86@istoreos-25.12.6</id>
-    <title>x86 soft router iStoreOS 25.12.6 is available</title>
-    <link href="https://os.404x.io/iso.html?id=openwrt-x86&amp;v=istoreos-25.12.6"/>
-    <updated>2026-12-02T13:55:08.867Z</updated>
-    <category term="openwrt-x86"/>
     <summary>Checksums and the nearest download mirror are on the product page.</summary>
   </entry>
 </feed>

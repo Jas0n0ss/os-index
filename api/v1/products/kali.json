@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-16T23:05:57.336Z",
-  "updated": "2026-12-16T23:05:57.198Z",
+  "generated": "2026-12-17T20:37:45.598Z",
+  "updated": "2026-12-17T20:37:45.458Z",
   "id": "kali",
   "name": "Kali Linux",
   "platform": "linux",
@@ -87,12 +87,6 @@
               "label": "dotsrc.org Denmark",
               "region": "europe",
               "url": "https://mirrors.dotsrc.org/kali-images/kali-2026.3/kali-linux-2026.3-installer-amd64.iso"
-            },
-            {
-              "id": "kernel",
-              "label": "kernel.org",
-              "region": "americas",
-              "url": "https://mirrors.edge.kernel.org/kali-images/kali-2026.3/kali-linux-2026.3-installer-amd64.iso"
             }
           ]
         },
@@ -165,12 +159,6 @@
               "label": "dotsrc.org Denmark",
               "region": "europe",
               "url": "https://mirrors.dotsrc.org/kali-images/kali-2026.3/kali-linux-2026.3-installer-arm64.iso"
-            },
-            {
-              "id": "kernel",
-              "label": "kernel.org",
-              "region": "americas",
-              "url": "https://mirrors.edge.kernel.org/kali-images/kali-2026.3/kali-linux-2026.3-installer-arm64.iso"
             }
           ]
         }
@@ -356,7 +344,7 @@
           "name": "kali-linux-2026.1-installer-amd64.iso",
           "edition": "Installer",
           "arch": "amd64",
-          "size": 4728471552,
+          "size": null,
           "sha256": "271477ad6ea2676c7346576971b9acc2d32fabd9c2bbaf0e6302397626149306",
           "sha512": null,
           "md5": null,

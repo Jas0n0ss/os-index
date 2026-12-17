@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T23:05:57.198Z",
+  "updated": "2026-12-17T20:37:45.458Z",
   "keep": 3,
   "platforms": [
     {
@@ -140,8 +140,8 @@
       "base": "https://mirrors.tuna.tsinghua.edu.cn/",
       "health": {
         "ok": true,
-        "ms": 1247,
-        "checked": "2026-12-16T23:05:53.752Z"
+        "ms": 1207,
+        "checked": "2026-12-17T20:37:42.660Z"
       }
     },
     {
@@ -153,7 +153,7 @@
       "health": {
         "ok": false,
         "ms": null,
-        "checked": "2026-12-16T23:05:53.752Z"
+        "checked": "2026-12-17T20:37:42.660Z"
       }
     },
     {
@@ -164,8 +164,8 @@
       "base": "https://mirrors.aliyun.com/",
       "health": {
         "ok": true,
-        "ms": 2539,
-        "checked": "2026-12-16T23:05:53.752Z"
+        "ms": 2797,
+        "checked": "2026-12-17T20:37:42.660Z"
       }
     },
     {
@@ -176,8 +176,8 @@
       "base": "https://mirror.xtom.com.hk/",
       "health": {
         "ok": true,
-        "ms": 609,
-        "checked": "2026-12-16T23:05:53.752Z"
+        "ms": 827,
+        "checked": "2026-12-17T20:37:42.660Z"
       }
     },
     {
@@ -188,8 +188,8 @@
       "base": "https://mirrors.xtom.jp/",
       "health": {
         "ok": true,
-        "ms": 508,
-        "checked": "2026-12-16T23:05:53.752Z"
+        "ms": 696,
+        "checked": "2026-12-17T20:37:42.660Z"
       }
     },
     {
@@ -200,8 +200,8 @@
       "base": "https://ftp.jaist.ac.jp/pub/Linux/",
       "health": {
         "ok": true,
-        "ms": 650,
-        "checked": "2026-12-16T23:05:53.752Z"
+        "ms": 815,
+        "checked": "2026-12-17T20:37:42.660Z"
       }
     },
     {
@@ -212,8 +212,8 @@
       "base": "https://mirror.freedif.org/",
       "health": {
         "ok": true,
-        "ms": 682,
-        "checked": "2026-12-16T23:05:53.752Z"
+        "ms": 887,
+        "checked": "2026-12-17T20:37:42.660Z"
       }
     },
     {
@@ -224,8 +224,8 @@
       "base": "https://mirrors.xtom.au/",
       "health": {
         "ok": true,
-        "ms": 606,
-        "checked": "2026-12-16T23:05:53.752Z"
+        "ms": 767,
+        "checked": "2026-12-17T20:37:42.660Z"
       }
     },
     {
@@ -236,8 +236,8 @@
       "base": "https://mirror.aarnet.edu.au/pub/",
       "health": {
         "ok": true,
-        "ms": 806,
-        "checked": "2026-12-16T23:05:53.752Z"
+        "ms": 556,
+        "checked": "2026-12-17T20:37:42.660Z"
       }
     },
     {
@@ -248,8 +248,8 @@
       "base": "https://mirrors.xtom.de/",
       "health": {
         "ok": true,
-        "ms": 335,
-        "checked": "2026-12-16T23:05:53.752Z"
+        "ms": 411,
+        "checked": "2026-12-17T20:37:42.660Z"
       }
     },
     {
@@ -260,8 +260,8 @@
       "base": "https://mirrors.xtom.nl/",
       "health": {
         "ok": true,
-        "ms": 358,
-        "checked": "2026-12-16T23:05:53.752Z"
+        "ms": 442,
+        "checked": "2026-12-17T20:37:42.660Z"
       }
     },
     {
@@ -272,8 +272,8 @@
       "base": "https://mirror.init7.net/",
       "health": {
         "ok": true,
-        "ms": 351,
-        "checked": "2026-12-16T23:05:53.752Z"
+        "ms": 439,
+        "checked": "2026-12-17T20:37:42.660Z"
       }
     },
     {
@@ -284,8 +284,8 @@
       "base": "https://mirrors.dotsrc.org/",
       "health": {
         "ok": true,
-        "ms": 463,
-        "checked": "2026-12-16T23:05:53.752Z"
+        "ms": 494,
+        "checked": "2026-12-17T20:37:42.660Z"
       }
     },
     {
@@ -296,8 +296,8 @@
       "base": "https://mirrors.xtom.com/",
       "health": {
         "ok": true,
-        "ms": 121,
-        "checked": "2026-12-16T23:05:53.752Z"
+        "ms": 64,
+        "checked": "2026-12-17T20:37:42.660Z"
       }
     },
     {
@@ -307,9 +307,9 @@
       "region": "americas",
       "base": "https://mirrors.edge.kernel.org/",
       "health": {
-        "ok": true,
-        "ms": 2640,
-        "checked": "2026-12-16T23:05:53.752Z"
+        "ok": false,
+        "ms": null,
+        "checked": "2026-12-17T20:37:42.660Z"
       }
     }
   ],
@@ -1665,9 +1665,6 @@
         "aliyun": {
           "main": "https://mirrors.aliyun.com/centos-stream/"
         },
-        "xtom-us": {
-          "main": "https://mirrors.xtom.com/centos-stream/"
-        },
         "kernel": {
           "main": "https://mirrors.edge.kernel.org/centos-stream/"
         }
@@ -1680,7 +1677,6 @@
           "mirrors": [
             "ustc",
             "aliyun",
-            "xtom-us",
             "kernel"
           ],
           "files": [
@@ -1728,11 +1724,10 @@
         {
           "id": "9",
           "label": "9",
-          "build": "20261208.0",
+          "build": "20261215.0",
           "mirrors": [
             "ustc",
             "aliyun",
-            "xtom-us",
             "kernel"
           ],
           "files": [
@@ -1748,11 +1743,11 @@
             {
               "edition": "DVD",
               "arch": "aarch64",
-              "name": "CentOS-Stream-9-20261208.0-aarch64-dvd1.iso",
+              "name": "CentOS-Stream-9-20261215.0-aarch64-dvd1.iso",
               "tree": "main",
-              "path": "9-stream/BaseOS/aarch64/iso/CentOS-Stream-9-20261208.0-aarch64-dvd1.iso",
-              "size": 13829799936,
-              "sha256": "fcd6669d9ba8108739dc4102b5bb0fe5178dedfdaeeb83c530af8c3af7e31237"
+              "path": "9-stream/BaseOS/aarch64/iso/CentOS-Stream-9-20261215.0-aarch64-dvd1.iso",
+              "size": 13832355840,
+              "sha256": "f6329c9e6d078b24ea5d36f130ed5400b68e3c6a08256dd468b3078e176deb2a"
             },
             {
               "edition": "Boot",
@@ -1766,11 +1761,11 @@
             {
               "edition": "Boot",
               "arch": "aarch64",
-              "name": "CentOS-Stream-9-20261208.0-aarch64-boot.iso",
+              "name": "CentOS-Stream-9-20261215.0-aarch64-boot.iso",
               "tree": "main",
-              "path": "9-stream/BaseOS/aarch64/iso/CentOS-Stream-9-20261208.0-aarch64-boot.iso",
-              "size": 1539641344,
-              "sha256": "2e56e266db3b5bb63f26b99b5f073ab5b31303b5970144ea9a811b1f7726ef05"
+              "path": "9-stream/BaseOS/aarch64/iso/CentOS-Stream-9-20261215.0-aarch64-boot.iso",
+              "size": 1540675584,
+              "sha256": "cfebe3ad346a08b694700aa38ff85528edbf609e1dbe86ffca2cce73ce090a33"
             }
           ],
           "released": "2021-09-15",
@@ -2001,8 +1996,7 @@
             "aarnet",
             "xtom-de",
             "xtom-nl",
-            "xtom-us",
-            "kernel"
+            "xtom-us"
           ],
           "files": [
             {
@@ -2403,6 +2397,7 @@
           "id": "27",
           "label": "27",
           "mirrors": [
+            "tuna",
             "ustc",
             "aliyun",
             "dotsrc",
@@ -2641,8 +2636,7 @@
             "freedif",
             "xtom-au",
             "init7",
-            "dotsrc",
-            "kernel"
+            "dotsrc"
           ],
           "files": [
             {
@@ -2713,7 +2707,7 @@
               "name": "kali-linux-2026.1-installer-amd64.iso",
               "tree": "old",
               "path": "kali-2026.1/kali-linux-2026.1-installer-amd64.iso",
-              "size": 4728471552,
+              "size": null,
               "sha256": "271477ad6ea2676c7346576971b9acc2d32fabd9c2bbaf0e6302397626149306"
             },
             {
@@ -4326,13 +4320,13 @@
       "linksOnly": true,
       "versions": [
         {
-          "id": "3.3.5-7",
-          "label": "3.3.5-7",
+          "id": "3.3.5-11",
+          "label": "3.3.5-11",
           "links": [
             {
               "label": "amd64 ISO",
-              "url": "https://downloads.sourceforge.net/project/clonezilla/clonezilla_live_stable/3.3.5-7/clonezilla-live-3.3.5-7-amd64.iso",
-              "sha256": "6b5502710b051b72f9d768bc3df09dddda8a0b01e301c9bca49b9c130ae198ef",
+              "url": "https://downloads.sourceforge.net/project/clonezilla/clonezilla_live_stable/3.3.5-11/clonezilla-live-3.3.5-11-amd64.iso",
+              "sha256": "82f197fcb589736298bf0ae976dbb8eb86620de9172e9d8ce368cb7b86a5d2d9",
               "direct": true
             },
             {
