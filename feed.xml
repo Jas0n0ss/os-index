@@ -5,8 +5,32 @@
   <subtitle>New Windows, Linux and virtualisation releases as they reach the index.</subtitle>
   <link rel="self" href="https://os.404x.io/feed.xml"/>
   <link rel="alternate" href="https://os.404x.io/"/>
-  <updated>2026-12-17T20:37:45.566Z</updated>
+  <updated>2026-12-18T20:34:42.855Z</updated>
   <author><name>os.404x.io</name></author>
+  <entry>
+    <id>tag:os.404x.io,2026:hirens@1.5.1007</id>
+    <title>Hiren’s BootCD PE 1.5.1007 is available</title>
+    <link href="https://os.404x.io/iso.html?id=hirens&amp;v=1.5.1007"/>
+    <updated>2026-12-18T20:34:42.855Z</updated>
+    <category term="hirens"/>
+    <summary>Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
+  <entry>
+    <id>tag:os.404x.io,2026:vmware-fusion-pro@26H2</id>
+    <title>VMware Fusion Pro 26H2 is available</title>
+    <link href="https://os.404x.io/iso.html?id=vmware-fusion-pro&amp;v=26H2"/>
+    <updated>2026-12-18T20:34:42.855Z</updated>
+    <category term="vmware-fusion-pro"/>
+    <summary>Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
+  <entry>
+    <id>tag:os.404x.io,2026:vmware-workstation-pro@26H2</id>
+    <title>VMware Workstation Pro 26H2 is available</title>
+    <link href="https://os.404x.io/iso.html?id=vmware-workstation-pro&amp;v=26H2"/>
+    <updated>2026-12-18T20:34:42.855Z</updated>
+    <category term="vmware-workstation-pro"/>
+    <summary>Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
   <entry>
     <id>tag:os.404x.io,2026:clonezilla@3.3.5-11</id>
     <title>Clonezilla Live 3.3.5-11 is available</title>
@@ -301,30 +325,6 @@
     <link href="https://os.404x.io/iso.html?id=opencloudos&amp;v=9.4"/>
     <updated>2026-12-02T13:55:08.867Z</updated>
     <category term="opencloudos"/>
-    <summary>Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:os.404x.io,2026:openjdk@17</id>
-    <title>OpenJDK 17 LTS is available</title>
-    <link href="https://os.404x.io/iso.html?id=openjdk&amp;v=17"/>
-    <updated>2026-12-02T13:55:08.867Z</updated>
-    <category term="openjdk"/>
-    <summary>Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:os.404x.io,2026:openjdk@21</id>
-    <title>OpenJDK 21 LTS is available</title>
-    <link href="https://os.404x.io/iso.html?id=openjdk&amp;v=21"/>
-    <updated>2026-12-02T13:55:08.867Z</updated>
-    <category term="openjdk"/>
-    <summary>Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:os.404x.io,2026:openjdk@25</id>
-    <title>OpenJDK 25 LTS is available</title>
-    <link href="https://os.404x.io/iso.html?id=openjdk&amp;v=25"/>
-    <updated>2026-12-02T13:55:08.867Z</updated>
-    <category term="openjdk"/>
     <summary>Checksums and the nearest download mirror are on the product page.</summary>
   </entry>
 </feed>

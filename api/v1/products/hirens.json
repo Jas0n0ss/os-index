@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-17T20:37:45.598Z",
-  "updated": "2026-12-17T20:37:45.458Z",
+  "generated": "2026-12-18T20:34:42.902Z",
+  "updated": "2026-12-18T20:34:42.705Z",
   "id": "hirens",
   "name": "Hiren’s BootCD PE",
   "platform": "tools",
@@ -11,8 +11,8 @@
   "summary": "Windows PE based rescue disc with tools for repair, data recovery, passwords and disk work.",
   "releases": [
     {
-      "id": "1.5.1004",
-      "label": "1.5.1004",
+      "id": "1.5.1007",
+      "label": "1.5.1007",
       "lts": false,
       "released": null,
       "eol": null,
@@ -22,8 +22,8 @@
           "name": "HBCD_PE_x64.iso",
           "edition": "ISO image",
           "arch": "x64",
-          "size": 4146921472,
-          "sha256": "16403cdecbb4450452fca4eb6e3aecd3ca5299a430bbac0c31df2e68a990e07c",
+          "size": 4561305600,
+          "sha256": "8a0544f36b834247ebdae2713ee002381cb37ab3c4892b4e3b9c09206e04a337",
           "sha512": null,
           "md5": null,
           "url": "https://www.hirensbootcd.org/files/HBCD_PE_x64.iso",

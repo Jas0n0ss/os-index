@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T20:37:45.598Z",
+  "generated": "2026-12-18T20:34:42.902Z",
   "site": "https://os.404x.io",
   "products": [
     {
@@ -373,7 +373,7 @@
       "signIn": null,
       "homepage": "https://www.hirensbootcd.org/download/",
       "page": "https://os.404x.io/iso.html?id=hirens",
-      "latest": "1.5.1004",
+      "latest": "1.5.1007",
       "api": "https://os.404x.io/api/v1/products/hirens.json"
     },
     {
@@ -538,7 +538,7 @@
       "signIn": null,
       "homepage": "https://www.vmware.com/products/desktop-hypervisor/workstation-and-fusion",
       "page": "https://os.404x.io/iso.html?id=vmware-workstation-pro",
-      "latest": "26H1u1",
+      "latest": "26H2",
       "api": "https://os.404x.io/api/v1/products/vmware-workstation-pro.json"
     },
     {
@@ -549,7 +549,7 @@
       "signIn": null,
       "homepage": "https://www.vmware.com/products/desktop-hypervisor/workstation-and-fusion",
       "page": "https://os.404x.io/iso.html?id=vmware-fusion-pro",
-      "latest": "26H1u1",
+      "latest": "26H2",
       "api": "https://os.404x.io/api/v1/products/vmware-fusion-pro.json"
     },
     {

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T20:33:36.649Z",
+  "updated": "2026-12-18T20:30:39.747Z",
   "source": "community.chocolatey.org",
   "installCommand": "Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://community.chocolatey.org/install.ps1'))",
   "categories": [
@@ -56,14 +56,14 @@
       "name": "Microsoft Edge",
       "summary": "Microsoft Edge browser, based on the Chromium open source browser.",
       "category": "browsers",
-      "downloads": 102786777
+      "downloads": 102801856
     },
     {
       "id": "brave",
       "name": "Brave Browser",
       "summary": "A browser that lets you browse safer and faster by blocking ads and trackers.",
       "category": "browsers",
-      "downloads": 4978884
+      "downloads": 4980430
     },
     {
       "id": "chromium",
@@ -126,21 +126,21 @@
       "name": "Signal (Desktop)",
       "summary": "Fast, simple, secure. Privacy that fits in your pocket",
       "category": "communication",
-      "downloads": 3433580
+      "downloads": 3434296
     },
     {
       "id": "telegram",
       "name": "Telegram",
       "summary": "Cloud-based synchronized messaging app with a focus on speed and security",
       "category": "communication",
-      "downloads": 960430
+      "downloads": 960636
     },
     {
       "id": "discord",
       "name": "Discord",
       "summary": "Discord is an all-in-one voice and text chat for gamers that's free, secure, and works on both your desktop and phone.",
       "category": "communication",
-      "downloads": 894591
+      "downloads": 896406
     },
     {
       "id": "hexchat",
@@ -161,7 +161,7 @@
       "name": "Spotify",
       "summary": "Spotify is a new way to listen to music",
       "category": "media",
-      "downloads": 5492302
+      "downloads": 5492603
     },
     {
       "id": "gimp",
@@ -308,7 +308,7 @@
       "name": "Notion",
       "summary": "Your connected workspace for wiki, docs and projects.",
       "category": "office",
-      "downloads": 480918
+      "downloads": 481191
     },
     {
       "id": "sumatrapdf",
@@ -441,7 +441,7 @@
       "name": "Bitwarden",
       "summary": "A secure and free password manager for all of your devices.",
       "category": "utilities",
-      "downloads": 2294987
+      "downloads": 2299276
     },
     {
       "id": "crystaldiskinfo",
@@ -455,7 +455,7 @@
       "name": "AnyDesk",
       "summary": "Remote Desktop Software",
       "category": "utilities",
-      "downloads": 1890498
+      "downloads": 1895574
     },
     {
       "id": "1password",
@@ -595,7 +595,7 @@
       "name": "Visual Studio Code",
       "summary": "Visual Studio Code",
       "category": "developer",
-      "downloads": 10441483
+      "downloads": 10442785
     },
     {
       "id": "powershell-core",
@@ -616,14 +616,14 @@
       "name": "AWS Command Line Interface v2 (Install)",
       "summary": "The AWS CLI is an open source tool built on top of the AWS SDK for Python (Boto) that provides commands for interacting with AWS services.",
       "category": "developer",
-      "downloads": 7518420
+      "downloads": 7519570
     },
     {
       "id": "nodejs",
       "name": "Node JS",
       "summary": "Node JS - Evented I/O for v8 JavaScript.",
       "category": "developer",
-      "downloads": 7214177
+      "downloads": 7214939
     },
     {
       "id": "curl",
@@ -644,14 +644,14 @@
       "name": "Node.js LTS (Install)",
       "summary": "Node.js is a JavaScript runtime built on Chrome's V8 JavaScript engine",
       "category": "developer",
-      "downloads": 5007359
+      "downloads": 5008148
     },
     {
       "id": "vim",
       "name": "Vim",
       "summary": "Vim is an advanced text editor that seeks to provide the power of the de-facto Unix editor 'Vi', with a more complete feature set. It's useful whether you're already using vi or using a different editor.",
       "category": "developer",
-      "downloads": 4983806
+      "downloads": 4984394
     },
     {
       "id": "jdk8",
@@ -672,7 +672,7 @@
       "name": "CMake",
       "summary": "Cross-platform, open-source build system including CMake, CTest, CPack, and CMake-GUI",
       "category": "developer",
-      "downloads": 3707137
+      "downloads": 3708039
     },
     {
       "id": "azure-cli",
@@ -700,7 +700,7 @@
       "name": "Postman for Windows",
       "summary": "Postman for Windows",
       "category": "developer",
-      "downloads": 2718188
+      "downloads": 2718657
     },
     {
       "id": "terraform",
@@ -728,7 +728,7 @@
       "name": "PHP (Hypertext Preprocessor)",
       "summary": "PHP – widely-used general-purpose scripting language that is especially suited for Web development and can be embedded into HTML.",
       "category": "developer",
-      "downloads": 2342450
+      "downloads": 2342688
     },
     {
       "id": "docker-desktop",
@@ -791,7 +791,7 @@
       "name": "Protocol Buffers",
       "summary": "Google's data interchange format",
       "category": "developer",
-      "downloads": 1176443
+      "downloads": 1181691
     },
     {
       "id": "gh",
@@ -1078,7 +1078,7 @@
       "name": "Discord (Install)",
       "summary": "Discord is an all-in-one voice and text chat for gamers that's free, secure, and works on both your desktop and phone.",
       "category": "gaming",
-      "downloads": 1173176
+      "downloads": 1175796
     },
     {
       "id": "steam",

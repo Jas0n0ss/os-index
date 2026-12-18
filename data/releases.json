@@ -1,6 +1,36 @@
 {
-  "updated": "2026-12-17T20:37:45.566Z",
+  "updated": "2026-12-18T20:34:42.855Z",
   "entries": [
+    {
+      "key": "hirens@1.5.1007",
+      "product": "hirens",
+      "name": "Hiren’s BootCD PE",
+      "version": "1.5.1007",
+      "url": "https://os.404x.io/iso.html?id=hirens&v=1.5.1007",
+      "released": null,
+      "eol": null,
+      "seen": "2026-12-18T20:34:42.855Z"
+    },
+    {
+      "key": "vmware-fusion-pro@26H2",
+      "product": "vmware-fusion-pro",
+      "name": "VMware Fusion Pro",
+      "version": "26H2",
+      "url": "https://os.404x.io/iso.html?id=vmware-fusion-pro&v=26H2",
+      "released": null,
+      "eol": null,
+      "seen": "2026-12-18T20:34:42.855Z"
+    },
+    {
+      "key": "vmware-workstation-pro@26H2",
+      "product": "vmware-workstation-pro",
+      "name": "VMware Workstation Pro",
+      "version": "26H2",
+      "url": "https://os.404x.io/iso.html?id=vmware-workstation-pro&v=26H2",
+      "released": null,
+      "eol": null,
+      "seen": "2026-12-18T20:34:42.855Z"
+    },
     {
       "key": "clonezilla@3.3.5-11",
       "product": "clonezilla",
