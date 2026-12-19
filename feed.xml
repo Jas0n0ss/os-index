@@ -5,8 +5,16 @@
   <subtitle>New Windows, Linux and virtualisation releases as they reach the index.</subtitle>
   <link rel="self" href="https://os.404x.io/feed.xml"/>
   <link rel="alternate" href="https://os.404x.io/"/>
-  <updated>2026-12-18T20:34:42.855Z</updated>
+  <updated>2026-12-19T19:52:34.836Z</updated>
   <author><name>os.404x.io</name></author>
+  <entry>
+    <id>tag:os.404x.io,2026:systemrescue@13.04</id>
+    <title>SystemRescue 13.04 is available</title>
+    <link href="https://os.404x.io/iso.html?id=systemrescue&amp;v=13.04"/>
+    <updated>2026-12-19T19:52:34.836Z</updated>
+    <category term="systemrescue"/>
+    <summary>Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
   <entry>
     <id>tag:os.404x.io,2026:hirens@1.5.1007</id>
     <title>Hiren’s BootCD PE 1.5.1007 is available</title>
@@ -45,7 +53,7 @@
     <link href="https://os.404x.io/iso.html?id=linuxmint&amp;v=27"/>
     <updated>2026-12-16T23:05:57.304Z</updated>
     <category term="linuxmint"/>
-    <summary>Checksums and the nearest download mirror are on the product page.</summary>
+    <summary>Released 2026-12-18. Supported until 2031-04-30. Checksums and the nearest download mirror are on the product page.</summary>
   </entry>
   <entry>
     <id>tag:os.404x.io,2026:memtest86plus@9.20</id>
@@ -315,14 +323,6 @@
     <id>tag:os.404x.io,2026:opencloudos@9.2</id>
     <title>OpenCloudOS 9.2 is available</title>
     <link href="https://os.404x.io/iso.html?id=opencloudos&amp;v=9.2"/>
-    <updated>2026-12-02T13:55:08.867Z</updated>
-    <category term="opencloudos"/>
-    <summary>Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:os.404x.io,2026:opencloudos@9.4</id>
-    <title>OpenCloudOS 9.4 is available</title>
-    <link href="https://os.404x.io/iso.html?id=opencloudos&amp;v=9.4"/>
     <updated>2026-12-02T13:55:08.867Z</updated>
     <category term="opencloudos"/>
     <summary>Checksums and the nearest download mirror are on the product page.</summary>

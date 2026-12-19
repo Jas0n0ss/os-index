@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-18T20:34:42.902Z",
-  "updated": "2026-12-18T20:34:42.705Z",
+  "generated": "2026-12-19T19:52:34.867Z",
+  "updated": "2026-12-19T19:52:34.737Z",
   "id": "vcenter",
   "name": "VMware vCenter Server",
   "platform": "virt",
@@ -41,14 +41,14 @@
       "supported": null,
       "files": [
         {
-          "name": "VMware-VCSA-all-8.0.3-25934264.iso",
+          "name": "VMware-VCSA-all-8.0.3-26005925.iso",
           "edition": "Appliance",
           "arch": "x86_64",
           "size": 13234241536,
           "sha256": null,
           "sha512": null,
           "md5": null,
-          "url": "https://vmware.digiboy.ir/8.X/VMware-VCSA-all-8.0.3-25934264.iso",
+          "url": "https://vmware.digiboy.ir/8.X/VMware-VCSA-all-8.0.3-26005925.iso",
           "mirrors": []
         }
       ],

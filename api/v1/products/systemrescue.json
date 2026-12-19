@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-18T20:34:42.902Z",
-  "updated": "2026-12-18T20:34:42.705Z",
+  "generated": "2026-12-19T19:52:34.867Z",
+  "updated": "2026-12-19T19:52:34.737Z",
   "id": "systemrescue",
   "name": "SystemRescue",
   "platform": "tools",
@@ -11,22 +11,22 @@
   "summary": "Linux rescue system with GParted, disk and file-system tools, networking and a desktop, booted from USB.",
   "releases": [
     {
-      "id": "13.03",
-      "label": "13.03",
+      "id": "13.04",
+      "label": "13.04",
       "lts": false,
       "released": null,
       "eol": null,
       "supported": null,
       "files": [
         {
-          "name": "systemrescue-13.03-amd64.iso",
+          "name": "systemrescue-13.04-amd64.iso",
           "edition": "ISO image",
           "arch": "amd64",
-          "size": 1434386432,
-          "sha256": "b71b98ba6b92145524cb1a72206b9888a59861ad6fb05d127faf618ca0136891",
+          "size": 1451065344,
+          "sha256": "0bceef177de6a39b7088a2625ab9100b953470d02948a03fe81f5ee9dba68938",
           "sha512": null,
           "md5": null,
-          "url": "https://fastly-cdn.system-rescue.org/releases/13.03/systemrescue-13.03-amd64.iso",
+          "url": "https://fastly-cdn.system-rescue.org/releases/13.04/systemrescue-13.04-amd64.iso",
           "mirrors": []
         }
       ],

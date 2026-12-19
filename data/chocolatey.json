@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T20:30:39.747Z",
+  "updated": "2026-12-19T19:49:23.611Z",
   "source": "community.chocolatey.org",
   "installCommand": "Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://community.chocolatey.org/install.ps1'))",
   "categories": [
@@ -56,14 +56,14 @@
       "name": "Microsoft Edge",
       "summary": "Microsoft Edge browser, based on the Chromium open source browser.",
       "category": "browsers",
-      "downloads": 102801856
+      "downloads": 102803344
     },
     {
       "id": "brave",
       "name": "Brave Browser",
       "summary": "A browser that lets you browse safer and faster by blocking ads and trackers.",
       "category": "browsers",
-      "downloads": 4980430
+      "downloads": 4980909
     },
     {
       "id": "chromium",
@@ -126,14 +126,14 @@
       "name": "Signal (Desktop)",
       "summary": "Fast, simple, secure. Privacy that fits in your pocket",
       "category": "communication",
-      "downloads": 3434296
+      "downloads": 3434852
     },
     {
       "id": "telegram",
       "name": "Telegram",
       "summary": "Cloud-based synchronized messaging app with a focus on speed and security",
       "category": "communication",
-      "downloads": 960636
+      "downloads": 960808
     },
     {
       "id": "discord",
@@ -588,14 +588,14 @@
       "name": "Visual Studio Code (Install)",
       "summary": "Visual Studio Code",
       "category": "developer",
-      "downloads": 10538415
+      "downloads": 10543448
     },
     {
       "id": "vscode",
       "name": "Visual Studio Code",
       "summary": "Visual Studio Code",
       "category": "developer",
-      "downloads": 10442785
+      "downloads": 10444453
     },
     {
       "id": "powershell-core",
@@ -609,14 +609,14 @@
       "name": "Windows Terminal",
       "summary": "Windows Terminal",
       "category": "developer",
-      "downloads": 9767088
+      "downloads": 9786123
     },
     {
       "id": "awscli",
       "name": "AWS Command Line Interface v2 (Install)",
       "summary": "The AWS CLI is an open source tool built on top of the AWS SDK for Python (Boto) that provides commands for interacting with AWS services.",
       "category": "developer",
-      "downloads": 7519570
+      "downloads": 7521391
     },
     {
       "id": "nodejs",
@@ -651,7 +651,7 @@
       "name": "Vim",
       "summary": "Vim is an advanced text editor that seeks to provide the power of the de-facto Unix editor 'Vi', with a more complete feature set. It's useful whether you're already using vi or using a different editor.",
       "category": "developer",
-      "downloads": 4984394
+      "downloads": 4984953
     },
     {
       "id": "jdk8",
@@ -672,7 +672,7 @@
       "name": "CMake",
       "summary": "Cross-platform, open-source build system including CMake, CTest, CPack, and CMake-GUI",
       "category": "developer",
-      "downloads": 3708039
+      "downloads": 3708781
     },
     {
       "id": "azure-cli",
@@ -791,7 +791,7 @@
       "name": "Protocol Buffers",
       "summary": "Google's data interchange format",
       "category": "developer",
-      "downloads": 1181691
+      "downloads": 1181934
     },
     {
       "id": "gh",
@@ -966,7 +966,7 @@
       "name": "Bun",
       "summary": "A fast all-in-one JavaScript runtime",
       "category": "developer",
-      "downloads": 47699
+      "downloads": 49422
     },
     {
       "id": "golangci-lint",

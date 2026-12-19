@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-18T20:34:42.855Z",
+  "updated": "2026-12-19T19:52:34.836Z",
   "entries": [
+    {
+      "key": "systemrescue@13.04",
+      "product": "systemrescue",
+      "name": "SystemRescue",
+      "version": "13.04",
+      "url": "https://os.404x.io/iso.html?id=systemrescue&v=13.04",
+      "released": null,
+      "eol": null,
+      "seen": "2026-12-19T19:52:34.836Z"
+    },
     {
       "key": "hirens@1.5.1007",
       "product": "hirens",
@@ -47,8 +57,8 @@
       "name": "Linux Mint",
       "version": "27",
       "url": "https://os.404x.io/iso.html?id=linuxmint&v=27",
-      "released": null,
-      "eol": null,
+      "released": "2026-12-18",
+      "eol": "2031-04-30",
       "seen": "2026-12-16T23:05:57.304Z"
     },
     {

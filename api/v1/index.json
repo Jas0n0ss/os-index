@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T20:34:42.902Z",
+  "generated": "2026-12-19T19:52:34.867Z",
   "site": "https://os.404x.io",
   "products": [
     {
@@ -362,7 +362,7 @@
       "signIn": null,
       "homepage": "https://www.system-rescue.org/Download/",
       "page": "https://os.404x.io/iso.html?id=systemrescue",
-      "latest": "13.03",
+      "latest": "13.04",
       "api": "https://os.404x.io/api/v1/products/systemrescue.json"
     },
     {

@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-18T20:34:42.902Z",
-  "updated": "2026-12-18T20:34:42.705Z",
+  "generated": "2026-12-19T19:52:34.867Z",
+  "updated": "2026-12-19T19:52:34.737Z",
   "id": "linuxmint",
   "name": "Linux Mint",
   "platform": "linux",
@@ -14,9 +14,9 @@
       "id": "27",
       "label": "27",
       "lts": false,
-      "released": null,
-      "eol": null,
-      "supported": null,
+      "released": "2026-12-18",
+      "eol": "2031-04-30",
+      "supported": true,
       "files": [
         {
           "name": "linuxmint-27-cinnamon-64bit.iso",
