@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-19T19:52:34.867Z",
-  "updated": "2026-12-19T19:52:34.737Z",
+  "generated": "2026-12-20T20:06:01.793Z",
+  "updated": "2026-12-20T20:06:01.600Z",
   "id": "rocky",
   "name": "Rocky Linux",
   "platform": "linux",
@@ -89,16 +89,16 @@
               "url": "https://mirrors.xtom.nl/rocky/10/isos/x86_64/Rocky-10.3-x86_64-dvd1.iso"
             },
             {
-              "id": "dotsrc",
-              "label": "dotsrc.org Denmark",
-              "region": "europe",
-              "url": "https://mirrors.dotsrc.org/rocky/10/isos/x86_64/Rocky-10.3-x86_64-dvd1.iso"
-            },
-            {
               "id": "xtom-us",
               "label": "xTom United States",
               "region": "americas",
               "url": "https://mirrors.xtom.com/rocky/10/isos/x86_64/Rocky-10.3-x86_64-dvd1.iso"
+            },
+            {
+              "id": "kernel",
+              "label": "kernel.org",
+              "region": "americas",
+              "url": "https://mirrors.edge.kernel.org/rocky/10/isos/x86_64/Rocky-10.3-x86_64-dvd1.iso"
             }
           ]
         },
@@ -173,16 +173,16 @@
               "url": "https://mirrors.xtom.nl/rocky/10/isos/aarch64/Rocky-10.3-aarch64-dvd1.iso"
             },
             {
-              "id": "dotsrc",
-              "label": "dotsrc.org Denmark",
-              "region": "europe",
-              "url": "https://mirrors.dotsrc.org/rocky/10/isos/aarch64/Rocky-10.3-aarch64-dvd1.iso"
-            },
-            {
               "id": "xtom-us",
               "label": "xTom United States",
               "region": "americas",
               "url": "https://mirrors.xtom.com/rocky/10/isos/aarch64/Rocky-10.3-aarch64-dvd1.iso"
+            },
+            {
+              "id": "kernel",
+              "label": "kernel.org",
+              "region": "americas",
+              "url": "https://mirrors.edge.kernel.org/rocky/10/isos/aarch64/Rocky-10.3-aarch64-dvd1.iso"
             }
           ]
         },
@@ -257,16 +257,16 @@
               "url": "https://mirrors.xtom.nl/rocky/10/isos/x86_64/Rocky-10.3-x86_64-minimal.iso"
             },
             {
-              "id": "dotsrc",
-              "label": "dotsrc.org Denmark",
-              "region": "europe",
-              "url": "https://mirrors.dotsrc.org/rocky/10/isos/x86_64/Rocky-10.3-x86_64-minimal.iso"
-            },
-            {
               "id": "xtom-us",
               "label": "xTom United States",
               "region": "americas",
               "url": "https://mirrors.xtom.com/rocky/10/isos/x86_64/Rocky-10.3-x86_64-minimal.iso"
+            },
+            {
+              "id": "kernel",
+              "label": "kernel.org",
+              "region": "americas",
+              "url": "https://mirrors.edge.kernel.org/rocky/10/isos/x86_64/Rocky-10.3-x86_64-minimal.iso"
             }
           ]
         },
@@ -341,16 +341,16 @@
               "url": "https://mirrors.xtom.nl/rocky/10/isos/aarch64/Rocky-10.3-aarch64-minimal.iso"
             },
             {
-              "id": "dotsrc",
-              "label": "dotsrc.org Denmark",
-              "region": "europe",
-              "url": "https://mirrors.dotsrc.org/rocky/10/isos/aarch64/Rocky-10.3-aarch64-minimal.iso"
-            },
-            {
               "id": "xtom-us",
               "label": "xTom United States",
               "region": "americas",
               "url": "https://mirrors.xtom.com/rocky/10/isos/aarch64/Rocky-10.3-aarch64-minimal.iso"
+            },
+            {
+              "id": "kernel",
+              "label": "kernel.org",
+              "region": "americas",
+              "url": "https://mirrors.edge.kernel.org/rocky/10/isos/aarch64/Rocky-10.3-aarch64-minimal.iso"
             }
           ]
         },
@@ -425,16 +425,16 @@
               "url": "https://mirrors.xtom.nl/rocky/10/isos/x86_64/Rocky-10.3-x86_64-boot.iso"
             },
             {
-              "id": "dotsrc",
-              "label": "dotsrc.org Denmark",
-              "region": "europe",
-              "url": "https://mirrors.dotsrc.org/rocky/10/isos/x86_64/Rocky-10.3-x86_64-boot.iso"
-            },
-            {
               "id": "xtom-us",
               "label": "xTom United States",
               "region": "americas",
               "url": "https://mirrors.xtom.com/rocky/10/isos/x86_64/Rocky-10.3-x86_64-boot.iso"
+            },
+            {
+              "id": "kernel",
+              "label": "kernel.org",
+              "region": "americas",
+              "url": "https://mirrors.edge.kernel.org/rocky/10/isos/x86_64/Rocky-10.3-x86_64-boot.iso"
             }
           ]
         },
@@ -509,16 +509,16 @@
               "url": "https://mirrors.xtom.nl/rocky/10/isos/aarch64/Rocky-10.3-aarch64-boot.iso"
             },
             {
-              "id": "dotsrc",
-              "label": "dotsrc.org Denmark",
-              "region": "europe",
-              "url": "https://mirrors.dotsrc.org/rocky/10/isos/aarch64/Rocky-10.3-aarch64-boot.iso"
-            },
-            {
               "id": "xtom-us",
               "label": "xTom United States",
               "region": "americas",
               "url": "https://mirrors.xtom.com/rocky/10/isos/aarch64/Rocky-10.3-aarch64-boot.iso"
+            },
+            {
+              "id": "kernel",
+              "label": "kernel.org",
+              "region": "americas",
+              "url": "https://mirrors.edge.kernel.org/rocky/10/isos/aarch64/Rocky-10.3-aarch64-boot.iso"
             }
           ]
         }
@@ -604,10 +604,22 @@
               "url": "https://mirrors.xtom.nl/rocky/9/isos/x86_64/Rocky-9.9-x86_64-dvd.iso"
             },
             {
+              "id": "dotsrc",
+              "label": "dotsrc.org Denmark",
+              "region": "europe",
+              "url": "https://mirrors.dotsrc.org/rocky/9/isos/x86_64/Rocky-9.9-x86_64-dvd.iso"
+            },
+            {
               "id": "xtom-us",
               "label": "xTom United States",
               "region": "americas",
               "url": "https://mirrors.xtom.com/rocky/9/isos/x86_64/Rocky-9.9-x86_64-dvd.iso"
+            },
+            {
+              "id": "kernel",
+              "label": "kernel.org",
+              "region": "americas",
+              "url": "https://mirrors.edge.kernel.org/rocky/9/isos/x86_64/Rocky-9.9-x86_64-dvd.iso"
             }
           ]
         },
@@ -682,10 +694,22 @@
               "url": "https://mirrors.xtom.nl/rocky/9/isos/aarch64/Rocky-9.9-aarch64-dvd.iso"
             },
             {
+              "id": "dotsrc",
+              "label": "dotsrc.org Denmark",
+              "region": "europe",
+              "url": "https://mirrors.dotsrc.org/rocky/9/isos/aarch64/Rocky-9.9-aarch64-dvd.iso"
+            },
+            {
               "id": "xtom-us",
               "label": "xTom United States",
               "region": "americas",
               "url": "https://mirrors.xtom.com/rocky/9/isos/aarch64/Rocky-9.9-aarch64-dvd.iso"
+            },
+            {
+              "id": "kernel",
+              "label": "kernel.org",
+              "region": "americas",
+              "url": "https://mirrors.edge.kernel.org/rocky/9/isos/aarch64/Rocky-9.9-aarch64-dvd.iso"
             }
           ]
         },
@@ -760,10 +784,22 @@
               "url": "https://mirrors.xtom.nl/rocky/9/isos/x86_64/Rocky-9.9-x86_64-minimal.iso"
             },
             {
+              "id": "dotsrc",
+              "label": "dotsrc.org Denmark",
+              "region": "europe",
+              "url": "https://mirrors.dotsrc.org/rocky/9/isos/x86_64/Rocky-9.9-x86_64-minimal.iso"
+            },
+            {
               "id": "xtom-us",
               "label": "xTom United States",
               "region": "americas",
               "url": "https://mirrors.xtom.com/rocky/9/isos/x86_64/Rocky-9.9-x86_64-minimal.iso"
+            },
+            {
+              "id": "kernel",
+              "label": "kernel.org",
+              "region": "americas",
+              "url": "https://mirrors.edge.kernel.org/rocky/9/isos/x86_64/Rocky-9.9-x86_64-minimal.iso"
             }
           ]
         },
@@ -838,10 +874,22 @@
               "url": "https://mirrors.xtom.nl/rocky/9/isos/aarch64/Rocky-9.9-aarch64-minimal.iso"
             },
             {
+              "id": "dotsrc",
+              "label": "dotsrc.org Denmark",
+              "region": "europe",
+              "url": "https://mirrors.dotsrc.org/rocky/9/isos/aarch64/Rocky-9.9-aarch64-minimal.iso"
+            },
+            {
               "id": "xtom-us",
               "label": "xTom United States",
               "region": "americas",
               "url": "https://mirrors.xtom.com/rocky/9/isos/aarch64/Rocky-9.9-aarch64-minimal.iso"
+            },
+            {
+              "id": "kernel",
+              "label": "kernel.org",
+              "region": "americas",
+              "url": "https://mirrors.edge.kernel.org/rocky/9/isos/aarch64/Rocky-9.9-aarch64-minimal.iso"
             }
           ]
         },
@@ -916,10 +964,22 @@
               "url": "https://mirrors.xtom.nl/rocky/9/isos/x86_64/Rocky-9.9-x86_64-boot.iso"
             },
             {
+              "id": "dotsrc",
+              "label": "dotsrc.org Denmark",
+              "region": "europe",
+              "url": "https://mirrors.dotsrc.org/rocky/9/isos/x86_64/Rocky-9.9-x86_64-boot.iso"
+            },
+            {
               "id": "xtom-us",
               "label": "xTom United States",
               "region": "americas",
               "url": "https://mirrors.xtom.com/rocky/9/isos/x86_64/Rocky-9.9-x86_64-boot.iso"
+            },
+            {
+              "id": "kernel",
+              "label": "kernel.org",
+              "region": "americas",
+              "url": "https://mirrors.edge.kernel.org/rocky/9/isos/x86_64/Rocky-9.9-x86_64-boot.iso"
             }
           ]
         },
@@ -994,10 +1054,22 @@
               "url": "https://mirrors.xtom.nl/rocky/9/isos/aarch64/Rocky-9.9-aarch64-boot.iso"
             },
             {
+              "id": "dotsrc",
+              "label": "dotsrc.org Denmark",
+              "region": "europe",
+              "url": "https://mirrors.dotsrc.org/rocky/9/isos/aarch64/Rocky-9.9-aarch64-boot.iso"
+            },
+            {
               "id": "xtom-us",
               "label": "xTom United States",
               "region": "americas",
               "url": "https://mirrors.xtom.com/rocky/9/isos/aarch64/Rocky-9.9-aarch64-boot.iso"
+            },
+            {
+              "id": "kernel",
+              "label": "kernel.org",
+              "region": "americas",
+              "url": "https://mirrors.edge.kernel.org/rocky/9/isos/aarch64/Rocky-9.9-aarch64-boot.iso"
             }
           ]
         }
@@ -1087,6 +1159,12 @@
               "label": "xTom United States",
               "region": "americas",
               "url": "https://mirrors.xtom.com/rocky/8/isos/x86_64/Rocky-8.10-x86_64-dvd1.iso"
+            },
+            {
+              "id": "kernel",
+              "label": "kernel.org",
+              "region": "americas",
+              "url": "https://mirrors.edge.kernel.org/rocky/8/isos/x86_64/Rocky-8.10-x86_64-dvd1.iso"
             }
           ]
         },
@@ -1165,6 +1243,12 @@
               "label": "xTom United States",
               "region": "americas",
               "url": "https://mirrors.xtom.com/rocky/8/isos/aarch64/Rocky-8.10-aarch64-dvd1.iso"
+            },
+            {
+              "id": "kernel",
+              "label": "kernel.org",
+              "region": "americas",
+              "url": "https://mirrors.edge.kernel.org/rocky/8/isos/aarch64/Rocky-8.10-aarch64-dvd1.iso"
             }
           ]
         },
@@ -1243,6 +1327,12 @@
               "label": "xTom United States",
               "region": "americas",
               "url": "https://mirrors.xtom.com/rocky/8/isos/x86_64/Rocky-8.10-x86_64-minimal.iso"
+            },
+            {
+              "id": "kernel",
+              "label": "kernel.org",
+              "region": "americas",
+              "url": "https://mirrors.edge.kernel.org/rocky/8/isos/x86_64/Rocky-8.10-x86_64-minimal.iso"
             }
           ]
         },
@@ -1321,6 +1411,12 @@
               "label": "xTom United States",
               "region": "americas",
               "url": "https://mirrors.xtom.com/rocky/8/isos/aarch64/Rocky-8.10-aarch64-minimal.iso"
+            },
+            {
+              "id": "kernel",
+              "label": "kernel.org",
+              "region": "americas",
+              "url": "https://mirrors.edge.kernel.org/rocky/8/isos/aarch64/Rocky-8.10-aarch64-minimal.iso"
             }
           ]
         },
@@ -1399,6 +1495,12 @@
               "label": "xTom United States",
               "region": "americas",
               "url": "https://mirrors.xtom.com/rocky/8/isos/x86_64/Rocky-8.10-x86_64-boot.iso"
+            },
+            {
+              "id": "kernel",
+              "label": "kernel.org",
+              "region": "americas",
+              "url": "https://mirrors.edge.kernel.org/rocky/8/isos/x86_64/Rocky-8.10-x86_64-boot.iso"
             }
           ]
         },
@@ -1477,6 +1579,12 @@
               "label": "xTom United States",
               "region": "americas",
               "url": "https://mirrors.xtom.com/rocky/8/isos/aarch64/Rocky-8.10-aarch64-boot.iso"
+            },
+            {
+              "id": "kernel",
+              "label": "kernel.org",
+              "region": "americas",
+              "url": "https://mirrors.edge.kernel.org/rocky/8/isos/aarch64/Rocky-8.10-aarch64-boot.iso"
             }
           ]
         }

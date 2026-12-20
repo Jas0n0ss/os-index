@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T19:52:34.737Z",
+  "updated": "2026-12-20T20:06:01.600Z",
   "keep": 3,
   "platforms": [
     {
@@ -140,8 +140,8 @@
       "base": "https://mirrors.tuna.tsinghua.edu.cn/",
       "health": {
         "ok": true,
-        "ms": 2323,
-        "checked": "2026-12-19T19:52:31.842Z"
+        "ms": 1025,
+        "checked": "2026-12-20T20:05:50.813Z"
       }
     },
     {
@@ -153,7 +153,7 @@
       "health": {
         "ok": false,
         "ms": null,
-        "checked": "2026-12-19T19:52:31.842Z"
+        "checked": "2026-12-20T20:05:50.813Z"
       }
     },
     {
@@ -164,8 +164,8 @@
       "base": "https://mirrors.aliyun.com/",
       "health": {
         "ok": true,
-        "ms": 2894,
-        "checked": "2026-12-19T19:52:31.842Z"
+        "ms": 2524,
+        "checked": "2026-12-20T20:05:50.813Z"
       }
     },
     {
@@ -176,8 +176,8 @@
       "base": "https://mirror.xtom.com.hk/",
       "health": {
         "ok": true,
-        "ms": 1034,
-        "checked": "2026-12-19T19:52:31.842Z"
+        "ms": 636,
+        "checked": "2026-12-20T20:05:50.813Z"
       }
     },
     {
@@ -188,8 +188,8 @@
       "base": "https://mirrors.xtom.jp/",
       "health": {
         "ok": true,
-        "ms": 877,
-        "checked": "2026-12-19T19:52:31.842Z"
+        "ms": 509,
+        "checked": "2026-12-20T20:05:50.813Z"
       }
     },
     {
@@ -200,8 +200,8 @@
       "base": "https://ftp.jaist.ac.jp/pub/Linux/",
       "health": {
         "ok": true,
-        "ms": 1019,
-        "checked": "2026-12-19T19:52:31.842Z"
+        "ms": 614,
+        "checked": "2026-12-20T20:05:50.813Z"
       }
     },
     {
@@ -212,8 +212,8 @@
       "base": "https://mirror.freedif.org/",
       "health": {
         "ok": true,
-        "ms": 1051,
-        "checked": "2026-12-19T19:52:31.842Z"
+        "ms": 680,
+        "checked": "2026-12-20T20:05:50.813Z"
       }
     },
     {
@@ -224,8 +224,8 @@
       "base": "https://mirrors.xtom.au/",
       "health": {
         "ok": true,
-        "ms": 976,
-        "checked": "2026-12-19T19:52:31.842Z"
+        "ms": 664,
+        "checked": "2026-12-20T20:05:50.813Z"
       }
     },
     {
@@ -236,8 +236,8 @@
       "base": "https://mirror.aarnet.edu.au/pub/",
       "health": {
         "ok": true,
-        "ms": 728,
-        "checked": "2026-12-19T19:52:31.842Z"
+        "ms": 455,
+        "checked": "2026-12-20T20:05:50.813Z"
       }
     },
     {
@@ -248,8 +248,8 @@
       "base": "https://mirrors.xtom.de/",
       "health": {
         "ok": true,
-        "ms": 417,
-        "checked": "2026-12-19T19:52:31.842Z"
+        "ms": 427,
+        "checked": "2026-12-20T20:05:50.813Z"
       }
     },
     {
@@ -260,8 +260,8 @@
       "base": "https://mirrors.xtom.nl/",
       "health": {
         "ok": true,
-        "ms": 354,
-        "checked": "2026-12-19T19:52:31.842Z"
+        "ms": 476,
+        "checked": "2026-12-20T20:05:50.813Z"
       }
     },
     {
@@ -272,8 +272,8 @@
       "base": "https://mirror.init7.net/",
       "health": {
         "ok": true,
-        "ms": 360,
-        "checked": "2026-12-19T19:52:31.842Z"
+        "ms": 469,
+        "checked": "2026-12-20T20:05:50.813Z"
       }
     },
     {
@@ -284,8 +284,8 @@
       "base": "https://mirrors.dotsrc.org/",
       "health": {
         "ok": true,
-        "ms": 352,
-        "checked": "2026-12-19T19:52:31.842Z"
+        "ms": 481,
+        "checked": "2026-12-20T20:05:50.813Z"
       }
     },
     {
@@ -296,8 +296,8 @@
       "base": "https://mirrors.xtom.com/",
       "health": {
         "ok": true,
-        "ms": 126,
-        "checked": "2026-12-19T19:52:31.842Z"
+        "ms": 104,
+        "checked": "2026-12-20T20:05:50.813Z"
       }
     },
     {
@@ -307,9 +307,9 @@
       "region": "americas",
       "base": "https://mirrors.edge.kernel.org/",
       "health": {
-        "ok": true,
-        "ms": 368,
-        "checked": "2026-12-19T19:52:31.842Z"
+        "ok": false,
+        "ms": null,
+        "checked": "2026-12-20T20:05:50.813Z"
       }
     }
   ],
@@ -1004,6 +1004,9 @@
         },
         "dotsrc": {
           "main": "https://mirrors.dotsrc.org/opensuse/distribution/leap/"
+        },
+        "kernel": {
+          "main": "https://mirrors.edge.kernel.org/opensuse/distribution/leap/"
         }
       },
       "versions": [
@@ -1016,7 +1019,8 @@
             "aliyun",
             "freedif",
             "aarnet",
-            "dotsrc"
+            "dotsrc",
+            "kernel"
           ],
           "files": [
             {
@@ -1051,7 +1055,8 @@
             "aliyun",
             "freedif",
             "aarnet",
-            "dotsrc"
+            "dotsrc",
+            "kernel"
           ],
           "files": [
             {
@@ -1084,7 +1089,8 @@
             "tuna",
             "ustc",
             "aliyun",
-            "dotsrc"
+            "dotsrc",
+            "kernel"
           ],
           "files": [
             {
@@ -1682,6 +1688,9 @@
         },
         "xtom-us": {
           "main": "https://mirrors.xtom.com/centos-stream/"
+        },
+        "kernel": {
+          "main": "https://mirrors.edge.kernel.org/centos-stream/"
         }
       },
       "versions": [
@@ -1699,7 +1708,8 @@
             "xtom-de",
             "xtom-nl",
             "dotsrc",
-            "xtom-us"
+            "xtom-us",
+            "kernel"
           ],
           "files": [
             {
@@ -1757,7 +1767,8 @@
             "xtom-de",
             "xtom-nl",
             "dotsrc",
-            "xtom-us"
+            "xtom-us",
+            "kernel"
           ],
           "files": [
             {
@@ -1852,6 +1863,9 @@
         },
         "xtom-us": {
           "main": "https://mirrors.xtom.com/rocky/"
+        },
+        "kernel": {
+          "main": "https://mirrors.edge.kernel.org/rocky/"
         }
       },
       "versions": [
@@ -1869,8 +1883,8 @@
             "aarnet",
             "xtom-de",
             "xtom-nl",
-            "dotsrc",
-            "xtom-us"
+            "xtom-us",
+            "kernel"
           ],
           "files": [
             {
@@ -1947,7 +1961,9 @@
             "aarnet",
             "xtom-de",
             "xtom-nl",
-            "xtom-us"
+            "dotsrc",
+            "xtom-us",
+            "kernel"
           ],
           "files": [
             {
@@ -2024,7 +2040,8 @@
             "aarnet",
             "xtom-de",
             "xtom-nl",
-            "xtom-us"
+            "xtom-us",
+            "kernel"
           ],
           "files": [
             {
@@ -2103,9 +2120,6 @@
       "sources": {
         "official": {
           "main": "https://repo.almalinux.org/almalinux/"
-        },
-        "tuna": {
-          "main": "https://mirrors.tuna.tsinghua.edu.cn/almalinux/"
         },
         "ustc": {
           "main": "https://mirrors.ustc.edu.cn/almalinux/"
@@ -2315,7 +2329,6 @@
           "id": "8",
           "label": "8.10",
           "mirrors": [
-            "tuna",
             "ustc",
             "aliyun",
             "xtom-hk",
@@ -2652,6 +2665,9 @@
         },
         "dotsrc": {
           "main": "https://mirrors.dotsrc.org/kali-images/"
+        },
+        "kernel": {
+          "main": "https://mirrors.edge.kernel.org/kali-images/"
         }
       },
       "versions": [
@@ -2668,7 +2684,8 @@
             "freedif",
             "xtom-au",
             "init7",
-            "dotsrc"
+            "dotsrc",
+            "kernel"
           ],
           "files": [
             {
@@ -2704,7 +2721,8 @@
             "freedif",
             "xtom-au",
             "init7",
-            "dotsrc"
+            "dotsrc",
+            "kernel"
           ],
           "files": [
             {
@@ -2740,15 +2758,6 @@
               "path": "kali-2026.1/kali-linux-2026.1-installer-amd64.iso",
               "size": 4728471552,
               "sha256": "271477ad6ea2676c7346576971b9acc2d32fabd9c2bbaf0e6302397626149306"
-            },
-            {
-              "edition": "Installer",
-              "arch": "arm64",
-              "name": "kali-linux-2026.1-installer-arm64.iso",
-              "tree": "old",
-              "path": "kali-2026.1/kali-linux-2026.1-installer-arm64.iso",
-              "size": 3967463424,
-              "sha256": "c92c79d7267c93245962cf696c9da8105bf40855744513fbaaec41db17d307e1"
             }
           ]
         }
@@ -3040,6 +3049,9 @@
         },
         "xtom-de": {
           "main": "https://mirrors.xtom.de/openeuler/"
+        },
+        "kernel": {
+          "main": "https://mirrors.edge.kernel.org/openeuler/"
         }
       },
       "versions": [
@@ -3049,7 +3061,8 @@
           "mirrors": [
             "tuna",
             "ustc",
-            "aliyun"
+            "aliyun",
+            "kernel"
           ],
           "files": [
             {
@@ -3097,7 +3110,8 @@
             "tuna",
             "ustc",
             "aliyun",
-            "xtom-de"
+            "xtom-de",
+            "kernel"
           ],
           "files": [
             {
@@ -3145,7 +3159,8 @@
             "tuna",
             "ustc",
             "aliyun",
-            "xtom-de"
+            "xtom-de",
+            "kernel"
           ],
           "files": [
             {
@@ -3567,6 +3582,9 @@
         },
         "xtom-us": {
           "main": "https://mirrors.xtom.com/proxmox/iso/"
+        },
+        "kernel": {
+          "main": "https://mirrors.edge.kernel.org/proxmox/iso/"
         }
       },
       "versions": [
@@ -3582,7 +3600,8 @@
             "xtom-au",
             "xtom-de",
             "xtom-nl",
-            "xtom-us"
+            "xtom-us",
+            "kernel"
           ],
           "files": [
             {
@@ -3611,7 +3630,8 @@
             "xtom-au",
             "xtom-de",
             "xtom-nl",
-            "xtom-us"
+            "xtom-us",
+            "kernel"
           ],
           "files": [
             {
@@ -3640,7 +3660,8 @@
             "xtom-au",
             "xtom-de",
             "xtom-nl",
-            "xtom-us"
+            "xtom-us",
+            "kernel"
           ],
           "files": [
             {

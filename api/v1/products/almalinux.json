@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-19T19:52:34.867Z",
-  "updated": "2026-12-19T19:52:34.737Z",
+  "generated": "2026-12-20T20:06:01.793Z",
+  "updated": "2026-12-20T20:06:01.600Z",
   "id": "almalinux",
   "name": "AlmaLinux",
   "platform": "linux",
@@ -1203,12 +1203,6 @@
           "url": "https://repo.almalinux.org/almalinux/8/isos/x86_64/AlmaLinux-8.10-x86_64-dvd.iso",
           "mirrors": [
             {
-              "id": "tuna",
-              "label": "Tsinghua University TUNA",
-              "region": "cn",
-              "url": "https://mirrors.tuna.tsinghua.edu.cn/almalinux/8/isos/x86_64/AlmaLinux-8.10-x86_64-dvd.iso"
-            },
-            {
               "id": "ustc",
               "label": "USTC",
               "region": "cn",
@@ -1304,12 +1298,6 @@
           "md5": null,
           "url": "https://repo.almalinux.org/almalinux/8/isos/aarch64/AlmaLinux-8.10-aarch64-dvd.iso",
           "mirrors": [
-            {
-              "id": "tuna",
-              "label": "Tsinghua University TUNA",
-              "region": "cn",
-              "url": "https://mirrors.tuna.tsinghua.edu.cn/almalinux/8/isos/aarch64/AlmaLinux-8.10-aarch64-dvd.iso"
-            },
             {
               "id": "ustc",
               "label": "USTC",
@@ -1407,12 +1395,6 @@
           "url": "https://repo.almalinux.org/almalinux/8/isos/x86_64/AlmaLinux-8.10-x86_64-minimal.iso",
           "mirrors": [
             {
-              "id": "tuna",
-              "label": "Tsinghua University TUNA",
-              "region": "cn",
-              "url": "https://mirrors.tuna.tsinghua.edu.cn/almalinux/8/isos/x86_64/AlmaLinux-8.10-x86_64-minimal.iso"
-            },
-            {
               "id": "ustc",
               "label": "USTC",
               "region": "cn",
@@ -1508,12 +1490,6 @@
           "md5": null,
           "url": "https://repo.almalinux.org/almalinux/8/isos/aarch64/AlmaLinux-8.10-aarch64-minimal.iso",
           "mirrors": [
-            {
-              "id": "tuna",
-              "label": "Tsinghua University TUNA",
-              "region": "cn",
-              "url": "https://mirrors.tuna.tsinghua.edu.cn/almalinux/8/isos/aarch64/AlmaLinux-8.10-aarch64-minimal.iso"
-            },
             {
               "id": "ustc",
               "label": "USTC",
@@ -1611,12 +1587,6 @@
           "url": "https://repo.almalinux.org/almalinux/8/isos/x86_64/AlmaLinux-8.10-x86_64-boot.iso",
           "mirrors": [
             {
-              "id": "tuna",
-              "label": "Tsinghua University TUNA",
-              "region": "cn",
-              "url": "https://mirrors.tuna.tsinghua.edu.cn/almalinux/8/isos/x86_64/AlmaLinux-8.10-x86_64-boot.iso"
-            },
-            {
               "id": "ustc",
               "label": "USTC",
               "region": "cn",
@@ -1712,12 +1682,6 @@
           "md5": null,
           "url": "https://repo.almalinux.org/almalinux/8/isos/aarch64/AlmaLinux-8.10-aarch64-boot.iso",
           "mirrors": [
-            {
-              "id": "tuna",
-              "label": "Tsinghua University TUNA",
-              "region": "cn",
-              "url": "https://mirrors.tuna.tsinghua.edu.cn/almalinux/8/isos/aarch64/AlmaLinux-8.10-aarch64-boot.iso"
-            },
             {
               "id": "ustc",
               "label": "USTC",
