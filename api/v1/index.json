@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T23:04:01.164Z",
+  "generated": "2026-12-22T21:30:07.419Z",
   "site": "https://os.404x.io",
   "products": [
     {
@@ -142,7 +142,7 @@
       "signIn": null,
       "homepage": "https://www.kali.org/get-kali/",
       "page": "https://os.404x.io/iso.html?id=kali",
-      "latest": "2026.3",
+      "latest": "2026.4",
       "api": "https://os.404x.io/api/v1/products/kali.json"
     },
     {
@@ -186,7 +186,7 @@
       "signIn": null,
       "homepage": "https://www.truenas.com/download/",
       "page": "https://os.404x.io/iso.html?id=truenas",
-      "latest": "25.10.9 (Goldeye)",
+      "latest": "25.10.10 (Goldeye)",
       "api": "https://os.404x.io/api/v1/products/truenas.json"
     },
     {
@@ -307,7 +307,7 @@
       "signIn": null,
       "homepage": "https://clonezilla.org/downloads.php",
       "page": "https://os.404x.io/iso.html?id=clonezilla",
-      "latest": "3.3.5-11",
+      "latest": "3.3.5-12",
       "api": "https://os.404x.io/api/v1/products/clonezilla.json"
     },
     {
@@ -505,7 +505,7 @@
       "signIn": null,
       "homepage": "https://www.talos.dev/",
       "page": "https://os.404x.io/iso.html?id=talos",
-      "latest": "1.14.8",
+      "latest": "1.14.9",
       "api": "https://os.404x.io/api/v1/products/talos.json"
     },
     {

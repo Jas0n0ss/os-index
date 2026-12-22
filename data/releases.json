@@ -1,6 +1,46 @@
 {
-  "updated": "2026-12-21T23:04:01.119Z",
+  "updated": "2026-12-22T21:30:07.375Z",
   "entries": [
+    {
+      "key": "clonezilla@3.3.5-12",
+      "product": "clonezilla",
+      "name": "Clonezilla Live",
+      "version": "3.3.5-12",
+      "url": "https://os.404x.io/iso.html?id=clonezilla&v=3.3.5-12",
+      "released": null,
+      "eol": null,
+      "seen": "2026-12-22T21:30:07.375Z"
+    },
+    {
+      "key": "kali@2026.4",
+      "product": "kali",
+      "name": "Kali Linux",
+      "version": "2026.4",
+      "url": "https://os.404x.io/iso.html?id=kali&v=2026.4",
+      "released": null,
+      "eol": null,
+      "seen": "2026-12-22T21:30:07.375Z"
+    },
+    {
+      "key": "talos@v1.14.9",
+      "product": "talos",
+      "name": "Talos Linux",
+      "version": "1.14.9",
+      "url": "https://os.404x.io/iso.html?id=talos&v=v1.14.9",
+      "released": "2026-12-22",
+      "eol": null,
+      "seen": "2026-12-22T21:30:07.375Z"
+    },
+    {
+      "key": "truenas@25.10.10",
+      "product": "truenas",
+      "name": "TrueNAS Community Edition",
+      "version": "25.10.10 (Goldeye)",
+      "url": "https://os.404x.io/iso.html?id=truenas&v=25.10.10",
+      "released": null,
+      "eol": null,
+      "seen": "2026-12-22T21:30:07.375Z"
+    },
     {
       "key": "systemrescue@13.04",
       "product": "systemrescue",

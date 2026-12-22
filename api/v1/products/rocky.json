@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-21T23:04:01.164Z",
-  "updated": "2026-12-21T23:04:00.973Z",
+  "generated": "2026-12-22T21:30:07.419Z",
+  "updated": "2026-12-22T21:30:07.232Z",
   "id": "rocky",
   "name": "Rocky Linux",
   "platform": "linux",
@@ -28,6 +28,12 @@
           "md5": null,
           "url": "https://download.rockylinux.org/pub/rocky/10/isos/x86_64/Rocky-10.3-x86_64-dvd1.iso",
           "mirrors": [
+            {
+              "id": "tuna",
+              "label": "Tsinghua University TUNA",
+              "region": "cn",
+              "url": "https://mirrors.tuna.tsinghua.edu.cn/rocky/10/isos/x86_64/Rocky-10.3-x86_64-dvd1.iso"
+            },
             {
               "id": "ustc",
               "label": "USTC",
@@ -107,6 +113,12 @@
           "url": "https://download.rockylinux.org/pub/rocky/10/isos/aarch64/Rocky-10.3-aarch64-dvd1.iso",
           "mirrors": [
             {
+              "id": "tuna",
+              "label": "Tsinghua University TUNA",
+              "region": "cn",
+              "url": "https://mirrors.tuna.tsinghua.edu.cn/rocky/10/isos/aarch64/Rocky-10.3-aarch64-dvd1.iso"
+            },
+            {
               "id": "ustc",
               "label": "USTC",
               "region": "cn",
@@ -184,6 +196,12 @@
           "md5": null,
           "url": "https://download.rockylinux.org/pub/rocky/10/isos/x86_64/Rocky-10.3-x86_64-minimal.iso",
           "mirrors": [
+            {
+              "id": "tuna",
+              "label": "Tsinghua University TUNA",
+              "region": "cn",
+              "url": "https://mirrors.tuna.tsinghua.edu.cn/rocky/10/isos/x86_64/Rocky-10.3-x86_64-minimal.iso"
+            },
             {
               "id": "ustc",
               "label": "USTC",
@@ -263,6 +281,12 @@
           "url": "https://download.rockylinux.org/pub/rocky/10/isos/aarch64/Rocky-10.3-aarch64-minimal.iso",
           "mirrors": [
             {
+              "id": "tuna",
+              "label": "Tsinghua University TUNA",
+              "region": "cn",
+              "url": "https://mirrors.tuna.tsinghua.edu.cn/rocky/10/isos/aarch64/Rocky-10.3-aarch64-minimal.iso"
+            },
+            {
               "id": "ustc",
               "label": "USTC",
               "region": "cn",
@@ -341,6 +365,12 @@
           "url": "https://download.rockylinux.org/pub/rocky/10/isos/x86_64/Rocky-10.3-x86_64-boot.iso",
           "mirrors": [
             {
+              "id": "tuna",
+              "label": "Tsinghua University TUNA",
+              "region": "cn",
+              "url": "https://mirrors.tuna.tsinghua.edu.cn/rocky/10/isos/x86_64/Rocky-10.3-x86_64-boot.iso"
+            },
+            {
               "id": "ustc",
               "label": "USTC",
               "region": "cn",
@@ -418,6 +448,12 @@
           "md5": null,
           "url": "https://download.rockylinux.org/pub/rocky/10/isos/aarch64/Rocky-10.3-aarch64-boot.iso",
           "mirrors": [
+            {
+              "id": "tuna",
+              "label": "Tsinghua University TUNA",
+              "region": "cn",
+              "url": "https://mirrors.tuna.tsinghua.edu.cn/rocky/10/isos/aarch64/Rocky-10.3-aarch64-boot.iso"
+            },
             {
               "id": "ustc",
               "label": "USTC",
@@ -508,6 +544,12 @@
           "url": "https://download.rockylinux.org/pub/rocky/9/isos/x86_64/Rocky-9.9-x86_64-dvd.iso",
           "mirrors": [
             {
+              "id": "tuna",
+              "label": "Tsinghua University TUNA",
+              "region": "cn",
+              "url": "https://mirrors.tuna.tsinghua.edu.cn/rocky/9/isos/x86_64/Rocky-9.9-x86_64-dvd.iso"
+            },
+            {
               "id": "ustc",
               "label": "USTC",
               "region": "cn",
@@ -585,6 +627,12 @@
           "md5": null,
           "url": "https://download.rockylinux.org/pub/rocky/9/isos/aarch64/Rocky-9.9-aarch64-dvd.iso",
           "mirrors": [
+            {
+              "id": "tuna",
+              "label": "Tsinghua University TUNA",
+              "region": "cn",
+              "url": "https://mirrors.tuna.tsinghua.edu.cn/rocky/9/isos/aarch64/Rocky-9.9-aarch64-dvd.iso"
+            },
             {
               "id": "ustc",
               "label": "USTC",
@@ -664,6 +712,12 @@
           "url": "https://download.rockylinux.org/pub/rocky/9/isos/x86_64/Rocky-9.9-x86_64-minimal.iso",
           "mirrors": [
             {
+              "id": "tuna",
+              "label": "Tsinghua University TUNA",
+              "region": "cn",
+              "url": "https://mirrors.tuna.tsinghua.edu.cn/rocky/9/isos/x86_64/Rocky-9.9-x86_64-minimal.iso"
+            },
+            {
               "id": "ustc",
               "label": "USTC",
               "region": "cn",
@@ -741,6 +795,12 @@
           "md5": null,
           "url": "https://download.rockylinux.org/pub/rocky/9/isos/aarch64/Rocky-9.9-aarch64-minimal.iso",
           "mirrors": [
+            {
+              "id": "tuna",
+              "label": "Tsinghua University TUNA",
+              "region": "cn",
+              "url": "https://mirrors.tuna.tsinghua.edu.cn/rocky/9/isos/aarch64/Rocky-9.9-aarch64-minimal.iso"
+            },
             {
               "id": "ustc",
               "label": "USTC",
@@ -820,6 +880,12 @@
           "url": "https://download.rockylinux.org/pub/rocky/9/isos/x86_64/Rocky-9.9-x86_64-boot.iso",
           "mirrors": [
             {
+              "id": "tuna",
+              "label": "Tsinghua University TUNA",
+              "region": "cn",
+              "url": "https://mirrors.tuna.tsinghua.edu.cn/rocky/9/isos/x86_64/Rocky-9.9-x86_64-boot.iso"
+            },
+            {
               "id": "ustc",
               "label": "USTC",
               "region": "cn",
@@ -897,6 +963,12 @@
           "md5": null,
           "url": "https://download.rockylinux.org/pub/rocky/9/isos/aarch64/Rocky-9.9-aarch64-boot.iso",
           "mirrors": [
+            {
+              "id": "tuna",
+              "label": "Tsinghua University TUNA",
+              "region": "cn",
+              "url": "https://mirrors.tuna.tsinghua.edu.cn/rocky/9/isos/aarch64/Rocky-9.9-aarch64-boot.iso"
+            },
             {
               "id": "ustc",
               "label": "USTC",
@@ -987,6 +1059,12 @@
           "url": "https://download.rockylinux.org/pub/rocky/8/isos/x86_64/Rocky-8.10-x86_64-dvd1.iso",
           "mirrors": [
             {
+              "id": "tuna",
+              "label": "Tsinghua University TUNA",
+              "region": "cn",
+              "url": "https://mirrors.tuna.tsinghua.edu.cn/rocky/8/isos/x86_64/Rocky-8.10-x86_64-dvd1.iso"
+            },
+            {
               "id": "ustc",
               "label": "USTC",
               "region": "cn",
@@ -1064,6 +1142,12 @@
           "md5": null,
           "url": "https://download.rockylinux.org/pub/rocky/8/isos/aarch64/Rocky-8.10-aarch64-dvd1.iso",
           "mirrors": [
+            {
+              "id": "tuna",
+              "label": "Tsinghua University TUNA",
+              "region": "cn",
+              "url": "https://mirrors.tuna.tsinghua.edu.cn/rocky/8/isos/aarch64/Rocky-8.10-aarch64-dvd1.iso"
+            },
             {
               "id": "ustc",
               "label": "USTC",
@@ -1143,6 +1227,12 @@
           "url": "https://download.rockylinux.org/pub/rocky/8/isos/x86_64/Rocky-8.10-x86_64-minimal.iso",
           "mirrors": [
             {
+              "id": "tuna",
+              "label": "Tsinghua University TUNA",
+              "region": "cn",
+              "url": "https://mirrors.tuna.tsinghua.edu.cn/rocky/8/isos/x86_64/Rocky-8.10-x86_64-minimal.iso"
+            },
+            {
               "id": "ustc",
               "label": "USTC",
               "region": "cn",
@@ -1220,6 +1310,12 @@
           "md5": null,
           "url": "https://download.rockylinux.org/pub/rocky/8/isos/aarch64/Rocky-8.10-aarch64-minimal.iso",
           "mirrors": [
+            {
+              "id": "tuna",
+              "label": "Tsinghua University TUNA",
+              "region": "cn",
+              "url": "https://mirrors.tuna.tsinghua.edu.cn/rocky/8/isos/aarch64/Rocky-8.10-aarch64-minimal.iso"
+            },
             {
               "id": "ustc",
               "label": "USTC",
@@ -1299,6 +1395,12 @@
           "url": "https://download.rockylinux.org/pub/rocky/8/isos/x86_64/Rocky-8.10-x86_64-boot.iso",
           "mirrors": [
             {
+              "id": "tuna",
+              "label": "Tsinghua University TUNA",
+              "region": "cn",
+              "url": "https://mirrors.tuna.tsinghua.edu.cn/rocky/8/isos/x86_64/Rocky-8.10-x86_64-boot.iso"
+            },
+            {
               "id": "ustc",
               "label": "USTC",
               "region": "cn",
@@ -1376,6 +1478,12 @@
           "md5": null,
           "url": "https://download.rockylinux.org/pub/rocky/8/isos/aarch64/Rocky-8.10-aarch64-boot.iso",
           "mirrors": [
+            {
+              "id": "tuna",
+              "label": "Tsinghua University TUNA",
+              "region": "cn",
+              "url": "https://mirrors.tuna.tsinghua.edu.cn/rocky/8/isos/aarch64/Rocky-8.10-aarch64-boot.iso"
+            },
             {
               "id": "ustc",
               "label": "USTC",

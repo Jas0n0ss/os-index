@@ -5,8 +5,40 @@
   <subtitle>New Windows, Linux and virtualisation releases as they reach the index.</subtitle>
   <link rel="self" href="https://os.404x.io/feed.xml"/>
   <link rel="alternate" href="https://os.404x.io/"/>
-  <updated>2026-12-19T19:52:34.836Z</updated>
+  <updated>2026-12-22T21:30:07.375Z</updated>
   <author><name>os.404x.io</name></author>
+  <entry>
+    <id>tag:os.404x.io,2026:clonezilla@3.3.5-12</id>
+    <title>Clonezilla Live 3.3.5-12 is available</title>
+    <link href="https://os.404x.io/iso.html?id=clonezilla&amp;v=3.3.5-12"/>
+    <updated>2026-12-22T21:30:07.375Z</updated>
+    <category term="clonezilla"/>
+    <summary>Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
+  <entry>
+    <id>tag:os.404x.io,2026:kali@2026.4</id>
+    <title>Kali Linux 2026.4 is available</title>
+    <link href="https://os.404x.io/iso.html?id=kali&amp;v=2026.4"/>
+    <updated>2026-12-22T21:30:07.375Z</updated>
+    <category term="kali"/>
+    <summary>Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
+  <entry>
+    <id>tag:os.404x.io,2026:talos@v1.14.9</id>
+    <title>Talos Linux 1.14.9 is available</title>
+    <link href="https://os.404x.io/iso.html?id=talos&amp;v=v1.14.9"/>
+    <updated>2026-12-22T21:30:07.375Z</updated>
+    <category term="talos"/>
+    <summary>Released 2026-12-22. Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
+  <entry>
+    <id>tag:os.404x.io,2026:truenas@25.10.10</id>
+    <title>TrueNAS Community Edition 25.10.10 (Goldeye) is available</title>
+    <link href="https://os.404x.io/iso.html?id=truenas&amp;v=25.10.10"/>
+    <updated>2026-12-22T21:30:07.375Z</updated>
+    <category term="truenas"/>
+    <summary>Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
   <entry>
     <id>tag:os.404x.io,2026:systemrescue@13.04</id>
     <title>SystemRescue 13.04 is available</title>
@@ -293,38 +325,6 @@
     <link href="https://os.404x.io/iso.html?id=mysql&amp;v=8.0"/>
     <updated>2026-12-02T13:55:08.867Z</updated>
     <category term="mysql"/>
-    <summary>Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:os.404x.io,2026:mysql@8.4</id>
-    <title>MySQL 8.4 LTS is available</title>
-    <link href="https://os.404x.io/iso.html?id=mysql&amp;v=8.4"/>
-    <updated>2026-12-02T13:55:08.867Z</updated>
-    <category term="mysql"/>
-    <summary>Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:os.404x.io,2026:nanopi-r2s@istoreos-25.12.6</id>
-    <title>NanoPi R2S iStoreOS 25.12.6 is available</title>
-    <link href="https://os.404x.io/iso.html?id=nanopi-r2s&amp;v=istoreos-25.12.6"/>
-    <updated>2026-12-02T13:55:08.867Z</updated>
-    <category term="nanopi-r2s"/>
-    <summary>Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:os.404x.io,2026:nanopi-r2s@openwrt-25.12.6</id>
-    <title>NanoPi R2S OpenWrt 25.12.6 is available</title>
-    <link href="https://os.404x.io/iso.html?id=nanopi-r2s&amp;v=openwrt-25.12.6"/>
-    <updated>2026-12-02T13:55:08.867Z</updated>
-    <category term="nanopi-r2s"/>
-    <summary>Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:os.404x.io,2026:opencloudos@9.2</id>
-    <title>OpenCloudOS 9.2 is available</title>
-    <link href="https://os.404x.io/iso.html?id=opencloudos&amp;v=9.2"/>
-    <updated>2026-12-02T13:55:08.867Z</updated>
-    <category term="opencloudos"/>
     <summary>Checksums and the nearest download mirror are on the product page.</summary>
   </entry>
 </feed>
