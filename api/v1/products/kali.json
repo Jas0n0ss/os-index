@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-22T21:30:07.419Z",
-  "updated": "2026-12-22T21:30:07.232Z",
+  "generated": "2026-12-23T21:22:42.820Z",
+  "updated": "2026-12-23T21:22:42.669Z",
   "id": "kali",
   "name": "Kali Linux",
   "platform": "linux",
@@ -47,10 +47,40 @@
               "url": "https://mirrors.aliyun.com/kali-images/kali-2026.4/kali-linux-2026.4-installer-amd64.iso"
             },
             {
+              "id": "xtom-hk",
+              "label": "xTom Hong Kong",
+              "region": "asia",
+              "url": "https://mirror.xtom.com.hk/kali-images/kali-2026.4/kali-linux-2026.4-installer-amd64.iso"
+            },
+            {
+              "id": "xtom-jp",
+              "label": "xTom Japan",
+              "region": "asia",
+              "url": "https://mirrors.xtom.jp/kali-images/kali-2026.4/kali-linux-2026.4-installer-amd64.iso"
+            },
+            {
+              "id": "jaist",
+              "label": "JAIST",
+              "region": "asia",
+              "url": "https://ftp.jaist.ac.jp/pub/Linux/kali-images/kali-2026.4/kali-linux-2026.4-installer-amd64.iso"
+            },
+            {
               "id": "freedif",
               "label": "Freedif Singapore",
               "region": "asia",
               "url": "https://mirror.freedif.org/kali-images/kali-2026.4/kali-linux-2026.4-installer-amd64.iso"
+            },
+            {
+              "id": "xtom-au",
+              "label": "xTom Australia",
+              "region": "oceania",
+              "url": "https://mirrors.xtom.au/kali-images/kali-2026.4/kali-linux-2026.4-installer-amd64.iso"
+            },
+            {
+              "id": "init7",
+              "label": "Init7 Switzerland",
+              "region": "europe",
+              "url": "https://mirror.init7.net/kali-images/kali-2026.4/kali-linux-2026.4-installer-amd64.iso"
             },
             {
               "id": "dotsrc",
@@ -89,10 +119,40 @@
               "url": "https://mirrors.aliyun.com/kali-images/kali-2026.4/kali-linux-2026.4-installer-arm64.iso"
             },
             {
+              "id": "xtom-hk",
+              "label": "xTom Hong Kong",
+              "region": "asia",
+              "url": "https://mirror.xtom.com.hk/kali-images/kali-2026.4/kali-linux-2026.4-installer-arm64.iso"
+            },
+            {
+              "id": "xtom-jp",
+              "label": "xTom Japan",
+              "region": "asia",
+              "url": "https://mirrors.xtom.jp/kali-images/kali-2026.4/kali-linux-2026.4-installer-arm64.iso"
+            },
+            {
+              "id": "jaist",
+              "label": "JAIST",
+              "region": "asia",
+              "url": "https://ftp.jaist.ac.jp/pub/Linux/kali-images/kali-2026.4/kali-linux-2026.4-installer-arm64.iso"
+            },
+            {
               "id": "freedif",
               "label": "Freedif Singapore",
               "region": "asia",
               "url": "https://mirror.freedif.org/kali-images/kali-2026.4/kali-linux-2026.4-installer-arm64.iso"
+            },
+            {
+              "id": "xtom-au",
+              "label": "xTom Australia",
+              "region": "oceania",
+              "url": "https://mirrors.xtom.au/kali-images/kali-2026.4/kali-linux-2026.4-installer-arm64.iso"
+            },
+            {
+              "id": "init7",
+              "label": "Init7 Switzerland",
+              "region": "europe",
+              "url": "https://mirror.init7.net/kali-images/kali-2026.4/kali-linux-2026.4-installer-arm64.iso"
             },
             {
               "id": "dotsrc",
@@ -277,6 +337,17 @@
           "sha512": null,
           "md5": null,
           "url": "https://old.kali.org/kali-images/kali-2026.2/kali-linux-2026.2-installer-amd64.iso",
+          "mirrors": []
+        },
+        {
+          "name": "kali-linux-2026.2-installer-arm64.iso",
+          "edition": "Installer",
+          "arch": "arm64",
+          "size": null,
+          "sha256": "b9a08050ee522fbee7cac703b1bc48178f79eb974c962d4ed9dc1ccfdfa77fb6",
+          "sha512": null,
+          "md5": null,
+          "url": "https://old.kali.org/kali-images/kali-2026.2/kali-linux-2026.2-installer-arm64.iso",
           "mirrors": []
         }
       ],

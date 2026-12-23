@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T21:30:07.419Z",
+  "generated": "2026-12-23T21:22:42.820Z",
   "site": "https://os.404x.io",
   "products": [
     {
@@ -505,7 +505,7 @@
       "signIn": null,
       "homepage": "https://www.talos.dev/",
       "page": "https://os.404x.io/iso.html?id=talos",
-      "latest": "1.14.9",
+      "latest": "1.15.0",
       "api": "https://os.404x.io/api/v1/products/talos.json"
     },
     {

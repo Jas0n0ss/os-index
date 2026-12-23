@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T21:27:03.997Z",
+  "updated": "2026-12-23T21:19:25.621Z",
   "source": "community.chocolatey.org",
   "installCommand": "Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://community.chocolatey.org/install.ps1'))",
   "categories": [
@@ -63,7 +63,7 @@
       "name": "Brave Browser",
       "summary": "A browser that lets you browse safer and faster by blocking ads and trackers.",
       "category": "browsers",
-      "downloads": 4984551
+      "downloads": 4984694
     },
     {
       "id": "chromium",
@@ -84,14 +84,14 @@
       "name": "LibreWolf",
       "summary": "A fork of Firefox, focused on privacy, security and freedom.",
       "category": "browsers",
-      "downloads": 474632
+      "downloads": 476083
     },
     {
       "id": "zoom",
       "name": "Zoom Client for Meetings",
       "summary": "Zoom unifies cloud video conferencing, simple online meetings, group messaging, and a software-defined conference room solution into one easy-to-use platform.",
       "category": "communication",
-      "downloads": 64767980
+      "downloads": 64768238
     },
     {
       "id": "microsoft-teams",
@@ -133,7 +133,7 @@
       "name": "Telegram",
       "summary": "Cloud-based synchronized messaging app with a focus on speed and security",
       "category": "communication",
-      "downloads": 961480
+      "downloads": 961823
     },
     {
       "id": "discord",
@@ -217,7 +217,7 @@
       "name": "foobar2000",
       "summary": "foobar2000 is an advanced freeware audio player.",
       "category": "media",
-      "downloads": 417767
+      "downloads": 419166
     },
     {
       "id": "shotcut",
@@ -322,7 +322,7 @@
       "name": "Obsidian",
       "summary": "Obsidian is a powerful knowledge base that works on top of a local folder of plain text Markdown files.",
       "category": "office",
-      "downloads": 347611
+      "downloads": 353990
     },
     {
       "id": "onlyoffice",
@@ -588,14 +588,14 @@
       "name": "Visual Studio Code (Install)",
       "summary": "Visual Studio Code",
       "category": "developer",
-      "downloads": 10543937
+      "downloads": 10548829
     },
     {
       "id": "vscode",
       "name": "Visual Studio Code",
       "summary": "Visual Studio Code",
       "category": "developer",
-      "downloads": 10447723
+      "downloads": 10448847
     },
     {
       "id": "powershell-core",
@@ -609,14 +609,14 @@
       "name": "Windows Terminal",
       "summary": "Windows Terminal",
       "category": "developer",
-      "downloads": 9788289
+      "downloads": 9788397
     },
     {
       "id": "awscli",
       "name": "AWS Command Line Interface v2 (Install)",
       "summary": "The AWS CLI is an open source tool built on top of the AWS SDK for Python (Boto) that provides commands for interacting with AWS services.",
       "category": "developer",
-      "downloads": 7525293
+      "downloads": 7526947
     },
     {
       "id": "nodejs",
@@ -651,7 +651,7 @@
       "name": "Vim",
       "summary": "Vim is an advanced text editor that seeks to provide the power of the de-facto Unix editor 'Vi', with a more complete feature set. It's useful whether you're already using vi or using a different editor.",
       "category": "developer",
-      "downloads": 4986963
+      "downloads": 4987910
     },
     {
       "id": "jdk8",
@@ -672,7 +672,7 @@
       "name": "CMake",
       "summary": "Cross-platform, open-source build system including CMake, CTest, CPack, and CMake-GUI",
       "category": "developer",
-      "downloads": 3711428
+      "downloads": 3712336
     },
     {
       "id": "azure-cli",
@@ -700,7 +700,7 @@
       "name": "Postman for Windows",
       "summary": "Postman for Windows",
       "category": "developer",
-      "downloads": 2721852
+      "downloads": 2722536
     },
     {
       "id": "terraform",
