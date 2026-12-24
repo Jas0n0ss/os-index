@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-23T21:22:42.820Z",
-  "updated": "2026-12-23T21:22:42.669Z",
+  "generated": "2026-12-24T21:20:25.601Z",
+  "updated": "2026-12-24T21:20:25.409Z",
   "id": "iventoy",
   "name": "iVentoy",
   "platform": "tools",
@@ -10,6 +10,39 @@
   "page": "https://os.404x.io/iso.html?id=iventoy",
   "summary": "PXE server from the Ventoy author: put ISOs in a folder and boot them over the network, no per-image setup.",
   "releases": [
+    {
+      "id": "v1.0.53",
+      "label": "1.0.53",
+      "lts": false,
+      "released": "2026-12-24",
+      "eol": null,
+      "supported": null,
+      "files": [
+        {
+          "name": "iventoy-1.0.53-win64-free.zip",
+          "edition": "Windows package",
+          "arch": "x64",
+          "size": 28503728,
+          "sha256": "12790f797fb558fd3746c5fbe02067e6d54bcfa2d6fead1565f968eb4644f2b3",
+          "sha512": null,
+          "md5": null,
+          "url": "https://github.com/ventoy/PXE/releases/download/v1.0.53/iventoy-1.0.53-win64-free.zip",
+          "mirrors": []
+        },
+        {
+          "name": "iventoy-1.0.53-linux-x86_64-free.tar.gz",
+          "edition": "Linux package",
+          "arch": "x64",
+          "size": 31607539,
+          "sha256": "e1b7c8d71116ced2ece32769d08e2c11174ca266056c99e5c274622bf4f47f68",
+          "sha512": null,
+          "md5": null,
+          "url": "https://github.com/ventoy/PXE/releases/download/v1.0.53/iventoy-1.0.53-linux-x86_64-free.tar.gz",
+          "mirrors": []
+        }
+      ],
+      "links": []
+    },
     {
       "id": "v1.0.52",
       "label": "1.0.52",
@@ -71,39 +104,6 @@
           "sha512": null,
           "md5": null,
           "url": "https://github.com/ventoy/PXE/releases/download/v1.0.51/iventoy-1.0.51-linux-x86_64-free.tar.gz",
-          "mirrors": []
-        }
-      ],
-      "links": []
-    },
-    {
-      "id": "v1.0.50",
-      "label": "1.0.50",
-      "lts": false,
-      "released": "2026-11-13",
-      "eol": null,
-      "supported": null,
-      "files": [
-        {
-          "name": "iventoy-1.0.50-win64-free.zip",
-          "edition": "Windows package",
-          "arch": "x64",
-          "size": 22449588,
-          "sha256": "fd90bd32df22fc643945ce5626439685351a3b4f16f4c19c6c97b4633da047ae",
-          "sha512": null,
-          "md5": null,
-          "url": "https://github.com/ventoy/PXE/releases/download/v1.0.50/iventoy-1.0.50-win64-free.zip",
-          "mirrors": []
-        },
-        {
-          "name": "iventoy-1.0.50-linux-x86_64-free.tar.gz",
-          "edition": "Linux package",
-          "arch": "x64",
-          "size": 25286800,
-          "sha256": "07ad1ce9c81c3b1697471cedeb9483a7c92485eff016d140d5759c96c5eac0d0",
-          "sha512": null,
-          "md5": null,
-          "url": "https://github.com/ventoy/PXE/releases/download/v1.0.50/iventoy-1.0.50-linux-x86_64-free.tar.gz",
           "mirrors": []
         }
       ],

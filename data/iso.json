@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T21:22:42.669Z",
+  "updated": "2026-12-24T21:20:25.409Z",
   "keep": 3,
   "platforms": [
     {
@@ -139,9 +139,9 @@
       "region": "cn",
       "base": "https://mirrors.tuna.tsinghua.edu.cn/",
       "health": {
-        "ok": true,
-        "ms": 2446,
-        "checked": "2026-12-23T21:22:40.222Z"
+        "ok": false,
+        "ms": null,
+        "checked": "2026-12-24T21:20:22.384Z"
       }
     },
     {
@@ -153,7 +153,7 @@
       "health": {
         "ok": false,
         "ms": null,
-        "checked": "2026-12-23T21:22:40.222Z"
+        "checked": "2026-12-24T21:20:22.384Z"
       }
     },
     {
@@ -164,8 +164,8 @@
       "base": "https://mirrors.aliyun.com/",
       "health": {
         "ok": true,
-        "ms": 2372,
-        "checked": "2026-12-23T21:22:40.222Z"
+        "ms": 3023,
+        "checked": "2026-12-24T21:20:22.384Z"
       }
     },
     {
@@ -176,8 +176,8 @@
       "base": "https://mirror.xtom.com.hk/",
       "health": {
         "ok": true,
-        "ms": 678,
-        "checked": "2026-12-23T21:22:40.222Z"
+        "ms": 1013,
+        "checked": "2026-12-24T21:20:22.384Z"
       }
     },
     {
@@ -188,8 +188,8 @@
       "base": "https://mirrors.xtom.jp/",
       "health": {
         "ok": true,
-        "ms": 557,
-        "checked": "2026-12-23T21:22:40.222Z"
+        "ms": 908,
+        "checked": "2026-12-24T21:20:22.384Z"
       }
     },
     {
@@ -200,8 +200,8 @@
       "base": "https://ftp.jaist.ac.jp/pub/Linux/",
       "health": {
         "ok": true,
-        "ms": 696,
-        "checked": "2026-12-23T21:22:40.222Z"
+        "ms": 1079,
+        "checked": "2026-12-24T21:20:22.384Z"
       }
     },
     {
@@ -212,8 +212,8 @@
       "base": "https://mirror.freedif.org/",
       "health": {
         "ok": true,
-        "ms": 754,
-        "checked": "2026-12-23T21:22:40.222Z"
+        "ms": 1086,
+        "checked": "2026-12-24T21:20:22.384Z"
       }
     },
     {
@@ -224,8 +224,8 @@
       "base": "https://mirrors.xtom.au/",
       "health": {
         "ok": true,
-        "ms": 637,
-        "checked": "2026-12-23T21:22:40.222Z"
+        "ms": 994,
+        "checked": "2026-12-24T21:20:22.384Z"
       }
     },
     {
@@ -236,8 +236,8 @@
       "base": "https://mirror.aarnet.edu.au/pub/",
       "health": {
         "ok": true,
-        "ms": 523,
-        "checked": "2026-12-23T21:22:40.222Z"
+        "ms": 748,
+        "checked": "2026-12-24T21:20:22.384Z"
       }
     },
     {
@@ -248,8 +248,8 @@
       "base": "https://mirrors.xtom.de/",
       "health": {
         "ok": true,
-        "ms": 362,
-        "checked": "2026-12-23T21:22:40.222Z"
+        "ms": 301,
+        "checked": "2026-12-24T21:20:22.384Z"
       }
     },
     {
@@ -260,8 +260,8 @@
       "base": "https://mirrors.xtom.nl/",
       "health": {
         "ok": true,
-        "ms": 353,
-        "checked": "2026-12-23T21:22:40.222Z"
+        "ms": 279,
+        "checked": "2026-12-24T21:20:22.384Z"
       }
     },
     {
@@ -272,8 +272,8 @@
       "base": "https://mirror.init7.net/",
       "health": {
         "ok": true,
-        "ms": 382,
-        "checked": "2026-12-23T21:22:40.222Z"
+        "ms": 284,
+        "checked": "2026-12-24T21:20:22.384Z"
       }
     },
     {
@@ -284,8 +284,8 @@
       "base": "https://mirrors.dotsrc.org/",
       "health": {
         "ok": true,
-        "ms": 663,
-        "checked": "2026-12-23T21:22:40.222Z"
+        "ms": 327,
+        "checked": "2026-12-24T21:20:22.384Z"
       }
     },
     {
@@ -296,8 +296,8 @@
       "base": "https://mirrors.xtom.com/",
       "health": {
         "ok": true,
-        "ms": 121,
-        "checked": "2026-12-23T21:22:40.222Z"
+        "ms": 205,
+        "checked": "2026-12-24T21:20:22.384Z"
       }
     },
     {
@@ -308,8 +308,8 @@
       "base": "https://mirrors.edge.kernel.org/",
       "health": {
         "ok": true,
-        "ms": 413,
-        "checked": "2026-12-23T21:22:40.222Z"
+        "ms": 270,
+        "checked": "2026-12-24T21:20:22.384Z"
       }
     }
   ],
@@ -1682,6 +1682,9 @@
         },
         "xtom-us": {
           "main": "https://mirrors.xtom.com/centos-stream/"
+        },
+        "kernel": {
+          "main": "https://mirrors.edge.kernel.org/centos-stream/"
         }
       },
       "versions": [
@@ -1699,7 +1702,8 @@
             "xtom-de",
             "xtom-nl",
             "dotsrc",
-            "xtom-us"
+            "xtom-us",
+            "kernel"
           ],
           "files": [
             {
@@ -1817,6 +1821,9 @@
         "official": {
           "main": "https://download.rockylinux.org/pub/rocky/"
         },
+        "tuna": {
+          "main": "https://mirrors.tuna.tsinghua.edu.cn/rocky/"
+        },
         "ustc": {
           "main": "https://mirrors.ustc.edu.cn/rocky/"
         },
@@ -1849,6 +1856,9 @@
         },
         "xtom-us": {
           "main": "https://mirrors.xtom.com/rocky/"
+        },
+        "kernel": {
+          "main": "https://mirrors.edge.kernel.org/rocky/"
         }
       },
       "versions": [
@@ -1856,6 +1866,7 @@
           "id": "10",
           "label": "10.3",
           "mirrors": [
+            "tuna",
             "ustc",
             "aliyun",
             "xtom-hk",
@@ -1933,6 +1944,7 @@
           "id": "9",
           "label": "9.9",
           "mirrors": [
+            "tuna",
             "ustc",
             "aliyun",
             "xtom-hk",
@@ -2010,6 +2022,7 @@
           "id": "8",
           "label": "8.10",
           "mirrors": [
+            "tuna",
             "ustc",
             "aliyun",
             "xtom-hk",
@@ -2020,7 +2033,8 @@
             "aarnet",
             "xtom-de",
             "xtom-nl",
-            "xtom-us"
+            "xtom-us",
+            "kernel"
           ],
           "files": [
             {
@@ -2100,6 +2114,9 @@
         "official": {
           "main": "https://repo.almalinux.org/almalinux/"
         },
+        "tuna": {
+          "main": "https://mirrors.tuna.tsinghua.edu.cn/almalinux/"
+        },
         "ustc": {
           "main": "https://mirrors.ustc.edu.cn/almalinux/"
         },
@@ -2148,6 +2165,7 @@
           "id": "10",
           "label": "10.3",
           "mirrors": [
+            "tuna",
             "ustc",
             "aliyun",
             "xtom-hk",
@@ -2228,6 +2246,7 @@
           "id": "9",
           "label": "9.9",
           "mirrors": [
+            "tuna",
             "ustc",
             "aliyun",
             "xtom-hk",
@@ -2308,6 +2327,7 @@
           "id": "8",
           "label": "8.10",
           "mirrors": [
+            "tuna",
             "ustc",
             "aliyun",
             "xtom-hk",
@@ -3032,6 +3052,9 @@
         },
         "xtom-de": {
           "main": "https://mirrors.xtom.de/openeuler/"
+        },
+        "dotsrc": {
+          "main": "https://mirrors.dotsrc.org/openeuler/"
         }
       },
       "versions": [
@@ -3041,7 +3064,8 @@
           "mirrors": [
             "tuna",
             "ustc",
-            "aliyun"
+            "aliyun",
+            "dotsrc"
           ],
           "files": [
             {
@@ -3557,6 +3581,9 @@
         "xtom-nl": {
           "main": "https://mirrors.xtom.nl/proxmox/iso/"
         },
+        "dotsrc": {
+          "main": "https://mirrors.dotsrc.org/proxmox/iso/"
+        },
         "xtom-us": {
           "main": "https://mirrors.xtom.com/proxmox/iso/"
         }
@@ -3632,6 +3659,7 @@
             "xtom-au",
             "xtom-de",
             "xtom-nl",
+            "dotsrc",
             "xtom-us"
           ],
           "files": [
@@ -4489,6 +4517,32 @@
       },
       "versions": [
         {
+          "id": "v1.0.53",
+          "label": "1.0.53",
+          "released": "2026-12-24",
+          "mirrors": [],
+          "files": [
+            {
+              "edition": "Windows package",
+              "arch": "x64",
+              "name": "iventoy-1.0.53-win64-free.zip",
+              "tree": "main",
+              "path": "v1.0.53/iventoy-1.0.53-win64-free.zip",
+              "size": 28503728,
+              "sha256": "12790f797fb558fd3746c5fbe02067e6d54bcfa2d6fead1565f968eb4644f2b3"
+            },
+            {
+              "edition": "Linux package",
+              "arch": "x64",
+              "name": "iventoy-1.0.53-linux-x86_64-free.tar.gz",
+              "tree": "main",
+              "path": "v1.0.53/iventoy-1.0.53-linux-x86_64-free.tar.gz",
+              "size": 31607539,
+              "sha256": "e1b7c8d71116ced2ece32769d08e2c11174ca266056c99e5c274622bf4f47f68"
+            }
+          ]
+        },
+        {
           "id": "v1.0.52",
           "label": "1.0.52",
           "released": "2026-12-07",
@@ -4537,32 +4591,6 @@
               "path": "v1.0.51/iventoy-1.0.51-linux-x86_64-free.tar.gz",
               "size": 27942602,
               "sha256": "3968c26f944166c2e0101a73183fe46a6ba7803043586da27f3b59413491fa17"
-            }
-          ]
-        },
-        {
-          "id": "v1.0.50",
-          "label": "1.0.50",
-          "released": "2026-11-13",
-          "mirrors": [],
-          "files": [
-            {
-              "edition": "Windows package",
-              "arch": "x64",
-              "name": "iventoy-1.0.50-win64-free.zip",
-              "tree": "main",
-              "path": "v1.0.50/iventoy-1.0.50-win64-free.zip",
-              "size": 22449588,
-              "sha256": "fd90bd32df22fc643945ce5626439685351a3b4f16f4c19c6c97b4633da047ae"
-            },
-            {
-              "edition": "Linux package",
-              "arch": "x64",
-              "name": "iventoy-1.0.50-linux-x86_64-free.tar.gz",
-              "tree": "main",
-              "path": "v1.0.50/iventoy-1.0.50-linux-x86_64-free.tar.gz",
-              "size": 25286800,
-              "sha256": "07ad1ce9c81c3b1697471cedeb9483a7c92485eff016d140d5759c96c5eac0d0"
             }
           ]
         }

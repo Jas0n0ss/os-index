@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-23T21:22:42.787Z",
+  "updated": "2026-12-24T21:20:25.554Z",
   "entries": [
+    {
+      "key": "iventoy@v1.0.53",
+      "product": "iventoy",
+      "name": "iVentoy",
+      "version": "1.0.53",
+      "url": "https://os.404x.io/iso.html?id=iventoy&v=v1.0.53",
+      "released": "2026-12-24",
+      "eol": null,
+      "seen": "2026-12-24T21:20:25.554Z"
+    },
     {
       "key": "talos@v1.15.0",
       "product": "talos",

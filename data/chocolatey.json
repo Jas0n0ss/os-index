@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T21:19:25.621Z",
+  "updated": "2026-12-24T21:17:12.495Z",
   "source": "community.chocolatey.org",
   "installCommand": "Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://community.chocolatey.org/install.ps1'))",
   "categories": [
@@ -133,14 +133,14 @@
       "name": "Telegram",
       "summary": "Cloud-based synchronized messaging app with a focus on speed and security",
       "category": "communication",
-      "downloads": 961823
+      "downloads": 962072
     },
     {
       "id": "discord",
       "name": "Discord",
       "summary": "Discord is an all-in-one voice and text chat for gamers that's free, secure, and works on both your desktop and phone.",
       "category": "communication",
-      "downloads": 897146
+      "downloads": 898043
     },
     {
       "id": "hexchat",
@@ -217,7 +217,7 @@
       "name": "foobar2000",
       "summary": "foobar2000 is an advanced freeware audio player.",
       "category": "media",
-      "downloads": 419166
+      "downloads": 419260
     },
     {
       "id": "shotcut",
@@ -448,7 +448,7 @@
       "name": "CrystalDiskInfo",
       "summary": "CrystalDiskInfo is a HDD/SSD utility software which shows the health status much more clearly than similar tools.",
       "category": "utilities",
-      "downloads": 2133411
+      "downloads": 2143302
     },
     {
       "id": "anydesk",
@@ -595,7 +595,7 @@
       "name": "Visual Studio Code",
       "summary": "Visual Studio Code",
       "category": "developer",
-      "downloads": 10448847
+      "downloads": 10449875
     },
     {
       "id": "powershell-core",
@@ -616,7 +616,7 @@
       "name": "AWS Command Line Interface v2 (Install)",
       "summary": "The AWS CLI is an open source tool built on top of the AWS SDK for Python (Boto) that provides commands for interacting with AWS services.",
       "category": "developer",
-      "downloads": 7526947
+      "downloads": 7529225
     },
     {
       "id": "nodejs",
@@ -651,7 +651,7 @@
       "name": "Vim",
       "summary": "Vim is an advanced text editor that seeks to provide the power of the de-facto Unix editor 'Vi', with a more complete feature set. It's useful whether you're already using vi or using a different editor.",
       "category": "developer",
-      "downloads": 4987910
+      "downloads": 4988487
     },
     {
       "id": "jdk8",
@@ -672,7 +672,7 @@
       "name": "CMake",
       "summary": "Cross-platform, open-source build system including CMake, CTest, CPack, and CMake-GUI",
       "category": "developer",
-      "downloads": 3712336
+      "downloads": 3713211
     },
     {
       "id": "azure-cli",
@@ -924,7 +924,7 @@
       "name": "MongoDB Compass (Install)",
       "summary": "",
       "category": "developer",
-      "downloads": 163388
+      "downloads": 164052
     },
     {
       "id": "kustomize",
@@ -1120,7 +1120,7 @@
       "name": "Playnite",
       "summary": "Open source video game library manager and launcher with support for 3rd party libraries like Steam, GOG, Origin, Battle.net and Uplay. Including game emulation support, providing one unified interface for your games.",
       "category": "gaming",
-      "downloads": 94523
+      "downloads": 95429
     },
     {
       "id": "itch",

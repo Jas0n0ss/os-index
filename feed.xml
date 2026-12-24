@@ -5,8 +5,16 @@
   <subtitle>New Windows, Linux and virtualisation releases as they reach the index.</subtitle>
   <link rel="self" href="https://os.404x.io/feed.xml"/>
   <link rel="alternate" href="https://os.404x.io/"/>
-  <updated>2026-12-23T21:22:42.787Z</updated>
+  <updated>2026-12-24T21:20:25.554Z</updated>
   <author><name>os.404x.io</name></author>
+  <entry>
+    <id>tag:os.404x.io,2026:iventoy@v1.0.53</id>
+    <title>iVentoy 1.0.53 is available</title>
+    <link href="https://os.404x.io/iso.html?id=iventoy&amp;v=v1.0.53"/>
+    <updated>2026-12-24T21:20:25.554Z</updated>
+    <category term="iventoy"/>
+    <summary>Released 2026-12-24. Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
   <entry>
     <id>tag:os.404x.io,2026:talos@v1.15.0</id>
     <title>Talos Linux 1.15.0 is available</title>
@@ -315,14 +323,6 @@
     <id>tag:os.404x.io,2026:mariadb@11.4</id>
     <title>MariaDB 11.4 LTS is available</title>
     <link href="https://os.404x.io/iso.html?id=mariadb&amp;v=11.4"/>
-    <updated>2026-12-02T13:55:08.867Z</updated>
-    <category term="mariadb"/>
-    <summary>Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:os.404x.io,2026:mariadb@11.8</id>
-    <title>MariaDB 11.8 LTS is available</title>
-    <link href="https://os.404x.io/iso.html?id=mariadb&amp;v=11.8"/>
     <updated>2026-12-02T13:55:08.867Z</updated>
     <category term="mariadb"/>
     <summary>Checksums and the nearest download mirror are on the product page.</summary>

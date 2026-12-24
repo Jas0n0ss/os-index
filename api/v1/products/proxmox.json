@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-23T21:22:42.820Z",
-  "updated": "2026-12-23T21:22:42.669Z",
+  "generated": "2026-12-24T21:20:25.601Z",
+  "updated": "2026-12-24T21:20:25.409Z",
   "id": "proxmox",
   "name": "Proxmox VE",
   "platform": "virt",
@@ -229,6 +229,12 @@
               "label": "xTom Netherlands",
               "region": "europe",
               "url": "https://mirrors.xtom.nl/proxmox/iso/proxmox-ve_9.1-1.iso"
+            },
+            {
+              "id": "dotsrc",
+              "label": "dotsrc.org Denmark",
+              "region": "europe",
+              "url": "https://mirrors.dotsrc.org/proxmox/iso/proxmox-ve_9.1-1.iso"
             },
             {
               "id": "xtom-us",
