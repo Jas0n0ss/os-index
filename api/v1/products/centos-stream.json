@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-24T21:20:25.601Z",
-  "updated": "2026-12-24T21:20:25.409Z",
+  "generated": "2026-12-25T21:21:50.663Z",
+  "updated": "2026-12-25T21:21:50.533Z",
   "id": "centos-stream",
   "name": "CentOS Stream",
   "platform": "linux",
@@ -87,12 +87,6 @@
               "label": "xTom United States",
               "region": "americas",
               "url": "https://mirrors.xtom.com/centos-stream/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261215.0-x86_64-dvd1.iso"
-            },
-            {
-              "id": "kernel",
-              "label": "kernel.org",
-              "region": "americas",
-              "url": "https://mirrors.edge.kernel.org/centos-stream/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261215.0-x86_64-dvd1.iso"
             }
           ]
         },
@@ -165,12 +159,6 @@
               "label": "xTom United States",
               "region": "americas",
               "url": "https://mirrors.xtom.com/centos-stream/10-stream/BaseOS/aarch64/iso/CentOS-Stream-10-20261215.0-aarch64-dvd1.iso"
-            },
-            {
-              "id": "kernel",
-              "label": "kernel.org",
-              "region": "americas",
-              "url": "https://mirrors.edge.kernel.org/centos-stream/10-stream/BaseOS/aarch64/iso/CentOS-Stream-10-20261215.0-aarch64-dvd1.iso"
             }
           ]
         },
@@ -243,12 +231,6 @@
               "label": "xTom United States",
               "region": "americas",
               "url": "https://mirrors.xtom.com/centos-stream/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261215.0-x86_64-boot.iso"
-            },
-            {
-              "id": "kernel",
-              "label": "kernel.org",
-              "region": "americas",
-              "url": "https://mirrors.edge.kernel.org/centos-stream/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261215.0-x86_64-boot.iso"
             }
           ]
         },
@@ -321,12 +303,6 @@
               "label": "xTom United States",
               "region": "americas",
               "url": "https://mirrors.xtom.com/centos-stream/10-stream/BaseOS/aarch64/iso/CentOS-Stream-10-20261215.0-aarch64-boot.iso"
-            },
-            {
-              "id": "kernel",
-              "label": "kernel.org",
-              "region": "americas",
-              "url": "https://mirrors.edge.kernel.org/centos-stream/10-stream/BaseOS/aarch64/iso/CentOS-Stream-10-20261215.0-aarch64-boot.iso"
             }
           ]
         }

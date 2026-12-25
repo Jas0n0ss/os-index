@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-24T21:20:25.601Z",
-  "updated": "2026-12-24T21:20:25.409Z",
+  "generated": "2026-12-25T21:21:50.663Z",
+  "updated": "2026-12-25T21:21:50.533Z",
   "id": "kali",
   "name": "Kali Linux",
   "platform": "linux",
@@ -337,17 +337,6 @@
           "sha512": null,
           "md5": null,
           "url": "https://old.kali.org/kali-images/kali-2026.2/kali-linux-2026.2-installer-amd64.iso",
-          "mirrors": []
-        },
-        {
-          "name": "kali-linux-2026.2-installer-arm64.iso",
-          "edition": "Installer",
-          "arch": "arm64",
-          "size": null,
-          "sha256": "b9a08050ee522fbee7cac703b1bc48178f79eb974c962d4ed9dc1ccfdfa77fb6",
-          "sha512": null,
-          "md5": null,
-          "url": "https://old.kali.org/kali-images/kali-2026.2/kali-linux-2026.2-installer-arm64.iso",
           "mirrors": []
         }
       ],
