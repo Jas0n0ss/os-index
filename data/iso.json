@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T21:21:50.533Z",
+  "updated": "2026-12-26T20:10:15.023Z",
   "keep": 3,
   "platforms": [
     {
@@ -139,9 +139,9 @@
       "region": "cn",
       "base": "https://mirrors.tuna.tsinghua.edu.cn/",
       "health": {
-        "ok": true,
-        "ms": 1210,
-        "checked": "2026-12-25T21:21:48.008Z"
+        "ok": false,
+        "ms": null,
+        "checked": "2026-12-26T20:10:12.376Z"
       }
     },
     {
@@ -153,7 +153,7 @@
       "health": {
         "ok": false,
         "ms": null,
-        "checked": "2026-12-25T21:21:48.008Z"
+        "checked": "2026-12-26T20:10:12.376Z"
       }
     },
     {
@@ -164,8 +164,8 @@
       "base": "https://mirrors.aliyun.com/",
       "health": {
         "ok": true,
-        "ms": 2524,
-        "checked": "2026-12-25T21:21:48.008Z"
+        "ms": 2646,
+        "checked": "2026-12-26T20:10:12.376Z"
       }
     },
     {
@@ -176,8 +176,8 @@
       "base": "https://mirror.xtom.com.hk/",
       "health": {
         "ok": true,
-        "ms": 613,
-        "checked": "2026-12-25T21:21:48.008Z"
+        "ms": 601,
+        "checked": "2026-12-26T20:10:12.376Z"
       }
     },
     {
@@ -188,8 +188,8 @@
       "base": "https://mirrors.xtom.jp/",
       "health": {
         "ok": true,
-        "ms": 503,
-        "checked": "2026-12-25T21:21:48.008Z"
+        "ms": 502,
+        "checked": "2026-12-26T20:10:12.376Z"
       }
     },
     {
@@ -200,8 +200,8 @@
       "base": "https://ftp.jaist.ac.jp/pub/Linux/",
       "health": {
         "ok": true,
-        "ms": 654,
-        "checked": "2026-12-25T21:21:48.008Z"
+        "ms": 648,
+        "checked": "2026-12-26T20:10:12.376Z"
       }
     },
     {
@@ -212,8 +212,8 @@
       "base": "https://mirror.freedif.org/",
       "health": {
         "ok": true,
-        "ms": 683,
-        "checked": "2026-12-25T21:21:48.008Z"
+        "ms": 678,
+        "checked": "2026-12-26T20:10:12.376Z"
       }
     },
     {
@@ -224,8 +224,8 @@
       "base": "https://mirrors.xtom.au/",
       "health": {
         "ok": true,
-        "ms": 604,
-        "checked": "2026-12-25T21:21:48.008Z"
+        "ms": 601,
+        "checked": "2026-12-26T20:10:12.376Z"
       }
     },
     {
@@ -236,8 +236,8 @@
       "base": "https://mirror.aarnet.edu.au/pub/",
       "health": {
         "ok": true,
-        "ms": 763,
-        "checked": "2026-12-25T21:21:48.008Z"
+        "ms": 977,
+        "checked": "2026-12-26T20:10:12.376Z"
       }
     },
     {
@@ -248,8 +248,8 @@
       "base": "https://mirrors.xtom.de/",
       "health": {
         "ok": true,
-        "ms": 339,
-        "checked": "2026-12-25T21:21:48.008Z"
+        "ms": 522,
+        "checked": "2026-12-26T20:10:12.376Z"
       }
     },
     {
@@ -260,8 +260,8 @@
       "base": "https://mirrors.xtom.nl/",
       "health": {
         "ok": true,
-        "ms": 357,
-        "checked": "2026-12-25T21:21:48.008Z"
+        "ms": 459,
+        "checked": "2026-12-26T20:10:12.376Z"
       }
     },
     {
@@ -272,8 +272,8 @@
       "base": "https://mirror.init7.net/",
       "health": {
         "ok": true,
-        "ms": 364,
-        "checked": "2026-12-25T21:21:48.008Z"
+        "ms": 454,
+        "checked": "2026-12-26T20:10:12.376Z"
       }
     },
     {
@@ -284,8 +284,8 @@
       "base": "https://mirrors.dotsrc.org/",
       "health": {
         "ok": true,
-        "ms": 372,
-        "checked": "2026-12-25T21:21:48.008Z"
+        "ms": 467,
+        "checked": "2026-12-26T20:10:12.376Z"
       }
     },
     {
@@ -296,8 +296,8 @@
       "base": "https://mirrors.xtom.com/",
       "health": {
         "ok": true,
-        "ms": 127,
-        "checked": "2026-12-25T21:21:48.008Z"
+        "ms": 151,
+        "checked": "2026-12-26T20:10:12.376Z"
       }
     },
     {
@@ -308,8 +308,8 @@
       "base": "https://mirrors.edge.kernel.org/",
       "health": {
         "ok": true,
-        "ms": 390,
-        "checked": "2026-12-25T21:21:48.008Z"
+        "ms": 396,
+        "checked": "2026-12-26T20:10:12.376Z"
       }
     }
   ],
@@ -2732,6 +2732,15 @@
               "path": "kali-2026.2/kali-linux-2026.2-installer-amd64.iso",
               "size": 4802531328,
               "sha256": "6dbefacc95e3b556c19c48e8bae39b8b505e2d3a1aba0bfb7ab62b036c3d2ba3"
+            },
+            {
+              "edition": "Installer",
+              "arch": "arm64",
+              "name": "kali-linux-2026.2-installer-arm64.iso",
+              "tree": "old",
+              "path": "kali-2026.2/kali-linux-2026.2-installer-arm64.iso",
+              "size": null,
+              "sha256": "b9a08050ee522fbee7cac703b1bc48178f79eb974c962d4ed9dc1ccfdfa77fb6"
             }
           ]
         }

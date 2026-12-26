@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T21:18:50.009Z",
+  "updated": "2026-12-26T20:07:22.009Z",
   "source": "community.chocolatey.org",
   "installCommand": "Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://community.chocolatey.org/install.ps1'))",
   "categories": [
@@ -133,7 +133,7 @@
       "name": "Telegram",
       "summary": "Cloud-based synchronized messaging app with a focus on speed and security",
       "category": "communication",
-      "downloads": 962241
+      "downloads": 962408
     },
     {
       "id": "discord",
@@ -196,7 +196,7 @@
       "name": "ImageMagick",
       "summary": "ImageMagick® is a software suite to create, edit, compose, or convert bitmap images",
       "category": "media",
-      "downloads": 816804
+      "downloads": 818157
     },
     {
       "id": "obs-studio",
@@ -651,7 +651,7 @@
       "name": "Vim",
       "summary": "Vim is an advanced text editor that seeks to provide the power of the de-facto Unix editor 'Vi', with a more complete feature set. It's useful whether you're already using vi or using a different editor.",
       "category": "developer",
-      "downloads": 4989181
+      "downloads": 4989747
     },
     {
       "id": "jdk8",
