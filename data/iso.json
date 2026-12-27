@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T20:10:15.023Z",
+  "updated": "2026-12-27T20:42:23.418Z",
   "keep": 3,
   "platforms": [
     {
@@ -141,7 +141,7 @@
       "health": {
         "ok": false,
         "ms": null,
-        "checked": "2026-12-26T20:10:12.376Z"
+        "checked": "2026-12-27T20:42:20.371Z"
       }
     },
     {
@@ -153,7 +153,7 @@
       "health": {
         "ok": false,
         "ms": null,
-        "checked": "2026-12-26T20:10:12.376Z"
+        "checked": "2026-12-27T20:42:20.371Z"
       }
     },
     {
@@ -164,8 +164,8 @@
       "base": "https://mirrors.aliyun.com/",
       "health": {
         "ok": true,
-        "ms": 2646,
-        "checked": "2026-12-26T20:10:12.376Z"
+        "ms": 3045,
+        "checked": "2026-12-27T20:42:20.371Z"
       }
     },
     {
@@ -176,8 +176,8 @@
       "base": "https://mirror.xtom.com.hk/",
       "health": {
         "ok": true,
-        "ms": 601,
-        "checked": "2026-12-26T20:10:12.376Z"
+        "ms": 991,
+        "checked": "2026-12-27T20:42:20.371Z"
       }
     },
     {
@@ -188,8 +188,8 @@
       "base": "https://mirrors.xtom.jp/",
       "health": {
         "ok": true,
-        "ms": 502,
-        "checked": "2026-12-26T20:10:12.376Z"
+        "ms": 900,
+        "checked": "2026-12-27T20:42:20.371Z"
       }
     },
     {
@@ -200,8 +200,8 @@
       "base": "https://ftp.jaist.ac.jp/pub/Linux/",
       "health": {
         "ok": true,
-        "ms": 648,
-        "checked": "2026-12-26T20:10:12.376Z"
+        "ms": 1059,
+        "checked": "2026-12-27T20:42:20.371Z"
       }
     },
     {
@@ -212,8 +212,8 @@
       "base": "https://mirror.freedif.org/",
       "health": {
         "ok": true,
-        "ms": 678,
-        "checked": "2026-12-26T20:10:12.376Z"
+        "ms": 1072,
+        "checked": "2026-12-27T20:42:20.371Z"
       }
     },
     {
@@ -224,8 +224,8 @@
       "base": "https://mirrors.xtom.au/",
       "health": {
         "ok": true,
-        "ms": 601,
-        "checked": "2026-12-26T20:10:12.376Z"
+        "ms": 969,
+        "checked": "2026-12-27T20:42:20.371Z"
       }
     },
     {
@@ -236,8 +236,8 @@
       "base": "https://mirror.aarnet.edu.au/pub/",
       "health": {
         "ok": true,
-        "ms": 977,
-        "checked": "2026-12-26T20:10:12.376Z"
+        "ms": 732,
+        "checked": "2026-12-27T20:42:20.371Z"
       }
     },
     {
@@ -248,8 +248,8 @@
       "base": "https://mirrors.xtom.de/",
       "health": {
         "ok": true,
-        "ms": 522,
-        "checked": "2026-12-26T20:10:12.376Z"
+        "ms": 268,
+        "checked": "2026-12-27T20:42:20.371Z"
       }
     },
     {
@@ -260,8 +260,8 @@
       "base": "https://mirrors.xtom.nl/",
       "health": {
         "ok": true,
-        "ms": 459,
-        "checked": "2026-12-26T20:10:12.376Z"
+        "ms": 257,
+        "checked": "2026-12-27T20:42:20.371Z"
       }
     },
     {
@@ -272,8 +272,8 @@
       "base": "https://mirror.init7.net/",
       "health": {
         "ok": true,
-        "ms": 454,
-        "checked": "2026-12-26T20:10:12.376Z"
+        "ms": 289,
+        "checked": "2026-12-27T20:42:20.371Z"
       }
     },
     {
@@ -284,8 +284,8 @@
       "base": "https://mirrors.dotsrc.org/",
       "health": {
         "ok": true,
-        "ms": 467,
-        "checked": "2026-12-26T20:10:12.376Z"
+        "ms": 320,
+        "checked": "2026-12-27T20:42:20.371Z"
       }
     },
     {
@@ -296,8 +296,8 @@
       "base": "https://mirrors.xtom.com/",
       "health": {
         "ok": true,
-        "ms": 151,
-        "checked": "2026-12-26T20:10:12.376Z"
+        "ms": 211,
+        "checked": "2026-12-27T20:42:20.371Z"
       }
     },
     {
@@ -308,8 +308,8 @@
       "base": "https://mirrors.edge.kernel.org/",
       "health": {
         "ok": true,
-        "ms": 396,
-        "checked": "2026-12-26T20:10:12.376Z"
+        "ms": 321,
+        "checked": "2026-12-27T20:42:20.371Z"
       }
     }
   ],
@@ -806,6 +806,9 @@
         "xtom-jp": {
           "main": "https://mirrors.xtom.jp/fedora/releases/"
         },
+        "freedif": {
+          "main": "https://mirror.freedif.org/fedora/releases/"
+        },
         "xtom-au": {
           "main": "https://mirrors.xtom.au/fedora/releases/"
         },
@@ -832,6 +835,7 @@
             "aliyun",
             "xtom-hk",
             "xtom-jp",
+            "freedif",
             "xtom-au",
             "xtom-de",
             "xtom-nl",
@@ -1817,6 +1821,9 @@
         "official": {
           "main": "https://download.rockylinux.org/pub/rocky/"
         },
+        "tuna": {
+          "main": "https://mirrors.tuna.tsinghua.edu.cn/rocky/"
+        },
         "ustc": {
           "main": "https://mirrors.ustc.edu.cn/rocky/"
         },
@@ -1856,6 +1863,7 @@
           "id": "10",
           "label": "10.3",
           "mirrors": [
+            "tuna",
             "ustc",
             "aliyun",
             "xtom-hk",
@@ -1933,6 +1941,7 @@
           "id": "9",
           "label": "9.9",
           "mirrors": [
+            "tuna",
             "ustc",
             "aliyun",
             "xtom-hk",
@@ -2010,6 +2019,7 @@
           "id": "8",
           "label": "8.10",
           "mirrors": [
+            "tuna",
             "ustc",
             "aliyun",
             "xtom-hk",
@@ -2100,6 +2110,9 @@
         "official": {
           "main": "https://repo.almalinux.org/almalinux/"
         },
+        "tuna": {
+          "main": "https://mirrors.tuna.tsinghua.edu.cn/almalinux/"
+        },
         "ustc": {
           "main": "https://mirrors.ustc.edu.cn/almalinux/"
         },
@@ -2148,6 +2161,7 @@
           "id": "10",
           "label": "10.3",
           "mirrors": [
+            "tuna",
             "ustc",
             "aliyun",
             "xtom-hk",
@@ -2228,6 +2242,7 @@
           "id": "9",
           "label": "9.9",
           "mirrors": [
+            "tuna",
             "ustc",
             "aliyun",
             "xtom-hk",
@@ -2308,6 +2323,7 @@
           "id": "8",
           "label": "8.10",
           "mirrors": [
+            "tuna",
             "ustc",
             "aliyun",
             "xtom-hk",
@@ -2732,15 +2748,6 @@
               "path": "kali-2026.2/kali-linux-2026.2-installer-amd64.iso",
               "size": 4802531328,
               "sha256": "6dbefacc95e3b556c19c48e8bae39b8b505e2d3a1aba0bfb7ab62b036c3d2ba3"
-            },
-            {
-              "edition": "Installer",
-              "arch": "arm64",
-              "name": "kali-linux-2026.2-installer-arm64.iso",
-              "tree": "old",
-              "path": "kali-2026.2/kali-linux-2026.2-installer-arm64.iso",
-              "size": null,
-              "sha256": "b9a08050ee522fbee7cac703b1bc48178f79eb974c962d4ed9dc1ccfdfa77fb6"
             }
           ]
         }

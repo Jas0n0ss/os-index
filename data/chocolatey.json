@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T20:07:22.009Z",
+  "updated": "2026-12-27T20:39:21.055Z",
   "source": "community.chocolatey.org",
   "installCommand": "Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://community.chocolatey.org/install.ps1'))",
   "categories": [
@@ -133,7 +133,7 @@
       "name": "Telegram",
       "summary": "Cloud-based synchronized messaging app with a focus on speed and security",
       "category": "communication",
-      "downloads": 962408
+      "downloads": 962553
     },
     {
       "id": "discord",
@@ -224,7 +224,7 @@
       "name": "Shotcut",
       "summary": "Shotcut is a free, open source, cross-platform video editor.",
       "category": "media",
-      "downloads": 404888
+      "downloads": 408366
     },
     {
       "id": "krita",

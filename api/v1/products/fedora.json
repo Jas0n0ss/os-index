@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-26T20:10:15.160Z",
-  "updated": "2026-12-26T20:10:15.023Z",
+  "generated": "2026-12-27T20:42:23.578Z",
+  "updated": "2026-12-27T20:42:23.418Z",
   "id": "fedora",
   "name": "Fedora",
   "platform": "linux",
@@ -57,6 +57,12 @@
               "label": "xTom Japan",
               "region": "asia",
               "url": "https://mirrors.xtom.jp/fedora/releases/45/Workstation/x86_64/iso/Fedora-Workstation-Live-45-1.4.x86_64.iso"
+            },
+            {
+              "id": "freedif",
+              "label": "Freedif Singapore",
+              "region": "asia",
+              "url": "https://mirror.freedif.org/fedora/releases/45/Workstation/x86_64/iso/Fedora-Workstation-Live-45-1.4.x86_64.iso"
             },
             {
               "id": "xtom-au",
@@ -131,6 +137,12 @@
               "url": "https://mirrors.xtom.jp/fedora/releases/45/Workstation/aarch64/iso/Fedora-Workstation-Live-45-1.4.aarch64.iso"
             },
             {
+              "id": "freedif",
+              "label": "Freedif Singapore",
+              "region": "asia",
+              "url": "https://mirror.freedif.org/fedora/releases/45/Workstation/aarch64/iso/Fedora-Workstation-Live-45-1.4.aarch64.iso"
+            },
+            {
               "id": "xtom-au",
               "label": "xTom Australia",
               "region": "oceania",
@@ -201,6 +213,12 @@
               "label": "xTom Japan",
               "region": "asia",
               "url": "https://mirrors.xtom.jp/fedora/releases/45/Server/x86_64/iso/Fedora-Server-dvd-x86_64-45-1.4.iso"
+            },
+            {
+              "id": "freedif",
+              "label": "Freedif Singapore",
+              "region": "asia",
+              "url": "https://mirror.freedif.org/fedora/releases/45/Server/x86_64/iso/Fedora-Server-dvd-x86_64-45-1.4.iso"
             },
             {
               "id": "xtom-au",
