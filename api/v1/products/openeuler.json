@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-29T00:41:20.374Z",
-  "updated": "2026-12-29T00:41:20.192Z",
+  "generated": "2026-12-29T22:16:19.695Z",
+  "updated": "2026-12-29T22:16:19.505Z",
   "id": "openeuler",
   "name": "openEuler",
   "platform": "linux",
@@ -337,12 +337,6 @@
               "label": "xTom Germany",
               "region": "europe",
               "url": "https://mirrors.xtom.de/openeuler/openEuler-25.03/ISO/x86_64/openEuler-25.03-x86_64-dvd.iso"
-            },
-            {
-              "id": "dotsrc",
-              "label": "dotsrc.org Denmark",
-              "region": "europe",
-              "url": "https://mirrors.dotsrc.org/openeuler/openEuler-25.03/ISO/x86_64/openEuler-25.03-x86_64-dvd.iso"
             }
           ]
         },
@@ -379,12 +373,6 @@
               "label": "xTom Germany",
               "region": "europe",
               "url": "https://mirrors.xtom.de/openeuler/openEuler-25.03/ISO/aarch64/openEuler-25.03-aarch64-dvd.iso"
-            },
-            {
-              "id": "dotsrc",
-              "label": "dotsrc.org Denmark",
-              "region": "europe",
-              "url": "https://mirrors.dotsrc.org/openeuler/openEuler-25.03/ISO/aarch64/openEuler-25.03-aarch64-dvd.iso"
             }
           ]
         },
@@ -421,12 +409,6 @@
               "label": "xTom Germany",
               "region": "europe",
               "url": "https://mirrors.xtom.de/openeuler/openEuler-25.03/ISO/x86_64/openEuler-25.03-netinst-x86_64-dvd.iso"
-            },
-            {
-              "id": "dotsrc",
-              "label": "dotsrc.org Denmark",
-              "region": "europe",
-              "url": "https://mirrors.dotsrc.org/openeuler/openEuler-25.03/ISO/x86_64/openEuler-25.03-netinst-x86_64-dvd.iso"
             }
           ]
         },
@@ -463,12 +445,6 @@
               "label": "xTom Germany",
               "region": "europe",
               "url": "https://mirrors.xtom.de/openeuler/openEuler-25.03/ISO/aarch64/openEuler-25.03-netinst-aarch64-dvd.iso"
-            },
-            {
-              "id": "dotsrc",
-              "label": "dotsrc.org Denmark",
-              "region": "europe",
-              "url": "https://mirrors.dotsrc.org/openeuler/openEuler-25.03/ISO/aarch64/openEuler-25.03-netinst-aarch64-dvd.iso"
             }
           ]
         }

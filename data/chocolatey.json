@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T00:37:51.703Z",
+  "updated": "2026-12-29T22:13:08.748Z",
   "source": "community.chocolatey.org",
   "installCommand": "Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://community.chocolatey.org/install.ps1'))",
   "categories": [
@@ -63,7 +63,7 @@
       "name": "Brave Browser",
       "summary": "A browser that lets you browse safer and faster by blocking ads and trackers.",
       "category": "browsers",
-      "downloads": 4984694
+      "downloads": 4990552
     },
     {
       "id": "chromium",
@@ -133,7 +133,7 @@
       "name": "Telegram",
       "summary": "Cloud-based synchronized messaging app with a focus on speed and security",
       "category": "communication",
-      "downloads": 962715
+      "downloads": 962916
     },
     {
       "id": "discord",
@@ -301,7 +301,7 @@
       "name": "Evernote",
       "summary": "A cross-platform, freemium app designed for note taking, organizing, and archiving.",
       "category": "office",
-      "downloads": 914278
+      "downloads": 914591
     },
     {
       "id": "notion",
@@ -427,7 +427,7 @@
       "name": "PowerToys",
       "summary": "Windows system utilities to maximize productivity",
       "category": "utilities",
-      "downloads": 4015453
+      "downloads": 4019632
     },
     {
       "id": "winscp",
@@ -616,7 +616,7 @@
       "name": "AWS Command Line Interface v2 (Install)",
       "summary": "The AWS CLI is an open source tool built on top of the AWS SDK for Python (Boto) that provides commands for interacting with AWS services.",
       "category": "developer",
-      "downloads": 7529225
+      "downloads": 7535742
     },
     {
       "id": "nodejs",
@@ -630,7 +630,7 @@
       "name": "cURL",
       "summary": "cUrL is a command line tool and library for transferring data with URLs",
       "category": "developer",
-      "downloads": 5909089
+      "downloads": 5917725
     },
     {
       "id": "jq",
@@ -651,7 +651,7 @@
       "name": "Vim",
       "summary": "Vim is an advanced text editor that seeks to provide the power of the de-facto Unix editor 'Vi', with a more complete feature set. It's useful whether you're already using vi or using a different editor.",
       "category": "developer",
-      "downloads": 4989747
+      "downloads": 4991872
     },
     {
       "id": "jdk8",
