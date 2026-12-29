@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T20:39:21.055Z",
+  "updated": "2026-12-29T00:37:51.703Z",
   "source": "community.chocolatey.org",
   "installCommand": "Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://community.chocolatey.org/install.ps1'))",
   "categories": [
@@ -133,7 +133,7 @@
       "name": "Telegram",
       "summary": "Cloud-based synchronized messaging app with a focus on speed and security",
       "category": "communication",
-      "downloads": 962553
+      "downloads": 962715
     },
     {
       "id": "discord",
@@ -910,7 +910,7 @@
       "name": "pnpm",
       "summary": "Fast, disk space efficient package manager for Node-based projects.",
       "category": "developer",
-      "downloads": 231475
+      "downloads": 232058
     },
     {
       "id": "julia",
@@ -988,6 +988,34 @@
       "summary": "Kubernetes for Prod, Tilt for Dev",
       "category": "developer",
       "downloads": 10474
+    },
+    {
+      "id": "vegeta",
+      "name": "Vegeta HTTP Load Testing Tool",
+      "summary": "Tests how well a website or web service handles many requests.",
+      "category": "developer",
+      "downloads": 6
+    },
+    {
+      "id": "air",
+      "name": "Air Live Reload for Go",
+      "summary": "Rebuilds and restarts your Go app each time you change its code.",
+      "category": "developer",
+      "downloads": 5
+    },
+    {
+      "id": "grpcurl",
+      "name": "gRPCurl Command Line Client",
+      "summary": "Calls gRPC servers from the command line, like curl does for websites.",
+      "category": "developer",
+      "downloads": 5
+    },
+    {
+      "id": "buf",
+      "name": "Buf CLI for Protocol Buffers",
+      "summary": "Compiles, checks and formats Protocol Buffers files, and generates code from them.",
+      "category": "developer",
+      "downloads": 4
     },
     {
       "id": "vcredist2015",
