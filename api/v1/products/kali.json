@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-29T22:16:19.695Z",
-  "updated": "2026-12-29T22:16:19.505Z",
+  "generated": "2026-12-30T22:06:59.452Z",
+  "updated": "2026-12-30T22:06:59.300Z",
   "id": "kali",
   "name": "Kali Linux",
   "platform": "linux",
@@ -343,7 +343,7 @@
           "name": "kali-linux-2026.2-installer-arm64.iso",
           "edition": "Installer",
           "arch": "arm64",
-          "size": 3972624384,
+          "size": null,
           "sha256": "b9a08050ee522fbee7cac703b1bc48178f79eb974c962d4ed9dc1ccfdfa77fb6",
           "sha512": null,
           "md5": null,

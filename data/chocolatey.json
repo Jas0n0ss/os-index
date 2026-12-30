@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T22:13:08.748Z",
+  "updated": "2026-12-30T22:03:42.998Z",
   "source": "community.chocolatey.org",
   "installCommand": "Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://community.chocolatey.org/install.ps1'))",
   "categories": [
@@ -133,7 +133,7 @@
       "name": "Telegram",
       "summary": "Cloud-based synchronized messaging app with a focus on speed and security",
       "category": "communication",
-      "downloads": 962916
+      "downloads": 962962
     },
     {
       "id": "discord",
@@ -192,18 +192,18 @@
       "downloads": 1365833
     },
     {
+      "id": "obs-studio",
+      "name": "OBS Studio",
+      "summary": "Free and open source software for video recording and live streaming.",
+      "category": "media",
+      "downloads": 823158
+    },
+    {
       "id": "imagemagick",
       "name": "ImageMagick",
       "summary": "ImageMagick® is a software suite to create, edit, compose, or convert bitmap images",
       "category": "media",
       "downloads": 818157
-    },
-    {
-      "id": "obs-studio",
-      "name": "OBS Studio",
-      "summary": "Free and open source software for video recording and live streaming.",
-      "category": "media",
-      "downloads": 814680
     },
     {
       "id": "handbrake",
@@ -350,7 +350,7 @@
       "name": "7-Zip",
       "summary": "7-Zip is a file archiver with a high compression ratio.",
       "category": "utilities",
-      "downloads": 35669613
+      "downloads": 35772251
     },
     {
       "id": "winrar",
@@ -616,7 +616,7 @@
       "name": "AWS Command Line Interface v2 (Install)",
       "summary": "The AWS CLI is an open source tool built on top of the AWS SDK for Python (Boto) that provides commands for interacting with AWS services.",
       "category": "developer",
-      "downloads": 7535742
+      "downloads": 7537301
     },
     {
       "id": "nodejs",
@@ -721,7 +721,7 @@
       "name": "Kubernetes Command Line Interface (CLI)",
       "summary": "Kubernetes is an open source system for managing containerized applications across multiple hosts, providing basic mechanisms for deployment, maintenance, and scaling of applications.",
       "category": "developer",
-      "downloads": 2385890
+      "downloads": 2391843
     },
     {
       "id": "php",
@@ -742,7 +742,7 @@
       "name": "Go Programming Language",
       "summary": "The Go programming language is an open source project to make programmers more productive.",
       "category": "developer",
-      "downloads": 2133731
+      "downloads": 2138383
     },
     {
       "id": "gradle",
@@ -990,18 +990,25 @@
       "downloads": 10474
     },
     {
+      "id": "air",
+      "name": "Air Live Reload for Go",
+      "summary": "Rebuilds and restarts your Go app each time you change its code.",
+      "category": "developer",
+      "downloads": 12
+    },
+    {
+      "id": "staticcheck",
+      "name": "Staticcheck Go Linter",
+      "summary": "Finds bugs and slow code in Go programs.",
+      "category": "developer",
+      "downloads": 6
+    },
+    {
       "id": "vegeta",
       "name": "Vegeta HTTP Load Testing Tool",
       "summary": "Tests how well a website or web service handles many requests.",
       "category": "developer",
       "downloads": 6
-    },
-    {
-      "id": "air",
-      "name": "Air Live Reload for Go",
-      "summary": "Rebuilds and restarts your Go app each time you change its code.",
-      "category": "developer",
-      "downloads": 5
     },
     {
       "id": "grpcurl",
@@ -1014,6 +1021,13 @@
       "id": "buf",
       "name": "Buf CLI for Protocol Buffers",
       "summary": "Compiles, checks and formats Protocol Buffers files, and generates code from them.",
+      "category": "developer",
+      "downloads": 4
+    },
+    {
+      "id": "dependency-check",
+      "name": "OWASP Dependency-Check",
+      "summary": "Finds libraries with known security problems.",
       "category": "developer",
       "downloads": 4
     },
@@ -1113,7 +1127,7 @@
       "name": "Steam",
       "summary": "Valve's official steam client.",
       "category": "gaming",
-      "downloads": 766744
+      "downloads": 790516
     },
     {
       "id": "epicgameslauncher",

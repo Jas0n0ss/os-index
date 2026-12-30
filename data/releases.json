@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-29T22:16:19.650Z",
+  "updated": "2026-12-30T22:06:59.417Z",
   "entries": [
+    {
+      "key": "deepin@27.0.0",
+      "product": "deepin",
+      "name": "Deepin",
+      "version": "27.0.0",
+      "url": "https://os.404x.io/iso.html?id=deepin&v=27.0.0",
+      "released": null,
+      "eol": null,
+      "seen": "2026-12-30T22:06:59.417Z"
+    },
     {
       "key": "iventoy@v1.0.53",
       "product": "iventoy",

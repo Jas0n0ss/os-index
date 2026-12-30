@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-29T22:16:19.695Z",
-  "updated": "2026-12-29T22:16:19.505Z",
+  "generated": "2026-12-30T22:06:59.452Z",
+  "updated": "2026-12-30T22:06:59.300Z",
   "id": "deepin",
   "name": "Deepin",
   "platform": "linux",
@@ -10,6 +10,137 @@
   "page": "https://os.404x.io/iso.html?id=deepin",
   "summary": "Community desktop distribution from China, built around its own DDE desktop environment.",
   "releases": [
+    {
+      "id": "27.0.0",
+      "label": "27.0.0",
+      "lts": false,
+      "released": null,
+      "eol": null,
+      "supported": null,
+      "files": [
+        {
+          "name": "deepin-desktop-community-27.0.0-amd64.iso",
+          "edition": "Desktop",
+          "arch": "amd64",
+          "size": 7265964032,
+          "sha256": "b502e80bee1f0ba2933445e625bb97887559f55aeece60d98171095b14e6e935",
+          "sha512": null,
+          "md5": null,
+          "url": "https://cdimage.deepin.com/releases/27.0.0/amd64/deepin-desktop-community-27.0.0-amd64.iso",
+          "mirrors": [
+            {
+              "id": "tuna",
+              "label": "Tsinghua University TUNA",
+              "region": "cn",
+              "url": "https://mirrors.tuna.tsinghua.edu.cn/deepin-cd/27.0.0/amd64/deepin-desktop-community-27.0.0-amd64.iso"
+            },
+            {
+              "id": "ustc",
+              "label": "USTC",
+              "region": "cn",
+              "url": "https://mirrors.ustc.edu.cn/deepin-cd/27.0.0/amd64/deepin-desktop-community-27.0.0-amd64.iso"
+            },
+            {
+              "id": "aliyun",
+              "label": "Alibaba Cloud",
+              "region": "cn",
+              "url": "https://mirrors.aliyun.com/deepin-cd/27.0.0/amd64/deepin-desktop-community-27.0.0-amd64.iso"
+            },
+            {
+              "id": "jaist",
+              "label": "JAIST",
+              "region": "asia",
+              "url": "https://ftp.jaist.ac.jp/pub/Linux/deepin-cd/27.0.0/amd64/deepin-desktop-community-27.0.0-amd64.iso"
+            },
+            {
+              "id": "aarnet",
+              "label": "AARNet",
+              "region": "oceania",
+              "url": "https://mirror.aarnet.edu.au/pub/deepin-cd/27.0.0/amd64/deepin-desktop-community-27.0.0-amd64.iso"
+            },
+            {
+              "id": "xtom-de",
+              "label": "xTom Germany",
+              "region": "europe",
+              "url": "https://mirrors.xtom.de/deepin-cd/27.0.0/amd64/deepin-desktop-community-27.0.0-amd64.iso"
+            },
+            {
+              "id": "dotsrc",
+              "label": "dotsrc.org Denmark",
+              "region": "europe",
+              "url": "https://mirrors.dotsrc.org/deepin-cd/27.0.0/amd64/deepin-desktop-community-27.0.0-amd64.iso"
+            },
+            {
+              "id": "kernel",
+              "label": "kernel.org",
+              "region": "americas",
+              "url": "https://mirrors.edge.kernel.org/deepin-cd/27.0.0/amd64/deepin-desktop-community-27.0.0-amd64.iso"
+            }
+          ]
+        },
+        {
+          "name": "deepin-desktop-community-27.0.0-arm64.iso",
+          "edition": "Desktop",
+          "arch": "arm64",
+          "size": 5371621376,
+          "sha256": "180aaee270061b56a246bb47ca166200ac4c1ae968a982a5354d4cc0a91124f8",
+          "sha512": null,
+          "md5": null,
+          "url": "https://cdimage.deepin.com/releases/27.0.0/arm64/deepin-desktop-community-27.0.0-arm64.iso",
+          "mirrors": [
+            {
+              "id": "tuna",
+              "label": "Tsinghua University TUNA",
+              "region": "cn",
+              "url": "https://mirrors.tuna.tsinghua.edu.cn/deepin-cd/27.0.0/arm64/deepin-desktop-community-27.0.0-arm64.iso"
+            },
+            {
+              "id": "ustc",
+              "label": "USTC",
+              "region": "cn",
+              "url": "https://mirrors.ustc.edu.cn/deepin-cd/27.0.0/arm64/deepin-desktop-community-27.0.0-arm64.iso"
+            },
+            {
+              "id": "aliyun",
+              "label": "Alibaba Cloud",
+              "region": "cn",
+              "url": "https://mirrors.aliyun.com/deepin-cd/27.0.0/arm64/deepin-desktop-community-27.0.0-arm64.iso"
+            },
+            {
+              "id": "jaist",
+              "label": "JAIST",
+              "region": "asia",
+              "url": "https://ftp.jaist.ac.jp/pub/Linux/deepin-cd/27.0.0/arm64/deepin-desktop-community-27.0.0-arm64.iso"
+            },
+            {
+              "id": "aarnet",
+              "label": "AARNet",
+              "region": "oceania",
+              "url": "https://mirror.aarnet.edu.au/pub/deepin-cd/27.0.0/arm64/deepin-desktop-community-27.0.0-arm64.iso"
+            },
+            {
+              "id": "xtom-de",
+              "label": "xTom Germany",
+              "region": "europe",
+              "url": "https://mirrors.xtom.de/deepin-cd/27.0.0/arm64/deepin-desktop-community-27.0.0-arm64.iso"
+            },
+            {
+              "id": "dotsrc",
+              "label": "dotsrc.org Denmark",
+              "region": "europe",
+              "url": "https://mirrors.dotsrc.org/deepin-cd/27.0.0/arm64/deepin-desktop-community-27.0.0-arm64.iso"
+            },
+            {
+              "id": "kernel",
+              "label": "kernel.org",
+              "region": "americas",
+              "url": "https://mirrors.edge.kernel.org/deepin-cd/27.0.0/arm64/deepin-desktop-community-27.0.0-arm64.iso"
+            }
+          ]
+        }
+      ],
+      "links": []
+    },
     {
       "id": "25.3.0",
       "label": "25.3.0",
@@ -242,125 +373,6 @@
               "label": "kernel.org",
               "region": "americas",
               "url": "https://mirrors.edge.kernel.org/deepin-cd/25.2.0/arm64/deepin-desktop-community-25.2.0-arm64.iso"
-            }
-          ]
-        }
-      ],
-      "links": []
-    },
-    {
-      "id": "25.1.0",
-      "label": "25.1.0",
-      "lts": false,
-      "released": null,
-      "eol": null,
-      "supported": null,
-      "files": [
-        {
-          "name": "deepin-desktop-community-25.1.0-amd64.iso",
-          "edition": "Desktop",
-          "arch": "amd64",
-          "size": 6797948928,
-          "sha256": "116305900c5e1ee33b6de168b7bd61503d6682b96a3ac8e09be5ba62ffc8d515",
-          "sha512": null,
-          "md5": null,
-          "url": "https://cdimage.deepin.com/releases/25.1.0/amd64/deepin-desktop-community-25.1.0-amd64.iso",
-          "mirrors": [
-            {
-              "id": "tuna",
-              "label": "Tsinghua University TUNA",
-              "region": "cn",
-              "url": "https://mirrors.tuna.tsinghua.edu.cn/deepin-cd/25.1.0/amd64/deepin-desktop-community-25.1.0-amd64.iso"
-            },
-            {
-              "id": "ustc",
-              "label": "USTC",
-              "region": "cn",
-              "url": "https://mirrors.ustc.edu.cn/deepin-cd/25.1.0/amd64/deepin-desktop-community-25.1.0-amd64.iso"
-            },
-            {
-              "id": "aliyun",
-              "label": "Alibaba Cloud",
-              "region": "cn",
-              "url": "https://mirrors.aliyun.com/deepin-cd/25.1.0/amd64/deepin-desktop-community-25.1.0-amd64.iso"
-            },
-            {
-              "id": "jaist",
-              "label": "JAIST",
-              "region": "asia",
-              "url": "https://ftp.jaist.ac.jp/pub/Linux/deepin-cd/25.1.0/amd64/deepin-desktop-community-25.1.0-amd64.iso"
-            },
-            {
-              "id": "aarnet",
-              "label": "AARNet",
-              "region": "oceania",
-              "url": "https://mirror.aarnet.edu.au/pub/deepin-cd/25.1.0/amd64/deepin-desktop-community-25.1.0-amd64.iso"
-            },
-            {
-              "id": "dotsrc",
-              "label": "dotsrc.org Denmark",
-              "region": "europe",
-              "url": "https://mirrors.dotsrc.org/deepin-cd/25.1.0/amd64/deepin-desktop-community-25.1.0-amd64.iso"
-            },
-            {
-              "id": "kernel",
-              "label": "kernel.org",
-              "region": "americas",
-              "url": "https://mirrors.edge.kernel.org/deepin-cd/25.1.0/amd64/deepin-desktop-community-25.1.0-amd64.iso"
-            }
-          ]
-        },
-        {
-          "name": "deepin-desktop-community-25.1.0-arm64.iso",
-          "edition": "Desktop",
-          "arch": "arm64",
-          "size": 5472620544,
-          "sha256": "940ac105e99974251363b06868c4399fa62e719491114867e590b364d117c103",
-          "sha512": null,
-          "md5": null,
-          "url": "https://cdimage.deepin.com/releases/25.1.0/arm64/deepin-desktop-community-25.1.0-arm64.iso",
-          "mirrors": [
-            {
-              "id": "tuna",
-              "label": "Tsinghua University TUNA",
-              "region": "cn",
-              "url": "https://mirrors.tuna.tsinghua.edu.cn/deepin-cd/25.1.0/arm64/deepin-desktop-community-25.1.0-arm64.iso"
-            },
-            {
-              "id": "ustc",
-              "label": "USTC",
-              "region": "cn",
-              "url": "https://mirrors.ustc.edu.cn/deepin-cd/25.1.0/arm64/deepin-desktop-community-25.1.0-arm64.iso"
-            },
-            {
-              "id": "aliyun",
-              "label": "Alibaba Cloud",
-              "region": "cn",
-              "url": "https://mirrors.aliyun.com/deepin-cd/25.1.0/arm64/deepin-desktop-community-25.1.0-arm64.iso"
-            },
-            {
-              "id": "jaist",
-              "label": "JAIST",
-              "region": "asia",
-              "url": "https://ftp.jaist.ac.jp/pub/Linux/deepin-cd/25.1.0/arm64/deepin-desktop-community-25.1.0-arm64.iso"
-            },
-            {
-              "id": "aarnet",
-              "label": "AARNet",
-              "region": "oceania",
-              "url": "https://mirror.aarnet.edu.au/pub/deepin-cd/25.1.0/arm64/deepin-desktop-community-25.1.0-arm64.iso"
-            },
-            {
-              "id": "dotsrc",
-              "label": "dotsrc.org Denmark",
-              "region": "europe",
-              "url": "https://mirrors.dotsrc.org/deepin-cd/25.1.0/arm64/deepin-desktop-community-25.1.0-arm64.iso"
-            },
-            {
-              "id": "kernel",
-              "label": "kernel.org",
-              "region": "americas",
-              "url": "https://mirrors.edge.kernel.org/deepin-cd/25.1.0/arm64/deepin-desktop-community-25.1.0-arm64.iso"
             }
           ]
         }

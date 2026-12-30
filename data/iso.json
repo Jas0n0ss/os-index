@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T22:16:19.505Z",
+  "updated": "2026-12-30T22:06:59.300Z",
   "keep": 3,
   "platforms": [
     {
@@ -140,8 +140,8 @@
       "base": "https://mirrors.tuna.tsinghua.edu.cn/",
       "health": {
         "ok": true,
-        "ms": 817,
-        "checked": "2026-12-29T22:16:16.837Z"
+        "ms": 1469,
+        "checked": "2026-12-30T22:06:55.976Z"
       }
     },
     {
@@ -153,7 +153,7 @@
       "health": {
         "ok": false,
         "ms": null,
-        "checked": "2026-12-29T22:16:16.837Z"
+        "checked": "2026-12-30T22:06:55.976Z"
       }
     },
     {
@@ -164,8 +164,8 @@
       "base": "https://mirrors.aliyun.com/",
       "health": {
         "ok": true,
-        "ms": 2667,
-        "checked": "2026-12-29T22:16:16.837Z"
+        "ms": 3321,
+        "checked": "2026-12-30T22:06:55.976Z"
       }
     },
     {
@@ -176,8 +176,8 @@
       "base": "https://mirror.xtom.com.hk/",
       "health": {
         "ok": true,
-        "ms": 795,
-        "checked": "2026-12-29T22:16:16.837Z"
+        "ms": 942,
+        "checked": "2026-12-30T22:06:55.976Z"
       }
     },
     {
@@ -188,8 +188,8 @@
       "base": "https://mirrors.xtom.jp/",
       "health": {
         "ok": true,
-        "ms": 535,
-        "checked": "2026-12-29T22:16:16.837Z"
+        "ms": 849,
+        "checked": "2026-12-30T22:06:55.976Z"
       }
     },
     {
@@ -200,8 +200,8 @@
       "base": "https://ftp.jaist.ac.jp/pub/Linux/",
       "health": {
         "ok": true,
-        "ms": 650,
-        "checked": "2026-12-29T22:16:16.837Z"
+        "ms": 992,
+        "checked": "2026-12-30T22:06:55.976Z"
       }
     },
     {
@@ -212,8 +212,8 @@
       "base": "https://mirror.freedif.org/",
       "health": {
         "ok": true,
-        "ms": 711,
-        "checked": "2026-12-29T22:16:16.837Z"
+        "ms": 1011,
+        "checked": "2026-12-30T22:06:55.976Z"
       }
     },
     {
@@ -224,8 +224,8 @@
       "base": "https://mirrors.xtom.au/",
       "health": {
         "ok": true,
-        "ms": 705,
-        "checked": "2026-12-29T22:16:16.837Z"
+        "ms": 939,
+        "checked": "2026-12-30T22:06:55.976Z"
       }
     },
     {
@@ -236,8 +236,8 @@
       "base": "https://mirror.aarnet.edu.au/pub/",
       "health": {
         "ok": true,
-        "ms": 456,
-        "checked": "2026-12-29T22:16:16.837Z"
+        "ms": 687,
+        "checked": "2026-12-30T22:06:55.976Z"
       }
     },
     {
@@ -248,8 +248,8 @@
       "base": "https://mirrors.xtom.de/",
       "health": {
         "ok": true,
-        "ms": 922,
-        "checked": "2026-12-29T22:16:16.837Z"
+        "ms": 583,
+        "checked": "2026-12-30T22:06:55.976Z"
       }
     },
     {
@@ -260,8 +260,8 @@
       "base": "https://mirrors.xtom.nl/",
       "health": {
         "ok": true,
-        "ms": 477,
-        "checked": "2026-12-29T22:16:16.837Z"
+        "ms": 359,
+        "checked": "2026-12-30T22:06:55.976Z"
       }
     },
     {
@@ -272,8 +272,8 @@
       "base": "https://mirror.init7.net/",
       "health": {
         "ok": true,
-        "ms": 471,
-        "checked": "2026-12-29T22:16:16.837Z"
+        "ms": 360,
+        "checked": "2026-12-30T22:06:55.976Z"
       }
     },
     {
@@ -284,8 +284,8 @@
       "base": "https://mirrors.dotsrc.org/",
       "health": {
         "ok": true,
-        "ms": 485,
-        "checked": "2026-12-29T22:16:16.837Z"
+        "ms": 379,
+        "checked": "2026-12-30T22:06:55.976Z"
       }
     },
     {
@@ -296,8 +296,8 @@
       "base": "https://mirrors.xtom.com/",
       "health": {
         "ok": true,
-        "ms": 87,
-        "checked": "2026-12-29T22:16:16.837Z"
+        "ms": 128,
+        "checked": "2026-12-30T22:06:55.976Z"
       }
     },
     {
@@ -308,8 +308,8 @@
       "base": "https://mirrors.edge.kernel.org/",
       "health": {
         "ok": true,
-        "ms": 124,
-        "checked": "2026-12-29T22:16:16.837Z"
+        "ms": 92,
+        "checked": "2026-12-30T22:06:55.976Z"
       }
     }
   ],
@@ -1847,6 +1847,9 @@
         "xtom-nl": {
           "main": "https://mirrors.xtom.nl/rocky/"
         },
+        "dotsrc": {
+          "main": "https://mirrors.dotsrc.org/rocky/"
+        },
         "xtom-us": {
           "main": "https://mirrors.xtom.com/rocky/"
         }
@@ -1866,6 +1869,7 @@
             "aarnet",
             "xtom-de",
             "xtom-nl",
+            "dotsrc",
             "xtom-us"
           ],
           "files": [
@@ -2739,7 +2743,7 @@
               "name": "kali-linux-2026.2-installer-arm64.iso",
               "tree": "old",
               "path": "kali-2026.2/kali-linux-2026.2-installer-arm64.iso",
-              "size": 3972624384,
+              "size": null,
               "sha256": "b9a08050ee522fbee7cac703b1bc48178f79eb974c962d4ed9dc1ccfdfa77fb6"
             }
           ]
@@ -2776,6 +2780,9 @@
         "aarnet": {
           "main": "https://mirror.aarnet.edu.au/pub/deepin-cd/"
         },
+        "xtom-de": {
+          "main": "https://mirrors.xtom.de/deepin-cd/"
+        },
         "dotsrc": {
           "main": "https://mirrors.dotsrc.org/deepin-cd/"
         },
@@ -2784,6 +2791,40 @@
         }
       },
       "versions": [
+        {
+          "id": "27.0.0",
+          "label": "27.0.0",
+          "mirrors": [
+            "tuna",
+            "ustc",
+            "aliyun",
+            "jaist",
+            "aarnet",
+            "xtom-de",
+            "dotsrc",
+            "kernel"
+          ],
+          "files": [
+            {
+              "edition": "Desktop",
+              "arch": "amd64",
+              "name": "deepin-desktop-community-27.0.0-amd64.iso",
+              "tree": "main",
+              "path": "27.0.0/amd64/deepin-desktop-community-27.0.0-amd64.iso",
+              "size": 7265964032,
+              "sha256": "b502e80bee1f0ba2933445e625bb97887559f55aeece60d98171095b14e6e935"
+            },
+            {
+              "edition": "Desktop",
+              "arch": "arm64",
+              "name": "deepin-desktop-community-27.0.0-arm64.iso",
+              "tree": "main",
+              "path": "27.0.0/arm64/deepin-desktop-community-27.0.0-arm64.iso",
+              "size": 5371621376,
+              "sha256": "180aaee270061b56a246bb47ca166200ac4c1ae968a982a5354d4cc0a91124f8"
+            }
+          ]
+        },
         {
           "id": "25.3.0",
           "label": "25.3.0",
@@ -2847,39 +2888,6 @@
               "path": "25.2.0/arm64/deepin-desktop-community-25.2.0-arm64.iso",
               "size": 5509810176,
               "sha256": "7c5cb76cec53532313f2b1f435d477a651f9b5f7ca2435dfc12eb7be8d3340fe"
-            }
-          ]
-        },
-        {
-          "id": "25.1.0",
-          "label": "25.1.0",
-          "mirrors": [
-            "tuna",
-            "ustc",
-            "aliyun",
-            "jaist",
-            "aarnet",
-            "dotsrc",
-            "kernel"
-          ],
-          "files": [
-            {
-              "edition": "Desktop",
-              "arch": "amd64",
-              "name": "deepin-desktop-community-25.1.0-amd64.iso",
-              "tree": "main",
-              "path": "25.1.0/amd64/deepin-desktop-community-25.1.0-amd64.iso",
-              "size": 6797948928,
-              "sha256": "116305900c5e1ee33b6de168b7bd61503d6682b96a3ac8e09be5ba62ffc8d515"
-            },
-            {
-              "edition": "Desktop",
-              "arch": "arm64",
-              "name": "deepin-desktop-community-25.1.0-arm64.iso",
-              "tree": "main",
-              "path": "25.1.0/arm64/deepin-desktop-community-25.1.0-arm64.iso",
-              "size": 5472620544,
-              "sha256": "940ac105e99974251363b06868c4399fa62e719491114867e590b364d117c103"
             }
           ]
         }
