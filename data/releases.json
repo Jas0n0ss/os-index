@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-30T22:06:59.417Z",
+  "updated": "2026-12-31T21:55:35.225Z",
   "entries": [
+    {
+      "key": "iventoy@v1.0.54",
+      "product": "iventoy",
+      "name": "iVentoy",
+      "version": "1.0.54",
+      "url": "https://os.404x.io/iso.html?id=iventoy&v=v1.0.54",
+      "released": "2026-12-31",
+      "eol": null,
+      "seen": "2026-12-31T21:55:35.225Z"
+    },
     {
       "key": "deepin@27.0.0",
       "product": "deepin",

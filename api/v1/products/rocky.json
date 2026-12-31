@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-30T22:06:59.452Z",
-  "updated": "2026-12-30T22:06:59.300Z",
+  "generated": "2026-12-31T21:55:35.273Z",
+  "updated": "2026-12-31T21:55:35.065Z",
   "id": "rocky",
   "name": "Rocky Linux",
   "platform": "linux",
@@ -89,12 +89,6 @@
               "url": "https://mirrors.xtom.nl/rocky/10/isos/x86_64/Rocky-10.3-x86_64-dvd1.iso"
             },
             {
-              "id": "dotsrc",
-              "label": "dotsrc.org Denmark",
-              "region": "europe",
-              "url": "https://mirrors.dotsrc.org/rocky/10/isos/x86_64/Rocky-10.3-x86_64-dvd1.iso"
-            },
-            {
               "id": "xtom-us",
               "label": "xTom United States",
               "region": "americas",
@@ -171,12 +165,6 @@
               "label": "xTom Netherlands",
               "region": "europe",
               "url": "https://mirrors.xtom.nl/rocky/10/isos/aarch64/Rocky-10.3-aarch64-dvd1.iso"
-            },
-            {
-              "id": "dotsrc",
-              "label": "dotsrc.org Denmark",
-              "region": "europe",
-              "url": "https://mirrors.dotsrc.org/rocky/10/isos/aarch64/Rocky-10.3-aarch64-dvd1.iso"
             },
             {
               "id": "xtom-us",
@@ -257,12 +245,6 @@
               "url": "https://mirrors.xtom.nl/rocky/10/isos/x86_64/Rocky-10.3-x86_64-minimal.iso"
             },
             {
-              "id": "dotsrc",
-              "label": "dotsrc.org Denmark",
-              "region": "europe",
-              "url": "https://mirrors.dotsrc.org/rocky/10/isos/x86_64/Rocky-10.3-x86_64-minimal.iso"
-            },
-            {
               "id": "xtom-us",
               "label": "xTom United States",
               "region": "americas",
@@ -339,12 +321,6 @@
               "label": "xTom Netherlands",
               "region": "europe",
               "url": "https://mirrors.xtom.nl/rocky/10/isos/aarch64/Rocky-10.3-aarch64-minimal.iso"
-            },
-            {
-              "id": "dotsrc",
-              "label": "dotsrc.org Denmark",
-              "region": "europe",
-              "url": "https://mirrors.dotsrc.org/rocky/10/isos/aarch64/Rocky-10.3-aarch64-minimal.iso"
             },
             {
               "id": "xtom-us",
@@ -425,12 +401,6 @@
               "url": "https://mirrors.xtom.nl/rocky/10/isos/x86_64/Rocky-10.3-x86_64-boot.iso"
             },
             {
-              "id": "dotsrc",
-              "label": "dotsrc.org Denmark",
-              "region": "europe",
-              "url": "https://mirrors.dotsrc.org/rocky/10/isos/x86_64/Rocky-10.3-x86_64-boot.iso"
-            },
-            {
               "id": "xtom-us",
               "label": "xTom United States",
               "region": "americas",
@@ -507,12 +477,6 @@
               "label": "xTom Netherlands",
               "region": "europe",
               "url": "https://mirrors.xtom.nl/rocky/10/isos/aarch64/Rocky-10.3-aarch64-boot.iso"
-            },
-            {
-              "id": "dotsrc",
-              "label": "dotsrc.org Denmark",
-              "region": "europe",
-              "url": "https://mirrors.dotsrc.org/rocky/10/isos/aarch64/Rocky-10.3-aarch64-boot.iso"
             },
             {
               "id": "xtom-us",

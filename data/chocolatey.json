@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T22:03:42.998Z",
+  "updated": "2026-12-31T21:52:04.889Z",
   "source": "community.chocolatey.org",
   "installCommand": "Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://community.chocolatey.org/install.ps1'))",
   "categories": [
@@ -217,7 +217,7 @@
       "name": "foobar2000",
       "summary": "foobar2000 is an advanced freeware audio player.",
       "category": "media",
-      "downloads": 419269
+      "downloads": 419774
     },
     {
       "id": "shotcut",
@@ -252,7 +252,7 @@
       "name": "kdenlive (Install)",
       "summary": "A powerful non-linear video editor",
       "category": "media",
-      "downloads": 180295
+      "downloads": 182485
     },
     {
       "id": "kodi",
@@ -616,7 +616,7 @@
       "name": "AWS Command Line Interface v2 (Install)",
       "summary": "The AWS CLI is an open source tool built on top of the AWS SDK for Python (Boto) that provides commands for interacting with AWS services.",
       "category": "developer",
-      "downloads": 7537301
+      "downloads": 7538633
     },
     {
       "id": "nodejs",
@@ -994,7 +994,7 @@
       "name": "Air Live Reload for Go",
       "summary": "Rebuilds and restarts your Go app each time you change its code.",
       "category": "developer",
-      "downloads": 12
+      "downloads": 16
     },
     {
       "id": "staticcheck",
