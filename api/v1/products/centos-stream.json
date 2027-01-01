@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-31T21:55:35.273Z",
-  "updated": "2026-12-31T21:55:35.065Z",
+  "generated": "2027-01-01T22:18:22.115Z",
+  "updated": "2027-01-01T22:18:21.916Z",
   "id": "centos-stream",
   "name": "CentOS Stream",
   "platform": "linux",
@@ -57,6 +57,12 @@
               "label": "xTom Japan",
               "region": "asia",
               "url": "https://mirrors.xtom.jp/centos-stream/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261215.0-x86_64-dvd1.iso"
+            },
+            {
+              "id": "xtom-au",
+              "label": "xTom Australia",
+              "region": "oceania",
+              "url": "https://mirrors.xtom.au/centos-stream/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261215.0-x86_64-dvd1.iso"
             },
             {
               "id": "aarnet",
@@ -131,6 +137,12 @@
               "url": "https://mirrors.xtom.jp/centos-stream/10-stream/BaseOS/aarch64/iso/CentOS-Stream-10-20261215.0-aarch64-dvd1.iso"
             },
             {
+              "id": "xtom-au",
+              "label": "xTom Australia",
+              "region": "oceania",
+              "url": "https://mirrors.xtom.au/centos-stream/10-stream/BaseOS/aarch64/iso/CentOS-Stream-10-20261215.0-aarch64-dvd1.iso"
+            },
+            {
               "id": "aarnet",
               "label": "AARNet",
               "region": "oceania",
@@ -203,6 +215,12 @@
               "url": "https://mirrors.xtom.jp/centos-stream/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261215.0-x86_64-boot.iso"
             },
             {
+              "id": "xtom-au",
+              "label": "xTom Australia",
+              "region": "oceania",
+              "url": "https://mirrors.xtom.au/centos-stream/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261215.0-x86_64-boot.iso"
+            },
+            {
               "id": "aarnet",
               "label": "AARNet",
               "region": "oceania",
@@ -273,6 +291,12 @@
               "label": "xTom Japan",
               "region": "asia",
               "url": "https://mirrors.xtom.jp/centos-stream/10-stream/BaseOS/aarch64/iso/CentOS-Stream-10-20261215.0-aarch64-boot.iso"
+            },
+            {
+              "id": "xtom-au",
+              "label": "xTom Australia",
+              "region": "oceania",
+              "url": "https://mirrors.xtom.au/centos-stream/10-stream/BaseOS/aarch64/iso/CentOS-Stream-10-20261215.0-aarch64-boot.iso"
             },
             {
               "id": "aarnet",
@@ -358,6 +382,12 @@
               "url": "https://mirrors.xtom.jp/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261215.0-x86_64-dvd1.iso"
             },
             {
+              "id": "xtom-au",
+              "label": "xTom Australia",
+              "region": "oceania",
+              "url": "https://mirrors.xtom.au/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261215.0-x86_64-dvd1.iso"
+            },
+            {
               "id": "aarnet",
               "label": "AARNet",
               "region": "oceania",
@@ -428,6 +458,12 @@
               "label": "xTom Japan",
               "region": "asia",
               "url": "https://mirrors.xtom.jp/centos-stream/9-stream/BaseOS/aarch64/iso/CentOS-Stream-9-20261215.0-aarch64-dvd1.iso"
+            },
+            {
+              "id": "xtom-au",
+              "label": "xTom Australia",
+              "region": "oceania",
+              "url": "https://mirrors.xtom.au/centos-stream/9-stream/BaseOS/aarch64/iso/CentOS-Stream-9-20261215.0-aarch64-dvd1.iso"
             },
             {
               "id": "aarnet",
@@ -502,6 +538,12 @@
               "url": "https://mirrors.xtom.jp/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261215.0-x86_64-boot.iso"
             },
             {
+              "id": "xtom-au",
+              "label": "xTom Australia",
+              "region": "oceania",
+              "url": "https://mirrors.xtom.au/centos-stream/9-stream/BaseOS/x86_64/iso/CentOS-Stream-9-20261215.0-x86_64-boot.iso"
+            },
+            {
               "id": "aarnet",
               "label": "AARNet",
               "region": "oceania",
@@ -572,6 +614,12 @@
               "label": "xTom Japan",
               "region": "asia",
               "url": "https://mirrors.xtom.jp/centos-stream/9-stream/BaseOS/aarch64/iso/CentOS-Stream-9-20261215.0-aarch64-boot.iso"
+            },
+            {
+              "id": "xtom-au",
+              "label": "xTom Australia",
+              "region": "oceania",
+              "url": "https://mirrors.xtom.au/centos-stream/9-stream/BaseOS/aarch64/iso/CentOS-Stream-9-20261215.0-aarch64-boot.iso"
             },
             {
               "id": "aarnet",

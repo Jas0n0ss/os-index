@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-31T21:55:35.225Z",
+  "updated": "2027-01-01T22:18:22.068Z",
   "entries": [
+    {
+      "key": "arch@2027.01.01",
+      "product": "arch",
+      "name": "Arch Linux",
+      "version": "2027.01.01",
+      "url": "https://os.404x.io/iso.html?id=arch&v=2027.01.01",
+      "released": "2027-01-01",
+      "eol": null,
+      "seen": "2027-01-01T22:18:22.068Z"
+    },
     {
       "key": "iventoy@v1.0.54",
       "product": "iventoy",

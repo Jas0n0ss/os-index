@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T21:52:04.889Z",
+  "updated": "2027-01-01T22:15:08.352Z",
   "source": "community.chocolatey.org",
   "installCommand": "Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://community.chocolatey.org/install.ps1'))",
   "categories": [
@@ -399,7 +399,7 @@
       "name": "WinDirStat",
       "summary": "WinDirStat is a disk usage statistics viewer and cleanup tool for Microsoft Windows",
       "category": "utilities",
-      "downloads": 5583918
+      "downloads": 5657408
     },
     {
       "id": "putty",

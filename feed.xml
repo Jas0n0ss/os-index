@@ -5,8 +5,16 @@
   <subtitle>New Windows, Linux and virtualisation releases as they reach the index.</subtitle>
   <link rel="self" href="https://os.404x.io/feed.xml"/>
   <link rel="alternate" href="https://os.404x.io/"/>
-  <updated>2026-12-31T21:55:35.225Z</updated>
+  <updated>2027-01-01T22:18:22.068Z</updated>
   <author><name>os.404x.io</name></author>
+  <entry>
+    <id>tag:os.404x.io,2026:arch@2027.01.01</id>
+    <title>Arch Linux 2027.01.01 is available</title>
+    <link href="https://os.404x.io/iso.html?id=arch&amp;v=2027.01.01"/>
+    <updated>2027-01-01T22:18:22.068Z</updated>
+    <category term="arch"/>
+    <summary>Released 2027-01-01. Checksums and the nearest download mirror are on the product page.</summary>
+  </entry>
   <entry>
     <id>tag:os.404x.io,2026:iventoy@v1.0.54</id>
     <title>iVentoy 1.0.54 is available</title>
@@ -315,14 +323,6 @@
     <id>tag:os.404x.io,2026:esxi@8.0U3m</id>
     <title>VMware ESXi 8.0U3m is available</title>
     <link href="https://os.404x.io/iso.html?id=esxi&amp;v=8.0U3m"/>
-    <updated>2026-12-02T13:55:08.867Z</updated>
-    <category term="esxi"/>
-    <summary>Checksums and the nearest download mirror are on the product page.</summary>
-  </entry>
-  <entry>
-    <id>tag:os.404x.io,2026:esxi@9.1.1</id>
-    <title>VMware ESXi 9.1.1 is available</title>
-    <link href="https://os.404x.io/iso.html?id=esxi&amp;v=9.1.1"/>
     <updated>2026-12-02T13:55:08.867Z</updated>
     <category term="esxi"/>
     <summary>Checksums and the nearest download mirror are on the product page.</summary>

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T21:55:35.273Z",
+  "generated": "2027-01-01T22:18:22.115Z",
   "site": "https://os.404x.io",
   "products": [
     {
@@ -54,7 +54,7 @@
       "signIn": null,
       "homepage": "https://archlinux.org/download/",
       "page": "https://os.404x.io/iso.html?id=arch",
-      "latest": "2026.12.01",
+      "latest": "2027.01.01",
       "api": "https://os.404x.io/api/v1/products/arch.json"
     },
     {
